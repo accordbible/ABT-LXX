@@ -1,6 +1,6 @@
 # ABT-LXX
 
-**Accord Bible Translation — Septuagint (Rahlfs 1935), English.** A complete English translation
+**Accord Bible Translation (同心聖經譯本) — Septuagint (Rahlfs 1935), English.** A complete English translation
 of the entire Septuagint — all 54 books of Alfred Rahlfs' standard 1935 edition, *including* the
 deuterocanonical books — with word-level Greek alignment, 13 types of study notes (17,587 notes),
 section headings, paragraph and poetic lineation, published as BibleMate `.bible` files for the
@@ -26,7 +26,8 @@ Greek text — morphology, lexicon, transliteration, pronunciation, versificatio
 Load a `.bible` file in the AccordBible app or a BibleMate-compatible reader. Chinese editions
 (Traditional / Simplified) live in the sibling repositories
 [ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC) and
-[ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC).
+[ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC) — documentation in Chinese there:
+`README-TC.md` (繁體中文) and `README-SC.md` (简体中文).
 
 ## What makes this edition different
 

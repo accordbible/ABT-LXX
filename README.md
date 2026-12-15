@@ -89,6 +89,56 @@ The translation rests on a deliberately deep scholarly layer, built since 2017:
   written principles, then packaged through the project's verification pipeline (verse inventory
   keys checked before and after; headwords, tags, line breaks and note ids each their own record).
 
+## How words are mapped to the Greek
+
+Every rendered English span is wrapped as `<en id="wlWORDID">…</en>`. The number is a WordID from
+the project's morphology table — 623,693 rows covering the main text and the alternate texts — and
+the *same* number fills that word's `Translation` column in the table, so one mapping exists and
+one place corrects it. (`wl` is this Septuagint's id scheme, deliberately not Strong's.)
+
+Rules you will see in the text:
+
+- One tag may hold several English words rendering one Greek word. A single WordID may also appear
+  twice in a verse when its English is split around other words ("Let" … "come to be" for one verb);
+  a poetry line break re-opens the tag on the same WordID, so the mapping survives.
+- Greek the English does not render — normally the article — gets no tag and an empty
+  `Translation` cell. Punctuation sits outside the tags except a mark between two words owned by
+  the same Greek word.
+- The assignment was done verse by verse against the interlinear senses and the lexicon glosses,
+  with a fixed order of work: multiword phrases locked first; content words matched left to right;
+  a swap check drops any hit whose English word is also another nearby Greek word's sense;
+  then articles, prepositions, conjunctions (καί before δέ), copulas and helpers ("Let", "shall",
+  "will") take their own words; leftovers join the nearest owned word.
+- Check that governs the write: **stripping the tags must rebuild the English verse exactly**.
+  The builder refuses to save if any of the 28,861 main or 1,475 alternate verses fails. On the
+  final build, 522,297 morphology rows carry a translation; the empty rows are by design
+  (the article).
+
+## How the headings, paragraphs and poetry lines were made
+
+All three are editorial, made from *this translation's own English* — and in the Chinese editions
+from the corresponding Chinese. Outlines from Hebrew-based Bibles were deliberately refused: they
+attach a different text's subject to a different verse.
+
+**Headings** (1,608 across 1,136 chapters; 288 chapters have more than one): a second pass that
+opens a new section at the subject-change formulas of this translation — "these are the
+generations", "the word of the Lord", "it happened", a new "If…" case in the law books, and each
+"And God said, Let" in Genesis 1. Genesis 1 therefore has **nine** headings, one per act of speech.
+Titles name the act, not the sentence: "God made the sky and the earth" → "The Making of the Sky
+and the Earth"; "Abraam died" → "The Death of Abraam"; the refrain of Psalm 23 → "The King of
+Glory". The alternate text carries 94 headings over its 52 chapters.
+
+**Paragraphs**: a new paragraph opens at the scene-change formulas of this English
+(`<br><br>`); continuing speech stays in one paragraph.
+
+**Poetry** (Job, Psalms, Proverbs, the Song, Lamentations, Sirach, Wisdom, Psalms of Solomon, the
+Odes): each verse starts an indented line, and a further line begins after `. ? ! ;` of this
+English when the mark sits outside quotation marks. The line breaks are placed *inside* the
+`<verse>` element — where a reader's app draws them — with `&emsp;&emsp;` indentation. The 555
+breaks that originally sat inside a word tag were repaired by closing the tag before the break and
+re-opening it on the next line with the same WordID, so the word-to-Greek mapping is unchanged
+everywhere. Psalm superscriptions stay on the verse-number line.
+
 ## The 13 note types (Study edition, ABT-LXX.bible)
 
 | | Type | Notes |

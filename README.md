@@ -172,6 +172,62 @@ in every app that shows them.
 - Via [BibleMate AI](https://github.com/eliranwong/biblemate) the word tags connect to parallel
   Greek-morphology, Hebrew and lexicon data for cross-language study.
 
+## The road here — built, audited, refined
+
+This edition did not appear in one pass. Here is every stage, with what was checked at each.
+
+**1 · The data foundation (2017–2026).** The Septuagint's 623,693 Greek words were given a
+permanent `WordID` each, then lexeme and parsing (CCAT codes with James Tauber's patches),
+SBL transliteration, pronunciation, gloss and lexicon — one morphology table the whole project
+runs on.
+
+**2 · The literal translation.** The Greek was translated **book by book** under three fixed
+choices and an early glossary; ~2,770 verse-level translators' notes were written alongside. The
+plain text was finished *before* any tagging began.
+
+**3 · Packaging and word tagging.** Every English word was tied to its Greek `WordID`
+(`<en id="wl…">`), headings and poetry lineation generated from this English (see the section
+above), each recorded as its own dataset.
+
+**4 · Audit 1 — names (December 2026).** A reader spotted `Iouda` where `Judah` belongs; a
+systematic sweep of ~4,900 capitalised strings plus a morphology cross-check produced **113
+Greek-form → English-form name fixes** (Elias→Elijah, Hierosolyma→Jerusalem, Iermias→Jeremiah…)
+applied across the files and glosses.
+
+**5 · Audit 2 — interlinear senses.** Statistical comparison found glosses sitting on neighbouring
+words; **545 swaps** corrected — and the same defect was traced into the word tags, which
+triggered Audit 3.
+
+**6 · Audit 3 — the full alignment audit (December 2026).** A simple statistical flag marked
+7,596 verses (25%) as suspect; 98% of flagged verses confirmed wrong, so a corpus-wide re-review
+was run: a language model reviewed every verse batch by batch, every change validated by code and
+logged. **Pass 1 moved 215,782 English words to their correct Greek word across 27,569 verses;
+Pass 2 and Pass 3 moved progressively less (0.48%, then 0.21%) until samples converged.** After
+each pass an independent verifier proved the English text unchanged, every tag id valid, the
+display tags identical to the verse-table tags, `Translation` equal to the tag spans, and SQLite
+integrity `ok`. Honest limit: this proves consistency and unchanged text, not human-verified
+correctness of each judgement — which is why the work was measured on random samples and stopped
+only when a further pass would move ~0.1%. The original build script was then **deleted** so the
+first, wrong mapping can never be rebuilt; the audited files are the master.
+
+**7 · The refined edition.** A reading edition was layered on: a pilot of 8 passages (219 verses)
+signed off before scaling; all 30,336 verses smoothed (1,108 unchanged / 23,197 light / 6,031
+heavy) under a style guide that never touches what the Greek says; an independent drift review of
+1,090 high-risk verses caught 42 issues; readability improved (Flesch-Kincaid grade 7.82 → 6.98;
+all lists, measures and numbers kept); the word mapping was re-verified for the refined text and
+the residual mismatch in a 752-verse sample was **0.26%** — then applied. Every verification ran
+to **zero differences**.
+
+**8 · The study-note program.** The 13 typed note lanes above (17,587 notes in this file) were
+authored wave by wave, each wave passing a verification battery — note ids, tag sequences,
+original-language runs byte-verified against the morphology table, verse anchors proven to exist
+in every edition, hygiene rules — before anything shipped.
+
+**9 · The Chinese editions.** The Traditional Chinese edition was translated directly from the
+Greek with the same fixed principles; all 19,162 notes were mirrored into Chinese under the same
+verification batteries; the Simplified edition was produced by a standardised, repeatedly
+verified conversion (not a blind code-point flip).
+
 ## License and base text
 
 **LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,

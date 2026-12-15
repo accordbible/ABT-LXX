@@ -1,3 +1,140 @@
 # ABT-LXX
 
-ABT-LXX: Accord Bible Translation of the Septuagint (English) — Translated from the Greek Septuagint
+**Accord Bible Translation — Septuagint (Rahlfs 1935), English.** A complete English translation
+of the entire Septuagint — all 54 books of Alfred Rahlfs' standard 1935 edition, *including* the
+deuterocanonical books — with word-level Greek alignment, 13 types of study notes (17,587 notes),
+section headings, paragraph and poetic lineation, published as BibleMate `.bible` files for the
+[AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
+ecosystem.
+
+**Version 1 · 2026-12-15**
+**Translation:** Eliran Wong; assisted by multiple AI models
+**Source project:** <https://github.com/accordbible/greek-septuagint> (enhancement features of the
+Greek text — morphology, lexicon, transliteration, pronunciation, versification layers — live there)
+
+---
+
+## Downloads
+
+| File | What it is | Books / verses | Notes |
+| --- | --- | --- | --- |
+| [`ABT-LXX.bible`](ABT-LXX.bible) | **The study edition** (recommended): modern English, refined for reading, with all 13 note types | 54 books · 28,861 verses | 17,587 |
+| [`ABT-LXX-a.bible`](ABT-LXX-a.bible) | The alternate Greek text as its own book set: Joshua A, Judges A, Tobit S, Daniel (Theodotion), Susanna (Th), Bel (Th) | 6 texts · 1,475 verses | 204 |
+| [`ABT-LXX-literal.bible`](ABT-LXX-literal.bible) | The literal register: the same translation in its plainer, closer-to-the-wording form, plain translator notes only | 54 books · 28,861 verses | 2,720 |
+| [`ABT-LXX-literal-a.bible`](ABT-LXX-literal-a.bible) | Literal register of the alternate text | 6 texts · 1,475 verses | 110 |
+
+Load a `.bible` file in the AccordBible app or a BibleMate-compatible reader. Chinese editions
+(Traditional / Simplified) live in the sibling repositories
+[ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC) and
+[ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC).
+
+## What makes this edition different
+
+**Complete, and honest about it.** Genesis through 4 Maccabees, Psalms of Solomon and the Odes —
+28,861 verses in the main text, 1,475 verses of alternate Greek readings beside them in their own
+file, not as footnotes. No verse of the Greek was dropped, and no verse was invented. The five
+verses absent from the source (Exod 25:6, 32:9, 35:8, 35:15, 40:7) are marked with notes explaining
+why.
+
+**Word-level alignment, verified.** Every English span carries a `<en id="wl…">` tag linking it to
+the exact Greek word it renders (623,693 morphology rows). Tap a word in AccordBible and you are at
+the Greek word itself — its form, lexeme and English sense-per-occurrence.
+
+**A Septuagint reading stays a Septuagint reading.** Three fixed choices governed the whole
+translation: (1) *this Greek* — a stiff sentence stays when the stiffness is the Greek (Genesis 1:2
+says "the earth was invisible and unformed", because Rahlfs' Greek says so); (2) *one glossary* —
+ψυχή stays *life*, distinct from ζωή *living*; ναός, ἱερόν and ἁγίασμα stay three words; the four
+ἀκούω-family verbs stay four English verbs; (3) *the alternate text is its own text*.
+
+**Claims, checked (as of 15 Dec 2026).** We state these carefully and welcome correction:
+
+- We believe this is **the first complete, freely-licensed English translation of the Septuagint
+  released as an open digital edition with word-level alignment and comprehensive study notes.**
+  Earlier complete English LXX translations exist — Charles Thomson (1808) and Sir Lancelot Brenton
+  (1851), both public domain but in dated English — and the *New English Translation of the
+  Septuagint* (2007) is a valuable scholarly work whose electronic edition is copyrighted and not
+  redistributable.
+- We believe this project's Chinese editions ([ABT-LXX-TC](https://github.com/accordbible/ABT-LXX-TC),
+  [ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC)) are **the first complete Traditional and
+  Simplified Chinese translations of the full Septuagint, made directly from the Greek text.**
+  As of December 2026 the nearest comparable project (彭國瑋譯本, <https://bible.ptpnm.org>) has
+  published seven LXX books and is ongoing; other online Chinese LXX material is a Chinese rendering
+  of Brenton's English or covers only parts of the corpus.
+- We believe it is **the first Septuagint edition in any language carrying a comparable
+  categorized study-note system** (17,587 notes in one edition).
+
+## The base text comes first
+
+The translation rests on a deliberately deep scholarly layer, built since 2017:
+
+- **Greek base:** Alfred Rahlfs' *Septuaginta* (1935), in the CATSS/CCAT computer form
+  (TLG-derived, verified by CATSS towards the Göttingen editions), with morphology corrections by
+  James Tauber and David Troidl.
+- **One word, one row.** 623,693 morphology rows — form, lemma, parse, transliteration,
+  pronunciation, English gloss and English sense-in-context (`Interlinear`) for every word of the
+  main text and the alternate texts together.
+- **Corrected morphology sources.** The word-level data shipped in these editions comes from the
+  project's corrected tables (Marvel/BibleMate review), not from raw pipeline output.
+
+## How the translation was made
+
+- Sentence-parallel: a sentence in the Greek is a sentence in the English; καί opens with "And".
+- Modern register: no thee, no thou, no unto; lists stay lists; quoted speech is marked out to
+  three levels of nesting and required to come out even across every chapter.
+- Names: modern English forms readers know (David, Moses, Joshua son of Nun), with the Greek puns
+  kept where the Greek makes a pun (mane, phares, thekel).
+- Poetry keeps its lineation: each verse indented, further lines breaking at sentence
+  punctuation of this English.
+- Machine-assisted, not machine-translated: the Greek was translated book by book under fixed
+  written principles, then packaged through the project's verification pipeline (verse inventory
+  keys checked before and after; headwords, tags, line breaks and note ids each their own record).
+
+## The 13 note types (Study edition, ABT-LXX.bible)
+
+| | Type | Notes |
+| --- | --- | --- |
+| ⊕ | G — Greek word study (word-level, tap the word) | 8,080 |
+| ✱ | T — translators' notes | 2,720 |
+| ❦ | I — imagery & figures of speech, with a modern parallel | 1,082 |
+| ✎ | E — grammar, syntax, idiom & translation technique | 944 |
+| 🏛 | C — customs & culture (ANE · Second-Temple · Greco-Roman), with modern parallels | 663 |
+| ⌂ | B — historical, geographical & archaeological backstory | 575 |
+| ⇄ | D — LXX ↔ Hebrew (MT) textual differences | 483 |
+| ✧ | H — theological themes | 477 |
+| ☦ | P — patristic & early Jewish reception | 275 |
+| ✚ | X — New Testament use of this passage | 289 |
+| ⧖ | V — Greek textual variants & Hebrew readings behind the LXX | 190 |
+| ⚖ | U — units, measures & money, with modern equivalents | 182 |
+| ⧉ | F — LXX ↔ HB versification differences | 19 |
+| — | S — section summaries (tap a section heading) | 1,608 |
+
+The icon legend is built into each file (Details ▸ Information), so the same notes read correctly
+in every app that shows them.
+
+## Studying with the Hebrew
+
+- The **G ⊕ word-study notes** quote the Hebrew counterpart of the Greek word, byte-exact.
+- The **D ⇄ notes** report LXX ↔ MT differences verse by verse — additions, omissions, word
+  order, and the alternative Hebrew vorlage the Septuagint appears to reflect.
+- The **V ⧖ notes** bring Dead Sea Scrolls and ancient-version readings behind the Greek.
+- The **X ✚ notes** show how the New Testament cites each passage — and whether it follows the
+  Septuagint or the Hebrew.
+- Via [BibleMate AI](https://github.com/eliranwong/biblemate) the word tags connect to parallel
+  Greek-morphology, Hebrew and lexicon data for cross-language study.
+
+## License and base text
+
+**LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,
+[CC BY-NC-SA 4.0](LICENSE.md). Copy and share with credit, changes declared, share-alike.
+Commercial use needs permission — through the project page
+(<https://github.com/accordbible/greek-septuagint>).
+
+Base text acknowledgment: CATSS/CCAT Septuagint morphology (TLG · CATSS, Robert Kraft's team),
+with corrections by James Tauber and David Troidl (Open Scriptures). See the full credits in
+each file's Details ▸ Information.
+
+## How to cite
+
+Eliran Wong, *Accord Bible Translation — LXX (Rahlfs 1935)*, ABT-LXX, version 1,
+<https://github.com/accordbible/ABT-LXX> (source: <https://github.com/accordbible/greek-septuagint>).
+For the alternate text name the recension: Joshua A, Judges A, Tobit S, Daniel Th, Susanna Th, Bel Th.

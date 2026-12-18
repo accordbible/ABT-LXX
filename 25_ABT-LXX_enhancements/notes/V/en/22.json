@@ -1,0 +1,29 @@
+{
+ "book": 22,
+ "notes": [
+  {
+   "c": 2,
+   "v": 7,
+   "id": "V1",
+   "note": "<p><b>MT</b>: “I adjure you, daughters of Jerusalem, <b>בִּ צְבָאֹ֔ות אֹ֖ו בְּ אַיְלֹ֣ות הַ שָּׂדֶה</b> — by the gazelles or by the hinds of the field” (the Hebrew tradition’s own lexical data read the first word as “she-gazelle”, and the whole oath is by wild animals). <b>LXX (Rahlfs)</b>: “ὥρκισα ὑμᾶς, θυγατέρες Ιερουσαλημ, <b>ἐν ταῖς δυνάμεσιν καὶ ἐν ταῖς ἰσχύσεσιν τοῦ ἀγροῦ</b>” — “I adjure you, daughters of Jerusalem, <b>by the powers and by the strengths of the field</b>”.</p><p>The Greek witnesses a different reading of the oath-formula: its δυνάμεις is the standard Septuagint word for צבאות, “hosts / armies”, so the Greek tradition apparently heard in the first noun the familiar “hosts” word — the vocabulary of “the LORD of hosts” — rather than the gazelles, and it turns the second noun (אַיְלֹות, “hinds”) into “strengths” as well. The Latin tradition keeps the animals (“per capreas cervosque camporum” — by the gazelles and hinds of the field), so the divergence is between the Greek tradition and the rest. The difference matters for the verse’s whole rhetoric: an oath sworn by the shyest animals, whose presence guarantees that love must not be disturbed, becomes in the Greek an adjuration by the <i>powers</i> of the field — a more theological register in which love is guarded by might rather than by wildness.</p>"
+  },
+  {
+   "c": 3,
+   "v": 5,
+   "id": "V1",
+   "note": "<p><b>MT</b>: the second recital of the refrain carries the same animal oath — “by the gazelles or by the hinds of the field (<b>בִּ צְבָאֹ֔ות אֹ֖ו בְּ אַיְלֹ֣ות הַ שָּׂדֶה</b>)”. <b>LXX (Rahlfs)</b>: again “<b>ἐν ταῖς δυνάμεσιν καὶ ἐν ταῖς ἰσχύσεσιν τοῦ ἀγροῦ</b>” — “by the powers and by the strengths of the field”. The Greek tradition applies its “hosts / powers” reading of the first noun to this occurrence as well, not only to 2:7.</p><p>The repetition matters because it shows the variant is systematic and not a slip: wherever the refrain is cited in the Greek tradition, the oath is by powers and strengths, never by gazelles. A single recast vocalization of one consonantal word therefore shapes the adjuration formula at every point where it appears, and the reader of the Greek never meets the animal imagery of the Hebrew refrain.</p>"
+  },
+  {
+   "c": 8,
+   "v": 4,
+   "id": "V1",
+   "note": "<p><b>MT</b>: at the third recital of the refrain the oath-formula has been reduced — “Why do you stir up and why do you awaken love until it pleases?” — with <b>no “gazelles / hinds” clause at all</b>. <b>LXX (Rahlfs)</b>: keeps the fuller formula in its distinctive form — “ὥρκισα ὑμᾶς, θυγατέρες Ιερουσαλημ, <b>ἐν ταῖς δυνάμεσιν καὶ ἐν ταῖς ἰσχύσεσιν τοῦ ἀγροῦ</b>, τί ἐγείρητε καὶ τί ἐξεγείρητε τὴν ἀγάπην ἕως ἂν θελήσῃ” — “I adjure you, daughters of Jerusalem, <b>by the powers and by the strengths of the field</b>: why do you stir up and awaken love until it should please?”</p><p>This occurrence is the strongest evidence that the Greek reading is a variant tradition and not merely a translation habit: here the Greek witnesses the presence of the adjuration phrase where the Masoretic text has dropped the whole clause. The Greek tradition preserves the refrain complete, in the “powers of the field” form already attested at 2:7 and 3:5 — that is, a Hebrew oath-formula by “hosts” rather than by gazelles — while the Masoretic tradition has shortened it. The two texts thus preserve different states of the refrain’s textual history.</p>"
+  },
+  {
+   "c": 4,
+   "v": 4,
+   "id": "V1",
+   "note": "<p><b>MT</b>: “Like the tower of David is your neck, built <b>לְ תַלְפִּיֹּ֑ות</b> (le-talpiyyoth)</b>” — a hapax legomenon of uncertain meaning (the DB’s own gloss ventures “stone courses”; modern proposals include “manifold”, “for its display/beauty”, “armament”). <b>LXX (Rahlfs)</b>: “ὡς πύργος Δαυιδ τράχηλός σου, ὁ ᾠκοδομημένος <b>εἰς θαλπιωθ</b>, χίλιοι θυρεοὶ κρέμανται ἐπ᾿ αὐτόν, πᾶσαι βολίδες τῶν δυνατῶν” — the Greek tradition <b>transliterates</b> the strange word (“built up to Thalpioth”) instead of translating it, treating it like a name.</p><p>The variant shows that the word was already opaque in antiquity: rather than commit to a meaning, the Greek tradition reproduces its sound, which is exactly what translators do with proper names. A word that later Latin tradition took as a designation of fortifications is carried in the Greek as if it were a place-name. The result is that the neck-metaphor (tower hung with a thousand shields) is anchored differently in each tradition — to a structure, or to a name — while the Hebrew consonantal text preserves the enigma. Modern Jerusalem’s Talpiot district owes its name to this verse and its hapax.</p>"
+  }
+ ]
+}

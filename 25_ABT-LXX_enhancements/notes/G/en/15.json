@@ -1,0 +1,2007 @@
+{
+  "book": 15,
+  "notes": [
+    {
+      "c": 5,
+      "v": 6,
+      "wid": 300393,
+      "id": "G1",
+      "note": "<p>διασάφησις ἐπιστολῆς — διασάφησις, “explanation, clarifying letter” (n=3): the LXX titles Tattenai’s report on the temple as a written “making-clear” sent from Beyond-the-River to Darius. Chancery Greek that tells the reader what kind of document this is — an explanation, not the raw Aramaic rescript. Found n=3, all in this chapter’s correspondence.</p>"
+    },
+    {
+      "c": 10,
+      "v": 19,
+      "wid": 303729,
+      "id": "G1",
+      "note": "<p>πλημμελείας κριὸν ἐκ προβάτων περὶ πλημμελήσεως αὐτῶν — πλημμέλησις, “trespass, guilt-offering”, rare (n=2): the men who had married foreign wives put away their wives and brought a ram “concerning the trespass”. The LXX’s legal-cultic noun covers both offence and offence-offering. Found n=2 in LXX 1–39, both in the confession chapter.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 299448,
+      "id": "G1",
+      "note": "<p>βρώματα καὶ ποτά — ποτός, “drink” (n=3): provisions handed over to the Sidonian and Tyrian wood-cutters for temple timber. The translator renders the Hebrew’s commercial wording (“the price and supplies”) as plain catering language — food and drinks for the workmen. Found n=3 in LXX 1–39; also at 3:3 in these building accounts.</p>"
+    },
+    {
+      "c": 8,
+      "v": 27,
+      "wid": 302494,
+      "id": "G1",
+      "note": "<p>σκεύη χαλκοῦ στίλβοντος ἀγαθοῦ διάφορα ἐπιθυμητὰ ἐν χρυσίῳ — διάφορος, “choice, excellent, of special worth” (n=3): paired with ἐπιθυμητά “coveted”, the LXX stacks two evaluative words over the bronze-vessel inventory Ezra brings from Babylon. Auction-house Greek for temple furnishings; a Greek reader hears goods graded by worth. Found n=3; also at 8:8.</p>"
+    },
+    {
+      "c": 4,
+      "v": 15,
+      "wid": 300062,
+      "id": "G1",
+      "note": "<p>φυγαδία δούλων ἐν μέσῳ αὐτῆς — φυγάδιον, “a banishment, place of flight” (n=3): the Persian dossier brands Jerusalem “a rebellious city, doing harm to kings and lands, and flights of slaves within it from ancient days”. The diminutive noun paints a city that manufactures fugitives; the same charge recurs at 4:19. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 6,
+      "v": 18,
+      "wid": 301201,
+      "id": "G1",
+      "note": "<p>τοὺς Λευίτας ἐν μερισμοῖς αὐτῶν — μερισμός, “division, a set course or class” (n=2): priests stand ἐν διαιρέσεσιν and Levites ἐν μερισμοῖς “for the service of God in Jerusalem, as written in the book of Moses” — parallel Greek nouns for the two temple staff orders. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 15,
+      "wid": 302175,
+      "id": "G1",
+      "note": "<p>τὸν ποταμὸν τὸν ἐρχόμενον πρὸς τὸν Ευι — Ευι, the river Ahava (Hebrew הָאוֹה), where Ezra musters the exiles, priests and Levites and camps three days to review them before the march from Babylon. The LXX transliterates the Hebrew stream-name; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 4,
+      "wid": 299819,
+      "id": "G1",
+      "note": "<p>ἐνεπόδιζον αὐτοὺς τοῦ οἰκοδομεῖν — ἐμποδίζω, “to put in the road, obstruct” (n=2): after “weakening the hands” of Judah, the LXX uses road-blocking imagery — the people of the land “hindered them from building”. Two verbs where the Hebrew has one statecraft-term; sabotage as a physical blocking of the way. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 9,
+      "v": 1,
+      "wid": 302765,
+      "id": "G1",
+      "note": "<p>ἀπὸ λαῶν τῶν γαιῶν — Ιεβουσι, the Jebusites: Jerusalem’s pre-Israelite inhabitants (Hebrew יְבוּס), here listed among the peoples whose daughters the returnees still married. The LXX keeps the nation-name in transliteration; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 7,
+      "wid": 303395,
+      "id": "G1",
+      "note": "<p>παρήνεγκαν φωνὴν ἐν Ιουδα — παραφέρω, “to bring along, transmit” (n=2): a Septuagintalism — the Hebrew idiom of “sending out a voice” (a public proclamation) is carried over word for word, so a Greek reader hears sound physically carried through Judah for the fasting-gathering at Jerusalem. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 1,
+      "v": 6,
+      "wid": 298569,
+      "id": "G1",
+      "note": "<p>ἐν ξενίοις πάρεξ τῶν ἐν ἑκουσ]ίᾳ — ξένιον, “guest-gift, hospitality present” (n=3): the neighbours round about strengthen the returnees’ hands with silver, gold, goods, beasts, and ξενία — a word elsewhere of gifts owed to a stranger who has arrived. Fitting vocabulary for exiles on their way home. Found n=3 in LXX 1–39; also at 1:1.</p>"
+    },
+    {
+      "c": 6,
+      "v": 2,
+      "wid": 300767,
+      "id": "G1",
+      "note": "<p>τοῦτο ἦν γεγραμμένον ἐν αὐτῇ ὑπόμνημα — ὑπόμνημα, “memorandum, memorial” (n=2): a scroll found in Ecbatana contains a written record; the LXX borrows the official’s word for a filed minute, as the Persian archive preserves Cyrus’ decree. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 20,
+      "wid": 298804,
+      "id": "G1",
+      "note": "<p>υἱοὶ Γαβερ ἐνενήκοντα πέντε — Γαβερ, a transliterated Hebrew clan name among the families whose descendants returned with Zerubbabel; 95 souls credited to the line. Such register names the LXX always leaves in their Hebrew form; found n=3 in LXX 1–39, in the return-lists.</p>"
+    },
+    {
+      "c": 7,
+      "v": 26,
+      "wid": 301902,
+      "id": "G1",
+      "note": "<p>ἑτοίμως τὸ κρίμα ἔσται γιγνόμενον ἐξ αὐτοῦ ἐάν τε εἰς θάνατον — ζημία, “penalty, forfeiture” (n=3): in Artaxerxes’ rescript, whoever will not do the law of God and the king loses everything — the judgment shall run to death or to the king’s fine. Legal-imperial Greek (our “zeugma”-era commerce word) in a decree about divine law. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 43,
+      "wid": 303949,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Ναβου — Ιαδαι, a transliterated Hebrew family name in the list of men who had taken foreign wives, counted this time among the sons of Nebo (with Iiel and Mathathias). The LXX leaves the Semitic name untouched; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 2,
+      "wid": 301990,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Φινεες Γηρσωμ — Γηρσωμ, Gershom: a priestly ancestor-name, here heading the sons of Phinehas in Ezra’s caravan roster (Daniel heads the sons of Ithamar in the same line). The LXX keeps the Hebrew sound; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 5,
+      "wid": 298722,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ηρα ἑπτακόσιοι ἑβδομήκοντα πέντε — Ηρα, an Israelite clan name in the register of returnees (Hebrew Arah): 775 persons credited to his line. The Greek carries the Semitic form straight across; found n=3 in LXX 1–39, in the return-lists.</p>"
+    },
+    {
+      "c": 8,
+      "v": 7,
+      "wid": 302055,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Ηλαμ Ιεσια υἱὸς Αθελια — Ιεσια, Jeshaiah, son of Athaliah: a caravan leader bringing seventy males from the sons of Elam. A transliterated Hebrew name; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 6,
+      "wid": 298730,
+      "id": "G1",
+      "note": "<p>τοῖς υἱοῖς Ιησουε Ιωαβ — Ιησουε, Jeshua: one of the two big branches of the clan of Pahath-Moab whose descendants (with Joab’s line, 2,812 in all) returned. Not the high priest Jeshua of the same era, but a homonymous ancestor; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 7,
+      "v": 5,
+      "wid": 301351,
+      "id": "G1",
+      "note": "<p>υἱοῦ Αβισουε υἱοῦ Φινεες — Αβισουε, Abishua: a link in Ezra’s high-priestly pedigree — “son of Abishua, son of Phinehas, son of Eleazar, son of Aaron the chief priest”. Genealogical transliteration, Hebrew sound in Greek letters; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 33,
+      "wid": 298872,
+      "id": "G1",
+      "note": "<p>υἱοὶ Λοδ Αρωθ καὶ Ωνω — Λοδ, Lod, the Judahite town later known as Lydda: its 725 returnees stand here with Hadid and Ono in the province register. A Hebrew place-name kept in Greek letters; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 26,
+      "wid": 303829,
+      "id": "G1",
+      "note": "<p>καὶ Ιαριμωθ καὶ Ηλια — Ηλια, Helia, the Greek spelling of Hebrew Elijah (אֵלִיָּה): here not the ninth-century prophet but a layman of Elam’s house among the men who put away foreign wives. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 35,
+      "wid": 298885,
+      "id": "G1",
+      "note": "<p>υἱοὶ Σαναα — Σαναα, Senaah: a large clan among the returnees — over 3,600 souls — heading its section of the register; the Hebrew name stands in Greek letters. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 21,
+      "wid": 303744,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Ηραμ — Ελια, an ancestor-name inside the sons of Harim, one of the lay families who had married foreign wives and now put them away; the Greek carries the name as heard. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 299464,
+      "id": "G2",
+      "note": "<p>ἀπὸ τοῦ Λιβάνου εἰς Ἰόππη — Ἰόππη, Joppa, the Mediterranean harbour to which cedar was brought by sea from Lebanon for God’s house. Greek knew the port well; the Hebrew yāfō stands behind the name; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 22,
+      "wid": 300201,
+      "id": "G1",
+      "note": "<p>πεφυλαγμένοι ἦτε ἄνεσιν ποιῆσαι περὶ τούτου — ἄνεσις, “a letting-up, slackening” (n=2): the king’s chancery warns the officers to guard against “making any remission in this matter, lest destruction multiply to the harming of the kings”. Administrative Greek: do not ease the ban. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 19,
+      "wid": 300153,
+      "id": "G1",
+      "note": "<p>ἐπὶ βασιλεῖς ἐπαίρεται καὶ ἀποστάσεις καὶ φυγάδια γίνονται ἐν αὐτῇ — ἀπόστασις, “revolt, withdrawal” (n=3): of old, the imperial dossier says, the city rose “to kings, with rebellions and flights made within it”. The Greek word later carries the strongly religious sense of “apostasy”; here it is purely political. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 1,
+      "v": 1,
+      "wid": 298411,
+      "id": "G1",
+      "note": "<p>καί γε ἐν γραπτῷ λέγων — γραπτός, “a written thing, document”, hapax (n=1): in Cyrus’ first year the LXX says his stirred spirit issued the proclamation ἐν γραπτῷ — “both in voice and in writing”. The translator turns Jeremiah’s spoken oracle into a document the empire can read and act on.</p>"
+    },
+    {
+      "c": 1,
+      "v": 8,
+      "wid": 298603,
+      "id": "G1",
+      "note": "<p>ἐπὶ χεῖρα Μιθραδάτου — Μιθραδάτης, Mithredath, a Persian court name (“given by Mithra”): the officer — titled γασβαρηνός, treasurer — by whose hand Cyrus sent out the sacred vessels to Sheshbazzar. A Hebrew rendering of the name kept intact; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 1,
+      "v": 8,
+      "wid": 298604,
+      "id": "G2",
+      "note": "<p>Μιθραδάτου γασβαρηνου — γασβαρηνός, hapax (n=1): the LXX keeps in Greek letters the Persian-Aramaic finance title gizbar, “treasurer”, the officer who guarded the temple vessels within Cyrus’ treasury. A Septuagintal transliteration of an imperial office-word for which Greek had no equivalent.</p>"
+    },
+    {
+      "c": 1,
+      "v": 9,
+      "wid": 298618,
+      "id": "G1",
+      "note": "<p>ψυκτῆρες χρυσοῖ τριάκοντα — ψυκτήρ, “cooler, chilling-vessel” (n=2): the LXX’s label for the first items counted out from Cyrus’ treasure-houses — thirty golden coolers, then a thousand of silver. Court-luxury Greek: a reader imagines iced-wine bowls; the Persian inventory keeps its shapes under Greek names. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 1,
+      "v": 10,
+      "wid": 298629,
+      "id": "G1",
+      "note": "<p>κεφφουρη χρυσοῖ τριάκοντα — κεφφουρῆς, hapax (n=1): an un-translated Hebrew temple-vessel word (Hebrew כַּפּוֹר, a cultic bowl) kept in Greek letters — thirty of gold, two hundred of silver. Where Greek lacked the exact utensil, the LXX simply wrote the Hebrew out in its own alphabet.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "wid": 298699,
+      "id": "G1",
+      "note": "<p>Σαραιας Ρεελιας — Ρεελιας, Reeliah (MT רְעֵלָיָה, Reelaiah): a leader-name in the company that came up with Zerubbabel — Jesus, Nehemiah, Seraiah, Reeliah, Mordecai’s company of the laity. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "wid": 298701,
+      "id": "G2",
+      "note": "<p>Μαρδοχαιος Βαλασαν — Βαλασαν, a transliterated name in the return-leadership (MT בִּלְשָׁן, Bilshan), standing between Mordecai and Mispar in the first register. A hapax in LXX 1–39, kept exactly as the roll transmits it.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "wid": 298702,
+      "id": "G3",
+      "note": "<p>Μασφαρ Βαγουι — Μασφαρ, a transliterated name (MT מִסְפָּר, Mispar) in the register of those who came up with Zerubbabel — between Bilshan and Bagui’s names. Found n=2 in LXX 1–39, in the two recensions of the return lists.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "wid": 298703,
+      "id": "G4",
+      "note": "<p>Μασφαρ Βαγουι — Βαγουι, Bagoi: one of the founder-leaders’ names in Zerubbabel’s register; the Hebrew form stands behind this Greek-letter spelling. A Persian-sounding name the translator does not attempt to translate. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "wid": 298704,
+      "id": "G5",
+      "note": "<p>Ρεουμ Βαανα — Ρεουμ, Rehum: a leading returnee of Zerubbabel’s party in the register of 2:2 — not to be confused with the Persian commissioner Rehum (Ραουμ) of chapter 4, whose letter opposes the rebuilding. Hapax in LXX 1–39 in this list form.</p>"
+    },
+    {
+      "c": 2,
+      "v": 8,
+      "wid": 298743,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ζαθουα ἐννακόσιοι τεσσαράκοντα πέντε — Ζαθουα, Zattu: a clan among the returnees, 945 men, heading its slice of the register; the same name recurs in the parallel Nehemiah roll. Hebrew name in Greek letters; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 9,
+      "wid": 298748,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ζακχου ἑπτακόσιοι ἑξήκοντα — Ζακχου, Zaccai: another returnee family (760), the Hebrew name transliterated. Only coincidence links it to the gospel-teller Zacchaeus, though the two share a Hebrew root of “innocence”; the register gives it no gloss. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 13,
+      "wid": 298768,
+      "id": "G1",
+      "note": "<p>υἱοὶ Αδωνικαμ ἑξακόσιοι ἑξήκοντα ἕξ — Αδωνικαμ, Adonikam (“my lord has risen”): an old Hebrew compound preserved intact, with 666 descendants in the register — the number a Greek reader would notice. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 15,
+      "wid": 298778,
+      "id": "G1",
+      "note": "<p>υἱοὶ Αδιν τετρακόσιοι πεντήκοντα τέσσαρες — Αδίν, Adin: a register family of 454; the LXX adds no gloss and the Greek reader sees only a foreign name. Found n=2 in LXX 1–39, also in the Ezra-8 caravan lists.</p>"
+    },
+    {
+      "c": 2,
+      "v": 17,
+      "wid": 298789,
+      "id": "G1",
+      "note": "<p>υἱοὶ Βασου τριακόσιοι εἴκοσι τρεῖς — Βασου, a clan counted at 323 in the register of those who returned; the LXX carries the Semitic form straight over from the Hebrew roll. Hapax in LXX 1–39, anchored in the exiles’ register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 18,
+      "wid": 298794,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ιωρα ἑκατὸν δέκα δύο — Ιωρα, Jorah (MT יוֹרָה): an ancestor-name of 112 people counted in the register of those who returned from Babylon; the LXX leaves the name exactly as the roll has it. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 19,
+      "wid": 298799,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ασεμ — Ασεμ, a small clan (222) in the return register; the Greek writes the Hebrew name out with no equivalent, as with its neighbours in the list. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 22,
+      "wid": 298813,
+      "id": "G1",
+      "note": "<p>υἱοὶ Νετωφα πεντήκοντα ἕξ — Νετωφα, Netophah or Netophathite: a Judahite place/family name (near Bethlehem, per the verse’s context) attached to 56 returnees. Transliterated; found n=2 in LXX 1–39, in the two registers.</p>"
+    },
+    {
+      "c": 2,
+      "v": 25,
+      "wid": 298827,
+      "id": "G1",
+      "note": "<p>Καριαθιαριμ Καφιρα καὶ Βηρωθ — Καφιρα, Kephirah: a village name in the returnee roll, listed with Kiriath-jearim and Beeroth, 743 souls counted together. A Semitic place-name kept as heard; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 26,
+      "wid": 298834,
+      "id": "G1",
+      "note": "<p>υἱοὶ Αραμα καὶ Γαβαα — Αραμα, Rama(h): the hill-town name (cf. Ramah, MT אָמָה/רָמָה) that heads this section with Gaba, 621 persons together. The LXX transliterates rather than translating “height”; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 29,
+      "wid": 298853,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ναβου πεντήκοντα δύο — Ναβου, Nebo: the Babylonian god’s name borne by a Jewish clan (Nebo’s sons), 52 persons — a reminder how deeply Judah’s exile generation named itself after Mesopotamian deities. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 30,
+      "wid": 298857,
+      "id": "G1",
+      "note": "<p>υἱοὶ Μαγεβως ἑκατὸν πεντήκοντα ἕξ — Μαγεβως, Magbish: a clan of the returnees counted at 156; the Greek writes the Semitic name out as heard. Hapax in LXX 1–39, known only from this roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 31,
+      "wid": 298862,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ηλαμ—αρ χίλιοι — Ηλαμαρ, Elam-ar (MT אֶלְעָם, Elam with the connective): 1,254 persons of Elam’s house in the register; the LXX spelling joins the two Hebrew elements with a dash. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 33,
+      "wid": 298873,
+      "id": "G2",
+      "note": "<p>υἱοὶ Λοδ Αρωθ καὶ Ωνω — Αρωθ, Hadid (MT חֲדִיד): the second town of the Lod-section, written here as Αρωθ/Αδιδ in the parallel roll — 725 persons counted with Lod and Ono. Transliterated place-name; hapax in LXX 1–39 in this form.</p>"
+    },
+    {
+      "c": 2,
+      "v": 36,
+      "wid": 298893,
+      "id": "G1",
+      "note": "<p>οἱ ἱερεῖς υἱοὶ Ιεδουα τῷ οἴκῳ Ἰησοῦ — Ιεδουα, Jedaiah: a priestly family name, 973 heads “of the house of Jeshua” in the register — one of the four great priestly houses of the Second Temple period. Hapax here in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 38,
+      "wid": 298906,
+      "id": "G1",
+      "note": "<p>υἱοὶ Φασσουρ — Φασσουρ, Passhur: a big priestly clan (1,247) in the register, keeping the same name that belongs to the temple officer Jeremiah once rebuked. The LXX transliterates; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 39,
+      "wid": 298912,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ηρεμ χίλιοι ἑπτά — Ηρεμ, Harim: a thousand and seven heads in the register — a large priestly/lay clan of the return; the name stands alone, no gloss, in Greek letters. Hapax in LXX 1–39 in this brief line.</p>"
+    },
+    {
+      "c": 2,
+      "v": 42,
+      "wid": 298942,
+      "id": "G1",
+      "note": "<p>υἱοὶ Τελμων — Τελμων, Telmelah or Telmon (cf. MT תֵּל־מֶלַח and תַּלְמוֹן): in the gatekeepers’ section — with Shallum, Ater, Akkub, Hatita and Sabbai — the register counts 139 all together. Transliterated; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 42,
+      "wid": 298946,
+      "id": "G2",
+      "note": "<p>υἱοὶ Ατιτα — Ατιτα, Hatita (Hebrew חֲטִיטָא): another gatekeeper family in the 139-head tally. The LXX preserves the Aramaic-style name; found n=2 in LXX 1–39, in the two versions of the gatekeeper roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 42,
+      "wid": 298948,
+      "id": "G3",
+      "note": "<p>υἱοὶ Σαβαου — Σαβαου, Sabbai: the last gatekeeper family named before the register’s 139 total; the LXX transliterates the Hebrew form. Hapax in LXX 1–39 — the name lives only in this line of the roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 43,
+      "wid": 298955,
+      "id": "G1",
+      "note": "<p>οἱ ναθιναῖοι υἱοὶ Σουια — ναθιναῖοι, the Nethinim (“given ones”): the hereditary temple-servant class below the Levites, whose own family register follows in the same verses. The LXX keeps the Hebrew technical term in Greek letters; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 43,
+      "wid": 298957,
+      "id": "G2",
+      "note": "<p>οἱ ναθιναῖοι υἱοὶ Σουια — Σουια, Soba or Suia: the first of the temple-servant families in the Nethinim register. A Semitic name transliterated; found n=2 in LXX 1–39, in the two versions of the servants’ roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 43,
+      "wid": 298959,
+      "id": "G3",
+      "note": "<p>υἱοὶ Ασουφε — Ασουφε, Hassophereth or Asupha: the second of the temple-servant families listed under the Nethinim; the LXX gives it no gloss, only the sound. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 43,
+      "wid": 298961,
+      "id": "G4",
+      "note": "<p>υἱοὶ Ταβαωθ — Ταβαωθ, Tabaioth: a temple-servant family name in the Nethinim roll; Hebrew plural form preserved in Greek letters. Found n=2 in LXX 1–39, in the two registers of the restoration.</p>"
+    },
+    {
+      "c": 2,
+      "v": 44,
+      "wid": 298963,
+      "id": "G1",
+      "note": "<p>υἱοὶ Κηραος — Κηραος, Keros (MT קֵירָס): head-family of the Nethinim temple servants; the Greek keeps the odd Hebrew consonants exactly. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 44,
+      "wid": 298965,
+      "id": "G2",
+      "note": "<p>υἱοὶ Σωηα — Σωηα, Sia(h): a Nethinim family name in the servants’ register; the LXX writes it as heard, with no Greek equivalent attempted. Hapax in LXX 1–39 in this form (cf. Σηα in the parallel roll).</p>"
+    },
+    {
+      "c": 2,
+      "v": 44,
+      "wid": 298967,
+      "id": "G3",
+      "note": "<p>υἱοὶ Φαδων — Φαδων, Padon: another temple-servant clan (“of Padon”); a Hebrew name transliterated, of which nothing further is known. Found n=2 in LXX 1–39, in the two registers.</p>"
+    },
+    {
+      "c": 2,
+      "v": 45,
+      "wid": 298969,
+      "id": "G1",
+      "note": "<p>υἱοὶ Λαβανω — Λαβανω, Lebanah: a Nethinim family in the temple-servant roll; the name is the Hebrew word for “the moon-white” or “bricks”? — the LXX leaves it, like its neighbours, purely as a name. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 45,
+      "wid": 298971,
+      "id": "G2",
+      "note": "<p>υἱοὶ Αγαβα — Αγαβα, Hagaba (Hebrew חֲגָבָה, “locust”): a temple-servant family whose Hebrew name meant a grasshopper — the LXX keeps the sound but not the joke. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 45,
+      "wid": 298973,
+      "id": "G3",
+      "note": "<p>υἱοὶ Ακαβωθ — Ακαβωθ, Acubboth: a third name in the Lebanah-section of the Nethinim roll; Hebrew plural form kept in Greek letters. Hapax in LXX 1–39 — nothing more is known of the family.</p>"
+    },
+    {
+      "c": 2,
+      "v": 46,
+      "wid": 298975,
+      "id": "G1",
+      "note": "<p>υἱοὶ Αγαβ υἱοὶ Σαμαλαι — Αγαβ, Ahab: the famous Israelite king-name recurs as a humble temple-servant family’s ancestor in the post-exile register; the LXX writes it as heard. Hapax in LXX 1–39 in this list-position.</p>"
+    },
+    {
+      "c": 2,
+      "v": 46,
+      "wid": 298977,
+      "id": "G2",
+      "note": "<p>υἱοὶ Σαμαλαι — Σαμαλαι, Smlai: another Nethinim ancestor-name; the Greek transliteration mirrors the Semitic consonants without gloss or comment. Hapax in LXX 1–39 — a family known only from this roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 47,
+      "wid": 298981,
+      "id": "G1",
+      "note": "<p>υἱοὶ Κεδελ — Κεδελ, Kedhelah or Kedem: head-family of this section of the Nethinim; the name is not given any Greek equivalent. Hapax in LXX 1–39 — the register is the family’s only witness.</p>"
+    },
+    {
+      "c": 2,
+      "v": 47,
+      "wid": 298983,
+      "id": "G2",
+      "note": "<p>υἱοὶ Γαερ — Γαερ, Gahar: a Nethinim family name in the temple-servant roll; transliterated with nothing added. The register alone remembers the house. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 47,
+      "wid": 298985,
+      "id": "G3",
+      "note": "<p>υἱοὶ Ρεηα — Ρεηα, Reaiah: the third name of the Kedhelah-section; a Semitic name meaning “seen of God”? — the LXX gives only the sound. Hapax in LXX 1–39 in this family-list position.</p>"
+    },
+    {
+      "c": 2,
+      "v": 48,
+      "wid": 298987,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ρασων — Ρασων, Rheson: head of another Nethinim household; the name stands without comment in the Greek roll. Found n=2 in LXX 1–39, in the two recensions of the servants’ register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 48,
+      "wid": 298991,
+      "id": "G2",
+      "note": "<p>υἱοὶ Νεκωδα υἱὸς Γαζεμ — Γαζεμ, Gazem: the last name of the Rheson-section; transliterated, Unglossed, and otherwise unattested. Hapax in LXX 1–39 — one line of the roll is the whole family history.</p>"
+    },
+    {
+      "c": 2,
+      "v": 49,
+      "wid": 298993,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ουσα — Ουσα, Uzza: a temple-servant family name in the post-exile roll; a reminder that the same name belonged to the man struck dead at the ark in Samuel’s day. Here it is kept simply as a name. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 49,
+      "wid": 298995,
+      "id": "G2",
+      "note": "<p>υἱοὶ Φαση — Φαση, Paseah: the second name of the Uzza-section; Hebrew sound preserved, no Greek equivalent attempted. Hapax in LXX 1–39, in the Nethinim register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 49,
+      "wid": 298997,
+      "id": "G3",
+      "note": "<p>υἱοὶ Βασι — Βασι, Besai: the third name of the Uzza-section of the temple-servant roll — with Paseah and Uzza it closes the family-list. Hapax here in LXX 1–39 (cf. Βησι in 7:23).</p>"
+    },
+    {
+      "c": 2,
+      "v": 50,
+      "wid": 298999,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ασενα — Ασενα, Asnah: a Nethinim ancestor at the top of the Meonim-section; the Greek writes the Semitic name out plainly. Hapax in LXX 1–39 — another family whose memory begins and ends in this roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 50,
+      "wid": 299001,
+      "id": "G2",
+      "note": "<p>υἱοὶ Μαωνιμ — Μαωνιμ, Meunim: the middle name of that section; a Hebrew plural form kept exactly, so that the family name looks like a plural noun even in the Greek text. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 50,
+      "wid": 299003,
+      "id": "G3",
+      "note": "<p>υἱοὶ Ναφισων — Ναφισων, Nephisim: the closing name of the Asnah-section; the Hebrew plural in Greek letters, no gloss attempted. Hapax in LXX 1–39, in the temple-servant list.</p>"
+    },
+    {
+      "c": 2,
+      "v": 51,
+      "wid": 299005,
+      "id": "G1",
+      "note": "<p>υἱοὶ Βακβουκ — Βακβουκ, Bakbuk: a temple-servant family name — the Hebrew suggests “bottle” — written out with no Greek gloss. Found n=2 in LXX 1–39, in the two registers of the restoration.</p>"
+    },
+    {
+      "c": 2,
+      "v": 51,
+      "wid": 299007,
+      "id": "G2",
+      "note": "<p>υἱοὶ Ακιφα — Ακιφα, Hakipha: the middle name of the Bakbuk-section; a Semitic name transliterated, of unknown meaning. Hapax in LXX 1–39 — the roll is its only witness.</p>"
+    },
+    {
+      "c": 2,
+      "v": 51,
+      "wid": 299009,
+      "id": "G3",
+      "note": "<p>υἱὸς Αρουρ — Αρουρ, Harhur: the closing name of the same section; a Hebrew reduplicated name the register keeps as heard. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 52,
+      "wid": 299011,
+      "id": "G1",
+      "note": "<p>υἱοὶ Βασαλωθ — Βασαλωθ, Bazluth (“shade”?): head of a Nethinim household; the name appears again in the parallel register of Nehemiah 7. The LXX transliterates without gloss; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 52,
+      "wid": 299013,
+      "id": "G2",
+      "note": "<p>υἱὸς Μαουδα — Μαουδα, Mehida: the second name of the Bazluth-section, a Semitic family name kept in Greek letters. Hapax in LXX 1–39 in the temple-servant list.</p>"
+    },
+    {
+      "c": 2,
+      "v": 52,
+      "wid": 299015,
+      "id": "G3",
+      "note": "<p>υἱὸς Αρησα — Αρησα, Harsa: the third name of the same section; the Greek writes the name out with nothing added. Found n=2 in LXX 1–39, in the two recensions of the servants’ roll (with Aresah at Neh 7:61).</p>"
+    },
+    {
+      "c": 2,
+      "v": 53,
+      "wid": 299017,
+      "id": "G1",
+      "note": "<p>υἱοὶ Βαρκους — Βαρκους, Barkos: head of the next Nethinim section — with Sisera and Temah; the famous Canaanite general’s name recurs as a humble servant family’s ancestor. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 53,
+      "wid": 299021,
+      "id": "G2",
+      "note": "<p>υἱὸς Θεμα — Θεμα, Tema (Hebrew תָּמַח): the closing name of the Barkos-section; a Semitic name (cf. the Arabian tribe of Tema) whose sound the LXX preserves. Hapax in LXX 1–39 in this list-form.</p>"
+    },
+    {
+      "c": 2,
+      "v": 54,
+      "wid": 299023,
+      "id": "G1",
+      "note": "<p>υἱοὶ Νασουε — Νασουε, Nasi? (MT נְצִיפִים נְפִישֶׁסִים?): a Nethinim family named in the short section before Atoupha; the LXX keeps only the sound. Hapax in LXX 1–39 in the servants’ register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 54,
+      "wid": 299025,
+      "id": "G2",
+      "note": "<p>υἱοὶ Ατουφα — Ατουφα, Hatipha: the closing name of that short section; a Semitic name transliterated, no Greek hint at its meaning. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 55,
+      "wid": 299027,
+      "id": "G1",
+      "note": "<p>υἱοὶ Αβδησελμα — Αβδησελμα, Abdesselem (“servant of God”?): a larger Nethinim family (292 heads counted with the sons of Solomon’s servants); a Semitic compound the LXX keeps intact. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 55,
+      "wid": 299029,
+      "id": "G2",
+      "note": "<p>υἱοὶ Σατι — Σατι, Satti: the first of the Ab-dessalem-section sub-names; the Greek writes the name out without comment. Hapax in LXX 1–39, in the temple-servant register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 55,
+      "wid": 299031,
+      "id": "G3",
+      "note": "<p>υἱὸς Ασεφηραθ — Ασεφηραθ, Hasupherath: the second sub-name of the section; the Semitic sound is kept exactly. Hapax in LXX 1–39 — the register alone preserves the family.</p>"
+    },
+    {
+      "c": 2,
+      "v": 55,
+      "wid": 299033,
+      "id": "G4",
+      "note": "<p>υἱὸς Φαδουρα — Φαδουρα, Padhur: the closing sub-name of the Ab-des-salem-section; a Hebrew compound kept in Greek letters, the LXX giving only the sound, in the roll of temple-servants (Nethinim) near the Solomon-servant families. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 56,
+      "wid": 299035,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ιεηλα — Ιεηλα, Jaala: the first of the Solomon-servants’ families; the name closes the register of Solomon’s household servants with Darkon and Giddel. Hapax in LXX 1–39 in this form.</p>"
+    },
+    {
+      "c": 2,
+      "v": 56,
+      "wid": 299037,
+      "id": "G2",
+      "note": "<p>υἱοὶ Δαρκων — Δαρκων, Darkon: the second of the three Solomon-servant families (“of Darkon”); a Semitic name transliterated without gloss; the LXX gives only the sound, in the same short roll of Solomon’s servants. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 56,
+      "wid": 299039,
+      "id": "G3",
+      "note": "<p>υἱὸς Γεδηλ — Γεδηλ, Giddel: the closing name of the Solomon-servants’ register; Hebrew sound kept exactly. Hapax in LXX 1–39 — with Jaala and Darkon, the whole family memory is this line.</p>"
+    },
+    {
+      "c": 2,
+      "v": 57,
+      "wid": 299043,
+      "id": "G1",
+      "note": "<p>υἱοὶ Ατιλ — Ατιλ, Atil (MT אֲשִׁימֵה?): an unverified returnee-family name in the short list of those whose genealogy failed; the LXX keeps it as heard. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 57,
+      "wid": 299045,
+      "id": "G2",
+      "note": "<p>υἱὸς Φαχεραθ—ασεβωιν — Φαχεραθ-ασεβωιν, a compound name in the failed-genealogy list; for its second half the LXX reads into the consonants the note “who sinned”? — the translator’s odd reading of the unreadable Hebrew name. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 57,
+      "wid": 299047,
+      "id": "G3",
+      "note": "<p>υἱοὶ Ημι — Ημι, Hem: a name in that unpromised short list of ascendants without a verifiable pedigree; the same consonants as Ham-Noah’s son, but here a plain family name. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 58,
+      "wid": 299050,
+      "id": "G1",
+      "note": "<p>πάντες οἱ ναθινιν — ναθινιν, the Nethinim, alternate (Aramaic-style) plural of the temple-servant class-name: 392 souls total “and the sons of Ab-des-salem”. The LXX’s two spellings (ναθιναῖοι, ναθινιν) sit in one chapter; found n=1 here.</p>"
+    },
+    {
+      "c": 2,
+      "v": 59,
+      "wid": 299062,
+      "id": "G1",
+      "note": "<p>ἀναβάντες ἀπὸ Θελμελεθ — Θελμελεθ, Tel-melah (“salt heap”): a place, not a family — the origin of returnee groups who could not prove their house and seed, whether they were of Israel. The LXX keeps the Semitic compound; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 59,
+      "wid": 299063,
+      "id": "G2",
+      "note": "<p>ἀπὸ Θελμελεθ Θελαρησα — Θελαρησα, Tel-harsa: paired with Tel-melah as the origin of the unverified families; another Semitic place-compound preserved as heard. Hapax in LXX 1–39 — the two tell-names occur only here.</p>"
+    },
+    {
+      "c": 2,
+      "v": 59,
+      "wid": 299064,
+      "id": "G3",
+      "note": "<p>Θελαρησα Χαρουβ Ηδαν Εμμηρ — Χαρουβ, Cherub: a name attached to the same unverified ascendants (with Addan and Immer); the LXX writes it as heard. Found n=2 in LXX 1–39, in both registers of the restoration.</p>"
+    },
+    {
+      "c": 2,
+      "v": 59,
+      "wid": 299065,
+      "id": "G4",
+      "note": "<p>Χαρουβ Ηδαν Εμμηρ — Ηδαν, Addan: among the ascendants whose genealogical proof was lost in exile. Transliterated Semitic form; hapax in LXX 1–39 in this list-position (elsewhere the parallel roll reads Αρησα).</p>"
+    },
+    {
+      "c": 2,
+      "v": 60,
+      "wid": 299085,
+      "id": "G1",
+      "note": "<p>υἱοὶ Βουα υἱὸς Τωβια — Βουα, Bua: a family of 652 counted under Delaiah’s section in the unverified register; the name kept exactly as heard, no gloss. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 61,
+      "wid": 299100,
+      "id": "G1",
+      "note": "<p>ἀπὸ τῶν υἱῶν τῶν ἱερῶν υἱοὶ Χαβια — Χαβια, Hobaiah: one of three priestly families (with Hakkoz and Barzillai) who lost their temple standing because descent could not be proved. Hapax in LXX 1–39, in the priest-section of the register.</p>"
+    },
+    {
+      "c": 2,
+      "v": 61,
+      "wid": 299102,
+      "id": "G2",
+      "note": "<p>υἱοὶ Ακους — Ακους, Hakkoz: a known priestly house (cf. the wall-builder Meremoth in Nehemiah’s lists) that had to stand down from the holy food until a priest with Urim arose. Here it is kept simply as a name. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 61,
+      "wid": 299104,
+      "id": "G3",
+      "note": "<p>υἱοὶ Βερζελλαι — Βερζελλαι, Barzillai: the Gileadite noble’s name taken by priests who had married into his line — “he was called by Barzillai’s name”. The register records the adoption: the priestly house followed its father-in-law. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 62,
+      "wid": 299124,
+      "id": "G1",
+      "note": "<p>ἐζήτησαν γραφὴν αὐτῶν οἱ μεθωεσιμ — μεθωεσιμ, hapax (n=1): the LXX transliterates the Aramaic word for “those enrolled in the genealogy” (mityōḥasīm): the searchers looked for their record in the genealogy rolls and were not found; so they were barred from the priesthood as polluted.</p>"
+    },
+    {
+      "c": 2,
+      "v": 63,
+      "wid": 299135,
+      "id": "G1",
+      "note": "<p>εἶπεν Αθερσαθα αὐτοῖς — Αθερσαθα, the Tirshatha: a Persian honorific kept in Greek letters for the governor of the returned community. His ruling stands: no one may eat of the most holy food until there arises a priest “who illuminates and reaches perfection” (the LXX’s paraphrase of Urim and Thummim); found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 2,
+      "v": 69,
+      "wid": 299248,
+      "id": "G1",
+      "note": "<p>ἀργύριον μναῖ πεντακισχίλιαι καὶ κοθωνοι τῶν ἱερέων ἑκατόν — κοθωνος, hapax (n=1): the Greek κοθών is a little pot or cup-measure; the LXX uses it in counting the community’s free-will gifts — “a hundred cothones of the priests” — where the Hebrew roll has an item-name the translator renders by a rough household equivalent.</p>"
+    },
+    {
+      "c": 3,
+      "v": 3,
+      "wid": 299354,
+      "id": "G1",
+      "note": "<p>ἐν καταπλήξει ἐπ᾿ αὐτοὺς ἀπὸ τῶν λαῶν τῶν γαιῶν — κατάπληξις, “stunning dread, panic” (n=1): as the altar is set up on its base — before any wall exists — terror comes upon the community from the peoples of the lands. The LXX’s strong noun for numbing, concussive fear; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 299452,
+      "id": "G3",
+      "note": "<p>τοῖς Σηδανιν — Σηδανιν, the Sidonians: masters of the Lebanon timber trade; the Greek keeps the Hebrew plural ending -in (Ṣidonin), not the normal Greek Σιδώνιοι. Money for food and drink goes to them for cedar; found n=1 in LXX 1–39 in this form.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 299455,
+      "id": "G4",
+      "note": "<p>τοῖς Σωριν — Σωριν, the Tyrians (Hebrew צרים, Ṣōrīm): paired with the Sidonians as suppliers and paymasters for the cedar floated to Joppa. The LXX again keeps the Semitic plural ending — an exact echo of the Hebrew traders’ names; found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 299466,
+      "id": "G5",
+      "note": "<p>ξύλα κέδρινα ἀπὸ τοῦ Λιβάνου — ἐπιχώρησις, hapax (n=1): a rare noun (from ἐπιχωρέω, “to come/advance upon”) the LXX uses inside the sentence about cedar and cypress timber brought by sea to Joppa. The supply-chain idea is captured in one unusual Greek word — how the timber “arrives” at its building-site.</p>"
+    },
+    {
+      "c": 3,
+      "v": 11,
+      "wid": 299633,
+      "id": "G1",
+      "note": "<p>φωνὴν μεγάλῃ … τῆς θεμελιώσεως — θεμελίωσις, “the laying of foundations” (n=2): the builders set the temple foundation and the priests stand with trumpets and the Levites in festive robes — the founding of the house is itself the great event, given a ceremony-noun. Found n=2 in LXX 1–39, both in this scene.</p>"
+    },
+    {
+      "c": 3,
+      "v": 13,
+      "wid": 299698,
+      "id": "G1",
+      "note": "<p>ὁ λαὸς ἐκραύγασεν φωνῇ μεγάλῃ — κραυγάζω, “to cry aloud, shout” (n=1): a hapax in LXX 1–39. The people “shouted with a great voice” at the foundation-laying, so that — the famous observation — the shout of joy and the sound of weeping could not be told apart “with the ear”. A vivid sound-word for a single overwhelming moment.</p>"
+    },
+    {
+      "c": 4,
+      "v": 2,
+      "wid": 299755,
+      "id": "G1",
+      "note": "<p>ἤγγισαν πρὸς Ζοροβαβελ … Ασαραδδων — Ασαραδδων, Esarhaddon: the seventh-century Assyrian king who had deported peoples into the cities of Samaria. The LXX transliterates the Assyrian throne-name inside the Persian-era petition; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 6,
+      "wid": 299847,
+      "id": "G1",
+      "note": "<p>ἐν βασιλείᾳ Ασουηρου — Ασουηρος, Ahasuerus: the Hebrew form of the Persian throne-name (Xerxes) kept in Greek letters rather than Hellenized. The LXX places the Samarian letter against Jerusalem at the very start of his reign; hapax in LXX 1–39 in this form.</p>"
+    },
+    {
+      "c": 4,
+      "v": 7,
+      "wid": 299867,
+      "id": "G1",
+      "note": "<p>ἔγραψεν ἐν εἰρήνῃ Μιθραδάτῃ Ταβεηλ — Ταβεηλ, Tabeel: a Semitic name (“God is good”) in the circle of officials writing to Artaxerxes against Jerusalem in his days. The LXX transliterates without comment; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 7,
+      "wid": 299884,
+      "id": "G2",
+      "note": "<p>ἔγραψεν … καὶ ἑρμήνευσεν — ἑρμηνεύω, “to translate, interpret” (n=3): the accusation-letter is written in a translated version — Greek precision for a document composed in Aramaic language and script within the imperial chancery, then rendered out. Found n=3 in LXX 1–39, all in Persian-court paperwork scenes.</p>"
+    },
+    {
+      "c": 4,
+      "v": 8,
+      "wid": 299886,
+      "id": "G1",
+      "note": "<p>Ραουμ βααλταμ — βααλταμ, “master of the decree” (Hebrew בַּעַל־טְעֵם, baʿal ṭeʿem): a Persian chancery title attached to Rehum, the officer who dictates the letter against Jerusalem. The LXX leaves the compound untranslated — the empire’s file-language kept intact (heb. טְעֵם, “command, decision”); found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299912,
+      "id": "G1",
+      "note": "<p>οἱ κατάλοιποι σύνδουλοι ἡμῶν Διναῖοι — Διναῖοι, the Dinaites: the first of the deported peoples named in the opponents’ letter as planted in Samaria and the rest of Beyond-the-River. An ethnicon transliterated from the Aramaic letter; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299913,
+      "id": "G2",
+      "note": "<p>Διναῖοι Αφαρσαθαχαῖοι — Αφαρσαθαχαῖοι, the Apharsathchites: a hapax ethnicon in that same deportation-list; usually taken as a pair (or variant) to the Αφαρσαχαῖοι of chapter 5. The LXX writes out the Aramaic name rather than trying to Greek it.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299914,
+      "id": "G3",
+      "note": "<p>Αφαρσαθαχαῖοι Ταρφαλλαῖοι — Ταρφαλλαῖοι, the Tarpelites: another name in the deportation-roll, a pair to the Apharsathchites; a Semitic ethnicon kept as heard. Hapax in LXX 1–39 — one of the letter’s untranslated census-names.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299915,
+      "id": "G4",
+      "note": "<p>Ταρφαλλαῖοι Αφαρσαῖοι — Αφαρσαῖοι, the Apharsites: a further clan in the same roll of resettled peoples; the Greek transliteration preserves the plural ending of the Aramaic original. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299916,
+      "id": "G5",
+      "note": "<p>Αφαρσαῖοι Αρχυαῖοι — Αρχυαῖοι, the Archevites: men, most commonly said, of Erech/Uruk in Babylonia, resettled beyond the River. The LXX transmits the name as the Aramaic letter has it; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299917,
+      "id": "G6",
+      "note": "<p>Αρχυαῖοι Βαβυλώνιοι — Βαβυλώνιος, “Babylonian” (n=2): among the Greek gentilicia of the roll this is the one a Greek reader hears as an ordinary city-ethnic — the rest are Semitic transliterations. The list names Babylon’s colonists among the letter’s allies. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299918,
+      "id": "G7",
+      "note": "<p>Βαβυλώνιοι Σουσαναχαῖοι οἵ εἰσιν Ηλαμαῖοι — Σουσαναχαῖοι, the Susanchites: men of Susa, the Persian capital itself, planted in Samaria by Assyria — the name keeps the Semitic -ch- sound inside Greek letters. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "wid": 299921,
+      "id": "G8",
+      "note": "<p>Σουσαναχαῖοι οἵ εἰσιν Ηλαμαῖοι — Ηλαμαῖοι, “Elamites”: the only name in the roll the LXX stops to gloss — “these are Elamites”; Elam, the district east of Babylonia where Susa lay. The self-explaining relative clause mirrors the Aramaic letter’s own parenthetic help. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 10,
+      "wid": 299928,
+      "id": "G1",
+      "note": "<p>ἀπῴκισεν Ασενναφαρ ὁ μέγας — Ασενναφαρ, Asnappar: an Assyrian king of the seventh century, usually identified with Ashurbanipal — “the great and glorious” one who carried the remaining peoples into Samaria’s cities and beyond the River. The LXX transliterates his throne-name; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 11,
+      "wid": 299949,
+      "id": "G1",
+      "note": "<p>αὕτη ἡ διαταγὴ τῆς ἐπιστολῆς — διαταγή, “order, regulation” (n=1): “this is the tenor of the letter they sent to him, to Artaxerxes” — the LXX’s official word for the governing instruction in a document; a Greek reader hears a standing order of state. Hapax in LXX 1–39, exactly where the copy opens.</p>"
+    },
+    {
+      "c": 4,
+      "v": 12,
+      "wid": 299983,
+      "id": "G1",
+      "note": "<p>τὴν πόλιν τὴν ἀποστάτιν καὶ πονηρὰν — ἀποστάτις, “apostate, rebellious” as a city-epithet (n=2): in the letter of Artaxerxes’ day Jerusalem is “the rebellious and injurious city”. Later readers hear a religious charge in the word; here it is purely political. Found n=2 in LXX 1–39, in the two letters of chapter 4.</p>"
+    },
+    {
+      "c": 4,
+      "v": 14,
+      "wid": 300028,
+      "id": "G1",
+      "note": "<p>ἀσχημοσύνην βασιλέως οὐκ ἔξεστιν ἡμῖν ἰδεῖν — ἔξεστι, impersonal “it is permitted” (n=3): the petitioners’ careful loyalty — “it is not fitting for us to see the king’s dishonour; therefore we sent to make it known”. The legal idiom of access and prohibition, placed here in a provincial complaint; found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 15,
+      "wid": 300042,
+      "id": "G2",
+      "note": "<p>ἐν βιβλίῳ ὑπομνηματισμοῦ τῶν πατέρων σου — ὑπομνηματισμός, “register of records, memoir-book” (n=1): the letter tells the king to search “the book of the memoirs of thy fathers” for Jerusalem’s old record of rebellion. A Greek-abstract way of saying archive; hapax in LXX 1–39, paired with the ὑπόμνημα of 6:2.</p>"
+    },
+    {
+      "c": 4,
+      "v": 22,
+      "wid": 300208,
+      "id": "G2",
+      "note": "<p>πληθυνθῇ ἀφανισμὸς εἰς κακοποίησιν βασιλεῦσιν — κακοποίησις, hapax (n=1): a coinage for “the doing of harm”: the officers are told to guard against slackness “lest destruction multiply to the harming of the kings”. Abstract, bureaucratic Greek built for a Persian letter’s ominousness.</p>"
+    },
+    {
+      "c": 4,
+      "v": 24,
+      "wid": 300241,
+      "id": "G1",
+      "note": "<p>τότε ἤργησεν τὸ ἔργον — ἐργέω, “to be engaged in work” (n=1): the rare short form of ἐργάζομαι, standing at the head of the twin-verb line — “then ceased the work of the house of God, and it lay ἀργοῦν (halted) until Darius’ second year”. A Septuagintal play of ἐργέω/ἀργέω around one stoppage. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 24,
+      "wid": 300252,
+      "id": "G2",
+      "note": "<p>καὶ ἦν ἀργοῦν ἕως δευτέρου ἔτους — ἀργέω, “to be idle, stand still” (n=2): in the participle, the work of God’s house “lay halted” until Darius’ second year. The twin of ἐργέω in the same verse — Greek’s own word for the idleness of a stopped building-yard. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 300324,
+      "id": "G1",
+      "note": "<p>ἦλθεν ἐπ᾿ αὐτοὺς Θανθαναι — Θανθαναι, Tattenai: the Persian governor (ἔπαρχος) of Beyond-the-River who interrogates the builders — “who authorized this house?” — and writes to Darius for instructions; his correspondence (5:6-17) preserves the whole temple story. Transliterated Persian name; found n=3 in LXX 1–39, all in this chapter.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 300337,
+      "id": "G2",
+      "note": "<p>καὶ τοῖα εἶπαν αὐτοῖς — τοῖος, hapax (n=1): the Ionic-literary neuter plural “such things”. By this pronoun alone the Persian governor’s speech gets a slightly antiquarian Greek diction — the translator marks the official’s report as formal, foreign-language prose.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 300350,
+      "id": "G3",
+      "note": "<p>τίς ἔθηκεν ὑμῖν … τὴν χορηγίαν ταύτην καταρτίσασθαι — χορηγία, “supply, provision-sentence” (n=2): the governor’s key question is who appointed for you this backing “to make this provision”. The very Greek word that paid for festivals and choruses is moved into temple logistics — support furnished from above. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 5,
+      "v": 6,
+      "wid": 300410,
+      "id": "G2",
+      "note": "<p>Σαθαρβουζανα … Αφαρσαχαῖοι οἱ ἐν τῷ πέραν τοῦ ποταμοῦ — Αφαρσαχαῖοι, the Persian officers “beyond the river”: they stand with Tattenai and Shethar-bozenai as the interrogating commission. A Semitic ethnicon preserved in Greek letters; found n=2 in LXX 1–39, recurring in Tattenai’s report.</p>"
+    },
+    {
+      "c": 5,
+      "v": 8,
+      "wid": 300457,
+      "id": "G1",
+      "note": "<p>αὐτὸς οἰκοδομεῖται … καὶ ξύλα ἐντιθέμενα — ἐντίθημι, “to set in, lay in” (n=2): the Persian report describes the great stone courses and the timber being “set in” the wall of “the house of the great God”. Building-craft Greek for fitted beams; the report reads like a construction-site survey. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 5,
+      "v": 8,
+      "wid": 300465,
+      "id": "G2",
+      "note": "<p>ἐπιδέξιον ξύλον — ἐπιδέξιον, hapax (n=1): an adjective of “the right-hand side” (ἐπιδέξιος). One of the LXX’s technical touches in the survey-report on the temple walls — the Aramaic detail comes across as precise Greek specification, a word used nowhere else in LXX 1–39.</p>"
+    },
+    {
+      "c": 5,
+      "v": 14,
+      "wid": 300641,
+      "id": "G1",
+      "note": "<p>Ναβουχοδονοσορ … εἰς ναὸν … θησαυροφύλαξ — θησαυροφύλαξ, hapax (n=1): “keeper of the treasury”, a LXX compound for the Babylonian officer in whose god’s house Nebuchadnezzar had deposited the sacred vessels; from his keeping Cyrus orders them out. A Septuagintal coinage for an imperial post.</p>"
+    },
+    {
+      "c": 6,
+      "v": 1,
+      "wid": 300742,
+      "id": "G1",
+      "note": "<p>ἐπεσκέψατο ἐν ταῖς βιβλιοθήκαις ὅπου ἡ γάζα κεῖται — βιβλιοθήκη, “book-house, archive” (n=2): Darius searches ἐν ταῖς βιβλιοθήκαις where the treasure lies in Babylon — the Greek word is young (books stored in a rooms-house), and the LXX uses its plural for the imperial registry rooms. Found n=2 in LXX 1–39, here and in Esther’s library-verse.</p>"
+    },
+    {
+      "c": 6,
+      "v": 2,
+      "wid": 300757,
+      "id": "G2",
+      "note": "<p>ἐν πόλει ἐν τῇ βάρει τῆς Μήδων — Μηδία, the hill-land north-east of Babylon: the decree is found “in the fortress in Media” (Ecbatana’s citadel), inside the treasure-house of which the memorandum lies. A name every Greek reader knew from Persian history; hapax in LXX 1–39, found n=1 here.</p>"
+    },
+    {
+      "c": 6,
+      "v": 3,
+      "wid": 300795,
+      "id": "G1",
+      "note": "<p>καὶ ἔθηκεν ἔπαρμα ὕψος πήχεις ἑξήκοντα — ἔπαρμα, hapax (n=1): a unique Greek noun for the substructure, standing for the Aramaic (Hebrew) אֻשּׁוֹהִי, “its foundations”, in Cyrus’ edict — build the house, lay this foundation: height sixty cubits, breadth sixty. One of the translator’s coinages where Greek had no ready cultic-building word.</p>"
+    },
+    {
+      "c": 6,
+      "v": 4,
+      "wid": 300804,
+      "id": "G1",
+      "note": "<p>δόμοι λίθινοι κραταιοὶ τρεῖς — δόμος, normally “hall, mansion” (n=2): here “a course” of building — three rows of strong stone and one row of timber. The LXX stretches a domestic word into a masonry measure, so that Cyrus’ edict reads like a Greek builder’s schedule. Found n=2 in LXX 1–39, both in this decree-verse.</p>"
+    },
+    {
+      "c": 6,
+      "v": 4,
+      "wid": 300814,
+      "id": "G2",
+      "note": "<p>ἡ δαπάνη ἐξ οἴκου τοῦ βασιλέως δοθήσεται — δαπάνη, “outlay, expense” (n=2): the cost of building is charged to the king’s house (treasury) — the LXX’s business-Greek word for imperial funding of the temple. Found n=2 in LXX 1–39, in both lines of the edict’s financial clause.</p>"
+    },
+    {
+      "c": 6,
+      "v": 6,
+      "wid": 300863,
+      "id": "G1",
+      "note": "<p>νῦν δώσετε ἔπαρχοι πέραν τοῦ ποταμοῦ — ἔπαρχος, “governor of a province” (n=1 in verse-lemma form ἄπαρχος): Darius’ order goes to the governors of Beyond-the-River — Tattenai’s rank — to keep away from the house of God and let the elders build. The Greek title corresponds to the empire’s satrapal administration. Hapax here in LXX 1–39.</p>"
+    },
+    {
+      "c": 6,
+      "v": 14,
+      "wid": 301097,
+      "id": "G1",
+      "note": "<p>ἐν προφητείᾳ Αγγαιου τοῦ προφήτου — Αγγαιου, Haggai: the prophet whose “prophecy” — with Zechariah son of Addo — drives the elders and Levites to finish the house “according to the command of the God of Israel”. The LXX keeps his Hebrew name (Ḥaggai, “festal”) as heard; found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 6,
+      "v": 16,
+      "wid": 301156,
+      "id": "G1",
+      "note": "<p>ἐποίησαν … ἐγκαίνια τοῦ οἴκου τοῦ θεοῦ ἐν εὐφροσύνῃ — ἐγκαίνια, “renewal-dedications, consecration-feast” (n=3): the word for the feast at which a new (or restored) house is put into service; Greek readers knew it as the Maccabees’ temple-rededication feast. Here already the dedication of God’s house by the returned exiles, in joy. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 7,
+      "v": 3,
+      "wid": 301341,
+      "id": "G1",
+      "note": "<p>υἱοῦ Σαμαρια υἱοῦ Εσρια — Εσρια, Seraiah: a link in the high-priestly pedigree recited at the head of Ezra’s story — the line that runs back through the exiled priesthood to Aaron. Hebrew name in Greek letters; found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 7,
+      "v": 3,
+      "wid": 301343,
+      "id": "G2",
+      "note": "<p>υἱοῦ Εσρια υἱοῦ Μαρερωθ — Μαρερωθ, Meraioth: another link of that Aaronide chain between Seraiah and Zerahiah. The genealogy is transliterated rather than translated, as Greek rolls usually are; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 7,
+      "v": 4,
+      "wid": 301347,
+      "id": "G1",
+      "note": "<p>υἱοῦ Ζαραια υἱοῦ Σαουια — Σαουια, a name between Zerahiah and Bukki in this rendering of the priestly line; a transliterated Semitic form with no Greek equivalent. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 7,
+      "v": 4,
+      "wid": 301349,
+      "id": "G2",
+      "note": "<p>υἱοῦ Σαουια υἱοῦ Βοκκι — Βοκκι, Bukki (MT בֻּקִּי): a known high-priestly name — son of Abishua in the Aaronide lists — reached again at the bottom of Ezra’s pedigree; the LXX transmits the name as heard. Hapax in LXX 1–39 in this form.</p>"
+    },
+    {
+      "c": 7,
+      "v": 11,
+      "wid": 301497,
+      "id": "G1",
+      "note": "<p>αὕτη ἡ διασάφησις τοῦ διατάγματος — διάταγμα, “decree, binding rescript” (n=2): “this is the copy of the decree which Artaxerxes gave Ezra” — imperial Greek for a standing, enforceable order; the letter that follows is the priest’s commission. Found n=2 in LXX 1–39, here and in Esther’s decree-verse.</p>"
+    },
+    {
+      "c": 7,
+      "v": 16,
+      "wid": 301616,
+      "id": "G1",
+      "note": "<p>μετὰ ἑκουσιασμοῦ τοῦ λαοῦ καὶ ἱερέων τῶν ἑκουσιαζομένων — ἑκουσιασμός, hapax (n=1): a coinage from ἑκουσίως, “willingly”: all the silver and gold Ezra finds in Babylon belongs to God’s house “by the freewill-offering of the people and of the priests, those who volunteer”. The doubled wording makes the voluntary force explicit — offering, not tax.</p>"
+    },
+    {
+      "c": 7,
+      "v": 17,
+      "wid": 301634,
+      "id": "G1",
+      "note": "<p>πᾶν προσπορευόμενον τοῦτον ἑτοίμως ἔνταξον ἐν βιβλίῳ τούτῳ — ἐντάσσω, hapax (n=1): “to set in, enter on a list”. Ezra is told to write into this book — the royal rescript — what is needed at once: bullocks, rams, lambs, and their offerings and drink-offerings. Chancery Greek for “enter it on the schedule”.</p>"
+    },
+    {
+      "c": 7,
+      "v": 22,
+      "wid": 301763,
+      "id": "G1",
+      "note": "<p>ἕως οἴνου βάδων ἑκατὸν καὶ ἕως ἐλαίου βάδων ἑκατὸν — βάδος, the Hebrew liquid-measure bath, transliterated (Hebrew בַּת): “to a hundred bath of wine and a hundred bath of oil”, on top of the wheat, and salt “for which nothing is written” — the LXX keeps sacred measures as foreign words. Found n=2 in LXX 1–39, both in this supply-edict.</p>"
+    },
+    {
+      "c": 7,
+      "v": 28,
+      "wid": 301951,
+      "id": "G1",
+      "note": "<p>πάντων τῶν ἀρχόντων τοῦ βασιλέως τῶν ἐπηρμένων — ἐπηρμένος, hapax (n=1): a participle-adjective “the devoted, attached ones”. Ezra credits God for bending mercy “on the king and his counselors and all the princes of the king who were attached” — the LXX’s patronage-Greek for a loyal court.</p>"
+    },
+    {
+      "c": 8,
+      "v": 1,
+      "wid": 301977,
+      "id": "G1",
+      "note": "<p>αὐτῶν οἱ ὁδηγοὶ ἀναβαίνοντες μετ᾿ ἐμοῦ — ὁδηγός, “guide” (n=1): the LXX describes the family heads of the caravan as “guides ascending with me” — pilgrims on the road, not merely names on a manifest; a Greek travel-word for the ascent from Babylon. Hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 2,
+      "wid": 301998,
+      "id": "G2",
+      "note": "<p>ἀπὸ υἱῶν Δαυιδ Ατους — Ατους, Hattush (MT הַטּוּשׁ): a name of David’s descendants — “of the sons of David, Attus” — one of the heads counted in Ezra’s caravan; the LXX abbreviates the Hebrew consonants into Greek letters. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 3,
+      "wid": 302001,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Σαχανια — Σαχανια, Shechaniah: a family-head name in the caravan — “of the sons of Shechaniah”, with Zechariah of Poros’ line heading its 150 men. Transliterated, as register names always are; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 4,
+      "wid": 302017,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Φααθμωαβ Ελιανα υἱὸς Ζαραια καὶ μετ᾿ αὐτοῦ διακόσιοι — Ελιανα, a head of Pahath-Moab’s branches (“son of Zerahiah”), bringing two hundred males eastward from Babylon; the name stays a pure transliteration. Hapax in LXX 1–39, in the caravan manifest.</p>"
+    },
+    {
+      "c": 8,
+      "v": 5,
+      "wid": 302028,
+      "id": "G1",
+      "note": "<p>ἀπὸ υἱῶν Ζαθοης — Ζαθοης, Zathoe’s (cf. the clan-name Zattu) house is the section under which Shechaniah son of Aziel leads three hundred. The register spells the clan name in Greek letters exactly as the Hebrew roll does; hapax in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 5,
+      "wid": 302029,
+      "id": "G2",
+      "note": "<p>ἀπὸ υἱῶν Ζαθοης Σεχενιας — Σεχενιας, Shechaniah: a caravan leader — compare the earlier Shechaniah of the same list — whose sub-line counts three hundred men and recurs again in the roll. Transliterated Hebrew; found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 8,
+      "v": 5,
+      "wid": 302031,
+      "id": "G3",
+      "note": "<p>Σεχενιας υἱὸς Αζιηλ — Αζιηλ, Aziel: the father-name attached to Shechaniah in the Zathoe-section of the caravan list (“son of Aziel”); a transliterated Hebrew form, kept as heard. Hapax in LXX 1–39, in Ezra’s manifest of the ascent.</p>"
+    },
+    {
+      "c": 2,
+      "v": 68,
+      "wid": 299215,
+      "id": "G1",
+      "note": "<p><b>ἡκουσιάσαντο</b>, “gave willingly” (ἑκουσιάζομαι, from ἑκούσιος, “of one’s own free choice”): heads of families arriving in Jerusalem “ἡκουσιάσαντο εἰς οἶκον τοῦ θεοῦ — gave freely for the house of God — to set it up on its foundation”. The freewill verb of the battle-song of Judges — “the people offered themselves willingly” (Judg 5:2, 5:9) — now funds a temple rebuilding: the same giving heart, a new treasury. Found n=8 in LXX 1–39, clustered in Ezra 2–7, with Neh 11:2 blessing whoever “offered themselves willingly” for Jerusalem.</p>"
+    },
+    {
+      "c": 2,
+      "v": 70,
+      "wid": 299272,
+      "id": "G1",
+      "note": "<p><b>ναθινιμ</b>, “temple assistants” (a Hebrew plural left untranslated, from נָתַן, “to give” — the Nethinim, hereditary servants dedicated to temple duty): the census rolls off “priests, Levites, people, singers, gatekeepers and the ναθινιμ”, settled in their towns. The LXX simply carries the Hebrew class-name across intact, as it does for the personal-name lists. Found n=11, every occurrence inside Ezra–Nehemiah: the census (2:70), Artaxerxes’ exemption lists (7:7, 7:24), the sent-for men (8:17, 8:20 twice), the wall-dwellers on Ophel (3:26), and the registration chapters (7:46, 7:60, 7:73; 10:29).</p>"
+    },
+    {
+      "c": 3,
+      "v": 5,
+      "wid": 299402,
+      "id": "G1",
+      "note": "<p><b>ἐνδελεχισμοῦ</b>, “of the continual (offering)” (ἐνδελεχισμός, “perpetuity, unbroken continuance”, from ἐνδελεχής, “lasting to the end”): the altar restored, sacrificial service resumes — “burnt-offerings ἐνδελεχισμοῦ” on the regular cycle, new moons, all the sanctified feasts, “and for everyone willing (ἑκουσιαζομένῳ) a freewill offering (ἑκούσιον) to the Lord”. The Hebrew adjective תָּמִיד, “continual”, attached to the daily burnt offering, is rendered by a Greek abstract noun — literally “burnt-offerings of perpetuity”: the altar’s clock is rebuilt before the temple is. Found n=8 in LXX 1–39: the tamid-legislation of Exod 29:38, 29:42, 30:8 and Num 28:6, 28:23, plus twice in the covenant chapter (Neh 10:34) where the community promises the wood.</p>"
+    },
+    {
+      "c": 4,
+      "v": 18,
+      "wid": 300125,
+      "id": "G1",
+      "note": "<p><b>φορολόγος</b>, “tribute-collector” (φόρος, “payment, tax” — the word Greek cities used for their own levies — plus the agent-ending): the interrogation has its answer — “the φορολόγος whom you sent to us has been summoned before me”. The Persian tax apparatus wears a Greek job-title: one noun carries the empire’s whole revenue arm into the Hebrew story. Found n=6 in LXX 1–39 — four in this Persian tax correspondence (4:7; 4:18; 4:23; 5:5) and two in Job’s Greek (3:18; 39:7, where the warhorse “laughs at the φορολόγος”).</p>"
+    },
+    {
+      "c": 5,
+      "v": 7,
+      "wid": 300420,
+      "id": "G1",
+      "note": "<p><b>ῥῆσιν</b>, “a statement, memorandum” (ῥῆσις, from εἴρω, “to say”): “a ῥῆσιν they sent to him, and this is what is written in it: to Darius the king, all peace”. A Greek word of speech-and-record, used for what is said and set down; elsewhere its whole life is in Proverbs, where ῥήσεις are the “sayings of the wise” (Prov 1:6; 15:26 and six more sayings-verses). Found n=9 in LXX 1–39, just once outside Proverbs, here in Ezra 5:7: Persian paperwork borrows a Greek term for the spoken-though-written word.</p>"
+    },
+    {
+      "c": 5,
+      "v": 17,
+      "wid": 300702,
+      "id": "G1",
+      "note": "<p><b>γάζης</b>: “in the house of the γάζα (treasury) of the king at Babylon” — ἡ γάζα is a Persian loanword (*ganza “treasure”, Median, as Herodotus knew): the elders’ memorial appeals that the rolls be searched in the royal treasure-house. The Persian word sits inside the Greek sentence like an imported filing-cabinet label; LXX uses it n=6 times in 1–39, all in Ezra (5:17; 5:18; 6:1; 7:20-21), where the empire’s storehouses are the action.</p>"
+    },
+    {
+      "c": 6,
+      "v": 9,
+      "wid": 300946,
+      "id": "G1",
+      "note": "<p><b>ὑστέρημα</b>, “a lacking, deficit” (from ὑστερέω, to fall short): Cyrus’ order keeps flowing: “whatever ὑστέρημα — of young bulls, rams and lambs for burnt-offerings, wheat, salt, wine, oil — be given them day by day”. The temple’s supply-line is phrased as ledger arithmetic: whatever the priests’ list “falls short”, the royal stores make it up. Found n=6 in LXX 1–39; here it covers the gap between need and provision in a single funding-verse.</p>"
+    },
+    {
+      "c": 6,
+      "v": 11,
+      "wid": 301019,
+      "id": "G1",
+      "note": "<p><b>ὠρθωμένος</b>, “set upright” (ὀρθόω, to straighten, make erect): Darius’ counter-order threatens covenant-breakers: “he shall be torn down and a beam taken out of his house and he himself shall be ἐπ᾿ αὐτοῦ (impaled) ὠρθωμένος” — the participle is the Persian crucifixion made anatomically precise: hoisted upright on the beam. Found n=5 in LXX 1–39; here straightness is death, not virtue, an executioner’s use of an everyday carpentry word.</p>"
+    },
+    {
+      "c": 6,
+      "v": 19,
+      "wid": 301219,
+      "id": "G1",
+      "note": "<p><b>ἀποικεσίας</b>, “of the settlement” (ἀποικία, a colony of displaced settlers, from ἀπα-οικέω, “to colonise away from home”): “the children of the ἀποικεσίας kept the Passover on the fourteenth day of the first month”. The Hebrew גּוֹלָה, “the exile-community”, becomes Greek colonisation vocabulary: the returnees are “the settlement”, a displaced people re-planting itself on old ground. Found n=7 in LXX 1–39: the royal archive already used it for the deported community (2 Kgs 24:15; 25:27), and Ezra 6 uses it four times (6:16, 6:19, 6:20, 6:21) as the restored congregation keeps Passover and unleavened bread with joy.</p>"
+    },
+    {
+      "c": 7,
+      "v": 23,
+      "wid": 301788,
+      "id": "G1",
+      "note": "<p><b>ἐπιχειρήσῃ</b>, “sets himself upon, undertakes” (ἐπὶ + χειρός — to lay hand on): Artaxerxes charges the treasurers “let there be done with all care (ἐπιμελείας) what is in the ruling of the God of heaven... take care lest anyone ἐπιχειρήσῃ against the house of God”. The verb of laying hands on turns a decree of protection into a warning about hands. Found n=4 in LXX 1–39; in Ezra the hand that takes is royal, tax-biting, or sacrilegious.</p>"
+    },
+    {
+      "c": 7,
+      "v": 24,
+      "wid": 301820,
+      "id": "G1",
+      "note": "<p><b>λειτουργοῖς</b>, “ministers” (λειτουργός — a λειτ-ουργία was originally work done for the community, the ancestor of “liturgy”): Artaxerxes’ tax letter exempts the temple staff — priests, Levites, singers, gatekeepers, ναθινιμ and λειτουργοῖς of this house of God: “let no φόρος be imposed on you; you shall not have authority to enslave them”. Persian revenue-law names the temple crew with the Greek word for public cultic service. Found n=14 in LXX, 10 of them in books 1–39 — the royal “ministers” beside the throne (1 Kgs 10:5; 2 Chr 9:4), Elisha’s serving-waiter (2 Kgs 6:15)? — and the worship-uses: Isa 61:6, “ministers of God”, and Ps 103:4, the angels as λειτουργοὺς, “a flaming fire”.</p>"
+    },
+    {
+      "c": 8,
+      "v": 18,
+      "wid": 302276,
+      "id": "G1",
+      "note": "<p><b>σαχωλ</b>: “there came to us a man of σαχωλ (Hebrew מֶשֶׁכִּיר, insight/skill) from the sons of Mahli son of Levi” — the LXX leaves the Hebrew word standing in Greek letters, an untranslated token inside the sentence: Ezra recruits a skilled minister (שָׂכִיר lit. “one hired/expert”, here of Sherebiah’s Levitical wisdom). Hapax in the LXX in this transliterated form; the letter of the Hebrew survives precisely where Levites matter most.</p>"
+    },
+    {
+      "c": 8,
+      "v": 36,
+      "wid": 302709,
+      "id": "G1",
+      "note": "<p><b>νόμισμα</b>, “accepted currency” (from νομίζω, what passes as customary): in Jerusalem the commission “hand over the νόμισμα of the king to the king’s administrators (διοικηταῖς) and governors” — the abstract word for legally weighty money, coin or bullion in circulation. Hapax in LXX 1–39. A Greek financier’s term dropped into the Persian revenue world, one of the places where the LXX speaks of the empire’s money in the language of finance, not tribute.</p>"
+    },
+    {
+      "c": 9,
+      "v": 2,
+      "wid": 302800,
+      "id": "G1",
+      "note": "<p><b>ἀσυνθεσίᾳ</b>, “not-fit-to-be-joined-ness” (ἀ- + σύνθεσις, a joining together): “the holy seed was mixed in among the peoples, and the hand of the rulers was in this ἀσυνθεσίᾳ” — the coinage names illegitimate mixture as an abstract status: things that cannot be compounded. Found n=4 in LXX 1–39, all in Ezra 9–10 context; the word’s negativity (ἀ-) makes the mixed marriages not merely foreign but ontologically unjoinable.</p>"
+    },
+    {
+      "c": 9,
+      "v": 3,
+      "wid": 302817,
+      "id": "G1",
+      "note": "<p><b>ἔτιλλον</b>, “I plucked” (τίλλω, to pick out, pluck — of feathers and hair): hearing of the mixed marriages “I tore my garments and ἐπαλλόμην and ἔτιλλον hair from my head and from my beard”. The Homeric verb for plucking locks makes Ezra’s grief bodily, a groomed man un-grooming himself. Found n=3 in LXX 1–39. The Hebrew says simply שָׂם “I set” hair — the LXX’s verb keeps the violent motion.</p>"
+    },
+    {
+      "c": 9,
+      "v": 4,
+      "wid": 302854,
+      "id": "G1",
+      "note": "<p><b>ἑσπερινῆς</b>, “of the evening” (ἑσπερινός, from ἕσπερος, “evening” — Latin vesper is the same word’s cousin): Ezra sits “ἠρεμάζων — settling down — until the sacrifice of the ἑσπερινῆς”, the evening sacrifice. Cultic-technical Greek: the LXX uses the adjective for the sunset offering (here and 9:5), for “ἀνὰ μέσον τῶν ἑσπερινῶν”, “between the two evenings”, the Passover hour (Lev 23:5), and for Gabriel arriving “at the hour of the evening sacrifice” (Dan 9:21). Found n=7 in LXX 1–39 — also the sunset hour of prayer, Ps 140:2, “let my prayer be as incense…, a sacrifice of the evening”.</p>"
+    },
+    {
+      "c": 9,
+      "v": 5,
+      "wid": 302873,
+      "id": "G1",
+      "note": "<p><b>ἐπαλλόμην</b>, “I tossed, sprang about” (middle of πάλλομαι, the verb of violent, flinging motion): at the evening sacrifice Ezra rises from his humiliation, tears his garments against himself “and ἐπαλλόμην — and I kneel on my knees and spread my hands to the Lord”. Grief as physical eruption between two postures of prayer: first the body leaps, then it kneels. Found n=2 in LXX 1–39, and both occurrences sit inside Ezra’s prayer (9:3 and here): the word exists in the Greek Bible only within this penitential scene.</p>"
+    },
+    {
+      "c": 9,
+      "v": 8,
+      "wid": 302994,
+      "id": "G1",
+      "note": "<p><b>ζωοποίησιν</b>, “a quickening, life-giving” (ζωοποίησις, the verbal noun of ζῷον-ποιέω, to make alive): Ezra’s prayer — God gave “a rooting in his holy place, to lighten our eyes, and to give us ζωοποίησιν μικρὰν, a little reviving, in our bondage”. The abstract noun condenses the Hebrew פְּלֵיטָה (remnant/escape) into restoration-theology: bondage with a pulse. Found n=2 in LXX 1–39, both in Ezra 9:8-9 — the exile’s hope in one rare word.</p>"
+    },
+    {
+      "c": 9,
+      "v": 12,
+      "wid": 303137,
+      "id": "G1",
+      "note": "<p><b>κληροδοτήσητε</b>, “may you allot, hand on by inheritance” (κληροδοτέω, to give as a κλῆρος: the law-verb of a father transmitting an allotment): “do not give your daughters... eat the good of the land (τὰ ἀγαθὰ) and κληροδοτήσητε to your sons forever”. If intermarriage stops, the estate (the land as inheritance) keeps moving by lot. Found n=2 in LXX 1–39; Deut 21:16 (dividing an inheritance) is its kin. Marriage, land and law fuse in one verb.</p>"
+    },
+    {
+      "c": 9,
+      "v": 13,
+      "wid": 303169,
+      "id": "G1",
+      "note": "<p><b>ἐκούφισας</b>, “you lightened” (κουφίζω, to lighten a load — the same verb when Jethro tells Moses to share the judging-burden, Exod 18:22; when the people beg Rehoboam to lighten the yoke, 1 Kgs 12:4; when Philistia asks how the plague-weight may lift, 1 Sam 6:5; and when Jonah’s sailors throw out the cargo, Jonah 1:5): “for there is none like our God, for ἐκούφισας ἡμῶν τὰς ἀνομίας — you lightened our iniquities — and gave us salvage (σωτηρίαν)”. Sin as freight, lifted off by God’s own hand. Found n=10 in LXX 1–39; and 1 Esdras 8:84, which retells this very prayer, repeats the claim in the same words — “you ἐκούφισας our sins and gave us such a root again”.</p>"
+    },
+    {
+      "c": 9,
+      "v": 14,
+      "wid": 303197,
+      "id": "G1",
+      "note": "<p><b>ἐγκατάλειμμα</b>, “a remnant left over” (from ἐγκαταλείπω, to leave behind): “do not be angry with us... to the end that there be not ἐγκατάλειμμα and one saved-over (διασῳζόμενον)” — the rare noun is the negative fear of annihilation: not even a residue left over. Found n=6 in LXX 1–39, mostly in the historical books’ destruction formulas; in Ezra 9:14 it is the community praying itself back into existence — the remnant is here what must not be lost, not what is promised.</p>"
+    },
+    {
+      "c": 10,
+      "v": 3,
+      "wid": 303316,
+      "id": "G1",
+      "note": "<p><b>φοβέρισον</b>, “frighten, put fear on” (φοβερίζω, an intensive of φοβέω): the assembly at Shechem resolves to dismiss the foreign wives, “as you please; arise and φοβέρισον them with the commandments of God” — Shechaniah tells Ezra to discipline the married men by fear of the law. Found n=4 in LXX 1–39 (also Neh 6:9,13,19), where Sanballat’s side φοβερίζουσιν — both sides of the wall-work used this verb of intimidation. Here the fear is canon-law, the threat an ἐντολή.</p>"
+    },
+    {
+      "c": 10,
+      "v": 8,
+      "wid": 303428,
+      "id": "G1",
+      "note": "<p><b>ἀναθεματισθήσεται</b>, “shall be put under the ban, anathematised” (ἀναθεματίζω — the Greek of the Hebrew ἀνάθεμα, ḥērem, the devoted-to-destruction): the three-day ultimatum: “whoever does not come within three days, according to the council of the rulers, all his property shall be ἀναθεματισθήσεται, and he himself shall be separated from the assembly of the settlement”. The verb belongs to conquest law — Jericho (Josh 6:21), Saul’s order against Amalek (1 Sam 15:3) — now aimed inward, at Jews who delay coming to Jerusalem and refuse the oath against mixed marriages. Found n=11 in LXX 1–39; elsewhere it devotes Israel’s enemies, here it threatens Israel itself.</p>"
+    },
+    {
+      "c": 10,
+      "v": 9,
+      "wid": 303480,
+      "id": "G1",
+      "note": "<p><b>χειμῶνος</b>, “of winter / of storm” (χειμών — both “winter” and “wintry violence, storm”): the great assembly in the ninth month sits in the open square of the temple, trembling “from the agitation of the matter and from the χειμῶνος” — December rain makes the theological crisis physically cold. Ezra 10:9 pairs it with 10:13’s χειμερινός, “it is the winter season, no one can stand outside”. Found n=4 in LXX 1–39; only this narrative makes weather itself part of the penitence.</p>"
+    },
+    {
+      "c": 10,
+      "v": 13,
+      "wid": 303551,
+      "id": "G1",
+      "note": "<p><b>χειμερινός</b>, “of the winter season” (adjective from χειμών): “the people are many, and the season is χειμερινός, and there is no power to stand outside” — business of the assembly is adjourned to a commission of rulers, exactly as an assembly in winter would be. Found n=4 in LXX 1–39, here with χειμῶνος of v. 9: the translator of Ezra lets real weather govern the pace of divorce-proceedings — time, cold and law in one verse.</p>"
+    },
+    {
+      "c": 10,
+      "v": 14,
+      "wid": 303599,
+      "id": "G1",
+      "note": "<p><b>συνταγῶν</b>, “of orders, directives” (συντάσσω, to draw up together — the root of syntaxis): the plan: “let our rulers stand... and let them come at appointed seasons ἀπὸ συνταγῶν, with the elders of each city and its judges, to turn away the wrath”. Hapax in LXX 1–39. A military/chancery word for a standing regulation, here the calendar-and-court apparatus that will process the mixed-marriage cases one sitting at a time.</p>"
+    },
+    {
+      "c": 1,
+      "v": 2,
+      "id": "G1",
+      "wid": 298432,
+      "note": "<p><b>ἐπεσκέψατο</b>, \"he visited, took notice of\" (ἐπισκέπτομαι — the classical verb of a commander inspecting his troops or an official inspecting a district, and so of God \"visiting\" his people in blessing or judgment): Cyrus reports that the Lord \"the God of heaven\" gave him all the kingdoms of the earth, \"καὶ αὐτὸς ἐπεσκέψατο ἐπ᾿ ἐμὲ\", he himself \"visited upon me\" to build him a house in Jerusalem. In the mouth of a Persian king the word sounds like a state report of an inspection; the translator had one verb that carried both the official sense and the biblical sense of divine visitation. Found n=140 in LXX 1-39. In this book the same verb runs the administrative plot: the enemy letter begs the king to search (15:4:15), Tattenai's report and Darius' archive-search (15:5:17; 15:6:1) depend on it. In the New Testament the magnificat sings of how God \"ἐπεσκέψατο\" his people.</p>"
+    },
+    {
+      "c": 1,
+      "v": 3,
+      "id": "G1",
+      "wid": 298461,
+      "note": "<p><b>ἀναβήσεται</b>, \"he shall go up\" (ἀναβαίνω — to go up, of travel to Jerusalem, of the smoke of sacrifice, of the dawn of light): \"τίς ἐν ὑμῖν ἀπὸ παντὸς τοῦ λαοῦ αὐτοῦ; καὶ ἔσται ὁ θεὸς αὐτοῦ μετ᾿ αὐτοῦ\", Cyrus' invitation to the dispersed: whoever is among you of all his people, his God shall be with him, \"καὶ ἀναβήσεται εἰς Ιερουσαλημ\". The verb is the standard LXX idiom of the journey to the mountain city, and it carries more than geography: to go up is to come home. Found n=565 in LXX 1-39, one of the commonest verbs of the narrative books. Hebrew here has the same ʿālâ \"go up\", so the Greek keeps the Hebrew's direction of travel intact; the decree gives the homecoming an imperial warrant.</p>"
+    },
+    {
+      "c": 1,
+      "v": 4,
+      "id": "G1",
+      "wid": 298483,
+      "note": "<p><b>καταλειπόμενος</b>, \"the one left behind, remaining\" (καταλείπω — to leave, leave behind, forsake; from it come the New Testament's \"leaving everything\" and the cry \"why have you forsaken me\"): Cyrus provides for \"πᾶς ὁ καταλειπόμενος ἀπὸ πάντων τῶν τόπων οὗ αὐτὸς παροικεῖ\", everyone left behind in all the places where he dwells as a stranger. The participle states the demographic fact of the book: some go up, and those who stay are a residue in foreign towns. Found n=221 in LXX 1-39. Hebrew has the sheeret, the remnant-root, and the Greek kata-leimma word family is its standing equivalent. The verse completes the rescue-picture: the neighbours fund the going-up with silver, gold, goods and cattle, \"with the freewill\", the freewill word that Ezra uses again of the silver he entrusts at 15:8:28, ἑκούσια τῷ κυρίῳ (cf. Ezra 8:28).</p>"
+    },
+    {
+      "c": 1,
+      "v": 5,
+      "id": "G1",
+      "wid": 298521,
+      "note": "<p><b>πατριῶν</b>, \"of fathers' houses, of patriarchal clans\" (πατριά — from πατήρ, \"father\": in Greek law a patra is the family corporation of fathers and sons, and so in the LXX the Israelite bet-av, the father-house): \"ἀνέστησαν ἄρχοντες τῶν πατριῶν τῷ Ιουδα καὶ Βενιαμιν καὶ οἱ ἱερεῖς καὶ οἱ Λευῖται\", the chiefs of the fathers' houses rose up, with the priests and Levites, everyone whose spirit God had stirred. The word makes the returning community sound like a Greek civic order of family corporations rather than a rabble. Found n=157 in LXX 1-39. Hebrew has the heads of the avot as at 15:2:1, and the LXX keeps the administrative color throughout the returner-lists of chapter 2 and the priestly enrollments of Nehemiah's register.</p>"
+    },
+    {
+      "c": 1,
+      "v": 7,
+      "id": "G1",
+      "wid": 298578,
+      "note": "<p><b>ἐξήνεγκεν</b>, \"brought out\" (ἐκφέρω — to carry out, of what is removed from a place: goods from a house, a body to burial, sacred objects from a temple): \"ὁ βασιλεὺς Κῦρος ἐξήνεγκεν τὰ σκεύη οἴκου\" which Nebuchadnezzar had taken from Jerusalem; Cyrus gave them to Mithredath the treasurer, and he numbered them to Sheshbazzar the prince of Judah. The compound says the point of the verse: the vessels do not merely travel back, they come out of a foreign treasury into the open. Found n=76 in LXX 1-39. The same verb brackets the item: Nebuchadnezzar \"carried them out\" again in Darius' rescript at 15:6:5. The Persian title behind Mithredath is left untranslated in the transliteration that follows — the Greek keeps the sound of the foreign chancellery inside a Greek sentence.</p>"
+    },
+    {
+      "c": 1,
+      "v": 11,
+      "id": "G1",
+      "wid": 298647,
+      "note": "<p><b>πεντακισχίλια</b>, \"five thousand (five-times-thousand)\" (πεντακισχίλιοι — a multiplicative numeral, the -κις element, \"times\", fastened to the number; classical Greek forms these for counting in multiples): \"πάντα τὰ σκεύη τῷ χρυσῷ καὶ τῷ ἀργύρῳ πεντακισχίλια καὶ τετρακόσια\", the grand total of the treasure going up with Sheshbazzar — 5400 vessels. The LXX likes these compounds for Hebrew numerals in inventory totals. Found n=8 in LXX 1-39; its handful of uses sit in the big military and treasury sums of the historical books, at Judg 20; 1 Chr 5; 1 Chr 29; 2 Chr 35, and in Esth 9:16. Hebrew here counts the same 5400 as one inventory figure closing Cyrus' grant; the Greek numeral makes the whole restoration open, characteristically, with an audit.</p>"
+    },
+    {
+      "c": 3,
+      "v": 1,
+      "id": "G1",
+      "wid": 299283,
+      "note": "<p><b>ἔφθασεν</b>, \"arrived\" (φθάνω — to come upon, overtake, arrive at; a verb of the Classical age with the feel of an event catching up with you): \"καὶ ἔφθασεν ὁ μὴν ὁ ἕβδομος\", the seventh month arrived, and the sons of Israel were still in their towns when the people gathered to Jerusalem as one man. The translator reaches for a slightly literary verb where a plain \"came\" would do, and the seventh month is Tishri, the season of the feast the chapter then builds. Found n=11 in LXX 1-39; elsewhere the verb marks events that arrive in story-time, as at Qoh 12:1 of the evil days coming upon a man. Hebrew has the same idea of the month reaching its appointed point; the LXX's choice gives the restoration a calendar that acts like a character in the plot.</p>"
+    },
+    {
+      "c": 3,
+      "v": 2,
+      "id": "G1",
+      "wid": 299327,
+      "note": "<p><b>θυσιαστήριον</b>, \"altar\" (θυσιαστήριον — from θύω, \"to sacrifice\": the noun of the altar in both pagan shrines and the Septuagint's own worship): \"Ἰησοῦς ὁ τοῦ Ιωσεδεκ καὶ Ζοροβαβελ ὁ τοῦ Σαλαθιηλ... ᾠκοδόμησαν τὸ θυσιαστήριον θεοῦ Ισραηλ\", they built the altar of God of Israel to offer burnt offerings upon it, according to what is written in the law of Moses. The order is deliberate: before any wall of the house stands, the altar of sacrifice rises, because the community must worship before it can build. Found n=380 in LXX 1-39, the regular altar-word of the temple stories. Hebrew has the same mizbeah of Ezra 3:2. The New Testament keeps the word when it makes Christ's cross the altar the church still feeds from (Heb 13:10).</p>"
+    },
+    {
+      "c": 3,
+      "v": 4,
+      "id": "G1",
+      "wid": 299379,
+      "note": "<p><b>σκηνῶν</b>, \"of booths, tents\" (σκηνή — the ordinary Greek word for a tent, from a soldier's camp to a festival hut; the LXX's word for both the desert tabernacle and the harvest huts): \"ἐποίησαν τὴν ἑορτὴν τῶν σκηνῶν κατὰ τὸ γεγραμμένον\", they kept the feast of booths as it is written, burnt offerings by the number \"ἡμέραν ἐν ἡμέρᾳ\" each day's due. Found n=389 in LXX 1-39, one of the words that holds tabernacle, wilderness and worship together. A second idiom in the verse is worth pausing over: the Hebrew says the offerings were offered according to the mishpat, the ordinance, and the LXX renders it \"ἐν ἀριθμῷ ὡς ἡ κρίσις\", by number as the judgment — the same Greek word that elsewhere means a law-suit makes the daily count of victims an act of legal precision.</p>"
+    },
+    {
+      "c": 3,
+      "v": 6,
+      "id": "G1",
+      "wid": 299436,
+      "note": "<p><b>ἐθεμελιώθη</b>, \"was founded\" (θεμελιόω — to lay a foundation, from θεμέλιος, the foundation-stone; the verb of builders and of Psalmists who found the earth upon the seas): \"ἐν ἡμέρᾳ μιᾷ τοῦ μηνὸς τοῦ ἑβδόμου ἤρξαντο ἀναφέρειν ὁλοκαυτώσεις τῷ κυρίῳ\", from the first day of the seventh month they began to offer burnt offerings, \"καὶ ὁ οἶκος κυρίου οὐκ ἐθεμελιώθη\", and the house of the Lord was not yet founded. The LXX puts the paradox sharply: a functioning altar standing where no foundation has yet been laid. Found n=37 in LXX 1-39; the prophet's promise \"the Lord has founded Zion\" (Isa 14:32) and the prayers for the earth's foundations move in the same verb. In this verse worship runs ahead of architecture — the community's first act of building is actually the offering up of what it has.</p>"
+    },
+    {
+      "c": 3,
+      "v": 8,
+      "id": "G1",
+      "wid": 299526,
+      "note": "<p><b>εἰκοσαετοῦς</b>, \"of a twenty-year-old\" (εἰκοσαετής — a compact compound, literally \"twenty-year\", built on the pattern of the classical age-words like τριαετής; in the LXX it lives in muster-rolls): they set the Levites \"ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω ἐπὶ τοὺς ποιοῦντας τὰ ἔργα\", from twenty years old and upward, over the workers in the house of the Lord. The second campaign year in Jerusalem, the second month, Zerubbabel and Jeshua beginning, and the Levite labor force enrolled at an age. Found n=28 in LXX 1-39, and its uses cluster in exactly this genre: the Levitical and military censuses of the Pentateuch and the Chronicler's enrollments. Hebrew reads \"from twenty years and upward\" of Ezra 3:8, so the Greek coinage mirrors an administrative Hebrew age-formula, one word compressing what English needs seven.</p>"
+    },
+    {
+      "c": 3,
+      "v": 9,
+      "id": "G1",
+      "wid": 299565,
+      "note": "<p><b>Ηναδαδ</b>, a transliteration of Hebrew Henadad (the name probably means \"Hadad has favored\": Hadad is the old Aramaean storm-god whose name also stands inside Ben-Hadad of the Syria stories): Jeshua and his sons and brothers, Kadmiel and his sons, the sons of Henadad, their sons and their brothers the Levites, stood over the workmen in the house of God. A Babylonian-period Levite family with a pagan god's name preserved inside it — the community carries its exilic name-tags home. Found n=4 in LXX 1-39: besides this verse the clan reappears in Nehemiah's wall-work (16:3:18; 16:3:24) and his covenant list (16:10:10). Hebrew here has the same bnê Ḥĕnāddān as the list at Neh 10:10, so the Greek spelling is only the LXX's rendering of one ancestral name across two books.</p>"
+    },
+    {
+      "c": 3,
+      "v": 10,
+      "id": "G1",
+      "wid": 299593,
+      "note": "<p><b>κυμβάλοις</b>, \"with cymbals\" (κύμβαλον — the Greek percussion instrument of orgiastic and festal music, the cymbal of Cybele's processions as Greek audiences knew it): at the founding of the house the priests stood \"ἐστολισμένοι ἐν σάλπιγξιν\" robed with trumpets, \"καὶ οἱ Λευῖται υἱοὶ Ασαφ ἐν κυμβάλοις\", and the Levites the sons of Asaph with cymbals, to praise the Lord after the order of David. An Asaphite guild keeps a hereditary instrument — cymbals were the Asaph family's equipment in the Chronicler's choir-lists (13:15:16; 13:25:1) and the final doxology commands the worshipper to praise him with loud cymbals (Ps 150:5); the New Testament hears the danger of the instrument: sounding brass or clanging cymbal, a voice without love (1 Cor 13:1). Found n=16 in LXX 1-39, all of them in the worship passages just named and here.</p>"
+    },
+    {
+      "c": 3,
+      "v": 12,
+      "id": "G1",
+      "wid": 299672,
+      "note": "<p><b>σημασίᾳ</b>, \"by a signal-shout, at a sound\" (σημασία — from σημαίνω, \"to give a sign\": in the LXX the noun belongs mostly to the trumpet-signal, the sound that tells a camp to act): many of the priests and Levites and heads of fathers' houses, old men who had seen the first house, wept aloud as they watched, \"καὶ οὐκ ἦν ὁ λαὸς\" — and the crowd answered \"ἐν σημασίᾳ μετὰ εὐφροσύνης τοῦ ὑψῶσαι ᾠδήν\", with a shout of joy to lift up a song. The word choice is exact: a shout that functions like a trumpet blast. Found n=22 in LXX 1-39; the verb-signals of Num 10:5-7 are its native ground, and 1 Chr 15:28 pairs it with trumpets and cymbals in David's ark-procession. The next verse makes the pair famous: joy-shout and weeping so tangled that \"the people could not recognize the shout of joy from the voice of weeping\" (cf. Ezra 3:13), one noise heard far off, and only the eye of the oldest men knows which part of it is grief.</p>"
+    },
+    {
+      "c": 2,
+      "v": 1,
+      "id": "G1",
+      "wid": 298676,
+      "note": "<p><b>ἀπῴκισεν</b>, \"transplanted, settled as colonists\" (ἀποικίζω — to send out a colony, ἀποικία; the ordinary Greek verb of city-state colonization, and so the LXX's word for the mass deportations of Assyria and Babylon): the roll opens with the title of the list, the sons of the province who went up from exile, \"ἀπὸ τῆς αἰχμαλωσίας τῆς ἀποικίας ἧς ἀπῴκισεν Ναβουχοδονοσορ βασιλεὺς Βαβυλῶνος\", from the captivity of the colony which Nebuchadnezzar king of Babylon carried away. Found n=30 in LXX 1-39. The Greek makes the exiles colonists twice over: this verse says Nebuchadnezzar founded the colony, and at 15:5:12 the elders confess \"ἀπῴκισεν εἰς Βαβυλῶνα\" of the same king, while 15:4:10 credits Assyria's policy to Asenappar (cf. Ezra 5:12). A Greek reader hears an empire doing what empires do: founding settlements of captured peoples.</p>"
+    },
+    {
+      "c": 2,
+      "v": 3,
+      "id": "G1",
+      "wid": 298711,
+      "note": "<p><b>Φορος</b>, one of the great-grandfathers' clan-names, the Hebrew clan Parosh (the name in Hebrew probably means \"flea\" — small, and hard to shake off, as the clan's persistence in the lists suggests): \"υἱοὶ Φορος, δισχίλιοι ἑκατὸν ἑβδομήκοντα δύο\", the sons of Parosh, 2172. The LXX writes the name as a single uninflected transliteration, Φορος, with no attempt to Greek-ize it. Found n=6 in LXX 1-39: the same clan signs under Nehemiah's census (16:7:8), appears in the wall-work register (16:3:25) and again under the covenant-list (16:10:15). Hebrew spells Parosh (also at Neh 7:8), so Greek and Hebrew record one family across two books' enrollment papers, the only fixed anchor a landless clan could keep.</p>"
+    },
+    {
+      "c": 2,
+      "v": 10,
+      "id": "G1",
+      "wid": 298752,
+      "note": "<p><b>Βανουι</b>, transliteration of the Hebrew name Bani (in Hebrew a form of the word for \"son\" or \"he built\" — the same root as the clan-name Beno), here the head of a returning family: \"υἱοὶ Βανουι, ἑξακόσιοι τεσσαράκοντα δύο\", the sons of Bannui, 642. The LXX doubles the consonants of the short Hebrew form, and the doubled spelling travels with the name across the records. Found n=6 in LXX 1-39: the clan recurs in Nehemiah's returners-list (16:7:15) and among the Levite heads of the seal-list (16:12:8). A name at the crossing point of three administrations: Cyrus' roll, Nehemiah's wall register and his covenant signatories all cite the same ancestor, which is how an ancient family proved its share in the community.</p>"
+    },
+    {
+      "c": 2,
+      "v": 27,
+      "id": "G1",
+      "wid": 298841,
+      "note": "<p><b>Μαχμας</b>, transliteration of the Judean hill-town Michmas (Hebrew Mikhmash, the Benjaminite pass above Ai where Jonathan's surprise attack and the Philistine panic of the Saul stories play out): \"ἄνδρες Μαχμας, ἑκατὸν εἴκοσι δύο\", the men of Machmas, 122. The list's idiom has shifted just here — not \"the sons of\" as in the verses around but \"ἄνδρες\", the men of a town, counting a village community rather than a pedigree. Found n=4 in LXX 1-39: the place figures in the older stories (11:14:5? — the LXX name stands in the Saul narratives) and Isaiah 10:28 has the Assyrian army march past Michmash (cf. Isa 10:28), so the returners take back the ground on which the kingdom's first defeat was staged.</p>"
+    },
+    {
+      "c": 2,
+      "v": 41,
+      "id": "G1",
+      "wid": 298928,
+      "note": "<p><b>ᾄδοντες</b>, \"singers\" (ᾄδω — the plain Greek verb \"to sing\", of lyre-song and of ritual alike, with none of the technical overtones of ὕμνος or ψαλμός): \"οἱ ᾄδοντες, υἱοὶ Ασαφ, ἑκατὸν εἴκοσι ὀκτώ\", the singers, the sons of Asaph, 128 — one guild of temple musicians counted at the return like soldiers in a muster. Found n=70 in LXX 1-39. Hebrew here reads the singers of the family of Asaph, and the LXX keeps the guild-name standing: the Asaphites hold that office in the Chronicler's choir-rosters as well. In this book the participle is a title of service, not an action: 15:2:70 settles the singers among their towns, 15:7:7 has the ascent to Jerusalem joined by singers, gatekeepers and the temple-slaves, and 15:10:24 finds singers named in a penitential list.</p>"
+    },
+    {
+      "c": 2,
+      "v": 64,
+      "id": "G1",
+      "note": "<p><b>μυριάδες</b>, \"myriads\", the tens of thousands (μυριάς — the largest unit Greek counting knows; a myriad is ten thousand, and the plural runs up the scale exactly as the Hebrew does with its elef and revava): \"πᾶσα δὲ ἡ ἐκκλησία ὡς εἷς, τέσσαρες μυριάδες δισχίλιοι τριακόσιοι ἑξήκοντα\", the whole assembly as one, 42,360. The phrase \"as one man\" does the theology of the chapter in three words: a census-roll that reads like a bureaucracy ends in a single body. Found n=23 in LXX 1-39; the word sings in the blessing of Rebekah \"thousands of myriads\" (Gen 24:60), in the marching-rally cry at the ark (Num 10:36) and in the crowd's chant \"Saul has struck his thousands\" (1 Sam 18:7); in the New Testament it counts the myriads of angels round the Mount Zion the returners rebuild (cf. Heb 12:22).</p>",
+      "wid": null
+    },
+    {
+      "c": 2,
+      "v": 65,
+      "id": "G1",
+      "wid": 299168,
+      "note": "<p><b>παιδισκῶν</b>, \"of maid-servants\" (παιδίσκη — the diminutive of παῖς, a girl-servant; in Greek usage the word of the slave girl in a household or inn): after the 42,360 come the households, \"χωρὶς δούλων αὐτῶν καὶ παιδισκῶν... ἑπτακισχίλιοι τριακόσιοι τριάκοντα ἑπτά\", besides their male slaves 7337 and maidservants — a community returning with its own economy, staffed like a Hebrew patriarch's camp. Found n=75 in LXX 1-39. The LXX's most famous παιδίσκαι are Hagar and the maids of the ancestress stories, where a maid bears sons for the family (Gen 16:1), and the slave-girl of Psalms 122:2 watches a mistress's hand for the word (cf. Psalms 122:2). The verse closes its counting with a gendered pair the narrative keeps in motion: \"καὶ οὗτοι ᾄδοντες καὶ ᾄδουσαι διακόσιοι\", 200 singing men and women — professional musicians of both sexes named in the temple's establishment roll.</p>"
+    },
+    {
+      "c": 2,
+      "v": 66,
+      "id": "G1",
+      "wid": 299186,
+      "note": "<p><b>ἡμίονοι</b>, \"mules\" (ἡμίονος — literally \"half-donkey\", the half-and-half compound of ἡμι-, \"semi-, half-\", and ὄνος, \"donkey\": the hybrid animal Greek farmers knew well): \"ἵπποι αὐτῶν ἑπτακόσιοι τριάκοντα ἕξ, ἡμίονοι αὐτῶν διακόσιοι τεσσαράκοντα πέντε\", horses 736, mules 245. Found n=21 in LXX 1-39. The mule is the royal riding-beast of the LXX: Solomon rides David's mule to his anointing (11:1:33; 11:1:38, cf. 1 Kgs 1:33), and the kings of the earth gift the king of Israel mules (14:9:24, cf. 2 Chr 9:24). Here 736 horses and 245 mules are transport for a caravan of 42,360 people, not cavalry for a militia.</p>"
+    },
+    {
+      "c": 2,
+      "v": 67,
+      "id": "G1",
+      "wid": 299191,
+      "note": "<p><b>κάμηλοι</b>, \"camels\" (κάμηλος — the ordinary Greek word for the caravan camel; Greek and Hebrew share one name for the animal, the Hebrew gamal): \"κάμηλοι αὐτῶν τετρακόσιοι τριάκοντα πέντε\", 435 camels, the pack-animals of a long-distance economy. Found n=55 in LXX 1-39. The LXX's camels carry the plots the book looks back to: the servant's ten camels and Rebekah's bridal journey (Gen 24:10; 24:61), the Ishmaelite caravan of spice-traders (Gen 37:25), and Job's 3000 camels in the first count of his wealth (Job 1:3). The returners travel as the patriarchs travelled, and the New Testament keeps the animal as proverb for the impossible: the eye of a needle (Matt 19:24).</p>"
+    },
+    {
+      "c": 4,
+      "v": 3,
+      "id": "G1",
+      "wid": 299800,
+      "note": "<p><b>ἐνετείλατο</b>, \"he commanded\" (ἐντέλλομαι — to hand a charge to someone, give orders; from this root the New Testament gets ἐντολή, the word for a commandment): Zerubbabel and Jeshua and the chiefs of the fathers refuse the offer to build with them: \"οὐχ ἡμῖν καὶ ὑμῖν τοῦ οἰκοδομῆσαι οἶκον τῷ θεῷ\", to us and to you is not the building of the house to God, \"ὡς ἐνετείλατο ἡμῖν Κῦρος ὁ βασιλεὺς Περσῶν\", as Cyrus the Persian king commanded us. Found n=375 in LXX 1-39. The argument fuses two authorities in one breath: the law of God and the decree of Cyrus; the verb is the LXX's standing render of the Hebrew verb of command, so Zerubbabel's refusal cites a foreign king with a verb normally reserved for the giving of commandments.</p>"
+    },
+    {
+      "c": 4,
+      "v": 5,
+      "id": "G1",
+      "wid": 299827,
+      "note": "<p><b>βουλευόμενοι</b>, \"scheming, consulting\" (βουλεύω — to deliberate, form a plan; the verb behind βουλή, the \"counsel\" of Ps 1:1 that the blessed man does not walk in): the adversaries resisted \"μισθούμενοι ἐπ᾿ αὐτοὺς βουλευόμενοι\", hiring counsellors against them, to break up their counsel, all the days of Cyrus to the reign of Darius. The verse shows opposition working in the most administrative way possible: not with swords but with purchased advisors and court sessions sustained across two reigns. Found n=56 in LXX 1-39. Hebrew here has hired counselors against their counsel, and the Greek doubles the counsel-root, plot against plan; the breaking-verb διασκεδάζω is the same word the prayer of this book uses for Israel scattering the commandments at 15:9:14, so the enemies of the temple and the sinners of the community do the same verb.</p>"
+    },
+    {
+      "c": 4,
+      "v": 13,
+      "id": "G1",
+      "wid": 300014,
+      "note": "<p><b>φόροι</b>, \"taxes, tribute\" (φόρος — the Greek administrative noun, from φέρω: what is brought in, the standing tribute a subject people owes; in the New Testament the word of Roman taxation): the letter to Artaxerxes warns that if the city is rebuilt and its walls restored, \"φόροι οὐκ ἔσονταί σοι\", tribute will not be yours, \"οὐδὲ δώσουσιν\", nor will they give it, \"καὶ τοῦτο βασιλεῖς κακοποιεῖ\", and this damages kings. Found n=24 in LXX 1-39. Hebrew here has the tribute-word middah, measured dues, and the Greek moves the quarrel into the vocabulary of imperial revenue — this is how an imperial chancellery genuinely hears the word Jerusalem. Romans 13:7 later binds the word to a Christian duty: pay to all what is owed, tribute to whom tribute (cf. Rom 13:7).</p>"
+    },
+    {
+      "c": 4,
+      "v": 16,
+      "id": "G1",
+      "wid": 300095,
+      "note": "<p><b>εἰρήνη</b>, \"peace, well-being\" (εἰρήνη — the Greek greeting-word and the LXX's standing equivalent of Hebrew shalom; a word that ranges from health and prosperity to cessation of arms): the denunciation of Jerusalem closes with the diplomatic formula inverted: if that city is rebuilt and its walls restored, \"οὐκ ἔστιν σοι εἰρήνη\", there is no peace for you. Found n=214 in LXX 1-39. In this book's letters the word is the normal epistolary salutation — Tattenai's report to Darius opens \"εἰρήνη πᾶσα\" at 15:5:7, all peace, exactly the wish a Persian dossier would send — and the same term is here turned from greeting into threat: no well-being with this city. The New Testament keeps εἰρήνη as the content of the gospel's own greetings, peace from God (cf. Rom 1:7).</p>"
+    },
+    {
+      "c": 4,
+      "v": 17,
+      "id": "G1",
+      "wid": 300102,
+      "note": "<p><b>βααλταμ</b>, a Persian-period name left untranslated in the LXX's text of the address \"to Rehum and Samsai\": the king's reply is sent to the same pair who wrote the denunciation, \"καὶ ἀπέστειλεν ὁ βασιλεὺς πρὸς Ραουμ βααλταμ\", and the second element of the compound stands in the Greek as one opaque word — the Hebrew reading behind it is uncertain, and later translators have guessed at a title or a place rather than explained it. The verse matters for the file's paperwork, not its person: the royal answer quotes the envoys' own report back at them and orders an archive-search so the accusation can be checked against record. Found n=3 in LXX 1-39, all three inside the Artaxerxes correspondence of chapter 4.</p>"
+    },
+    {
+      "c": 4,
+      "v": 20,
+      "id": "G1",
+      "wid": 300169,
+      "note": "<p><b>ἑσπέρας</b>, \"of evening, of the west\" (ἑσπέρα — the Greek word for evening, the time of the sun's going down; by a metonymy the Greeks call the west the evening-place, and the LXX uses it that way): Artaxerxes' archive answer recalls strong kings over Jerusalem \"ἐπικρατοῦντες ὅλης τῆς ἑσπέρας τοῦ ποταμοῦ\", ruling the whole west-beyond-the-river, \"καὶ φόροι πλήρεις\", with taxes paid in full, and a part given to them. Found n=115 in LXX 1-39. Mostly the word is time: it carries the evenings of creation in Genesis 1 and, in this book, the evening sacrifice at 15:3:3. Here it is space — the satrapy the Persian world called Beyond the River, which Greek reads as the land toward the evening. A translator's compass sits inside a single word: west is where the evening is.</p>"
+    },
+    {
+      "c": 4,
+      "v": 21,
+      "id": "G1",
+      "wid": 300183,
+      "note": "<p><b>καταργῆσαι</b>, \"to cancel, annul, make of no force\" (καταργέω — to bring something to an end, literally to work it down; a verb of law as much as of force, for nullifying a claim): the king rules, \"καὶ νῦν θέτε γνώμην καταργῆσαι τοὺς ἄνδρας ἐκείνους\", now set a decision to annul those men, and let that city not be built again. Found n=4 in LXX 1-39, all four inside this book's Persian file: here, in this verse's enforcement order at 15:4:23, in the elders' protest at 15:5:5, and in Darius' own rescript at 15:6:8. It is the verb the chancellery uses on itself — a decree cancelling men — and 15:4:23 shows it executed with horsemen and force. The New Testament keeps the word for what God finally does to powers: he will nullify every rule and authority (cf. 1 Cor 15:24).</p>"
+    },
+    {
+      "c": 4,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>σπουδῇ</b>, \"with haste, in earnest\" (σπουδή — speed that is also zeal; the business word of a task that cannot wait): the king's letter is read out to Rehum and Samsai, \"καὶ ἐπορεύθησαν σπουδῇ εἰς Ιερουσαλημ\", and they went in haste to Jerusalem and Judah, \"καὶ κατήργησαν αὐτοὺς ἐν ἵπποις καὶ δυνάμει\", and stopped them with horsemen and force. Found n=14 in LXX 1-39. The LXX's haste-scenes give the word its associations: the Passover is eaten in haste, \"ἐν σπουδῇ\" (Deut 16:3). Here the zeal is the enemy's — empire also has urgency, and it moves with military escort; the building stops, and the next verse of the file counts the silence in years until the second of Darius.</p>",
+      "wid": null
+    },
+    {
+      "c": 5,
+      "v": 1,
+      "id": "G1",
+      "wid": 300271,
+      "note": "<p><b>Αδδω</b>, the LXX's spelling of the Hebrew prophet-name Iddo (in Hebrew related to the root of עד, witness or appointed time — the sense is uncertain, and later translators have guessed at \"timely\" without proof): \"Ζαχαριας ὁ τοῦ Αδδω προφητείαν\", Zechariah son of Addo prophesied, Haggai beside him, in the name of the God of Israel. Found n=6 in LXX 1-39. The Chronicler names Addo as a source for his own book, \"the interpretations of the prophet Addo\" (cf. 2 Chr 12:15), and the last prophet of the Twelve opens his book as Zechariah son of Berechiah son of Addo (cf. Zech 1:1). Two verses of the file compress that double genealogy into ὁ τοῦ Αδδω — the LXX's ὁ τοῦ shorthand for the Hebrew ben, son of — so Ezra's history and the prophet's own title page cite the same ancestor-line.</p>"
+    },
+    {
+      "c": 5,
+      "v": 2,
+      "id": "G1",
+      "wid": 300315,
+      "note": "<p><b>βοηθοῦντες</b>, \"helping, coming to aid\" (βοηθέω — to run to someone's cry and help; in the LXX the verb of military rescue, and of the help of God against enemies): when the two prophets had prophesied, \"τότε ἀνέστησαν Ζοροβαβελ ὁ τοῦ Σαλαθιηλ καὶ Ἰησοῦς\", the two leaders rose and began to rebuild, \"καὶ μετ᾿ αὐτῶν οἱ προφῆται τοῦ θεοῦ βοηθοῦντες αὐτοῖς\", and with them the prophets of God, helping them. Found n=74 in LXX 1-39. Hebrew reads the same help-verb of Ezra 5:2, but the picture the Greek leaves is exact enough to be theological: prophets stand beside builders on the site, and their aid is part of the project's budget, not decoration on it. The New Testament keeps βοηθέω for the help that comes when prayer is answered: the Lord, help us (cf. Matt 8:25).</p>"
+    },
+    {
+      "c": 5,
+      "v": 4,
+      "id": "G1",
+      "wid": 300360,
+      "note": "<p><b>ὀνόματα</b>, \"names\" (ὄνομα — the ordinary Greek word for a name; in Greek civic life a man's name in a list is his legal existence): the interrogators then spoke to them, \"τίνα ἐστὶν τὰ ὀνόματα τῶν ἀνδρῶν τῶν οἰκοδομούντων τὴν πόλιν ταύτην;\", who are the names of the men building this city? Found n=877 in LXX 1-39. Hebrew asks the same question of Ezra 5:4, but the LXX doubles the demand two verses later in the report itself (15:5:10): the petitioners asked for the names, to write them down for the king — a dossier question, the kind that ends in a confiscation list. The Greek phrase τὰ ὀνόματα makes each man a datum; that is why the answer in 15:5:11 does not give names at all, only a confession and a history.</p>"
+    },
+    {
+      "c": 5,
+      "v": 5,
+      "id": "G1",
+      "wid": 300370,
+      "note": "<p><b>ὀφθαλμοὶ</b>, \"eyes\" (ὀφθαλμός — the ordinary Greek word for the eye; in the plural it is also the LXX's way of speaking of God watching): \"καὶ οἱ ὀφθαλμοὶ τοῦ θεοῦ ἐπὶ τὴν αἰχμαλωσίαν Ιουδα\", and the eyes of their God were upon the captivity of Judah, \"καὶ οὐ κατήργησαν αὐτούς\", and they did not annul them, until the report reached Darius. Found n=538 in LXX 1-39. Hebrew has the singular idiom, the eye of their God (the eye of their God of Ezra 5:5), and the Greek pluralizes it into God's two watching eyes. The sentence's grammar is worth hearing: the eyes are the grammatical subject that does the not-annulling, so the protection is as impersonal as an imperial surveillance — except that this watcher is God. The New Testament keeps the idiom: the eyes of the Lord are upon the righteous (cf. 1 Pet 3:12).</p>"
+    },
+    {
+      "c": 5,
+      "v": 9,
+      "id": "G1",
+      "wid": 300492,
+      "note": "<p><b>χορηγίαν</b>, \"provision, funding\" (χορηγία — from χορηγός, the chorus-sponsor of classical Athens who paid for the chorus out of his own purse; in later Greek the word covers any public-spirited supply of a project): in the written report the elders tell Darius that the questioners demanded of them, \"καὶ τὴν χορηγίαν ταύτην καταρτίσασθαι;\", who set your decision to build this house, and to finish this funding? Found n=2 in LXX 1-39, both times in this chapter, both times in Tattenai's file — in 15:5:3, when he first demands the paperwork, and here, when he re-asks inside the report itself. The Greek word turns the temple-work into an item of imperial cost-accounting: the reader is meant to hear that the crown will now have to rule on whether the king of Persia is, in effect, the sponsor of the liturgy at Jerusalem.</p>"
+    },
+    {
+      "c": 5,
+      "v": 11,
+      "id": "G1",
+      "wid": 300521,
+      "note": "<p><b>δοῦλοι</b>, \"servants, slaves\" (δοῦλος — the plain Greek word for a bondsman; in the LXX the standing title of Israel and of individuals before God): the answer of the elders opens with a title, not a name: \"ἡμεῖς ἐσμεν δοῦλοι τοῦ θεοῦ τοῦ οὐρανοῦ καὶ τῆς γῆς\", we are servants of the God of heaven and of the earth. Found n=333 in LXX 1-39. Hebrew speaks the same avadim of Ezra 5:11, servants of the God of heaven and earth — the heavenly title Persia itself used for Yahweh, with the Greek's καὶ τῆς γῆς stretching his jurisdiction over the satrapies too. The answer reads as a diplomatic document addressed to two emperors at once: the crown's servants reply that they already have a sovereign. The rest of the verse is their history: a great king of Israel once built this house, fathers provoked the God of heaven, and Nebuchadnezzar the Chaldean carried the people into exile.</p>"
+    },
+    {
+      "c": 5,
+      "v": 13,
+      "id": "G1",
+      "wid": 300593,
+      "note": "<p><b>γνώμην</b>, \"decision, resolve, ruling\" (γνώμη — from γιγνώσκω, what one has come to know and therefore judges; in Greek political life the word of judgment given by counsel or decree): in the first year of Cyrus, \"Κῦρος ὁ βασιλεὺς ἔθετο γνώμην τὸν οἶκον τοῦ θεοῦ τοῦτον οἰκοδομηθῆναι\", Cyrus the king set a decision that this house of God be built. Found n=23 in LXX 1-39, and in this book the formula ἔθηκε γνώμην is the chancellery beat: Cyrus sets it here, Darius searches and sets one at 15:6:1, the rescript of 15:6:3 quotes Cyrus' again, Artaxerxes and Darius both say ἀπ᾿ ἐμοῦ ἐτέθη γνώμη in 15:4:21 and 15:6:8, and Ezra's decree at 15:7:13 opens with the same words. Greek γνώμη is normally the judgment of a council or of the wise; the LXX of Ezra makes it the standard term for an imperial decree, a whole translation-policy in one word.</p>"
+    },
+    {
+      "c": 5,
+      "v": 15,
+      "id": "G1",
+      "wid": 300652,
+      "note": "<p><b>λαβὲ</b>, \"take\" (the aorist imperative of λαμβάνω, to take, receive; the verb of reception in Greek from trade to discipleship): Cyrus' orders to the treasurer run in a chain of one-word commands: \"πάντα τὰ σκεύη λαβὲ· καὶ πορεύου, θὲς αὐτὰ ἐν τῷ οἴκῳ\", take all the vessels; go, put them in the house in Jerusalem in their place. Found n=1086 in LXX 1-39, one of the commonest verbs of the Septuagint. In this verse the interest is less the verb than the syntax: three blunt imperatives — take, go, put — and the verse after confirms that Sheshbazzar fulfilled them as far as foundations. Hebrew has the same curt decree-style of Ezra 5:15, and the Greek keeps it: an imperial order does not discuss, it lists acts.</p>"
+    },
+    {
+      "c": 5,
+      "v": 16,
+      "id": "G1",
+      "wid": 300668,
+      "note": "<p><b>Σασαβασαρ</b>, the LXX's transliteration of Sheshbazzar (a name of Babylonian shape, explained by scholars from the Akkadian, generally with the Sun-god Shamash at its head, though the exact form is debated): \"τότε Σασαβασαρ ἐκεῖνος ἦλθεν καὶ ἔδωκεν θεμελίους τοῦ οἴκου τοῦ θεοῦ\", then that Sheshbazzar came and gave the foundations of the house of God in Jerusalem, and from that time until now it is being built and not finished. Found n=4 in LXX 1-39: he is the prince of Judah to whom Cyrus numbered the vessels (15:1:8), the named carrier of the treasure (15:1:11), the receiver again in Darius' rescript (15:5:14), and the foundation-layer here. The phrase ἐκεῖνος, \"that Sheshbazzar\", is the Greek's way of pointing back across chapters to one documented person — and the report closes the file on a suspension: built, and not completed.</p>"
+    },
+    {
+      "c": 6,
+      "v": 5,
+      "id": "G1",
+      "wid": 300846,
+      "note": "<p><b>ἀπελθάτω</b>, \"let it depart, may it go back\" (the aorist imperative of ἀπέρχομαι, to go away; a legal-styled command of return): the rescript disposes of the vessels Nebuchadnezzar had carried to Babylon, \"καὶ δοθήτω καὶ ἀπελθάτω εἰς τὸν ναὸν τὸν ἐν Ιερουσαλημ\", and let it be given and let it go back to the temple in Jerusalem, to the place where it had been set in the house of God. Found n=170 in LXX 1-39. Hebrew of Ezra 6:5 has the Aramaic passive of the same double command, and the Greek keeps the decree-rhythm: two imperatives, let it be given, let it go. The word ναός is worth a glance alongside: the LXX uses it here for a pagan royal temple (Tattenai's report at 15:5:14 says the vessels went into a ναός of the king) and for God's temple alike — room, shrine, precinct.</p>"
+    },
+    {
+      "c": 6,
+      "v": 7,
+      "id": "G1",
+      "wid": 300881,
+      "note": "<p><b>ἄφετε</b>, \"leave off, let them be\" (ἀφίημι — the verb of enormous range in Greek and in the New Testament: let go, dismiss, forgive, divorce, permit): Darius rules to the satraps of Beyond the River, \"ἄφετε τὸ ἔργον οἴκου τοῦ θεοῦ\", leave off the work of that house of God, and the elders of the Jews shall build it on its place. Found n=77 in LXX 1-39. Hebrew of Ezra 6:7 has the Aramaic שבקו, the same let-be, so the Greek's choice carries imperial non-interference in a word that can also mean forgiveness. The next verses do the opposite work — funds must flow (15:6:8-9), penalties threaten (15:6:11) — so the decree is not indifference: it is let alone in the sense of let them build.</p>"
+    },
+    {
+      "c": 6,
+      "v": 8,
+      "id": "G1",
+      "wid": 300933,
+      "note": "<p><b>ἐπιμελῶς</b>, \"with care, diligently\" (ἐπιμελῶς — the adverb of careful attention, from ἐπιμέλεια, the care one gives to a task, a person, a household): Darius orders that from the royal revenues beyond the river \"ἐπιμελῶς δαπάνη ἔστω διδομένη\", let expenditure be given with care, to those men, so that the work be not stopped. Found n=6 in LXX 1-39, and three of the six are in this chapter: the rescript's order here, the closing clause of 15:6:12 (ἐπιμελῶς ἔσται, it shall be with care) and the satraps' compliance in 15:6:13. The other uses belong to different genres — one early narrative use (Gen 6:5?), God's care in Genesis 8:21, and Proverbs 13:24, where the father who loves his son disciplines him ἐπιμελῶς. An empire's treasury is told to discipline itself around the temple.</p>"
+    },
+    {
+      "c": 6,
+      "v": 10,
+      "id": "G1",
+      "wid": 300984,
+      "note": "<p><b>εὐωδίας</b>, \"fragrances, sweet savours\" (εὐωδία — literally good-smell, the LXX's standing equivalent of the Hebrew odor of satisfaction that rises from an accepted offering; the word goes back to the first altar of Scripture: Noah's sacrifice and its ניחוח of Gen 8:21): Darius funds the victims so that the priests may be \"προσφέροντες εὐωδίας τῷ θεῷ τοῦ οὐρανοῦ\", offering fragrances to the God of heaven, \"καὶ προσεύχωνται εἰς ζωὴν τοῦ βασιλέως\", and pray for the life of the king and his sons. Found n=48 in LXX 1-39. The reason given is political piety: a Persian king keeps a foreign cult burning because its smell ascends and its prayers keep the throne alive (cf. Jer 29:7 seeks the peace of the city). The New Testament takes the same noun into its own sacrifice-talk: Christ's self-offering εἰς ὀσμὴν εὐωδίας (Eph 5:2, cf. Eph 5:2) — and the alms of Philippi are εὐωδίαν (Phil 4:18, cf. Phil 4:18).</p>"
+    },
+    {
+      "c": 6,
+      "v": 13,
+      "id": "G1",
+      "wid": 301067,
+      "note": "<p><b>Θανθαναι</b>, the LXX's transliteration of the Persian official name Tattenai (the man's name is of Persian or Elamite shape, and no certain meaning attaches to it): the report's addressee executes the rescript: \"τότε Θανθαναι ἔπαρχος πέραν τοῦ ποταμοῦ\", then Tattenai the governor of Beyond the River and Shethar-bozenai and their colleagues, \"πρὸς ὃ ἀπέστειλεν Δαρεῖος ὁ βασιλεὺς, οὕτως ἐποίησαν\", to whom Darius the king sent, thus they did; ἐπιμελῶς. Found n=3 in LXX 1-39, each time in this book (15:5:3, 15:5:6, here) — Tattenai exists in the narrative only as correspondence. The verse's last oddity is its punctuation: the sentence ends with the adverb ἐπιμελῶς standing alone, one word of diligence closing a file the crown opened; compare the same adverb as the rescript's own last word at 15:6:12.</p>"
+    },
+    {
+      "c": 6,
+      "v": 15,
+      "id": "G1",
+      "wid": 301131,
+      "note": "<p><b>Αδαρ</b>, the LXX's spelling of the Babylonian month-name Adar (Akkadian Addaru, the twelfth month, roughly February-March, the last month of winter before spring): they finished this house \"ἕως ἡμέρας τρίτης μηνὸς Αδαρ, ὅ ἐστιν ἔτος ἕκτον τῇ βασιλείᾳ Δαρείου\", on the third day of the month Adar, which is the sixth year of the reign of Darius. Found n=17 in LXX 1-39. The month's other LXX career is darker: Adar is the month of Esther's peril and victory, the thirteenth of Adar fixed for the destruction of the Jews (cf. Esth 3:13; 9:1) — so the same month-name carries both a near-execution of the diaspora and the completion of the temple. Hebrew of Ezra 6:15 counts the same date as the third of Adar, and the Greek closes the building saga with the exact day an empire's scribes could audit.</p>"
+    },
+    {
+      "c": 6,
+      "v": 17,
+      "id": "G1",
+      "wid": 301167,
+      "note": "<p><b>ἐγκαίνια</b>, \"dedications, renewal-feast\" (ἐγκαίνια — the Greek noun of feast-days of rededication, from ἐν + καινός, new: what is made new is celebrated; in Greek usage a temple's opening festival): they brought to \"τὰ ἐγκαίνια τοῦ οἴκου τοῦ θεοῦ\" the dedications of the house of God 100 bulls, 200 rams, 400 lambs, and twelve he-goats \"περὶ ἁμαρτίας\", for sin, for all Israel by the number of its tribes. Found n=3 in LXX 1-39: the feast is named here at 15:6:16 and again in this verse, and in Nehemiah 12:27 at the joy of the wall-dedication (cf. Neh 12:27). The word's later famous use is in the New Testament: the feast of dedication in Jerusalem, winter, when Jesus walks the portico of Solomon (John 10:22) — the ἐγκαίνια of the second temple, a feast created for exactly the event this book records.</p>"
+    },
+    {
+      "c": 6,
+      "v": 21,
+      "id": "G1",
+      "wid": 301270,
+      "note": "<p><b>χωριζόμενος</b>, \"separating himself\" (χωρίζω — to divide, put apart; in the middle voice here, the man puts himself apart): at the Passover, the sons of Israel who came from exile ate it, \"καὶ πᾶς ὁ χωριζόμενος τῆς ἀκαθαρσίας ἐθνῶν τῆς γῆς πρὸς αὐτοὺς\", and everyone who separated himself from the impurity of the nations of the land, to join them, to seek the Lord God of Israel. Found n=10 in LXX 1-39. The verb's LXX career is mostly legal — the leper dwells apart (Lev 13:46) — but this book uses it twice in the mixed-multitude files: here at the first Passover of the return, and in Nehemiah's reform, when Israel separated itself from all the foreign population (cf. Neh 9:2). The phrase is the door of the meal: the Passover is open to the separated, whoever joins himself; Hebrew's ger, the settler who turns from impurity, is behind it. The New Testament has a matching word when it calls the church a people separated (ἀφορίζω 2 Cor 6:17, cf. 2 Cor 6:17).</p>"
+    },
+    {
+      "c": 6,
+      "v": 22,
+      "id": "G1",
+      "wid": 301288,
+      "note": "<p><b>ἀζύμων</b>, \"unleavened\" (ἄζυμος — from the alpha-privative with ζύμη, leaven: bread without the ferment, and so the feast of the seven days after Passover): they kept \"τὴν ἑορτὴν τῶν ἀζύμων ἑπτὰ ἡμέρας ἐν εὐφροσύνῃ\", the feast of unleavened bread seven days with joy, for the Lord had made them joyful, \"καὶ ἐπέστρεψεν καρδίαν βασιλέως Ασσουρ ἐπ᾿ αὐτοὺς\", and turned the heart of the king of Assyria toward them, to strengthen their hands in the work. Found n=50 in LXX 1-39, the standing term of the Passover legislation from Exodus on, and in the New Testament the feast is simply called the days of the unleavened, αἱ ἡμέραι τῶν ἀζύμων (Acts 12:3, cf. Acts 12:3). The odd person of the last clause is Hebrew preserved as-is: the writer can call Darius king of Assyria, the older empire's name covering its successor, as the LXX leaves it. God turns the hearts of emperors, and the bread of affliction turns into a joy-feast.</p>"
+    },
+    {
+      "c": 7,
+      "v": 1,
+      "id": "G1",
+      "wid": 301327,
+      "note": "<p><b>Σαραιου</b>, the LXX's spelling of Seraiah (the name is a form of the Hebrew verb for being ruler, or of the name Sarah, princess — the exact sense is uncertain): the personal history resumes with a sealed genealogy, \"ἀνέβη Εσδρας υἱὸς Σαραιου υἱοῦ Αζαριου υἱοῦ Ελκια\", Ezra went up, son of Seraiah, son of Azariah, son of Hilkiah. Found n=11 in LXX 1-39. Seraiah is the high priest Nebuchadnezzar put to death at Riblah at the fall of Jerusalem (cf. 2 Kgs 25:18; 25:21), so the list is a pedigree through catastrophe: the last priest of the first temple heads the file of the second. The chain closes at 15:7:5 in the founding title, son of Phinehas, son of Eleazar, son of Aaron the priest, the first priest.</p>"
+    },
+    {
+      "c": 7,
+      "v": 2,
+      "id": "G1",
+      "wid": 301337,
+      "note": "<p><b>Αχιτωβ</b>, the LXX's transliteration of the priestly name Ahitub (Hebrew aḥiṭub, probably \"brother of goodness\", though the Hebrew is uncertain): the genealogy runs \"υἱοῦ Σαλουμ υἱοῦ Σαδδουκ υἱοῦ Αχιτωβ\", son of Shallum, son of Zadok, son of Ahitub. Found n=14 in LXX 1-39. The name is anchored in the older stories as the father of the Zadok whose descendants Solomon confirms high-priests (cf. 1 Sam 14:3) and in Zadok of the ark-procession (cf. 1 Sam 22), so Ezra's line to Aaron runs through the man Jerusalem's royal theology trusted most. Hebrew of Ezra 7:2 keeps the same chain, and the LXX's uninflected transliterations (Σαδδουκ, Αχιτωβ) mark the list as documents, not prose.</p>"
+    },
+    {
+      "c": 7,
+      "v": 6,
+      "id": "G1",
+      "wid": 301369,
+      "note": "<p><b>γραμματεὺς</b>, \"scribe\" (γραμματεύς — the man of writing, a registrar and lawyer's clerk in the Greek city; in the New Testament the word of the professional scribes around the law): the man Ezra is defined by one word: \"αὐτὸς ἀνέβη ἐκ Βαβυλῶνος, καὶ αὐτὸς γραμματεὺς ταχὺς ἐν νόμῳ Μωυσῆ\", he himself went up from Babylon, and he was a scribe swift in the law of Moses. Found n=74 in LXX 1-39. Hebrew names Ezra the sopher, the man of the book, and the LXX's ταχύς, swift, is his competence made adverb: speed at reading and handling text. The king notices it: \"καὶ ἔδωκεν αὐτῷ ὁ βασιλεύς\", because the hand of the Lord his God was upon him in all he sought. The Gospels' γραμματεῖς are, so to speak, Ezra's distant successors: a text-profession born into the post-exilic community became an office the New Testament has to argue with (cf. Matt 2:4).</p>"
+    },
+    {
+      "c": 7,
+      "v": 7,
+      "id": "G1",
+      "wid": 301415,
+      "note": "<p><b>πυλωροὶ</b>, \"gatekeepers, porters\" (πυλωρός — from πύλη, gate, and the suffix of a worker: the man who keeps the door; Greek houses had them, temples had them, and the New Testament has the porter waiting for his master's knock at Mark 13:34): the ascent is organized like a temple census, \"καὶ ἀνέβησαν ἀπὸ υἱῶν Ισραηλ καὶ ἀπὸ τῶν ἱερέων καὶ ἀπὸ τῶν Λευιτῶν καὶ οἱ ᾄδοντες καὶ οἱ πυλωροὶ καὶ οἱ ναθινιμ εἰς Ιερουσαλημ\", in the seventh year of Artaxerxes. Found n=30 in LXX 1-39. The Chronicler's rosters assign the porters their gates and watches (cf. 1 Chr 9:17; 23:5), and Job asks who the gatekeepers of death's gates are (cf. Job 38:17). In this book the same office recurs at 15:2:42 (the 139 porters of the return), 15:10:24 (porters named among the mixed-marriage offenders) and in Nehemiah's lists at 16:7:45 and 16:12:45.</p>"
+    },
+    {
+      "c": 7,
+      "v": 9,
+      "id": "G1",
+      "wid": 301451,
+      "note": "<p><b>ἀνάβασιν</b>, \"ascent, going up\" (ἀνάβασις — the noun from ἀναβαίνω: in Greek a hill road, a mountain pass, a staircase; in Persian-history Greek, the Anabasis, the \"march up-country\"): the dating verse says of Ezra, \"ἐν μιᾷ τοῦ μηνὸς τοῦ πρώτου αὐτὸς ἐθεμελίωσεν τὴν ἀνάβασιν τὴν ἀπὸ Βαβυλῶνος\", on the first of the first month he laid the foundation of the ascent from Babylon; on the first of the fifth month he came to Jerusalem, for the good hand of his God was upon him. Found n=25 in LXX 1-39. The Greek noun usually answers to a topographical phrase of the muster-lists, like the border clause the ascent of Akrabbim (cf. Num 34:4), but here the LXX builds the journey itself: a march has a foundation, and the foundation-day is the new year. Hebrew of Ezra 7:9 has the same yissad ha-maʿaleh, he founded the going up, so the building-metaphor of the trip is the Bible's own, which the Greek refuses to soften into a plain arrived.</p>"
+    },
+    {
+      "c": 7,
+      "v": 10,
+      "id": "G1",
+      "wid": 301478,
+      "note": "<p><b>καρδίᾳ</b>, \"heart\" (καρδία — the heart as the seat of will and mind in Greek usage, and the LXX's standing equivalent of Hebrew leb): \"ὅτι Εσδρας ἔδωκεν ἐν καρδίᾳ αὐτοῦ ζητῆσαι τὸν νόμον καὶ ποιεῖν, καὶ διδάσκειν ἐν Ισραηλ προστάγματα καὶ κρίματα\", for Ezra had set in his heart to seek the law and to do it and to teach in Israel statutes and judgments. Found n=750 in LXX 1-39. Hebrew reads the same fixed-heart idiom of Ezra 7:10, and the Greek keeps the order of the famous tricolon: seek, do, teach — the order is doctrine, since no one teaches in Israel what he has not first done. The ἔδωκεν ἐν καρδίᾳ, gave into his heart, is the idiom 15:7:27 applies to the king: God gave it into the king's heart and into Ezra's, one verb for both ends of the decree.</p>"
+    },
+    {
+      "c": 7,
+      "v": 12,
+      "id": "G1",
+      "wid": 301527,
+      "note": "<p><b>τετέλεσται</b>, \"it is completed, settled\" (the perfect of τελέω, to finish; the perfect tense states a settled fact, work done and standing): the Persian letter opens with its title and closes its heading with a formula: \"Αρθασασθα βασιλεὺς βασιλέων, Εσδρα γραμματεῖ νόμου τοῦ θεοῦ τοῦ οὐρανοῦ. τετέλεσται ὁ λόγος καὶ ἡ ἀπόκρισις.\", Artaxerxes king of kings to Ezra the scribe of the law of the God of heaven: the word and the response stand settled. Found n=14 in LXX 1-39; the verb is this book's own theme of completion, from the fulfilled word of Jeremiah at 15:1:1 to the finish of the house at 15:6:15. Greek readers of a later Gospel would find the word famous in another place: the cry from the cross, it is finished (cf. John 19:30). Here it is chancellery style: like a docket's closing stamp, the perfect tense tells the recipient that nothing in the case remains open.</p>"
+    },
+    {
+      "c": 7,
+      "v": 13,
+      "id": "G1",
+      "wid": 301540,
+      "note": "<p><b>ἑκουσιαζόμενος</b>, \"the one who volunteers, offers himself freely\" (ἑκουσιάζομαι — a verb of the freewill, the ἑκών family of words; the LXX uses it for those who give or come without compulsion): the decree lets anyone who wishes make the pilgrimage: \"ἀπ᾿ ἐμοῦ ἐτέθη γνώμη ὅτι πᾶς ὁ ἑκουσιαζόμενος ἐν βασιλείᾳ μου ἀπὸ λαοῦ Ισραηλ... πορευθῆναι εἰς Ιερουσαλημ\", whoever volunteers in my kingdom, from the people of Israel and of the priests and Levites, may go to Jerusalem. Found n=8 in LXX 1-39. The verb is the book's word for free hearts: Deborah's song blesses the people who offered themselves gladly (cf. Jdg 5:2; 5:9), the returners' gifts at 15:2:68 and 15:3:5 are freewill, and Nehemiah blesses the men who volunteered to live in Jerusalem (cf. Neh 11:2). Hebrew of Ezra 7:13 says nedabah, freewill, so the Greek word is the LXX's whole theology of the volunteer in one verb.</p>"
+    },
+    {
+      "c": 7,
+      "v": 14,
+      "id": "G1",
+      "wid": 301564,
+      "note": "<p><b>συμβούλων</b>, \"counselors\" (σύμβουλος — one who sits with you in deliberation; in Greek royal usage the men a king consults as a standing board): the mandate reads that the mission went out \"ἀπὸ προσώπου τοῦ βασιλέως καὶ τῶν ἑπτὰ συμβούλων ἀπεστάλη\", from the presence of the king and of the seven counselors, to inquire concerning Judah and Jerusalem. Found n=18 in LXX 1-39. Hebrew names the seven counselors of the king of Ezra 7:14, a council Persian court practice attested, and its number (seven) a fixture of the Achaemenid stories Greek historians tell; the LXX's σύμβουλοι are David's court officials in the older books (the counselor Ahithophel, cf. 2 Sam 15:12; David's uncle, counselor to the king, cf. 1 Chr 27:32) and the wise counselors Isaiah promises the restored city (cf. Isa 1:26). A mission with seven signatures behind it: the temple's law was checked by a board.</p>"
+    },
+    {
+      "c": 7,
+      "v": 15,
+      "id": "G1",
+      "wid": 301601,
+      "note": "<p><b>κατασκηνοῦντι</b>, \"who dwells as in a tent, sojourns\" (κατασκηνόω — to pitch a tent, settle for a while; from σκηνή, the tent, the LXX's word of the tabernacle and of the festival booths): the letter brings the king's gift \"εἰς οἶκον κυρίου... τῷ θεῷ τοῦ Ισραηλ τῷ ἐν Ιερουσαλημ κατασκηνοῦντι\", to the God of Israel who lives in tents in Jerusalem. Found n=53 in LXX 1-39. Hebrew of Ezra 7:15 has the shakan-word, the same root that gives the Mishkan, tabernacle, and the shekinah — the God of heaven who tabernacles. The Greek keeps the tent visible inside the word: not a permanent house-god but a dwelling-with, which is exactly the irony the narrative intends, since the temple has stood for generations while the God of tents received Persian treasure. In the New Testament the same tent-verb becomes doctrine: the Word became flesh and ἐσκήνωσεν among us (John 1:14, cf. John 1:14).</p>"
+    },
+    {
+      "c": 7,
+      "v": 18,
+      "id": "G1",
+      "wid": 301669,
+      "note": "<p><b>ἀγαθυνθῇ</b>, \"is made more, is turned to good\" (ἀγαθύνω — a verb built on ἀγαθός, to benefit, enrich, make good; in the LXX it lives in the language of grants and blessings): the rescript leaves the balance to the temple's own discretion: \"εἴ τι ἐπὶ σὲ καὶ τοὺς ἀδελφούς σου ἀγαθυνθῇ ἐν καταλοίπῳ\", if anything shall be given over and remain as a surplus with you and your brothers, do with the rest as seems well before your God. Found n=21 in LXX 1-39. The LXX's other uses of the verb mostly belong to narrative and psalm language of benefit and enlargement, but the verse has a close cousin at court: in Nehemiah's audience with the king, when the cupbearer adds a request, the king says simply, do what is good (cf. Neh 2:6). The verb turns a leftover into a decision: the crown's accountants have done their arithmetic, and what remains becomes, by this one verb, freewill theology.</p>"
+    },
+    {
+      "c": 7,
+      "v": 25,
+      "id": "G1",
+      "wid": 301869,
+      "note": "<p><b>γνωριεῖτε</b>, \"you shall make known\" (γνωρίζω — to make known; in the New Testament a favored verb of the apostolic letters, revealing a mystery or reporting news): the mandate to Ezra continues into lawmaking: \"σύ, Εσδρα, ὡς ἡ σοφία τοῦ θεοῦ ἐν χειρί σου, κατάστησον γραμματεῖς καὶ κριτάς, ἵνα ὦσιν κρίνοντες παντὶ τῷ λαῷ... πᾶσιν τοῖς εἰδόσιν νόμον τοῦ θεοῦ... σου, καὶ τῷ μὴ εἰδότι γνωριεῖτε.\", you, Ezra, as the wisdom of God is in your hand, set judges and magistrates for all who know the law of your God, and to him who does not know, you shall make it known. Found n=43 in LXX 1-39. The verse is a charter of proselytizing by decree: ignorance of the law, not birth in Israel, defines the mission field, and the verb makes teaching an administrative act. Hebrew has the same hodiʿa of Ezra 7:25, and the LXX's choice keeps the verb of revelation — to make known is what God does at a theophany.</p>"
+    },
+    {
+      "c": 7,
+      "v": 27,
+      "id": "G1",
+      "wid": 301909,
+      "note": "<p><b>εὐλογητὸς</b>, \"blessed\" (εὐλογητός — the passive-type participle of εὐλογέω, worth-speaking-well-of; in Greek liturgical usage the shout of a hymn, in the LXX the opening of a praise): the decree's effect is answered by a berakah: \"εὐλογητὸς κύριος ὁ θεὸς τῶν πατέρων ἡμῶν\", blessed be the Lord the God of our fathers, who gave such a thing into the heart of the king to glorify the house of the Lord in Jerusalem. Found n=51 in LXX 1-39. The sentence is the Hebrew blessing-form (barukh...) transposed unchanged into Greek, and its later echoes are loud: the New Testament opens with it in the angelic shouts — blessed is he who comes in the name of the Lord (cf. Matt 21:9) and in the same opening as this verse in Zechariah's canticle, blessed be the Lord the God of Israel (Luke 1:68, cf. Luke 1:68). Here the blessing notices two hearts at once: the king's, whom God moved, and Ezra's own, whose praise this chapter reports.</p>"
+    },
+    {
+      "c": 8,
+      "v": 6,
+      "id": "G1",
+      "wid": 302042,
+      "note": "<p><b>Ωβηθ</b>, the LXX's transliteration of the Hebrew personal name Obed (from the verb עבד, to serve — the same root as Obed-Edom, the man the ark blessed): \"ἀπὸ υἱῶν Αδιν, Ωβηθ υἱὸς Ιωναθαν\", of the sons of Adin, Obed son of Jonathan, \"καὶ μετ᾿ αὐτοῦ πεντήκοντα\", fifty males with him. Hapax in LXX 1-39. The name means servant, the very vocation the list assumes: names given in gratitude to a serving God carried in a second generation across the empire as head-counts and clan-titles. Hebrew of Ezra 8:6 reads the same עֹבֶד בֶּן of the list, so the LXX's uninflected Ωβηθ, a name that declines nothing, is as close as Greek gets to a Hebrew seal on the page.</p>"
+    },
+    {
+      "c": 8,
+      "v": 16,
+      "id": "G1",
+      "wid": 302230,
+      "note": "<p><b>συνίοντας</b>, \"men of understanding, discerning\" (the participle of συνίημι, to understand, put together; in the New Testament a verb of disciples who finally catch on): Ezra needed ministers for the house of God, so he sends dignitaries to the Levite settlement at Casiphia, \"καὶ τῷ Ιωαριβ καὶ τῷ Ελναθαν συνίοντας\", to Jonarib and Elnathan, men of understanding. Found n=84 in LXX 1-39. Hebrew reads maskilim, the wise, at Ezra 8:16, and the LXX's Greek makes intelligence a recruitment criterion in a clergy census — the temple staff is hired, in effect, for comprehension. The same verb family is what the Gospels ask of their hearers, and what the teacher at 15:7:25 is ordered to give the ignorant.</p>"
+    },
+    {
+      "c": 8,
+      "v": 17,
+      "id": "G1",
+      "wid": 302241,
+      "note": "<p><b>ἔθηκα</b>, \"I put, set\" (τίθημι — to put, place, set; one of the basic Greek verbs of establishment, and in the New Testament the verb by which the Father lays down the law and the disciples lay down gifts): the mission carries wages and instructions at once: he brought the men to a local magnate \"ἐν ἀργυρίῳ τοῦ τόπου\", for the place's money, \"καὶ ἔθηκα ἐν στόματι αὐτῶν λόγους λαλῆσαι\", and I put words in their mouths to speak to their kin, the temple-servants, for the serving place. Found n=470 in LXX 1-39. The idiom of Ezra 8:17 has a double in the older books: the wise woman of Tekoa is sent with words put in her mouth (cf. 2 Sam 14:3), and from the burning bush the promise runs that the Lord will open his servant's mouth (cf. Ex 4:12). Here the words put in mouths are a payroll and a request — piety conducted with diplomatic paperwork.</p>"
+    },
+    {
+      "c": 8,
+      "v": 21,
+      "id": "G1",
+      "wid": 302333,
+      "note": "<p><b>νηστείαν</b>, \"a fast\" (νηστεία — the noun from νηστεύω, to fast; literally a not-eating, but in biblical use always the religious act, self-abasement before deity): at the river Ahava he declares a fast, \"καὶ ἐκάλεσα ἐκεῖ νηστείαν ἐπὶ τὸν ποταμὸν Αουε\", that they might humble themselves before their God, to seek from him a straight way, for themselves and their children and all their substance. Found n=27 in LXX 1-39. Hebrew of Ezra 8:21 has the עְנוֹת root, afflict-humiliate, and the Greek's pair — fast, humble — reads exactly like the fast-cry of the prophets (cf. Joel 2:12): the fast is not diet but abasement. The caravan travels unarmed and unarmored (see the next verse); the fast is its protective protocol, and the last verse of the episode says plainly it worked (15:8:23).</p>"
+    },
+    {
+      "c": 8,
+      "v": 22,
+      "id": "G1",
+      "wid": 302359,
+      "note": "<p><b>ᾐσχύνθην</b>, \"I was ashamed\" (the passive/passive-sense of αἰσχύνω, to disgrace, put to shame; in the New Testament the verb of confession: I am not ashamed of the gospel): the famous sentence of the chapter: \"ᾐσχύνθην αἰτήσασθαι παρὰ τοῦ βασιλέως δύναμιν καὶ ἱππεῖς σῶσαι ἡμᾶς\", I was ashamed to ask the king for soldiers and horsemen to save us in the way, because he had told the king, the hand of our God is on all who seek him for good, and his power and his wrath against all who abandon him. Found n=74 in LXX 1-39. Hebrew reads בֹּשְׁתִּי, I was ashamed, of Ezra 8:22; the Greek keeps the social logic of shame, not embarrassment — it was a public testimony staked on the caravan's bare hands. The same verb Paul refuses for himself (cf. Rom 1:16) is Ezra's own refusal, in an empire's court, of a garrison.</p>"
+    },
+    {
+      "c": 8,
+      "v": 23,
+      "id": "G1",
+      "wid": 302411,
+      "note": "<p><b>ἐπήκουσεν</b>, \"he listened to us, answered us\" (ἐπακούω — to hear toward someone, listen attentively and answer; a compound of ἀκούω used for the hearing that changes the hearer's conduct): after the fast and the entreaty, the report is one line: \"καὶ ἐνηστεύσαμεν καὶ ἐζητήσαμεν παρὰ τοῦ θεοῦ ἡμῶν περὶ τούτου, καὶ ἐπήκουσεν ἡμῖν.\", we fasted and we sought our God concerning this, and he answered us. Found n=91 in LXX 1-39. Hebrew of Ezra 8:23 has the same ask-and-be-requested of Ezra 8:23, and the Greek's compound is the LXX's verb for the prayer that is heard — Hagar's cry heard in the wilderness (Gen 16:11) and Samuel's sacrifice answered at Mizpah (cf. 1 Sam 7:9). The whole caravan risk — unarmed through bandit country — is validated by a single hear-and-act; and the verse lets God's answer be as administrative as the request: he heard, and the journey proceeded.</p>"
+    },
+    {
+      "c": 8,
+      "v": 24,
+      "id": "G1",
+      "wid": 302414,
+      "note": "<p><b>διέστειλα</b>, \"I assigned, set apart\" (διαστέλλω — to mark off, distinguish, arrange apart; the same verb will mark the mixed-marriage men as separated at 15:10:16): from the priests' chiefs he sets twelve for the carrying of the treasure: \"καὶ διέστειλα ἀπὸ ἀρχόντων τῶν ἱερέων δώδεκα\", and I assigned twelve from the chiefs of the priests — Sheraiah, Shemaiah, and ten of their brothers. Found n=50 in LXX 1-39. Hebrew of Ezra 8:24 reads the separating verb of Ezra 8:24, and the Greek's δια-, apart, gives the arrangement the sense of a formal distribution of trust: the priests are not merely picked, they are marked off from all others for custody. The same verb's future use at 15:10:16, Ezra and the chiefs διεστάλησαν, set apart for the investigation, keeps the book's whole theme in one word: who is set apart, from what, and for what custody.</p>"
+    },
+    {
+      "c": 8,
+      "v": 25,
+      "id": "G1",
+      "wid": 302441,
+      "note": "<p><b>ἀπαρχῆς</b>, \"of first-fruits, of the first portion\" (ἀπαρχή — from ἀπό + ἀρχή, the beginning of a thing set aside; in the LXX the standing word for the Hebrew terumah and bikkurim, the dedicated firstfruits of field, flock and treasury; in the New Testament a theological noun, the firstfruits of the Spirit): when the weight is entrusted to the twelve, its legal status is defined in one word: \"τὸ ἀργύριον καὶ τὸ χρυσίον καὶ τὰ σκεύη, ἀπαρχῆς οἴκου θεοῦ ἡμῶν\", the silver and the gold and the vessels, of the offering of the house of our God. Found n=68 in LXX 1-39. The crown and the crowd have given (see 15:8:26), and Ezra classifies the cash as the first-portion, not a loan or a tax refund — the treasure goes on the sanctuary's account from the first day. The New Testament takes ἀπαρχή into the doctrine of resurrection: Christ the firstfruits (cf. 1 Cor 15:20).</p>"
+    },
+    {
+      "c": 8,
+      "v": 26,
+      "id": "G1",
+      "wid": 302468,
+      "note": "<p><b>τάλαντα</b>, \"talents\" (τάλαντον — the classical Greek money-weight, originally the balance-pans of a set of scales; classically reckoned at sixty minae, so the figure underwrites the whole chapter's audit): the entrusting verse states the scale of the freight: \"ἀργυρίου τάλαντα ἑξακόσια καὶ πεντήκοντα\", silver six hundred and fifty talents, \"καὶ σκεύη ἀργυρᾶ ἑκατὸν\", a hundred silver vessels, \"καὶ τάλαντα χρυσίου ἑκατὸν\", a hundred talents of gold. Found n=47 in LXX 1-39. The book's own records give the sums in two systems: this chapter counts talents (see also 15:8:27), while the gifts at the first return were counted in minae, the talent's sixtieth (15:2:69). Greek τάλαντον in the New Testament becomes the parable's unit — a master entrusts talents to servants (cf. Matt 25:15) — and this verse is the same transaction in a temple ledger.</p>"
+    },
+    {
+      "c": 8,
+      "v": 28,
+      "id": "G1",
+      "wid": 302503,
+      "note": "<p><b>ἅγιοι</b>, \"holy, set apart\" (ἅγιος — the ordinary Greek adjective for what belongs to deity; in the LXX the constant equivalent of Hebrew qadosh, and in the New Testament the regular name of believers themselves): Ezra transfers the holiness from persons to metal: \"ὑμεῖς ἅγιοι τῷ κυρίῳ, καὶ τὰ σκεύη ἅγια, καὶ τὸ ἀργύριον καὶ τὸ χρυσίον ἑκούσια\", you are holy to the Lord, and the vessels are holy, and the silver and the gold freewill, to the Lord the God of your fathers. Found n=635 in LXX 1-39. Hebrew of Ezra 8:28 reads the qadosh words of Ezra 8:28, and the Greek keeps the legal fiction intact: because the men are holy, the treasure they carry is holy by contact, and the freewill tag (cf. Ezra 8:28) makes the metal itself an offering, not freight. The book's theme — a community that must separate itself from the peoples' impurity (15:9:11) — is decided here in the grammar of inventory: even the silver gets a holiness status.</p>"
+    },
+    {
+      "c": 8,
+      "v": 29,
+      "id": "G1",
+      "wid": 302522,
+      "note": "<p><b>ἀγρυπνεῖτε</b>, \"keep vigil, stay awake\" (ἀγρυπνέω — from a- with ὕπνος, to be sleepless; the LXX's verb of night-watching, and the New Testament's verb of the alert church): the custody charge is two imperatives: \"ἀγρυπνεῖτε καὶ τηρεῖτε, ἕως στῆτε ἐνώπιον ἀρχόντων τῶν ἱερέων\", keep vigil and guard, until you stand before the chiefs of the priests and the Levites and the heads of fathers' houses in Jerusalem, into the chambers of the house of the Lord. Found n=8 in LXX 1-39. The verb's other uses are all vigilance scenes: David sleepless over the sick child (cf. 2 Sam 12:21), the heart awake while the body sleeps in the Song's night-visitor (Song 5:2), the lone sparrow on the roof (Ps 101:8), blessed the man who stays awake at wisdom's doors (Prov 8:34). Ezra makes the treasure keep vigil like a sparrow on a roof — alone, sleepless, until Jerusalem (Ps 101:8).</p>"
+    },
+    {
+      "c": 8,
+      "v": 33,
+      "id": "G1",
+      "wid": 302633,
+      "note": "<p><b>Μεριμωθ</b>, the LXX's transliteration of the Hebrew name Meremoth (the name is likely a construct of the verb for raising up — the sense, however, is uncertain): the cargo is delivered on the fourth day in the house of our God, \"ἐπὶ χεῖρα Μεριμωθ υἱοῦ Ουρια τοῦ ἱερέως\", and with him Eleazar son of Phinehas, and with them Jojarib son of Iesus and Noadia son of Benaiah, the Levites. Hapax in LXX 1-39. The same name-shape surfaces in Ezekiel's temple-map, transliterated a shade differently as Μαριμωθ at the water-border of the sanctuary's land (cf. Ezek 47:19; 48:28). The verse's point is that the treasure passes into priestly custody by weight — nothing is stored until it has been signed over — and the Greek's uninflected Μεριμωθ stands in the receipt like a signature line.</p>"
+    },
+    {
+      "c": 8,
+      "v": 34,
+      "id": "G1",
+      "wid": 302660,
+      "note": "<p><b>σταθμῷ</b>, \"by weight\" (σταθμός — a set of balances, a weight; from ἵστημι, what is stood: the instrument of every ancient audit; in the LXX the word of the sanctuary's weight-laws): the delivery closes the treasure-file with an audit formula: \"ἐν ἀριθμῷ καὶ ἐν σταθμῷ τὰ πάντα, καὶ ἐγράφη πᾶς ὁ σταθμός\", by number and by weight, everything; and the whole weight was written. Found n=45 in LXX 1-39. Hebrew of Ezra 8:34 has the same counting-and-weighing pair of Ezra 8:34, the language of the sanctuary's own laws — everything weighed before the record is written (cf. Gen 43:21, the brothers' silver weighed out). The phrase enforces the chapter's theology of custody: from entrusting (15:8:26) to accepting (15:8:30) to lodging (15:8:34), each step is an instrument reading, and the final piece is a written record: panta by number and by weight.</p>"
+    },
+    {
+      "c": 8,
+      "v": 35,
+      "id": "G1",
+      "wid": 302697,
+      "note": "<p><b>χιμάρους</b>, \"he-goats\" (χίμαρος — the Greek word for a goat, the kid; in Greek usage the animal of tragedy's chorus and of the satyrs' dancing, in the LXX simply the sin-offering goats): when the returners arrive, they offer burnt offerings: bulls of all Israel twelve, rams ninety-six, lambs seventy-seven, \"χίμαρους περὶ ἁμαρτίας δώδεκα\", and he-goats for sin twelve. Found n=55 in LXX 1-39. Hebrew of Ezra 8:35 counts the same twelve sin-offering goats of Ezra 8:35 — twelve for each tribe, even though the returned community now contains little more than Judah and Benjamin. The LXX's word is the ordinary goat of the law's lists (as at Lev 4, cf. Lev 4:23-24) — the same word as 15:6:17's dedications — where the Chronicler's dedication-feast likewise ends with twelve goats according to the twelve tribes (15:6:17 numbers them). Twelve for twelve: the ritual census outlives the political one.</p>"
+    },
+    {
+      "c": 9,
+      "v": 6,
+      "id": "G1",
+      "wid": 302894,
+      "note": "<p><b>ἐνετράπην</b>, \"I turned back, I was put to shame\" (ἐντρέπω — literally to turn in; in the middle/passive Greek sense of being turned back in humiliation, and so of being ashamed): Ezra's prayer opens with a double admission: \"ᾐσχύνθην καὶ ἐνετράπην τοῦ ὑψῶσαι τὸ πρόσωπόν μου πρὸς σέ\", I was ashamed and turned back, even to lift my face toward you, \"ὅτι αἱ ἀνομίαι ἡμῶν ἐπληθύνθησαν ὑπὲρ κεφαλῆς ἡμῶν\", for our lawlessnesses have multiplied over our head. Found n=33 in LXX 1-39. The verb's LXX career is mostly the enemies put to shame in the Psalms (let those be turned back and ashamed, who seek my hurt, cf. Psalms 34:4) and Isaiah's assembled shame-oracles on the enemies of God (cf. Isa 44:11; 45:16). In this verse shame is turned inward and upward at once: the face that cannot be lifted is the body-language of a confession.</p>"
+    },
+    {
+      "c": 9,
+      "v": 7,
+      "id": "G1",
+      "wid": 302957,
+      "note": "<p><b>διαρπαγῇ</b>, \"plundering, tearing-apart\" (διαρπαγή — from διαρπάζω, to drag here and there and tear away; in classical Greek the word of what mobs and conquerors do to property): the confession catalogs how exile happened: \"ἐν χειρὶ βασιλέων τῶν ἐθνῶν, ἐν ῥομφαίᾳ καὶ ἐν αἰχμαλωσίᾳ, καὶ ἐν διαρπαγῇ καὶ ἐν αἰσχύνῃ προσώπου ἡμῶν\", into the hand of kings of the nations, with sword and captivity and plundering and shame of face, as this day. Found n=12 in LXX 1-39. Hebrew of Ezra 9:7 has the same plunder-root, and the Greek's compound keeps the physical picture inside the noun — dismemberment by the hands of the state, not loss by mischance. The word's other diaspora use is Esther's cry before Ahasuerus, for we are sold, I and my people, into destruction and διαρπαγήν (cf. Esth 7:4) — the same experience, of a people made goods, that this verse turns into an indictment of the fathers.</p>"
+    },
+    {
+      "c": 9,
+      "v": 10,
+      "id": "G1",
+      "wid": 303057,
+      "note": "<p><b>ἐγκατελίπομεν</b>, \"we have forsaken\" (ἐγκαταλείπω — to leave in the lurch, forsake; the verb of the New Testament cry, my God, my God, why have you forsaken me): the rhetorical center of the prayer is a question: \"τί εἴπωμεν, ὁ θεὸς ἡμῶν, μετὰ τοῦτο; ὅτι ἐγκατελίπομεν ἐντολάς σου\", what shall we say after this, our God? For we have forsaken your commandments. Found n=151 in LXX 1-39. Hebrew of Ezra 9:10 uses the same עזב, forsake, of Ezra 9:10 (we have forsaken your commandments), and the Greek's compound adds the abandonment-inside-a-relationship that the prefix means in Deuteronomy's warnings. The word's theology in this book is precise: God's past deliverance was a not-forsaking (at 15:9:9, the confession says the Lord did not forsake us in our slavery, cf. 15:9:9), so the mixed marriages are apostasy with an emperor's logic — the community behaves exactly like those who abandon.</p>"
+    },
+    {
+      "c": 9,
+      "v": 15,
+      "id": "G1",
+      "wid": 303204,
+      "note": "<p><b>δίκαιος</b>, \"righteous, just\" (δίκαιος — from δίκη, the court's due; the word of legal judgments that in the LXX becomes God's character-word): the prayer's last sentence is a doctrinal sentence: \"κύριε ὁ θεὸς Ισραηλ, δίκαιος σύ, ὅτι κατελείφθημεν διασῳζόμενοι\", O Lord God of Israel, righteous are you, for we are left as overthrown, and no one can stand before you in this. Found n=307 in LXX 1-39. Hebrew of Ezra 9:15 states the same righteousness of Ezra 9:15, and the Greek's legal term makes the confession a court-sentence against the speaker: if God is δίκαιος, the community's survival is already a judicial anomaly, rescue owed to mercy (as 15:9:8 had it, cf. 15:9:8) rather than merit. The New Testament's hardest sentence about God — that he is both δίκαιος and the justifier of the ungodly (cf. Rom 3:26) — is exactly the tension this prayer leaves open: righteous are you, and we are alive only because you chose to be.</p>"
+    },
+    {
+      "c": 10,
+      "v": 2,
+      "id": "G1",
+      "wid": 303264,
+      "note": "<p><b>Σεχενιας</b>, the LXX's transliteration of the Hebrew name Shecaniah (from שכן, to dwell — the name speaks of the One who dwells, a fitting surname for a chapter about dwelling-in-the-gate decisions): one man steps out of the weeping crowd to open the way out: \"καὶ ἀπεκρίθυ Σεχενιας υἱὸς Ιιηλ ἀπὸ υἱῶν Ηλαμ καὶ εἶπεν τῷ Εσδρα\", and Shechaniah of the sons of Elam answered and said to Ezra: we have trespassed against our God, \"καὶ ἐκαθίσαμεν γυναῖκας ἀλλοτρίας\", and we have made wives of the foreign women. Found n=2 in LXX 1-39. The other bearer of the name in the book is a different Shechaniah in the returners-list of the first campaign (15:8:5). The verse's second half is the theology of the whole crisis in one clause, and it belongs not to Ezra but to the lay penitent: \" καὶ νῦν ἔστιν ὑπομονὴ τῷ Ισραηλ\", yet now there is hope for Israel; a hope pronounced by the first man to say we rather than they.</p>"
+    },
+    {
+      "c": 10,
+      "v": 4,
+      "id": "G1",
+      "wid": 303337,
+      "note": "<p><b>κραταιοῦ</b>, \"be strong\" (κραταιός — mighty, prevalent, ruling; in the LXX the adjective of what prevails, of powers and of faiths that will not be broken): the assembly puts the case in Ezra's court with a double imperative: \"ἀνάστα, ὅτι ἐπὶ σὲ τὸ ῥῆμα, καὶ ἡμεῖς μετὰ σοῦ· κραταιοῦ καὶ ποίησον.\", arise, for the word is upon you, and we are with you; be strong and act. Found n=54 in LXX 1-39. Hebrew of Ezra 10:4 has the same ḥezak, be strong, of Ezra 10:4, the military word the book used at 15:1:6 when the neighbours strengthened the returners' hands with money; here the community strengthens its own reformer with the same verb. The New Testament's commandments to be strong (ἐνδυναμοῦ, cf. Eph 6:10) move in the word-family: strength here is administrative courage, the nerve to sign an order nobody wants executed on his own house.</p>"
+    },
+    {
+      "c": 10,
+      "v": 5,
+      "id": "G1",
+      "wid": 303344,
+      "note": "<p><b>ὥρκισεν</b>, \"adjured, put under oath\" (ὁρκίζω — to bind with the horkos, the oath; from the same root come the New Testament's oaths: Jesus' command not to ὀμνύειν at all in everyday speech): Ezra rises and closes the crisis by oath: \"καὶ ἀνέστη Εσδρας καὶ ὥρκισεν τοὺς ἄρχοντας\", and Ezra arose and put the chiefs under oath, the priests and the Levites and all Israel, \"τοῦ ποιῆσαι κατὰ τὸ ῥῆμα τοῦτο· καὶ ὤμοσαν\", to do according to this word; and they swore. Found n=27 in LXX 1-39. The verb's most repeated LXX stage is the Song of Songs' refrain, where the beloved adjures the daughters of Jerusalem (cf. Song 2:7; 5:8) — an oath by the gazelles. Here the oath is administrative, a whole society signed by its chiefs; the Hebrew of Ezra 10:5 has the same hiphil of שבע, so Ezra himself functions as the enforcing officer of a covenant no decree of Persia could create.</p>"
+    },
+    {
+      "c": 10,
+      "v": 10,
+      "id": "G1",
+      "wid": 303497,
+      "note": "<p><b>προσθεῖναι</b>, \"to add\" (προστίθημι — to add to, increase; the verb of the New Testament's church-life, the Lord ἀπροστίθει daily those being saved): Ezra's charge to the assembly names the crime as arithmetic: \"ὑμεῖς ἠσυνθετήκατε καὶ ἐκαθίσατε γυναῖκας ἀλλοτρίας, τοῦ προσθεῖναι ἐπὶ πλημμέλειαν Ισραηλ\", you have dealt unfaithfully and taken foreign wives, so as to add upon the guilt of Israel. Found n=242 in LXX 1-39. Hebrew of Ezra 10:10 has the same yospif, to add, upon the guilt, and the Greek's compound says the community's balance-sheet theory of sin: guilt is cumulative, and every foreign marriage is interest added to a running debt the exile was supposed to have paid off. The same covenant-logic reappears when Nehemiah's account has the mixed multitude separated from Israel (cf. Neh 13:1-3) - though there the Greek uses the plain verb of severance, not this compound.</p>"
+    },
+    {
+      "c": 10,
+      "v": 11,
+      "id": "G1",
+      "wid": 303504,
+      "note": "<p><b>αἴνεσιν</b>, \"praise, confession\" (αἴνεσις — the noun of the αἰνέω family, to praise; in the LXX a technical word for the praise of God, appearing largely in Nehemiah's liturgy and in Psalms): Ezra's remedy speech opens with a paradox: \"καὶ νῦν δότε αᴎνεσιν κυρίῳ τῷ θεῷ τῶν πατέρων ὑμῶν\", now give praise to the Lord the God of your fathers, and do the well-pleasing before him, \"καὶ διαστάλητε ἀπὸ λαῶν τῆς γῆς\", and stand apart from the peoples of the land and from the foreign wives. Found n=56 in LXX 1-39. Hebrew reads the hodu, give thanks-confession, of Ezra 10:11, the cultic word that covers both telling and thanking (as in Neh 12's choirs of αἴνεσις, cf. Neh 12:38). The LXX's choice makes the penitential divorce-program begin as liturgy: praise is the first act of restitution, before any wife is sent away, because the community's error is not strategy but theology.</p>"
+    },
+    {
+      "c": 10,
+      "v": 12,
+      "id": "G1",
+      "wid": 303536,
+      "note": "<p><b>μέγα</b>, \"great\" (adverb of μέγας, greatly, loudly; in the LXX the standard word for magnitude of sound as well as size): the whole congregation answers with one word of assent: \"καὶ ἀπεκρίθυσαν πᾶσα ἡ ἐκκλησία καὶ εἶπαν μέγα, τοῦτο τὸ ῥῆμά σου ἐφ᾿ ἡμᾶς ποιῆσαι.\", and the whole assembly answered and said greatly: this your word is upon us to do. Found n=604 in LXX 1-39. In this book's public scenes the adverb does the acoustics: the foundation-shout of 15:3:11 went up with a loud voice, and here the answer has the same voice again: a loud yes. Hebrew of Ezra 10:12 has the same kol, voice, of Ezra 10:12. The one-phrase formula, this your word is upon us to do, is how a covenant-assembly closes its own case; the verse's brevity is itself the evidence of a crowd speaking not thinking.</p>"
+    },
+    {
+      "c": 10,
+      "v": 16,
+      "id": "G1",
+      "wid": 303648,
+      "note": "<p><b>διεστάλησαν</b>, \"were set apart, were separated\" (the passive of διαστέλλω, to mark off, distinguish; the same verb I used of the treasure-couriers at 15:8:24): the machinery begins to turn: \"καὶ ἐποίῃσαν οὕτως υἱοὶ τῆς ἀποικίας· καὶ διεστάλησαν Εσδρας ὁ ἱερεὺς καὶ ἄνδρες ἄρχοντες πατριῶν\", and the sons of the exile did so; and Ezra the priest and certain men, heads of fathers' houses, were set apart, all by name. Found n=50 in LXX 1-39. Hebrew of Ezra 10:16 has a different verb, a word for withdrawing, and the LXX's passive keeps the book's key noun in play: the community that is constantly διαστέλλεσθαι from the peoples (15:10:11) now has to be διαστέλλεσθαι into its own investigation, and the verb that marked off Ezra's couriers from the caravan separates the judges from the case's subjects. The verse's closing phrase, all by name, is the dossier's method — individual verdicts, not collective guilt.</p>"
+    },
+    {
+      "c": 10,
+      "v": 18,
+      "id": "G1",
+      "wid": 303714,
+      "note": "<p><b>Γαδαλια</b>, the LXX's transliteration of the Hebrew name Gedaliah (the name is the confession \"Yahweh is great\" or \"Yahweh has made great\", the same theology in a name that this chapter's crisis denies with its acts): the list of offenders opens at the top of the community: \"καὶ εὑρέθυσαν ἀπὸ υἱῶν τῶν ἱερέων\", and there were found, of the sons of the priests, who had made wives of the foreign women — of the sons of Jeshua the son of Iosedek and his brothers Maaseiah and Eliezer and Jarib and Gedaliah. Hapax in LXX 1-39. The report's first entry is the high priest's own family: the house of Jeshua the high priest (15:3:2), whose genealogy runs to Aaron, is here the first docket in the crisis. Hebrew reads Gedaliah of Ezra 10:18 as well; the LXX's uninflected Γαδαλια, like the other list-names of the chapter, stands in the record the way names stand in an indictment — as persons the court will not abbreviate.</p>"
+    },
+    {
+      "c": 10,
+      "v": 24,
+      "id": "G1",
+      "wid": 303791,
+      "note": "<p><b>Σελλημ</b>, the LXX's transliteration of the Levite name Shallum (from שׁלם, the root of recompense, wholeness — the name in which the peace-word שׁלום and the recompense-word meet): among the men named in the custody list of the mixed-marriage offenses are the temple's own staff-orderlies: \"καὶ ἀπὸ τῶν πυλωρῶν Σελλημ καὶ Τελημ καὶ Ωδουε·\", of the gatekeepers Shallum and Telem and Uri. Found n=6 in LXX 1-39. The same name recurs through the rolls - the Shallum pedigreed in the desert-census lists (cf. Num 26:49), the Shallum who married the prophetess Huldah (cf. 2 Kgs 22:14), the Shallum son of Josiah of Jeremiah's oracle (cf. Jer 22:11) - while the old Chronicler's porter-lists carry the same name in a shorter spelling (cf. 1 Chr 9:17, Σαλωμ). The list's sociology is the point: the crisis runs through the whole sanctuary establishment, high priests (15:10:18), singers (ἀπὸ τῶν ᾀδόντων), gatekeepers (ἀπὸ τῶν πυλωρῶν), Levites — the same offices the decree of Persia exempted from the tribute (15:7:24).</p>"
+    },
+    {
+      "c": 10,
+      "v": 44,
+      "id": "G1",
+      "wid": 303960,
+      "note": "<p><b>ἐγέννησαν</b>, \"they begot, they fathered\" (γεννάω — to beget, to bring a child into the world; in the New Testament the verb of the new birth, that which is born of the Spirit): the book's last verse is a census of consequences: \"πάντες οὗτοι ἐλάβοσαν γυναῖκας ἀλλοτρίας, καὶ ἐγέννησαν ἐξ αὐτῶν υἱούς.\", all these had taken foreign wives, and they begat sons from them. Found n=230 in LXX 1-39. Hebrew of Ezra 10:44 is read differently by the versions — the Hebrew says they gave their hand to put away their wives, and some add that they bore children — and the LXX states the children plainly. That is the sentence's weight: the remedy of 10:3 (putting away wives and their offspring) now has faces, sons born in the land, on the very last line of the file. The verb's other work in the LXX is genealogical: the begetting that builds a nation's record, here applied to a case file whose begetting the community would rather forget.</p>"
+    }
+  ]
+}

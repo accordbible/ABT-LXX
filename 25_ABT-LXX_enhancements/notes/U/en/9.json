@@ -1,0 +1,47 @@
+{
+  "book": 9,
+  "notes": [
+    {
+      "c": 9,
+      "v": 8,
+      "id": "U1",
+      "note": "<p><b>εὕρηται ἐν τῇ χειρί μου τέταρτον σίκλου ἀργυρίου</b> - a quarter of a shekel of silver in the boy's hand, the courtesy-fee for asking a seer's direction. The <i>shekel</i> is a weight of about 10-12 g of silver, so a quarter is 2.5-3 g - well under a drachma, well under one day of a labourer's wage: pocket money, not a payment.</p><p>Why the scale matters: the doorway of the prophet is open to the poor. Against the gold of kings and the bounties of mercenaries elsewhere in the book, the price of one honest answer about lost donkeys is a few grams of silver carried in a boy's hand.</p>"
+    },
+    {
+      "c": 13,
+      "v": 21,
+      "id": "U2",
+      "note": "<p><b>τὰ δὲ σκεύη ἦν τρεῖς σίκλοι εἰς τὸν ὀδόντα</b> - the smithing toll under Philistine monopoly: three shekels <i>per point</i> (the <b>ὀδόντα</b> of the Greek, the cutting edge) charged on every tool. Three <i>shekels</i> is some 30-36 g of silver - on the didrachm-two-day-wages scale, roughly a week or more of one labourer's income each time a farmer crossed the border for sharpening.</p><p>Why the scale matters: with no blacksmith left in Israel (13:19) and one forge-fee for axe and sickle alike (<b>ὑπόστασις ἦν ἡ αὐτή</b> - the charge was the same), basic farm maintenance became a border tax. The verse quantifies how economic dependence preceded military defeat.</p>"
+    },
+    {
+      "c": 17,
+      "v": 4,
+      "id": "U3",
+      "note": "<p><b>Γολιαθ ὄνομα αὐτῷ ἐκ Γεθ ὕψος αὐτοῦ τεσσάρων πήχεων καὶ σπιθαμῆς</b> - Goliath's height, four cubits and a span. This Greek text gives four <i>cubits</i> (roughly 44-52 cm each) plus a <i>span</i> (about 20-24 cm): about 2.0 m, in the range of 1.95-2.3 m overall (taller six-cubit readings appear in other manuscript traditions).</p><p>Why the scale matters: David is a boy with a sling against a man half as tall again as himself - a real mismatch of metres, armour and reach. The number grounds the scene in a measured body, before the armour of 17:5 puts another load on it.</p>"
+    },
+    {
+      "c": 17,
+      "v": 5,
+      "id": "U4",
+      "note": "<p><b>ὁ σταθμὸς τοῦ θώρακος αὐτοῦ πέντε χιλιάδες σίκλων χαλκοῦ καὶ σιδήρου</b> - the weight of his corslet of scale-mail: 5,000 shekels of bronze and iron. At some 10-12 g per <i>shekel</i>, that is roughly 55-60 kg of metal worn on one man - about double the full kit a modern infantry soldier marches under (25-35 kg).</p><p>Why the scale matters: Goliath is armoured like a walking fortress, and Israel's king-to-be faces all of it with no metal at all. The text hammers the asymmetry in weight before it resolves it with a stone.</p>"
+    },
+    {
+      "c": 17,
+      "v": 7,
+      "id": "U5",
+      "note": "<p><b>ὡσεὶ μέσακλον ὑφαινόντων</b> - the spearshaft compared with what weavers work on (a weaver's beam), and its iron head (<b>ἡ λόγχη αὐτοῦ ἑξακοσίων σίκλων σιδήρου</b>) at 600 shekels. That is some 6.5-7 kg of iron for the head alone - several times the weight of a normal spearhead (well under a kilo) and heavier than a modern fire axe.</p><p>Why the scale matters: the text keeps scaling Goliath in shekels - mail at 5,000 (17:5), head at 600 (17:7) - until David answers the arithmetic with five stones. Both verses count metal; only one counts skill.</p>"
+    },
+    {
+      "c": 18,
+      "v": 25,
+      "id": "U6",
+      "note": "<p><b>ἐν ἑκατὸν ἀκροβυστίαις ἀλλοφύλων</b> - Saul names David's bride-price: not silver but a hundred Philistine foreskins. Where other bride-prices in these books are weighed gold or didrachms (Gen 24:22; Deut 22:29 gives fifty didrachms), Saul sets a blood-price of one hundred enemy dead, and openly says the king wants David to fall by the hand of the Philistines.</p><p>Why the scale matters: the dowry is converted into lethal labour, and David returns with twice the number (18:27) - Saul's moving goalposts measured in bodies. The verse shows what such a marriage actually cost when the standard unit was an enemy's life.</p>"
+    },
+    {
+      "c": 25,
+      "v": 18,
+      "id": "U7",
+      "note": "<p><b>πέντε οιφι ἀλφίτου καὶ γομορ ἓν σταφίδος καὶ διακοσίας παλάθας</b> - Abigail's peace-convoy: 200 loaves, two skins of wine, five dressed sheep, five <i>eifis</i>-measures (the ephah of about 19-25 L each, so roughly 100-125 L or some 60-75 kg) of meal, one <i>gomor</i>-measure of raisins, and two hundred pressed fig-cakes.</p><p>Why the scale matters: the provision is a war-ration convoy sized to feed a band of six hundred (25:13) - a village's bread-basket on donkey-back in an afternoon. Hospitality is measured here in tens of kilograms, precisely enough to turn back a raid.</p>"
+    }
+  ]
+}

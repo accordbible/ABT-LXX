@@ -1,0 +1,29 @@
+{
+ "book": 87,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel Sirach 1:1):</b> <i>πᾶσα σοφία παρὰ κυρίου καὶ μετ᾿ αὐτοῦ ἐστιν εἰς τὸν αἰῶνα.</i> — “All wisdom is from the Lord and remains with him forever.” This verse opens a Greek <i>translation</i>, and its textual history is the history of that translation: the book’s own (first-century BC) prologue — which this edition reports but does not print as a chapter — tells us the Greek was made by the author’s grandson, who arrived in Egypt in the <b>thirty-eighth year of king Euergetes (132/131 BC)</b>, and describes his Hebrew original as standing behind a scripture already “triple” in law, prophets, and the remaining writings.</p><p>The Hebrew behind the Greek was lost for more than a thousand years and then came back in pieces: the great <b>Cairo Genizah</b> Hebrew manuscripts recovered in 1896, a further Hebrew scroll from <b>Masada</b> (Mas1h, first century BC, whose columns run from the middle chapters of the book through the acrostic of ch 51), and small Qumran remains (2Q18). Together these witnesses show the Greek to be a real translation — often close, sometimes free — of a Hebrew text that itself had local variants, and they date most of the Greek’s distinctive turns (its word order, its “ladder-like” expansions, its theological polish) to the grandson rather than to Jesus ben Sira. That is why Sirach readings should always be weighed on two lines at once: Greek manuscript tradition on one line, the surviving Hebrew on the other. This book is the one apocryphal book for which such a double check is possible over roughly two-thirds of its length.</p>"
+  },
+  {
+   "c": 36,
+   "v": 1,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel Sirach 36:1):</b> <i>ἐλέησον ἡμᾶς δέσποτα ὁ θεὸς πάντων καὶ ἐπίβλεψον καὶ ἐπίβαλε τὸν φόβον σου ἐπὶ πάντα τὰ ἔθνη.</i> — “Have mercy on us, Lord, God of all things, and look upon us, and put the fear of you upon all the nations.” With its continuation through v 17 this forms the national lament-and-petition that the Greek tradition numbers as the whole first half of ch 36 — and it is the one substantial stretch of Sirach for which <b>no Hebrew counterpart has been identified</b> in any witness: not in the Masada scroll, whose remains run through this region of the book, nor in the Cairo Genizah manuscripts, nor at Qumran.</p><p>That absence has real consequences. Some scholars therefore regard 36:1-17 as the grandson’s own Greek composition (or at least heavily his), a prayer voiced in the Maccabean crisis and dressed in the vocabulary of the rest of the book; others hold that its Hebrew Vorlage simply failed to survive. Either way the reading of the verse changes: if the Greek is the translator’s own, the cry to see “the nations” subdued before Jacob (vv 2-4) is a voice from the 130s-120s BC; if translated, it is an older Judean lament the grandson chose to preserve. This is the limit-case of Sirach’s textual criticism — a witness that testifies by its silence.</p>"
+  },
+  {
+   "c": 51,
+   "v": 13,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel Sirach 51:13):</b> <i>ἔτι ὢν νεώτερος πρὶν ἢ πλανηθῆναί με ἐζήτησα σοφίαν προφανῶς ἐν προσευχῇ μου.</i> — “While I was still young, before I went astray, I sought wisdom openly in my prayer.” With what follows to v 30 this is “the Thanksgivings/acrostic of Jesus son of Sirach,” and its Hebrew original is the best-attested piece of Sirach in Semitic script: the acrostic (each Hebrew line beginning with a letter of the alphabet in turn — an arrangement Rahlfs’s Greek lines do <b>not</b> carry: they run ἔτι … ἔναντι … ἔ-, ἔ-, π-, δ-, δ-, τ-, κ-, with no alphabetic sequence) is preserved in the <b>Masada scroll</b>, and it was also copied as an independent poem into the great Qumran Psalms scroll <b>11QPsalms^a (11Q5)</b>, where it stands right after Psalm 151.</p><p>Here the textual tradition itself is a discovery worth stating plainly: the Song of Sir 51 lived a life of its own in Hebrew as a psalm — collected beside Davidic psalms in the very scroll whose famous first extra-psalm the ABT-LXX also prints, Psalm 151, with its Old-Greek superscription <i>οὗτος ὁ ψαλμὸς ἰδιόγραφος εἰς Δαυιδ</i> — “this psalm is of David’s own hand and is outside the number…” The grandson then translated it into his Greek book, where Rahlfs has numbered it 51:13-30. So a reader comparing the Greek with its Hebrew witnesses is not checking the translation against the original of the same poem in the same place; the poem moved into the Psalter-tradition before it finished moving into Sirach.</p>"
+  },
+  {
+   "c": 51,
+   "v": 22,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel Sirach 51:22):</b> <i>ἔδωκεν κύριος γλῶσσάν μοι μισθόν μου καὶ ἐν αὐτῇ αἰνέσω αὐτόν.</i> — “The Lord gave my tongue as my recompense, and with it I will praise him.” This verse and its companion (51:21) stand inside the Hebrew acrostic as attested in the Masada scroll — but the copy in <b>11QPsalms^a</b> does not contain them: the scroll’s acrostic runs from the lines corresponding to vv 13-20 and then resumes at vv 23-30, skipping 21-22.</p><p>The Greek translator’s Vorlage evidently included what one famous Hebrew witness lacks (or, if the omission is the 11QPsalms^a copyist’s, the Greek preserves what an earlier copyist omitted) — so on this verse the Greek is not merely derivative of the Hebrew finds: it is itself a witness to the poem’s pre-history. Both forms show the Song circulating as a free-standing prayer in slightly different extents before its final integration, and the difference is exactly the kind the Masada scroll and the Psalms scroll exist to reveal.</p>"
+  }
+ ]
+}

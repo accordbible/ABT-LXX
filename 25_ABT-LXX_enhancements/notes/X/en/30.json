@@ -1,0 +1,10 @@
+{
+ "book": 30,
+ "notes": [
+  {"c": 5, "v": 25, "id": "X1", "note": "<p>Quoted in Acts 7:42 in Stephen's defense before the council: 'Did you bring to me sacrifices and offerings forty years in the wilderness, house of Israel?' (Μὴ σφάγια καὶ θυσίας προσηνέγκατέ μοι). Stephen's citation reshapes the LXX order, moving 'forty years in the wilderness' (ἔτη τεσσεράκοντα ἐν τῇ ἐρήμῳ) to after the offerings.</p>"},
+  {"c": 5, "v": 26, "id": "X1", "note": "<p>Quoted in Acts 7:43, where Stephen indicts Israel for idolatry: 'you took up the tent of Moloch and the star of your god Raiphan' (τὴν σκηνὴν τοῦ Μολὸχ... τὸ ἄστρον τοῦ θεοῦ ὑμῶν Ῥαιφάν). The NT follows the LXX reading exactly; the Hebrew reads Sakkuth your king and Kaiwan instead. Acts adds 'to worship them' and ends 'beyond Babylon', where the LXX has 'beyond Damascus'.</p>"},
+  {"c": 6, "v": 1, "id": "X1", "note": "<p>Verbal echo in Luke 18:9, which introduces the Pharisee and tax collector with 'some who trusted (πεποιθότας) in themselves that they were righteous and were despising (ἐξουθενοῦντας) the rest': the rare pairing of these two participles appears only in this LXX woe — 'woe to those who despise Zion and trust in Mount Samaria'.</p>"},
+  {"c": 9, "v": 11, "id": "X1", "note": "<p>Quoted in Acts 15:16, at the Jerusalem council where James justifies the Gentile mission: 'After these things I will return and rebuild the tent (σκηνὴν) of David that has fallen'. The NT follows the LXX wording, including ἀναστήσω ('I will raise up'); the Hebrew here reads 'the booth (sukkat) of David' instead.</p>"},
+  {"c": 9, "v": 12, "id": "X1", "note": "<p>The continuation, quoted in Acts 15:17: 'so that the rest of men (οἱ κατάλοιποι τῶν ἀνθρώπων) may seek the Lord, and all the nations upon whom my name has been called'. James follows the LXX reading, adding only 'the Lord'; the Hebrew differs — 'that they may possess the remnant of Edom'.</p>"}
+ ]
+}

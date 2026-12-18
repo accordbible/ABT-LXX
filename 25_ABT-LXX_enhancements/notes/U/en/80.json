@@ -1,0 +1,29 @@
+{
+  "book": 80,
+  "notes": [
+    {
+      "c": 1,
+      "v": 2,
+      "id": "U1",
+      "note": "<p><b>εἰς πλάτος πηχῶν τριῶν καὶ εἰς μῆκος πηχῶν ἓξ</b>, <b>ἐποίησεν τὸ ὕψος τοῦ τείχους πηχῶν ἑβδομήκοντα καὶ τὸ πλάτος αὐτοῦ πηχῶν πεντήκοντα</b>. The opening fortress-legend of Nebuchadnezzar's walls at Ecbatana is told in cubits: dressed stones of <i>triple-cubit width</i> and <i>six-cubit length</i>, a wall <i>seventy cubits high</i> and <i>fifty cubits thick</i>. The <i>pēchys</i> (πῆχυς, the forearm-length cubit) ran roughly 44 to 52 centimetres, nearer 45 cm as a working cubit and toward 52 cm as a royal one.</p><p>Modern equivalents: the blocks are about 1.3 to 1.6 metres wide and 2.6 to 3.1 metres long; the wall is roughly 31 to 36 metres high — a modern ten-storey building — and 22 to 26 metres thick.</p><p>Why it matters: the numbers are legendary monumentalism, well beyond any excavated Median wall, and that is their function. The story opens by building an unbreachable world — a city no army can crack — so that the plot's claims about fear, prayer and one widow's courage operate on the largest conceivable scale. Compare Herodotus' description of real Ecbatana's seven concentric circuits (Hist. 1.98), where each ring's battlements rise above the last: Judith's version pushes the same topos higher.</p>"
+    },
+    {
+      "c": 1,
+      "v": 3,
+      "id": "U2",
+      "note": "<p><b>ἔστησεν ἐπὶ ταῖς πύλαις αὐτῆς πηχῶν ἑκατὸν</b>, <b>τὸ πλάτος αὐτῆς ἐθεμελίωσεν εἰς πήχεις ἑξήκοντα</b>. The towers set over the gates rise <i>a hundred cubits</i>, with the gateway's base <i>laid out at sixty cubits</i>. At 44 to 52 centimetres per cubit (standards varied), the towers are roughly 44 to 52 metres tall — higher than the walls they crown (70 cubits, v. 2) and about the height of a modern fifteen-storey tower; in the early Hellenistic era when the book took shape, nothing built by human hands exceeded this except perhaps lighthouse-scale projects not yet begun.</p><p>The foundation width of the gate complex — some 26 to 31 metres — is the footprint of a fortress gatehouse, deep enough for chambers, timber doors and a guarded passage.</p><p>Why it matters: the tower measure completes the opening's rhetorical architecture: walls no one scales, towers no one tops, and next (v. 4) gates no one opens against their will. The narrator is stacking cubit-figures like the Assyrian king stacks stone — power described quantitatively before a single act of the story shows that power failing.</p>"
+    },
+    {
+      "c": 1,
+      "v": 4,
+      "id": "U3",
+      "note": "<p><b>εἰς ὕψος πηχῶν ἑβδομήκοντα καὶ τὸ πλάτος αὐτῆς πήχεις τεσσαράκοντα</b>. The gates rise <i>to a height of seventy cubits</i> with a <i>width of forty cubits</i> — some 31 to 36 metres tall by 18 to 21 metres wide at 44 to 52 centimetres per cubit — built, says the Greek, <i>eis exodous dynameōs dynatōn autou kai diataxeis tōn pezōn autou</i> (<i>for the exits of his mighty force and the formations of his infantry</i>).</p><p>The stated purpose is the interesting scale: a 40-cubit-wide gateway is army-throughput engineering — a passage wide enough for an infantry column some ten to sixteen men abreast, with chariots to spare. Gates of that size simply do not occur in real ancient architecture; the largest real city gates reach a fraction of it.</p><p>Why it matters: the book measures Nebuchadnezzar's hubris in cubits. The absurd dimensions are not careless exaggeration but theology by arithmetic: an empire that imagines its own invulnerability must be imagined with impossible numbers, so that its collapse (Judith is called a <i>kardia tharraleō Iouda</i> against all this masonry) reads as a measured reversal.</p>"
+    },
+    {
+      "c": 15,
+      "v": 11,
+      "id": "U4",
+      "note": "<p><b>ἐφ᾿ ἡμέρας τριάκοντα</b>, <b>τὴν σκηνὴν Ολοφέρνου καὶ πάντα τὰ ἀργυρώματα καὶ τὰς κλίνας καὶ τὰ ὁλκεῖα</b>. The victory's quantifiable side: the people plundered the camp <i>for thirty days</i> — ἐφ᾿ ἡμέρας τριάκοντα, a full month devoted to hauling spoil — and Judith receives Holofernes' tent, all the silver-work (<i>argyrōmata</i>), the beds, and the <i>holkeia</i> (τὰ ὁλκεῖα), which she loads onto her mule and wagons.</p><p>The noun <i>holkeion</i> belongs to the freight vocabulary (like the <i>holkē</i> weighed out in 1 Esdras 8:62): from <i>helkō</i>, <i>to haul</i>, it names the portable metal goods of a general's household — plate and vessel-ware, the cargo-scale valuables of a field headquarters. The unit that counts the spoil here is not a coin but capacity: one mule and a train of wagons (cf. v. 10-11) filled for thirty days.</p><p>Why it matters: an army's baggage train — the wealth of a campaign that had collected tribute and plunder from the coastland to Dothan — passes into one widow's possession, and she redecorates the temple vestibule with it (v. 11: the canopy given as a firstfruits gift). Thirty days of hauling is the LXX's measure of how complete the reversal is.</p>"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "book": 2,
+  "notes": [
+    {
+      "c": 16,
+      "v": 36,
+      "id": "U1",
+      "note": "<p><b>Τὸ δὲ γομορ τὸ δέκατον τῶν τριῶν μέτρων ἦν</b> - the gomor (the Greek form of the Hebrew omer) is defined here as one tenth of the three measures, that is a tenth of the ephah: roughly 2-2.5 L, about a modern mixing-bowl. Each person gathered one gomor per day (16:16, 16:18), neither hoarded nor short.</p><p>Why the scale matters: the wilderness ration was a measured unit, not a heap - a little over two litres of manna a day; whatever was kept overnight bred worms (16:20). The manna economy is a strict daily-wage economy in grain, sized to one household-day at a time.</p>"
+    },
+    {
+      "c": 25,
+      "v": 10,
+      "id": "U2",
+      "note": "<p><b>Δύο πήχεων καὶ ἡμίσους τὸ μῆκος καὶ πήχεος καὶ ἡμίσους τὸ πλάτος καὶ πήχεος καὶ ἡμίσους τὸ ὕψος</b> - the ark of the testimony in cubits (one cubit roughly 44-52 cm): 2.5 by 1.5 by 1.5 cubits, or about 1.1-1.3 m long and 0.65-0.75 m across and high - a gilded box the size of a modern chest, carried by poles on shoulders.</p><p>Why the scale matters: set against the tabernacle's frame boards of ten cubits (26:16) and the courtyard's fifty-cubit curtains (27:9-13), the most sacred object in the cult is deliberately small and fully portable - a footstool carried by hand, not a temple statue metres tall.</p>"
+    },
+    {
+      "c": 25,
+      "v": 39,
+      "id": "U3",
+      "note": "<p><b>πάντα τὰ σκεύη ταῦτα τάλαντον χρυσίου καθαροῦ</b> - lampstand and its trays made of one <i>talent</i> of pure gold. The talent was the heaviest common weight standard, roughly 25-40 kg depending on the system. As silver, one talent is about 6,000 drachmas - near twenty years of a labourer's income; in gold the metal value runs several times that.</p><p>Why the scale matters: the sanctuary's single light fitting prices out at what a working man might not earn in a lifetime - the tabernacle puts its biggest fortune in the room whose function is, in the end, to give light.</p>"
+    },
+    {
+      "c": 30,
+      "v": 13,
+      "id": "U4",
+      "note": "<p><b>τὸ ἥμισυ τοῦ διδράχμου ὅ ἐστιν κατὰ τὸ δίδραχμον τὸ ἅγιον εἴκοσι ὀβολοὶ τὸ δίδραχμον</b> - the census tax fixed at the half of a didrachm, with the didrachm itself pegged at twenty obols. A didrachm is two drachmas, about 8.5-9 g of silver, and the drachma is the day labourer's standard wage: so the tax is one day's pay per head, and an obol is a sixth of a drachma, a sixth of a day's wage.</p><p>Why the scale matters: the poll tax is deliberately flat - 30:15 forbids the rich to add anything and the poor to subtract - because every soul is counted at the same one-day-of-labour price, a rare equal unit price in a world where money usually measured inequality.</p>"
+    },
+    {
+      "c": 30,
+      "v": 23,
+      "id": "U5",
+      "note": "<p><b>τὸ ἄνθος σμύρνης ἐκλεκτῆς πεντακοσίους σίκλους καὶ κινναμώμου εὐώδους τὸ ἥμισυ τούτου διακοσίους πεντήκοντα καὶ καλάμου εὐώδους διακοσίους πεντήκοντα</b> - 500 shekels of selected myrrh-flower, half that of cinnamon, 250 of sweet calamus (and half of cassia at 30:24, another 500 shekels). The shekel is a weight of about 10-12 g of currency metal, so the whole spice list is about 1,500 shekels - some 15-18 kg of imported aromatics.</p><p>Why the scale matters: myrrh, cinnamon and cassia came over long trade routes and priced like treasure; a flask of anointing oil carrying fifteen-plus kilograms of them is a caravan's cargo converted into liturgy - the recipe's precision exists because its raw inputs were worth years of trade.</p>"
+    },
+    {
+      "c": 39,
+      "v": 2,
+      "id": "U6",
+      "note": "<p><b>ἀργυρίου ἀφαίρεμα παρὰ τῶν ἐπεσκεμμένων ἀνδρῶν τῆς συναγωγῆς ἑκατὸν τάλαντα καὶ χίλιοι ἑπτακόσιοι ἑβδομήκοντα πέντε σίκλοι</b> - the sanctuary's silver tally: 100 talents and 1,775 shekels. A talent is roughly 25-40 kg; the 100 talents alone are on the order of 2.5-4 tonnes of silver, about 600,000 drachmas, and at a drachma a day that is near two thousand working person-years. (The gold comes to 29 talents plus shekels at 39:1, the bronze 70 talents plus shekels at 39:6.)</p><p>Why the scale matters: read against the half-didrachm census tax of 30:13 - one day's wage per head - the arithmetic closes almost exactly: a congregation of hundreds of thousands of men, each taxed a day, converts into precisely this metal. The tabernacle's silver is, literally, the community's one day counted and cast.</p>"
+    }
+  ]
+}

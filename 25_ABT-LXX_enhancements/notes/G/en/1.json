@@ -1,0 +1,1867 @@
+{
+  "book": 1,
+  "notes": [
+    {
+      "c": 1,
+      "v": 2,
+      "wid": 15,
+      "id": "G1",
+      "note": "<p>ἀόρατος, “unseen, invisible”: the LXX’s bold re-reading of MT תֹהוּ וָבֹהוּ, “formless and empty”, for the earth before light. Paired with ἀκατάσκευστος “unfurnished”, it pictures a world real but not yet lit or ordered — matter waits to be seen. Rare: found n=2 in LXX 1–39, both in this creation chapter’s Greek.</p>"
+    },
+    {
+      "c": 1,
+      "v": 10,
+      "wid": 196,
+      "id": "G1",
+      "note": "<p>τὰ συστήματα τῶν ὑδάτων — σύστημα, “collected mass, organized body”: LXX for MT’s “the gathered waters” (הַנִּקְוִים). A Greek word for a coherent assemblage, giving the naming of the seas a natural-philosophy ring the Hebrew lacks. Found n=2 in LXX 1–39, both in Gen 1:9–10, where sea-gathering is treated as an organized whole.</p>"
+    },
+    {
+      "c": 1,
+      "v": 11,
+      "wid": 222,
+      "id": "G1",
+      "note": "<p>καθ᾿ ὁμοιότητα — ὁμοιότης, “likeness”: the LXX expands MT לְמִינֵהוּ, “according to its kind”, adding an abstract noun for generational resemblance. The doubling recurs at Gen 1:12; both occurrences of ὁμοιότης in LXX 1–39 sit in Gen 1. Beside it κάρπιμος “fruitful” (also 1:29) marks the chapter’s taste for rare Greek adjectives.</p>"
+    },
+    {
+      "c": 1,
+      "v": 14,
+      "wid": 297,
+      "id": "G1",
+      "note": "<p>εἰς φαῦσιν τῆς γῆς — φαῦσις, “shining, giving light”: a rare noun (n=3) chosen where MT has לְהָאִיר, “to give light”. The LXX normally uses the plain verb in Gen 1; here the noun makes the luminaries’ purpose a distinct light-bringing function before the sun-word arrives. Found n=3 in LXX 1–39, in the heavenly-lights vocabulary.</p>"
+    },
+    {
+      "c": 1,
+      "v": 29,
+      "wid": 665,
+      "id": "G1",
+      "note": "<p>χόρτον σπόριμον σπεῖρον σπέρμα — σπόριμος, “sowable, fit for sowing” (n=2, both in Gen 1:29): the LXX stacks σ-words (σπόριμος, σπεῖρον, σπέρμα) where MT says “herb yielding seed”, piling sound on sense. The coined compound keeps seed-bearing fertility in view — food for humans hangs on sowable seed.</p>"
+    },
+    {
+      "c": 2,
+      "v": 11,
+      "wid": 963,
+      "id": "G1",
+      "note": "<p>ὄνομα τῷ ἑνὶ Φισων — Φισων = Pishon (Heb. פִּישׁוֹן), the first of Eden’s four rivers, “the one encircling all the land of Havilah, where the gold is”. LXX simply transliterates the name (n=1); which actual river it was remained a guess even in antiquity. The name carries the verse’s only certain content: a golden land watered by a named stream.</p>"
+    },
+    {
+      "c": 2,
+      "v": 12,
+      "wid": 992,
+      "id": "G1",
+      "note": "<p>ὁ λίθος ὁ πράσινος — πράσινος, “leek-green”: the LXX’s color-word for the precious stone of Havilah (MT שֹׁהַם, onyx or similar — the mineral is not certainly known). πράσινος is the everyday green of leeks, applied to a gem (n=1). Greek color-sense replaces Hebrew mineral-name: a small, typical LXX move in Eden’s gold-country.</p>"
+    },
+    {
+      "c": 2,
+      "v": 13,
+      "wid": 999,
+      "id": "G1",
+      "note": "<p>Γηων — Gihon (Heb. גִּיחָן), Eden’s second river, “the one encircling all the land of Cush (Αἰθιοπία in the LXX’s geographic frame)”. Transliterated (n=2); a link with the Hebrew root for “gush forth” is commonly suggested but not provable. Found n=2 in LXX 1–39, in the Eden-river list.</p>"
+    },
+    {
+      "c": 2,
+      "v": 14,
+      "wid": 1012,
+      "id": "G1",
+      "note": "<p>ὁ ποταμὸς ὁ τρίτος Τίγρις — the LXX uses the Greek name of the Tigris where MT has חִדֶּקֶל (Hiddekel), “the one flowing opposite Assyria”. An unusually identifying rendering in Eden’s geography: a Greek reader knows this river, while the other Eden names stay transliterated. Found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 3,
+      "v": 7,
+      "wid": 1430,
+      "id": "G1",
+      "note": "<p>ἔρραψαν φύλλα συκῆς — ῥάπτω, “stitch, sew” (n=3): the LXX upgrades MT’s וַיִּתְפְּרוּ (twisted, plaited) into needlework for the fig-leaf aprons. First use of a sewing verb in Genesis — sin’s first fruit is tailored cover. The LXX’s craftsman verb makes the couple’s modesty a made artifact, not mere knotting.</p>"
+    },
+    {
+      "c": 3,
+      "v": 19,
+      "wid": 1717,
+      "id": "G1",
+      "note": "<p>ἐν ἱδρῶτι τοῦ προσώπου σου — ἱδρῶς, “sweat”, found n=1 in LXX 1–39: MT בְּזֵעַת אַפֶּיךָ (“in the sweat of your face”) uses זֵעָה. The plain Greek word keeps the curse blunt — bread forever costs sweat — and its solitary occurrence marks how un-Greek, un-heroic a curse it is. The Adam/adamah wordplay of MT the Greek can only half carry.</p>"
+    },
+    {
+      "c": 3,
+      "v": 24,
+      "wid": 1843,
+      "id": "G1",
+      "note": "<p>τὴν φλογίνην ῥομφαίαν — φλόγινος, “flaming, fiery”: hapax (n=1) for MT’s לַהַט הַחֶרֶב, “the flame of the sword”. With ῥομφαία — a word whose poetic ring Greek readers knew — and the turning cherubim, the LXX makes Eden’s guard a rotating wall of fire. The tree of life is fenced by rare, burning vocabulary.</p>"
+    },
+    {
+      "c": 4,
+      "v": 1,
+      "wid": 1857,
+      "id": "G1",
+      "note": "<p>Εὖα — Eve (Heb. חַוָּה, Ḥawwāh; LXX drops the guttural and writes Εὖα). Here she bears Cain and cries “I have acquired (ἐκτησάμην) a man through God”, which echoes her name-giving at 4:1’s creation — a κτᾶσθαι-pun on קִין/קָנִיתִי that the Greek half-hears. Found n=2; the name becomes the mother-word of all later generations.</p>"
+    },
+    {
+      "c": 4,
+      "v": 11,
+      "wid": 2070,
+      "id": "G1",
+      "note": "<p>ἣ ἔχανεν τὸ στόμα αὐτῆς — χαίνω, “gape open”, hapax-like rarity (n=1): the LXX personifies the cursed ground as a mouth standing agape for Abel’s blood; MT says the earth “opened its mouth” (פָּצְתָה). The yawning-earth image belongs to the Greek diction; rare, vivid, and the scene’s hinge, since the blood that will not be swallowed is unabsorbed witness.</p>"
+    },
+    {
+      "c": 4,
+      "v": 13,
+      "wid": 2111,
+      "id": "G1",
+      "note": "<p>μείζων ἡ αἰτία μου — αἰτία, “charge, ground of complaint” (n=3), for Cain’s protest, where MT has עָוֹן, “punishment/iniquity”. The Greek word is courtroom language of blame, which sharpens the scene into a trial where Cain both admits and argues his case. Found n=3 in LXX 1–39, in guilt-blame contexts.</p>"
+    },
+    {
+      "c": 4,
+      "v": 16,
+      "wid": 2188,
+      "id": "G1",
+      "note": "<p>ἐν γῇ Ναιδ — Ναιδ = Nod (Heb. נוֹד, “wandering”), the land east of Eden where Cain settled “away from the presence of the LORD”. The LXX transliterates (n=1) without the wordplay on נוּד, “to wander” — the Hebrew names the fugitive’s home, the Greek only locates it. One-occurrence name at the eastward margin of the map.</p>"
+    },
+    {
+      "c": 4,
+      "v": 18,
+      "wid": 2221,
+      "id": "G1",
+      "note": "<p>Γαιδαδ — the LXX’s transliteration of MT עִירָד (Irad) in Cain’s line; here he fathers Μαιηλ (MT מְעוּיָאֵל, Mehujael). The Γ- for ע- is a distinctive reading of the consonants (n=2). A genealogical name with no independent biography — its interest is purely in the translator’s consonant-choices.</p>"
+    },
+    {
+      "c": 4,
+      "v": 20,
+      "wid": 2256,
+      "id": "G1",
+      "note": "<p>τὸν Ιωβελ — Jabal (Heb. יָבָל), Lamech’s son by Adah, “the father of tent-dwellers and herdsmen”: nomad life begins in Cain’s line. The name’s root (lead, flow) is commonly linked with streams, though no certainty; found n=1. Transliterated as-is, like the other culture-founder names in the list.</p>"
+    },
+    {
+      "c": 4,
+      "v": 21,
+      "wid": 2270,
+      "id": "G1",
+      "note": "<p>Ιουβαλ — Jubal (Heb. יוּבָל), Jabal’s brother, “the one who first showed forth (καταδείξας) the lyre and zither”: music’s inventor in Cain’s line. Transliterated (n=1); the verb καταδείκνυμι does the teaching-work the Hebrew attributes to the name itself. Found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 4,
+      "v": 22,
+      "wid": 2287,
+      "id": "G1",
+      "note": "<p>σφυροκόπος, “hammer-striker, smith”: hapax (n=1) for Tubal-Cain (MT תּוּבַל קַיִן), “the forger of every cutting-tool in bronze and iron” — the LXX’s rare compound (σφυρο- hammer, κόπτω strike) gives the first metalsmith a workshop title. His sister Νοεμα (Naamah) closes the line. The compound word marks a technical craft-lore moment in Cain’s city-culture.</p>"
+    },
+    {
+      "c": 4,
+      "v": 24,
+      "wid": 2334,
+      "id": "G1",
+      "note": "<p>ἑβδομηκοντάκις ἑπτά — “seventy times seven”: a rare compound adverb (n=1) for MT שִׁבְעִים שִׁבְעָה. Lamech’s swagger turns Cain’s sevenfold vengeance into arithmetic escalation — and the Greek numeric-compound makes the multiplication explicit, the first such ratio in Scripture. The phrase’s later life (forgiveness talk, in the NT and the rabbis) starts from this threat.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 2431,
+      "id": "G1",
+      "note": "<p>κατὰ τὴν ἰδέαν αὐτοῦ καὶ κατὰ τὴν εἰκόνα αὐτοῦ — ἰδέα, “form, look”, hapax (n=1). Seth is begotten “according to Adam’s form and image”, echoing 5:1–3’s “according to the image of God” — the two ἰδέα/εἰκών words together (both echoing Philo’s beloved terms) mark Adam’s line as an acting likeness. Found n=1 in LXX 1–39, in this father-son couplet of look-alike vocabulary.</p>"
+    },
+    {
+      "c": 5,
+      "v": 29,
+      "wid": 2797,
+      "id": "G1",
+      "note": "<p>οὗτος διαναπαύσει ἡμᾶς — διαναπαύω, “to give rest, relief”: rare intensified compound (n=1). Lamech names Noah (נֹחַ) and explains him — “this one will give us rest from our work and the toil of our hands”. The LXX reaches for a rest-verb (MT has the “comfort” word, יְנַחֲמֵנוּ), so the name’s comfort becomes rest from labor — relief, in Greek compound-diction, from a cursed ground.</p>"
+    },
+    {
+      "c": 6,
+      "v": 14,
+      "wid": 3159,
+      "id": "G1",
+      "note": "<p>τῇ ἀσφάλτῳ — ἄσφαλτος, “bitumen, pitch” (n=3), sealing the ark “within and without” with the tar-like coat MT calls כֹּפֶר. A Dead Sea commodity the Greek names precisely; the same substance reappears in the Babel mortar of 11:3 and on baby Moses’ basket at Exod 2:3. Verb and noun form a pitch-pair (ἀσφαλτώσεις … τῇ ἀσφάλτῳ) in one verse here.</p>"
+    },
+    {
+      "c": 6,
+      "v": 16,
+      "wid": 3203,
+      "id": "G1",
+      "note": "<p>κατάγαια διώροφα καὶ τριώροφα — the LXX coins compounds for the ark’s three decks: κατάγαιος “ground-floor”, διώροφος, τριώροφος (“two-storey”, “three-storey”; each rare), where MT says simply “lower, second, third”. Noah’s box is described with small-tenement architecture words a Greek builder might own. A Septuagintal cluster worth noticing at the ark’s side-door verse (ἐκ πλαγίων).</p>"
+    },
+    {
+      "c": 7,
+      "v": 4,
+      "wid": 3475,
+      "id": "G1",
+      "note": "<p>ἐξαλείψω πᾶσαν τὴν ἐξανάστασιν ἣν ἐποίησα — ἐξανάστασις, “the standing-up, rising”: hapax (n=1). Where MT says “all flesh in which is the breath of life”, the LXX says “every rising-up that I made” — a strange, abstract replacement that makes creaturely uprightness itself, not flesh, the flood’s target. Rare and abstract by deliberate design rather than accident.</p>"
+    },
+    {
+      "c": 7,
+      "v": 11,
+      "wid": 3591,
+      "id": "G1",
+      "note": "<p>ἐν τῷ ἑξακοσιοστῷ ἔτει — ἑξακοσιοστής, “six-hundredth” (n=2, both in Gen 7’s flood chronology): the LXX dates the deluge (year-600, second month, twenty-seventh day of the month) inside a fully ordinal Greek calendar, with the same ordinal framing at 7:6’s 600-year marker. A rare, dated technical diction for the Bible’s densest chronology.</p>"
+    },
+    {
+      "c": 7,
+      "v": 19,
+      "wid": 3774,
+      "id": "G1",
+      "note": "<p>ἐπεκράτει σφόδρα σφοδρῶς — σφοδρῶς, “violently, overwhelmingly” (n=2 in LXX 1–39), doubling its adverb where MT stacks גָּבֹר מְאֹד. The doubled form — “exceedingly exceedingly” — pushes the water’s supremacy past ordinary speech, matching the Hebrew pile-up it renders. The LXX’s intensifier-vocabulary is doing the flood’s drowning-work in adverbs.</p>"
+    },
+    {
+      "c": 8,
+      "v": 4,
+      "wid": 3987,
+      "id": "G1",
+      "note": "<p>ἐπὶ τὰ ὄρη τὰ Αραρατ — Ararat (Heb. אֲרָרָט; the region of Urartu, later Armenia), where the ark came to rest. Note the plural: the ark settles on the mountains of Ararat, not one named peak. The LXX transliterates (found n=3 in LXX 1–39, in these flood geographies); the name became the flood’s geographic signature for later readers.</p>"
+    },
+    {
+      "c": 8,
+      "v": 11,
+      "wid": 4126,
+      "id": "G1",
+      "note": "<p>φύλλον ἐλαίας κάρφος ἐν τῷ στόματι αὐτῆς — κάρφος, “torn-off sprig”, hapax (n=1). The dove’s olive leaf: MT says טָרָף, “torn/picked”, and the LXX finds a rough, homely noun — a morsel of a world still half-drowned. Rare, concrete, and the seed of the most famous peace-image in Scripture, reduced to a bitten-off bit of tree.</p>"
+    },
+    {
+      "c": 8,
+      "v": 13,
+      "wid": 4188,
+      "id": "G1",
+      "note": "<p>ἀπεκάλυψεν Νωε τὴν στέγην τῆς κιβωτοῦ — στέγη, “roof, covering” (n=2) for MT מִכְסֵה, “covering”. Noah uncovers the ark’s roof to see that the water has drained: plain Greek house-vocabulary (roof, door, window keeps recurring in these chapters) domesticates the great vessel — the LXX consistently treats the ark as a building.</p>"
+    },
+    {
+      "c": 8,
+      "v": 21,
+      "wid": 4375,
+      "id": "G1",
+      "note": "<p>ἔγκειται ἡ διάνοια τοῦ ἀνθρώπου ἐπιμελῶς ἐπὶ τὰ πονηρὰ — ἔγκειμαι, “to be set, lie toward” (n=3), for the heart’s settled bent: MT has יֵצֶר לֵב הָאָדָם רַע מֵנְּעֻרָיו, “the impulse of man’s heart is evil from youth”. The LXX’s lie-toward picture — with ἐπιμελῶς, “carefully” — makes the human heart a thing directed, deliberately, at evil from the start. Rare, directional, disquieting.</p>"
+    },
+    {
+      "c": 9,
+      "v": 5,
+      "wid": 4506,
+      "id": "G1",
+      "note": "<p>τὸ ὑμέτερον αἷμα τῶν ψυχῶν ὑμῶν — ὑμέτερος, the elevated “your” (plural), found n=3: “the blood of your lives I will require”, the flood’s aftermath blood-law. A Greek reader hears higher register rather than new content — the solemn possessive of decree inside a legal pronouncement on blood-guilt. Register, not sense, is what the rare pronoun translates.</p>"
+    },
+    {
+      "c": 9,
+      "v": 14,
+      "wid": 4695,
+      "id": "G1",
+      "note": "<p>ἐν τῷ συννεφεῖν με νεφέλας — συννεφέω, “to gather clouds”, hapax (n=1): “when I collect clouds over the earth, my bow shall be seen in the cloud”. Built from νεφέλη + συν-, the coined verb makes cloud-gathering an act of the covenant-keeper. One of the LXX’s rare compound coins in the rainbow pericope of Gen 9:13–16.</p>"
+    },
+    {
+      "c": 9,
+      "v": 21,
+      "wid": 4845,
+      "id": "G1",
+      "note": "<p>ἐγυμνώθη ἐν τῷ οἴκῳ αὐτοῦ — γυμνόω, “strip bare” (n=3 in LXX 1–39), for MT’s וַיִּתְגַּל, “uncovered”. The passive ἐγυμνώθη makes Noah’s drunken nakedness read as helpless rather than deliberate; the LXX reserves its ἀποκαλύπτω vocabulary for Ham’s seeing-and-telling in 9:22. Rare verb at the hinge of the vineyard scene.</p>"
+    },
+    {
+      "c": 9,
+      "v": 22,
+      "wid": 4857,
+      "id": "G1",
+      "note": "<p>τὴν γύμνωσιν τοῦ πατρὸς αὐτοῦ — γύμνωσις, “nakedness”: a rare abstract noun (n=3) for MT עֶרְוָה. It names not the body but the shameful condition — the thing Ham saw. The same noun is the LXX’s modesty-law word (Leviticus’ forbidden nakedness), so its use here dignifies the horror: what Ham saw is called by the vocabulary of incest-law.</p>"
+    },
+    {
+      "c": 9,
+      "v": 23,
+      "wid": 4884,
+      "id": "G1",
+      "note": "<p>ὀπισθοφανῶς, “back-faced, faces averted” — the LXX’s coined equivalent of MT אֲחֹרַנִּית, “backwards” (n=1; the sibling adjective ὀπισθοφανής, skipped here, stands in the same verse). Shem and Japheth shield their father’s nakedness without seeing it: they walk backwards, and their very faces are ὀπισθοφανές. A rare double compound makes reverence visible as choreography.</p>"
+    },
+    {
+      "c": 10,
+      "v": 2,
+      "wid": 5002,
+      "id": "G1",
+      "note": "<p>Μαγωγ — Magog (Heb. מָגוֹג), named second among Japheth’s sons here with Μαδαι (Media, מָדַי) and Θιρας (תירס; anciently linked with the Thracian/Tyrrhenian coasts). The LXX transliterates freely (n=3 for Magog); Magog’s land later enters Ezekiel’s Gog-oracles — a list-name with a long future. Found n=3 in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 3,
+      "wid": 5018,
+      "id": "G1",
+      "note": "<p>υἱοὶ Γαμερ Ασχαναζ καὶ Ριφαθ καὶ Θοργαμα — Gomer’s three sons: Ashkenaz (אַשְׁכְּנַז), Riphath and Togarmah (תוגרמה). Ashkenaz is commonly connected with the Scythians (Ashkuza) in modern discussion, though certainty eludes us; later Jewish tradition shifted the name to Germany. The LXX transliterates all three (n=2). Found in the table’s north-row only.</p>"
+    },
+    {
+      "c": 10,
+      "v": 4,
+      "wid": 5029,
+      "id": "G1",
+      "note": "<p>Κίτιοι Ῥόδιοι — where MT has כִּתִּים (read as Kittim, Cition of Cyprus) and דֹּדָנִים (a tradition also written רודנים), the LXX gives Greek gentilics: Kitteans and Rhodians (each n=1). Here the table does not merely transliterate — it identifies: Japheth’s line reaches Cyprus and Rhodes in Greek geography, one of the most interpretive moves in Gen 10.</p>"
+    },
+    {
+      "c": 10,
+      "v": 6,
+      "wid": 5058,
+      "id": "G1",
+      "note": "<p>Χους καὶ Μεσραιμ Φουδ καὶ Χανααν — Ham’s sons: Cush, Mizraim, Put and Canaan. Μεσραιμ is the LXX’s transliteration of מִצְרַיִם here (n=2) — notably not Αἴγυπτος, its usual translation of the same word — keeping Egypt’s proper name a name inside a genealogy; Φουδ (Put) is traditionally linked with Libya. Found n=2 for this form in LXX 1–39.</p>"
+    },
+    {
+      "c": 10,
+      "v": 7,
+      "wid": 5067,
+      "id": "G1",
+      "note": "<p>υἱοὶ δὲ Χους Σαβα καὶ Ευιλα καὶ Σαβαθα καὶ Ρεγμα καὶ Σαβακαθα — Cush’s sons: Seba, Havilah, Sabtah, Raamah, Sabteca (MT שְׁבָא, חֲוִילָה, שַׁבְתָּה, רַעְמָה, שַׁבְּתֶכָה), with Δαδαν (Dedan) under Raamah’s line in the verse’s second leg. Plain transliteration (Havilah: n=2); the names point toward Arabia’s oases in most reconstructions — guesses, not facts.</p>"
+    },
+    {
+      "c": 10,
+      "v": 9,
+      "wid": 5095,
+      "id": "G1",
+      "note": "<p>γίγας κυνηγὸς ἐναντίον κυρίου — κυνηγός, “hunter” (n=3). Nimrod in the LXX is a γίγας — “giant” — where MT says גִּבֹּר, “mighty man”, and twice the formula repeats in 10:9. The hunter-against/the-face-of-κύριος (ἐναντίον) is the verse’s only full Nimrod character-sketch in these chapters; the giant-word is the LXX’s own interpretation of him.</p>"
+    },
+    {
+      "c": 10,
+      "v": 10,
+      "wid": 5117,
+      "id": "G1",
+      "note": "<p>Βαβυλὼν καὶ Ορεχ καὶ Αρχαδ καὶ Χαλαννη — the four cities of Nimrod’s kingdom’s beginning in Shinar: Babel, Erech (Uruk), Accad, Calneh. The LXX transliterates (Erech’s form has n=2); four Mesopotamian royal centers surface as the first kingdom in the post-flood world, named without comment — empire’s debut, as a list.</p>"
+    },
+    {
+      "c": 10,
+      "v": 11,
+      "wid": 5138,
+      "id": "G1",
+      "note": "<p>τὴν Ροωβωθ πόλιν καὶ τὴν Χαλαχ — Rehoboth-Ir and Calah: Asshur’s building-verse also names Nineveh. The LXX transliterates (Rehoboth: n=3); Calah is archaeologically known (Nimrud), so the verse’s roll-call of Assyrian foundations is real geography — the empire-building impulse the flood could not drown, recorded as city-names.</p>"
+    },
+    {
+      "c": 10,
+      "v": 12,
+      "wid": 5145,
+      "id": "G1",
+      "note": "<p>τὴν Δασεμ ἀνὰ μέσον Νινευη καὶ ἀνὰ μέσον Χαλαχ — Resen (MT רֶסֶן), placed between Nineveh and Calah, the last name of the great-city cluster: “this (Nineveh) was the great city”. The LXX’s Δ- for Hebrew ר- is a consonant-swap of the kind its transliterations show (n=1). The verse ends empire’s geography with one more name nobody else explains.</p>"
+    },
+    {
+      "c": 10,
+      "v": 13,
+      "wid": 5162,
+      "id": "G1",
+      "note": "<p>τοὺς Λουδιιμ καὶ τοὺς Ενεμετιιμ καὶ τοὺς Λαβιιμ — Ludim, Anamim, Lehabim (MT לוּדִים, אֲנָמִים, לְהָבִים): Mizraim/Egypt’s descendants. The plural -ειμ endings transliterate the Hebrew gentilic suffix -îm directly (n=1 each) — a grammatical transliteration, keeping the people-names’ plural form intact inside Greek. Africa’s western nations as a list of suffixes.</p>"
+    },
+    {
+      "c": 10,
+      "v": 14,
+      "wid": 5174,
+      "id": "G1",
+      "note": "<p>τοὺς Πατροσωνιιμ καὶ τοὺς Χασλωνιιμ — Pathrusim (from Pathros, Upper Egypt) and Kasluhim, “whence came forth the Philistines (Φυλιστιιμ)”, with the Caphtorim (τοὺς Καφθοριίμ) closing the list (n=1 each). Genesis’ own genealogy of Philistine origins — from Egypt’s sons, whatever the later sea-coast fame — and the doubled Πατροσωνιιμ transliteration keeps the פתרוס sound. Found n=1.</p>"
+    },
+    {
+      "c": 10,
+      "v": 17,
+      "wid": 5208,
+      "id": "G1",
+      "note": "<p>τὸν Ευαῖον καὶ τὸν Αρουκαῖον καὶ τὸν Ασενναῖον — the -αῖος gentilics transliterate Canaan’s minor clans (MT חִוִי, עַרְקִי, סִנִי; n=1 each): the Evaean, Arukite and Assenite are unidentifiable except by form. What is distinctive is the Greek adjective-ending — the LXX makes even obscure clan-names sound like Greek ethnics, at the table of nations’ thinnest tier.</p>"
+    },
+    {
+      "c": 10,
+      "v": 18,
+      "wid": 5214,
+      "id": "G1",
+      "note": "<p>τὸν Ἀράδιον καὶ τὸν Σαμαραῖον καὶ τὸν Αμαθι — three northern clan-names, then “afterward the tribes of the Canaanites were scattered abroad”. The Hamathite (Αμαθι, from Hamath) is the clearest; Ἀράδιος and Σαμαραῖος are read variously (coastal Phoenician associations are common guesses, n=3 each). The verse ends Canaan’s roll-call on a word of dispersal.</p>"
+    },
+    {
+      "c": 10,
+      "v": 19,
+      "wid": 5252,
+      "id": "G1",
+      "note": "<p>ἕως Λασα — Lasa, the western limit of Canaan’s boundary-list: Sidon, Gerar, Gaza, Sodom, Gomorrah, Admah, Zeboiim, “as far as Lasa”. MT לָשַׂה is otherwise unknown (n=1); every identification is a guess. The LXX transliterates, so the boundary ends in a pure, unexplained name — the geography’s last question-mark.</p>"
+    },
+    {
+      "c": 10,
+      "v": 22,
+      "wid": 5295,
+      "id": "G1",
+      "note": "<p>Λουδ — Lud (Heb. לוּד), Shem’s son, listed with Elam (Αιλαμ), Asshur (Ασσουρ), Arpachshad (Αρφαξαδ) and Aram: the gentilic usually denotes Lydia in the prophets’ nation-lists. Note the LXX’s added Καιναν in this verse of Shem’s sons, a name the MT lacks here (n=2 for Lud). Found n=2 in LXX 1–39, in the Shemite row.</p>"
+    },
+    {
+      "c": 10,
+      "v": 23,
+      "wid": 5303,
+      "id": "G1",
+      "note": "<p>Ως — Uz (Heb. עוּץ), Aram’s son, flanked by Ουλ (Hul), Γαθερ (Gether) and Μοσοχ (the LXX’s reading of מַשׁ). “The land of Uz” became famous as Job’s homeland; the name’s afterlife outshines its thin verse here. Found n=3 in LXX 1–39, mostly in genealogical lists.</p>"
+    },
+    {
+      "c": 10,
+      "v": 25,
+      "wid": 5348,
+      "id": "G1",
+      "note": "<p>Ιεκταν — Joktan (Heb. יָקְטָן), Eber’s second son, brother of Peleg, “in whose days the earth was divided (διεμερίσθη)”. The LXX transliterates (n=3) without explaining the name; Joktan’s thirteen sons (10:26ff) fill the LXX’s Arabia with names. The division-line of Peleg is the table’s most quoted half-verse, and this is its brother’s name.</p>"
+    },
+    {
+      "c": 10,
+      "v": 26,
+      "wid": 5353,
+      "id": "G1",
+      "note": "<p>Ιεκταν δὲ ἐγέννησεν τὸν Ελμωδαδ καὶ τὸν Σαλεφ καὶ Ασαρμωθ καὶ Ιαραχ — Joktan’s first four sons (MT אַלְמוֹדָד, שָׁלֶף, חֲצַרְמָוֶת, יָרַח), transliterated with their south-Arabian flavor (Hazarmaveth is recognizable behind Ασαρμωθ; the Hadramawt region-name). Elmodad’s form (n=1) reads the Hebrew’s opening consonants with an initial E-. Desert-Arabia as a list of four transliterated names.</p>"
+    },
+    {
+      "c": 10,
+      "v": 27,
+      "wid": 5362,
+      "id": "G1",
+      "note": "<p>καὶ Οδορρα καὶ Αιζηλ καὶ Δεκλα — Hadoram (חֲדוֹרָם), Uzal (עוּזָל — traditionally linked with Sana’a) and Diklah (דִּכְלָה, “palm-land” is a common gloss, not a certainty): three more Joktanite Arabians, transliterated at list-speed (n=1 each). The LXX’s Οδορρα swaps the Hebrew’s initial ח for a D-sound, one of its characteristic consonant-readings.</p>"
+    },
+    {
+      "c": 10,
+      "v": 28,
+      "wid": 5368,
+      "id": "G1",
+      "note": "<p>καὶ Αβιμεηλ καὶ Σαβευ — Abimael (אֲבִימָאֵל) and Sheba (שְׁבָא), Joktanite names (n=1 each). The second belongs to a land the Bible’s traders knew: Sheba, with its later fame for frankincense, gold — and the visiting queen. Here they are only two more names in Arabia’s genealogy, carrying the future inside a list.</p>"
+    },
+    {
+      "c": 10,
+      "v": 29,
+      "wid": 5372,
+      "id": "G1",
+      "note": "<p>καὶ Ουφιρ — Ophir (אוֹפִיר), the legendary gold-land, with its siblings Havilah (Ευιλα) and Jobab (Ιωβαβ) closing Joktan’s sons. The LXX transliterates (n=1) and does not locate it: Arabia, the African coast, India — antiquity’s guesses lost to us. The name carries the whole story of trade-gold; the verse gives only the pedigree.</p>"
+    },
+    {
+      "c": 10,
+      "v": 30,
+      "wid": 5387,
+      "id": "G1",
+      "note": "<p>ἀπὸ Μασση ἕως ἐλθεῖν εἰς Σωφηρα ὄρος ἀνατολῶν — Mesha and Sephar, the two boundary-names of the Joktanites’ dwelling, “Sephar, the mountain of the east”. Both (n=3 and n=2) remain unidentified; the LXX transliterates, so the Arabian section ends as an itinerary — from-name to-name — rather than a border description.</p>"
+    },
+    {
+      "c": 11,
+      "v": 3,
+      "wid": 5470,
+      "id": "G1",
+      "note": "<p>δεῦτε πλινθεύσωμεν πλίνθους — πλινθεύω, “to make brick”, hapax (n=1): a verb coined from πλίνθος itself for MT’s נִלְבְּנָה, “let us brick”. The tower-builders speak in a word that did not exist in Greek before the LXX: new technology gets a new verb, alongside the bitumen-for-mortar line of 11:3. Babel’s industrial speech, in fresh-minted Greek.</p>"
+    },
+    {
+      "c": 11,
+      "v": 29,
+      "wid": 5966,
+      "id": "G1",
+      "note": "<p>πατὴρ Ιεσχα — Iscah (Heb. יִסְכָּה), Haran’s daughter, sister of Milkah (Μελχα): one verse, one name (n=1). Later Jewish tradition, hesitantly, identified Iscah with Sarah, which would explain why she is named but never married off in the narrative; the verse says nothing. The LXX transliterates and passes on — a name famous precisely for the silence around it.</p>"
+    },
+    {
+      "c": 12,
+      "v": 11,
+      "wid": 6292,
+      "id": "G1",
+      "note": "<p>γυνὴ εὐπρόσωπος — εὐπρόσωπος, “beautiful of face”, hapax (n=1), for MT יָפַת מַרְאֶה, “beautiful of appearance”. The compound narrows beauty to the face and sounds like a court-compliment — the LXX makes Sarah beautiful exactly where Abram’s Egypt-fears (12:11–12) will strike: her beauty endangers him. One rare word does the verse’s foreshadowing.</p>"
+    },
+    {
+      "c": 12,
+      "v": 17,
+      "wid": 6394,
+      "id": "G1",
+      "note": "<p>ἤτασεν ὁ θεὸς τὸν Φαραω ἐτασμοῖς μεγάλοις — ἐτασμός, “affliction, stroke”, hapax (n=1), with its bracketing verb ἤτασεν (the noun doubled in a verb+noun pair): “great and grievous strokes” on Pharaoh’s house for Sarah’s sake. MT speaks of נְגָעִים (makkot-style blows); the LXX’s singular rarity — both verb and noun — gives the divine discipline a measured, technical ring inside the Sarah-in-Egypt episode.</p>"
+    },
+    {
+      "c": 12,
+      "v": 20,
+      "wid": 6454,
+      "id": "G1",
+      "note": "<p>συμπροπέμψαι αὐτὸν — συμπροπέμπω, “send off with escort” (n=2 in LXX 1–39): Pharaoh commands his men to see Abram out with wife, goods and Lot. One packed compound carries both the honor and the banishment of the guest whom Pharaoh has learned to fear. Its other occurrence (Gen 18:16) is Abraham escorting the divine visitors — a matched pair of send-offs.</p>"
+    },
+    {
+      "c": 13,
+      "v": 10,
+      "wid": 6697,
+      "id": "G1",
+      "note": "<p>εἰς Ζογορα — Zoar (Heb. צֹעַר), the small city at the southern edge of the Jordan circle — Lot surveys land “like the garden of the LORD… as far as Zoar” before the overthrow. Transliterated (n=2), its “small” meaning unexplained; the flight to Zoar in Gen 19 will make this little city famous. The word carries the valley’s last surviving town.</p>"
+    },
+    {
+      "c": 13,
+      "v": 18,
+      "wid": 6840,
+      "id": "G1",
+      "note": "<p>ἀποσκηνώσας Αβραμ — ἀποσκηνόω, “break camp, strike tents”, hapax (n=1), for וַיִּעְתֹּק אָהֳלָיו, “Abraham moved his tents”. The Greek verb (σκηνή + ἀπο-) — the standard word for encamping, pulled apart for decamping — gives the nomad’s life an army-like rhythm; Abram pitches by Mamre’s oak in Hebron and builds his altar, the settled pivot of his wandering years.</p>"
+    },
+    {
+      "c": 14,
+      "v": 1,
+      "wid": 6864,
+      "id": "G1",
+      "note": "<p>ἐν τῇ βασιλείᾳ τῇ Αμαρφαλ βασιλέως Σεννααρ — Amraphel, first of the four eastern kings (with Αριωχ of Ελλασαρ, Χοδολλογομορ of Αιλαμ, and Θαργαλ βασιλέως ἐθνῶν) marching west to battle five Canaanite kings. Older scholarship identified Amraphel with Hammurabi; that guess is now largely abandoned (n=2). The LXX transliterates; the verse’s king-list formality does the rest.</p>"
+    },
+    {
+      "c": 14,
+      "v": 2,
+      "wid": 6886,
+      "id": "G1",
+      "note": "<p>Βαρσα βασιλέως Γομορρας — Birsha (בַּרְשַׁע), king of Gomorrah, in the list of five Canaanite kings whom the four eastern kings make war on: Bala of Sodom, Şen-naar (Σεννααρ) of Admah, Συμοβορ (Shinab, skipped verse-mate) of Zeboiim, and Bela of Zoar (Βαλακ, the LXX’s reading). The names exist nowhere else (n=1 each); king-list formality carries the verse.</p>"
+    },
+    {
+      "c": 14,
+      "v": 3,
+      "wid": 6905,
+      "id": "G1",
+      "note": "<p>πάντες οὗτοι συνεφώνησαν ἐπὶ τὴν φάραγγα τὴν ἁλυκήν — συμφωνέω, “to join in accord” (n=3): the four kings “fell in together” upon the Valley of Siddim — the Salt Sea. A music-metaphor word (our “symphony”) describes an alliance, giving war’s diplomacy a Greek civic ring. Rare in the LXX; the valley’s ἁλυκή, “salt-encrusted”, keeps the Dead Sea geography close.</p>"
+    },
+    {
+      "c": 14,
+      "v": 5,
+      "wid": 6946,
+      "id": "G1",
+      "note": "<p>τοὺς γίγαντας τοὺς ἐν Ασταρωθ Καρναιν — Ashteroth-Karnaim, “Ashteroth of the two horns”, Rephaim territory east of the Jordan, where Chedorlaomer’s coalition crushes giants (γίγαντας, the LXX’s standing word for Raphaim) on the march; the Emim-clause (LXX’s Ομμαῖοι, of Σαυη) follows in the same verse. Transliterated (n=1) — a sanctuary-name with horn-twins built into the march route.</p>"
+    },
+    {
+      "c": 14,
+      "v": 7,
+      "wid": 7001,
+      "id": "G1",
+      "note": "<p>ἐν Ασασανθαμαρ — the LXX’s wildly different rendering of MT עֵין מִשְׁפָּט, “En-mishpat, that is Kadesh” (whose Greek Κάδης line follows). Ασασανθαμαρ (n=2) reads the Hebrew name through extra sounds — a corruption or a different Vorlage; every reconstruction is a guess. The kings smote Amalek’s chiefs and the Amorites there, then turned back on the march.</p>"
+    },
+    {
+      "c": 14,
+      "v": 13,
+      "wid": 7141,
+      "id": "G1",
+      "note": "<p>οἳ ἦσαν συνωμόται τοῦ Αβραμ — συνωμότης, “sworn confederate”, hapax (n=1): Mamre’s three — Αυναν, Εσχωλ and Αμορις (skipped here, named in the same verse) — are not neighbors but oath-partners of Abram, a compound of συν- and ὄμνυμι making alliance into shared oath. The same verse’s ἀπήγγειλεν… τῷ περάτῃ, “announced to the fugitive” (περάτης, another rarity), brings Abram the news of Lot’s capture.</p>"
+    },
+    {
+      "c": 14,
+      "v": 15,
+      "wid": 7186,
+      "id": "G1",
+      "note": "<p>ἕως Χωβα ἥ ἐστιν ἐν ἀριστερᾷ Δαμασκοῦ — Hobah, “left of (north of) Damascus”, the pursuit’s farthest point: Abram’s night raid turns the four kings’ victory into a chase all the way beyond Syria’s northern cities. Transliterated (n=2); the geography makes this the farthest north Abram goes in Genesis, and the raid’s whole distance is compressed into this one toponym.</p>"
+    },
+    {
+      "c": 14,
+      "v": 17,
+      "wid": 7227,
+      "id": "G1",
+      "note": "<p>ἀπὸ τῆς κοπῆς τοῦ Χοδολλογομορ — κοπή, “slaughter, cutting-down” (n=2): the king of Sodom comes out to meet Abram “after his return from the cutting-down of Chedorlaomer”. A plain action-noun (κόπτω, “strike”) does the battle’s work; the LXX’s terse word keeps the bloodshed offstage while the meeting with Melchizedek and Bera’s king follows. Found n=2 in LXX 1–39.</p>"
+    },
+    {
+      "c": 14,
+      "v": 18,
+      "wid": 7247,
+      "id": "G1",
+      "note": "<p>Μελχισεδεκ βασιλεὺς Σαλημ — Melchizedek (מַלְכִּי־צֶדֶק, “my king is righteousness”), king of Salem — read as Jerusalem — and “priest of God Most High” (LXX: θεὸς ὕψιστος for אֵל עֶלְיוֹן), who blesses Abram with bread and wine. Two verses of text make him the Bible’s first priest-king; the name’s later interpretive career (in places like the NT) grew from this spare scene (found n=2, also at 14:18).</p>"
+    },
+    {
+      "c": 15,
+      "v": 2,
+      "wid": 7414,
+      "id": "G1",
+      "note": "<p>ὁ υἸὸς Μασεκ τῆς οἰκογενοῦς μου — “the son of Meshek of my house”, with the following Δαμασκὸς Ελιεζερ (Damascus-Eliezer): one of the OT’s crux lines. Is MT’s מֶשֶׁק “possession” or a name? The LXX transliterates Μασεκ (n=1) and leaves the riddle standing — Abram’s heirless lament, in which the son-of-house holds all. Its rarity is the puzzle’s sharpest edge.</p>"
+    },
+    {
+      "c": 15,
+      "v": 13,
+      "wid": 7603,
+      "id": "G1",
+      "note": "<p>δουλώσουσιν αὐτοὺς καὶ κακώσουσιν αὐτοὺς καὶ ταπεινώσουσιν αὐτοὺς — δουλόω, “enslave” (n=2), heading a triad of oppression-verbs where MT has two (וַעֲבָדוּם וְעִנּוּ). The LXX reaches for the hard-word δουλόω (of δουλεία, bondage) rather than ordinary δουλεύω, and adds ταπεινόω to complete the degradation; four hundred years of prophecy arrive as escalating grammar.</p>"
+    },
+    {
+      "c": 15,
+      "v": 19,
+      "wid": 7709,
+      "id": "G1",
+      "note": "<p>τοὺς Καιναίους καὶ τοὺς Κενεζαίους καὶ τοὺς Κεδμωναίους — the Kenites (קֵינִי, the smith-tribe later tied to Moses’ in-laws), Kenizzites (קְנִזִּי — whence Caleb’s line) and Kadmonites (קְדְמֹנִי, “easterners”): heads of the land-promise’ people-list. The Greek -αῖος endings (n=1 each) convert Hebrew gentilic -î into Greek adjective-form — the LXX’s nationalizing habit at the covenant’s founding grant.</p>"
+    },
+    {
+      "c": 16,
+      "v": 1,
+      "wid": 7752,
+      "id": "G1",
+      "note": "<p>παιδίσκη Αἰγυπτία — Αἰγυπτία, the feminine ethnonym “Egyptian woman” (n=3 in LXX 1–39): Sarah’s slave is a bought-in Egyptian. The word quietly does double work — it marks Hagar’s foreignness inside the tent and, coming just before Abram’s flight to Egypt (Gen 12), loops the family to the land Isaac will later mock. Found n=3; in ch. 16 and 21 both.</p>"
+    },
+    {
+      "c": 16,
+      "v": 12,
+      "wid": 8001,
+      "id": "G1",
+      "note": "<p>οὗτος ἔσται ἄγροικος ἄνθρωπος — ἄγροικος, “wild, rustic man” (n=2), inside the Ishmael-oracle: MT has פֶּרֶא אָדָם, “a wild ass of a man”. The Greek keeps the countryside-insult (ἀγρός, field; the word Greek speakers used for a boor) but drops the donkey. A word of comic rudeness becomes prophecy of the wilderness-man, every hand against him and his hand against all.</p>"
+    },
+    {
+      "c": 17,
+      "v": 17,
+      "wid": 8463,
+      "id": "G1",
+      "note": "<p>εἰ τῷ ἑκατονταετεῖ γενήσεται — ἑκατονταετής, “hundred-year-old”, hapax (n=1): “Shall one be born to a hundred-year-old, and shall Sarah, ninety years old, bear?” The LXX coins a technical age-adjective to catch Abraham laughing at the arithmetic; nothing in ordinary Greek would say it so precisely. One occurrence, reserved for the promise’s most comic-sounding doubt.</p>"
+    },
+    {
+      "c": 18,
+      "v": 4,
+      "wid": 8750,
+      "id": "G1",
+      "note": "<p>καταψύξατε ὑπὸ τὸ δένδρον — καταψύχω, “refresh, take cool” (n=3): Abraham’s hospitality — water, foot-washing, and “shade yourselves under the tree”. The compound’s cooling-image is the LXX’s standing word for rest-offered-to-guests; the shade of the oaks of Mamre becomes, in one verb, the site of the promise’s visit. Found n=3 in LXX 1–39, mostly in such hospitality scenes.</p>"
+    },
+    {
+      "c": 18,
+      "v": 15,
+      "wid": 8960,
+      "id": "G1",
+      "note": "<p>ἠρνήσατο δὲ Σαρρα — ἀρνέομαι, “deny, refuse”, hapax (n=1): Sarah denies laughing, and the divine reply — οὐχί, ἀλλὰ ἐγέλασας — is the shortest rebuke in LXX Genesis. The word is Greek’s language of repudiation (later ἀρνεῖσθαι of denials under pressure); fear (ἐφοβήθη) is the verse’s own explanation. Its one occurrence sits at the fear-laughter-deny triangle of 18:15.</p>"
+    },
+    {
+      "c": 18,
+      "v": 16,
+      "wid": 8978,
+      "id": "G1",
+      "note": "<p>κατέβλεψαν ἐπὶ πρόσωπον Σοδομων καὶ Γομορρας — καταβλέπω, “look down toward” (n=1), for MT’s וַיַּשְׁקִיפוּ, the look-down verb (which recurs at 19:28’s aftermath). The men rise, look down toward the doomed plain, and Abraham walks with them τῶν συμπροπεμπόντων — escorting them, the same packed compound Pharaoh used at 12:20. Literal overlooking — before it becomes judgment’s gaze.</p>"
+    },
+    {
+      "c": 18,
+      "v": 28,
+      "wid": 9205,
+      "id": "G1",
+      "note": "<p>ἐὰν δὲ ἐλαττονωθῶσιν οἱ πεντήκοντα δίκαιοι πέντε — ἐλαττονόω, “be lessened, fall short” (n=2), the arithmetic-sounding verb of Abraham’s bargaining: “if the fifty righteous lack five…”. The LXX turns the Hebrew’s lack-word into a Greek -όω denominal, making the haggling over Sodom (45, 40, 30, 20, 10) sound like measuring. Rare, cool, and perfectly suited to negotiating with an exact God.</p>"
+    },
+    {
+      "c": 19,
+      "v": 3,
+      "wid": 9390,
+      "id": "G1",
+      "note": "<p>καὶ κατεβιάζετο αὐτούς — καταβιάζομαι, “press hard, urge forcibly” (n=2 in LXX 1–39): Lot compels the visitors strongly to turn aside into his house, as hospitality turns aggressive. The same rare verb recurs at Exod 12:33 for the Egyptians pressing Israel out of Egypt — Lot’s insistence and Pharaoh’s expulsion share one violent Greek word, an odd lexical bridge across the two books.</p>"
+    },
+    {
+      "c": 19,
+      "v": 4,
+      "wid": 9421,
+      "id": "G1",
+      "note": "<p>οἱ ἄνδρες τῆς πόλεως οἱ Σοδομῖται — Σοδομίτης, “Sodomite”, hapax (n=1): the men of Sodom ring Lot’s house — “from youth to elder, the whole people together (ἅπας ὁ λαὸς ἅμα)”. The gentilic starts its long semantic career precisely here: a city-name that became, in later speech, a moral label. In the verse it is still only geography — but the door it stands at is significant.</p>"
+    },
+    {
+      "c": 19,
+      "v": 5,
+      "wid": 9456,
+      "id": "G1",
+      "note": "<p>ἵνα συγγενώμεθα αὐτοῖς — συγγίνομαι, “become joined with” (n=2), for the mob’s demand, where MT says וְנֵדָעָה אֹתָם, “that we may know them”. The LXX does use γινώσκειν for sexual knowing at 4:1 — here it prefers the vaguer, weaker compound, likely a softening. The mob’s calling-out to Lot — ἐξεκαλοῦντο (from ἐκκαλέω, the verse’s second rarity, n=2) — completes the pair of rare verbs here.</p>"
+    },
+    {
+      "c": 19,
+      "v": 6,
+      "wid": 9469,
+      "id": "G1",
+      "note": "<p>τὴν δὲ θύραν προσέῳξεν ὀπίσω αὐτοῦ — προσοίγνυμι, “open toward”, hapax (n=1): where MT says Lot shut (סָגַר) the door behind him as he went out to the mob, the LXX’s verb reads “opened” — a variant Vorlage or a translator’s slip on the hinge-word of the scene. Either way a hapax standing exactly on the threshold between the host and his city.</p>"
+    },
+    {
+      "c": 19,
+      "v": 10,
+      "wid": 9554,
+      "id": "G1",
+      "note": "<p>εἰσεσπάσαντο τὸν Λωτ — εἰσσπάομαι, “drag in, pull inside”, hapax (n=1): the men (the angels) stretch out hands and haul Lot into the house, shutting the door, while MT uses וַיִּמְשְׁכוּ. Rescue rendered as bodily force — being pulled by the hand through a door that then shuts out the mob. The rare compound catches the scene’s physical urgency without any abstracting.</p>"
+    },
+    {
+      "c": 19,
+      "v": 14,
+      "wid": 9667,
+      "id": "G1",
+      "note": "<p>ἔδοξεν δὲ γελοιάζειν ἐναντίον τῶν γαμβρῶν αὐτοῦ — γελοιάζω, “jest, play the fool”, hapax (n=1): Lot warns his sons-in-law of the coming overthrow — “he seemed to them as one mocking”. The γέλος-laughter root loops back to the Sarah-laughter of 18:12–15; laughter that doubted the promise now laughs at the warning of judgment. One rare verb, and the verse’s irony lands exactly.</p>"
+    },
+    {
+      "c": 19,
+      "v": 15,
+      "wid": 9676,
+      "id": "G1",
+      "note": "<p>ἐπεσπούδαζον οἱ ἄγγελοι τὸν Λωτ — ἐπισπουδάζω, “urge on, press forward” (n=3): as dawn breaks, the angels hasten Lot — “rise, take your wife and your two daughters, lest you be swept away in the city’s lawlessness (ἀνομίαις)”. A compound of σπουδή, “haste”, is the LXX’s way to say mercy has a deadline; the legal word beneath the hurry gives the rescue its note of pending verdict.</p>"
+    },
+    {
+      "c": 19,
+      "v": 17,
+      "wid": 9759,
+      "id": "G1",
+      "note": "<p>μήποτε συμπαραλημφθῇς — συμπαραλαμβάνω, “be caught up along with” (n=2): the warning — “flee for your life; do not look back; do not stand anywhere in the plain; to the mountain — lest you be swept away with it”. A triple-compounded verb makes shared destruction grammatical: the fate of the city as something one is taken along with.</p>"
+    },
+    {
+      "c": 19,
+      "v": 24,
+      "wid": 9889,
+      "id": "G1",
+      "note": "<p>θεῖον καὶ πῦρ παρὰ κυρίου ἐκ τοῦ οὐρανοῦ — θεῖον, “brimstone, sulfur” (n=2), exactly translating MT גָּפְרִית: “fire and brimstone from the LORD, from heaven”. A Greek reader inevitably heard θεῖον (the same form as the adjective “divine”) falling on Sodom — a pun the LXX inherited from the language rather than invented. The word became the Bible’s signature material of judgment from this verse onward.</p>"
+    },
+    {
+      "c": 19,
+      "v": 37,
+      "wid": 10209,
+      "id": "G1",
+      "note": "<p>πατὴρ Μωαβιτῶν — Μωαβίτης, “Moabite” (n=2): Lot’s elder daughter names her son Moab — “from my father” — and the LXX marks the nation born of the incest with the gentilic adjective: “the father of the Moabites, to this day”. The formula (father-of-the-X-ites, unto this day) makes a person the origin of a people. The same book’s Moab-gentilic reappears at Exod 15:15.</p>"
+    },
+    {
+      "c": 20,
+      "v": 10,
+      "wid": 10483,
+      "id": "G1",
+      "note": "<p>τί ἐνιδὼν ἐποίησας τοῦτο — ἐνεῖδον, the aorist of ἐνοράω, “see-into”, hapax (n=1): Abimelech’s protest — “what wrong did you see, that you did this?”. The compound suggests a looking that turns up hidden guilt; MT has the plain רָאִיתָ. One occurrence in LXX 1–39, standing in the Gerar king’s mouth precisely where seeing is the whole matter — the king saw nothing, and that is his defense.</p>"
+    },
+    {
+      "c": 20,
+      "v": 11,
+      "wid": 10494,
+      "id": "G1",
+      "note": "<p>ἡ θεοσέβεια ἐν τῷ τόπῳ τούτῳ — θεοσέβεια, “fear of God, piety” (n=2): “I said, surely there is no fear of God in this place, and they will kill me for my wife”. The abstract noun makes fear-of-God a measurable condition of a place — piety as civic inventory. Rare in LXX 1–39 (its adjective θεοσεβής recurs at Exod 18:21), and a Greek-moral word for a Hebrew fear.</p>"
+    },
+    {
+      "c": 21,
+      "v": 6,
+      "wid": 10746,
+      "id": "G1",
+      "note": "<p>ὃς γὰρ ἂν ἀκούσῃ συγχαρεῖταί μοι — συγχαίρω, “rejoice together with”, hapax (n=1): Sarah’s line — “God has made laughter for me; whoever hears will rejoice with me”. The συν- turns rejoicing into a shared act: the community’s laughter joins hers, reversing the laughing-denial of 18:12–15. The LXX’s one such joy-compound in the chapters, timed to Isaac’s name-play (laughter) at his weaning.</p>"
+    },
+    {
+      "c": 21,
+      "v": 16,
+      "wid": 10948,
+      "id": "G1",
+      "note": "<p>ὡσεὶ τόξου βολήν — βολή, “a bowshot”, hapax (n=1): Hagar sits “at a distance, as if a bowshot” — far enough to watch, not to watch, her child dying (MT’s idiom is מִטְחֲוֵי קֶשֶׁת, “a bow-shot”). A Greek archery word for a mother’s measured distance from death; sports-vocabulary in the story’s saddest scene. One occurrence in LXX 1–39.</p>"
+    },
+    {
+      "c": 21,
+      "v": 22,
+      "wid": 11096,
+      "id": "G1",
+      "note": "<p>Οχοζαθ ὁ νυμφαγωγὸς αὐτοῦ — νυμφαγωγός, “bride-conductor” (n=3), the LXX’s surprising title for Ahuzzath (MT: his מְרִיעֹהוּ, “companion”), with Φικολ the army-commander. Gerar’s court arrives with a best-man: the Greek word belongs to weddings (νύμφη + ἄγω, “lead the bride”), so the treaty-party is staffed with a wedding-officer — a charming, if opaque, title-choice. Found n=3, here and at 26:26’s repeat scene.</p>"
+    },
+    {
+      "c": 21,
+      "v": 31,
+      "wid": 11263,
+      "id": "G1",
+      "note": "<p>Φρέαρ ὁρκισμοῦ — ὁρκισμός, “oath-taking” (n=3): “therefore he named that place Beersheba (Well-of-the-Oath in the LXX’s frame), for there the two of them swore (ᾤμοσαν ἀμφότεροι)”. The abstract noun names the well by its ceremony, not by the seven (ἑπτά) ewes that underlie the Hebrew pun — the oath, not the number, does the naming in Greek. The treaty-site gets an institution-word.</p>"
+    },
+    {
+      "c": 21,
+      "v": 33,
+      "wid": 11301,
+      "id": "G1",
+      "note": "<p>ἐφύτευσεν Αβρααμ ἄρουραν — ἄρουρα, “measured plot, field” (n=3): where MT says Abraham planted a tamarisk (אֶשֶׁל) by the oath-well, the LXX’s text has him plant a cultivated plot — a different Vorlage or a bold reading; the word itself is an Egyptian loan (a measure of land). Either way, the covenant-well at Beersheba is given lasting, planted presence. Rare, earthy, and much discussed.</p>"
+    },
+    {
+      "c": 22,
+      "v": 13,
+      "wid": 11636,
+      "id": "G1",
+      "note": "<p>ἐν φυτῷ σαβεκ τῶν κεράτων — σαβεκ (MT סְבָךְ, “thicket”), hapax: the ram caught by its horns in the interlaced thicket — the LXX transliterates the Hebrew noun outright, a borrowed technical term for the entanglement (the name’s root suggests interweaving). The provision of the sacrifice hangs by its horns in one un-Greek word. Found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 22,
+      "v": 21,
+      "wid": 11813,
+      "id": "G1",
+      "note": "<p>τὸν Καμουηλ πατέρα Σύρων — Kemuel (קְמוּאֵל), “father of Aram” (the LXX’s Σύρων reads אֲרָמִי’s consonants as σ), flanked by Huz (Ωξ) and Buz (Βαυξ) in Nahor’s line through Milcah. Kemuel recurs elsewhere in these books as another man’s name (n=3 counts occurrences). An Aramaean homeland’s ancestor named in transliteration — the family geography of Rebekah’s side.</p>"
+    },
+    {
+      "c": 22,
+      "v": 22,
+      "wid": 11818,
+      "id": "G1",
+      "note": "<p>τὸν Χασαδ καὶ τὸν Αζαυ καὶ τὸν Φαλδας καὶ τὸν Ιεδλαφ — four of Nahor’s sons (MT חֲזוֹ, פִּלְדָּשׁ, יִדְלָף, plus Βαθουηλ Bethuel in the same verse): the LXX’s Χασαδ reads חֲזוֹ’s consonants with a δ-ending (n=1), one of its characteristic list-forms. The brothers’ names lead to the Bethuel-Rebekah connection of the next verse — genealogy doing marriage-politics.</p>"
+    },
+    {
+      "c": 22,
+      "v": 24,
+      "wid": 11853,
+      "id": "G1",
+      "note": "<p>ἡ παλλακὴ αὐτοῦ… ᾗ ὄνομα Ρεημα — Reumah (רְאוּמָה), Nahor’s concubine, whose four sons (Ταβεκ, Γααμ, Τοχος, Μωχα — MT טֶבַח, גַּחַם, תָּחַשׁ, מַעֲכָה) complete his house: a second line of sons, from the concubine, balances the Milcah line. The LXX’s Ρεημα (n=1) is a soft transliteration of the first name; the verse’s formality — name, mother, sons — mirrors the earlier list precisely.</p>"
+    },
+    {
+      "c": 23,
+      "v": 4,
+      "wid": 11916,
+      "id": "G1",
+      "note": "<p>πάροικος καὶ παρεπίδημος ἐγώ εἰμι μεθ᾿ ὑμῶν — παρεπίδημος, “resident-sojourner” (n=2), doubled with πάροικος for MT’s גֵּר־וְתוֹשָׁב: “a stranger and a sojourner I am with you”. Two legal-Greek words for foreign status open the burial-haggling over Sarah’s grave — Abraham negotiates as a landless alien for a piece of land he already holds by promise. The phrase became the Bible’s own self-description of the patriarch’s status.</p>"
+    },
+    {
+      "c": 23,
+      "v": 20,
+      "wid": 12276,
+      "id": "G1",
+      "note": "<p>ἐκυρώθη ὁ ἀγρὸς καὶ τὸ σπήλαιον — κυρόω, “ratify, make legally valid” (n=3): “so the field and the cave in it were confirmed to Abraham for a possession of a burying-place by the sons of Heth”. A conveyance-law word for a land deal — the first real estate contract of Scripture, recorded in the language of ratification. Rare elsewhere; here it makes the grave at Machpelah legally permanent.</p>"
+    },
+    {
+      "c": 24,
+      "v": 3,
+      "wid": 12333,
+      "id": "G1",
+      "note": "<p>ἐξορκιῶ σε κύριον τὸν θεὸν τοῦ οὐρανοῦ — ἐξορκίζω, “put under oath, adjure”, hapax (n=1): Abraham makes his servant swear “by the LORD, God of heaven and God of earth” not to take Isaac a Canaanite wife. The compound makes the oath a formal, forceful act — the adjuring of a subordinate — and its one occurrence frames the marriage-quest’s whole legal weight.</p>"
+    },
+    {
+      "c": 24,
+      "v": 14,
+      "wid": 12628,
+      "id": "G1",
+      "note": "<p>ἐπίκλινον τὴν ὑδρίαν σου — ἐπικλίνω, “tilt, incline” (n=2), for MT’s הַטִּי, “tip down”: the sign in the servant’s prayer — “the maiden to whom I say, tilt down your jar that I may drink, and who answers, drink, and I will water your camels too”. A plain bodily verb carries providence’s test: the chosen bride is identified by a gesture, not by an oracle.</p>"
+    },
+    {
+      "c": 24,
+      "v": 17,
+      "wid": 12720,
+      "id": "G1",
+      "note": "<p>ἐπέδραμεν ὁ παῖς εἰς συνάντησιν αὐτῆς — ἐπιτρέχω, “run up to, run to meet” (n=1): the servant’s eager intercept at the well — “give me a little water from your jar”. A compound of plain running does more narrative work than any speech: the meeting that brings Isaac a bride begins with a sprint, and the LXX keeps it athletic-small. Found n=1 in LXX 1–39.</p>"
+    },
+    {
+      "c": 24,
+      "v": 20,
+      "wid": 12777,
+      "id": "G1",
+      "note": "<p>ἐξεκένωσεν τὴν ὑδρίαν εἰς τὸ ποτιστήριον — ποτιστήριον, “water-trough, drinking-place” (n=2): Rebekah empties her jar into the trough and runs back to the well for the camels. A service-noun built from ποτίζω, “water” — the domestic apparatus-word that lets the courtship scene run on containers: jar, trough, well. The LXX’s watering-vocabulary waters the whole of Gen 24:14–20’s scene.</p>"
+    },
+    {
+      "c": 1,
+      "v": 12,
+      "wid": 254,
+      "id": "G1",
+      "note": "<p><b>ὁμοιότητα</b> — ὁμοιότης, “likeness, sameness of kind.” The creation clauses double the MT “according to its kind” (כְּמִינֵהוּ) as a matched pair: σπεῖρον σπέρμα κατὰ γένος καὶ καθ᾿ ὁμοιότητα — κατὰ γένος is the natural-historical “kind, genus” and ὁμοιότης the more abstract “according to similarity,” the word Greek philosophy used for what makes things the same. The translator is quietly turning Genesis 1’s seed-principle into a theory of species-stability: like produces like. Found n=2 in LXX 1-39, both in this doublet (1:11 and here), while the near-synonym ὁμοίωσις is reserved for 1:26’s image-of-God formula — a deliberate split of synonyms across the creation chapters.</p>"
+    },
+    {
+      "c": 1,
+      "v": 15,
+      "wid": 327,
+      "id": "G1",
+      "note": "<p><b>φαῦσιν</b> — φαῦσις, “shining-forth, appearing,” an action-noun from φαίνω, “shine, come to light.” MT לְהָאִיר (“to give light”) is recast as a Greek abstract: the lights do not merely work; their office is φαίνειν — ὥστε φαίνειν ἐπὶ τῆς γῆς, “so as to shine upon the earth,” in the same verse’s infinitive. ἔστωσαν εἰς φαῦσιν — “let them be for a shining-forth” — makes luminosity a function assigned, as instruments are assigned to tasks. And the assignment is locational: καὶ ἔστωσαν εἰς φαῦσιν ἐν τῷ στερεώματι τοῦ οὐρανοῦ, set in the firmament-word, so heaven reads as built structure holding lights that exist to be seen. The -σις noun is the Greek scientific register’s way of freezing a verb into a process. Found n=3 in LXX 1-39: Gen 1:14, here, and Psalm 73:16 — creation’s light-language returning in the psalmist’s confession about God’s ownership of day and night.</p>"
+    },
+    {
+      "c": 1,
+      "v": 16,
+      "wid": 347,
+      "id": "G1",
+      "note": "<p><b>φωστῆρας</b> — φωστήρ, “light-bearer, luminary,” an agent-noun on φῶς that ordinary Greek prose barely uses; the LXX made it its technical word for the heavenly bodies. MT מְאֹרֹת (“lights”) becomes two named office-holders: τὸν φωστῆρα τὸν μέγαν εἰς ἀρχὰς τῆς ἡμέρας and τὸν φωστῆρα τὸν ἐλάσσω εἰς ἀρχὰς τῆς νυκτός — sun and moon as light-bearers appointed to rule the day’s and night’s beginnings, the way an astronomer would describe instruments rather than objects of cult. τοὺς ἀστέρας is added on almost lightly, as a third class of the same luminous furniture. Found n=5 in LXX 1-39: the creation verses here and Daniel 12:3, where the wise shine “as the φωστῆρες of the firmament” — the word’s one later LXX life returns it from cosmology to resurrection-brightness.</p>"
+    },
+    {
+      "c": 1,
+      "v": 21,
+      "wid": 446,
+      "id": "G1",
+      "note": "<p><b>κήτη</b> — κῆτος, “sea-monster, enormous sea-creature,” Greek’s word for whale-size beasts of the deep. MT הַתַּנִּינִם הַגְּדֹלִים (“the great tanninim”) is kept in full: τὰ κήτη τὰ μεγάλα retains the adjective, so the awe the Hebrew carried in tanninim is carried by the creature-word itself while τὰ μεγάλα preserves the superlative. A Greek reader hears not mythic dragons but enormous real animals — demystified, yet still the largest of God’s works, made alongside the ψυχὴν ζῴων ἑρπετῶν and πᾶν πετεινὸν πτερωτὸν of the same sentence. Found n=9 in LXX 1-39: besides here, Job’s leviathan-texts (Job 3:8 and 26:12, where the sea-god’s monsters become κήτη of sheer creaturely size) and Jonah 2:1, where the great fish that receives the runaway prophet is a κῆτος — the same word now serving the book of a swallowed man rather than a creation-catalogue.</p>"
+    },
+    {
+      "c": 1,
+      "v": 26,
+      "wid": 568,
+      "id": "G1",
+      "note": "<p><b>ὁμοίωσιν</b> — ὁμοίωσις, “likeness, assimilation, being-made-like.” Genesis renders the MT doublet צֶלֶם דְּמוּת as a Greek doublet, κατ᾿ εἰκόνα ἡμετέραν καὶ καθ᾿ ὁμοίωσιν, and the distinction matters: εἰκών is the concrete, portrait-ish word for an image, ὁμοίωσις the more abstract, philosophical word for being-made-like — the term Greek ethics used for the human goal of becoming like the divine. The possessive ἡμετέραν is the solemn literary-Attic form beside ἡμῶν, a register-marking choice that dignifies the divine council’s speech. Found n=7 in LXX 1-39, of which five are the vision-likenesses of Ezekiel and Daniel (e.g. Ezek 1:10 and 10:22, the ὁμοίωσιν προσώπου of cherub-faces) — so Gen 1:26’s use is unique: the one place the word carries theology rather than simile, and the pair it forms with εἰκών here is what the NT’s image-language (Rom 8:29’s συμμόρφους τῆς εἰκόνος, passingly) takes for granted.</p>"
+    },
+    {
+      "c": 2,
+      "v": 7,
+      "wid": 881,
+      "id": "G1",
+      "note": "<p><b>ἐνεφύσησεν</b> — ἐμφυσάω, “breathe into,” a compound that ordinary Greek uses of breathing into things — flutes, fires, and persons. MT וַיִּפַּח (“he blew”) is neutral; the Greek preposition ἐν- inside the verb makes the animation an in-breathing: ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς, “breathed-into his face a breath of life,” and the dust-figure (ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς — the potter’s verb πλάσσω on χοῦν, “dirt-powder”) becomes εἰς ψυχὴν ζῶσαν, “into a living soul” — the classic Greek phrase for ensoulment. Found n=6 in LXX 1-39 — and the next famous use is Ezekiel 37:9, where breath is called into the dry-bones army; John 20:22’s ἐνεφύσησεν on the risen Jesus is famously modelled on this verse. Both later scenes re-run Genesis’ animation-grammar: life is received by being breathed in, not generated up from matter.</p>"
+    },
+    {
+      "c": 3,
+      "v": 8,
+      "wid": 1449,
+      "id": "G1",
+      "note": "<p><b>δειλινόν</b> — δειλινός, “of the evening, at eventide,” from δείλη, the poetic word for afternoon’s cool end. MT reads לְרוּחַ הַיּוֹם, “in the wind/breeze of the day”; the translator does not render רוּחַ as πνεῦμα or ἄνεμος here at all, but resolves the Hebrew phrase into an evening-adjective — ἀκούσασαν δὲ τὴν φωνὴν κυρίου τοῦ θεοῦ περιπατοῦντος ἐν τῷ παραδείσῳ τὸ δειλινόν — “they heard the voice of the Lord God walking in the paradise at eventide.” This is one of the Bible’s most influential interpretive choices: the “cool of the day” of centuries of translations is Greek, not Hebrew. Found n=6 in LXX 1-39, the rest in the evening-sacrifice formulas of Exodus 29:39, 41 and their narrative parallels — the same late-afternoon hour at which God walks in this garden, a priest offers in those temples, and a sinner now hides.</p>"
+    },
+    {
+      "c": 3,
+      "v": 14,
+      "wid": 1572,
+      "id": "G1",
+      "note": "<p><b>ἐπικατάρατος</b> — ἐπικάταρατος, “cursed-above, accursed beyond (others).” MT has only אָרוּר, “cursed”; the prefixed ἐπ- carries the superlative force of the Hebrew clause as the adjective itself: ἐπικατάρατος σὺ ἀπὸ πάντων τῶν κτηνῶν — “you are cursed beyond all the cattle,” with the body-curse of ἐπὶ τῷ στήθει σου καὶ τῇ κοιλίᾳ (“on your breast and belly you shall go”) spelling out the serpent’s crawl. This intensive compound became the LXX’s standard word for a standing curse on persons or things. Found n=41 in LXX 1-39 — the Deuteronomy 27:15-26 covenant-curse catalogue and Deuteronomy 28 supply about a fifth, Joshua 6:26 curses Jericho’s rebuilder, and Malachi 1:14 curses the deceiver — and here, where the serpent is the first creature ever named ἐπικατάρατος: the first use from which all the others take their force.</p>"
+    },
+    {
+      "c": 3,
+      "v": 15,
+      "wid": 1633,
+      "id": "G1",
+      "note": "<p><b>πτέρναν</b> — πτέρνα, “heel.” The protoevangelium keeps the body-parts exact while shifting the verbs: αὐτὸς σου τηρήσει κεφαλήν, καὶ σὺ τηρήσεις αὐτοῦ πτέρναν — “he will watch your head, and you will watch his heel” — where MT has the enigmatic שׁוּף. Τηρέω is the LXX’s verb for keeping commandments and standing guard; the serpent’s strike becomes an ambush-watching for the vulnerable lower body, and the woman’s σπέρμα (kept as σπέρμα in both σπέρματός σου and σπέρματος αὐτῆς) gives the enmity a seed-line rather than a species. Found n=6 in LXX 1-39: also Jacob’s birth-grasp at 25:26 (born holding the heel), and Dan’s serpent-blessing in 49:17 (a serpent-bite at the horse’s heels). The heel is deliberately retained so that the Hebrew עָקֵב-name-pun can still be heard in Greek when 25:26 and 27:36 recur to it with πτερνίζω (“supplant by the heel”).</p>"
+    },
+    {
+      "c": 3,
+      "v": 18,
+      "wid": 1707,
+      "id": "G1",
+      "note": "<p><b>τριβόλους</b> — τρίβολος, “thistle, burr-weed,” literally a “triple-pointed” weed — the agronomists’ word for the plant that clings to clothes and punctures feet. MT pairs קוֹץ וְדַרְדַּר; the Greek pairs ἀκάνθας with τριβόλους, so the land will sprout for the man a matched pair of pests: ἀκάνθας καὶ τριβόλους ἀνατελεῖ σοι, καὶ φάγῃ τὸν χόρτον τοῦ ἀγροῦ — “thorns and thistles shall it sprout for you, and you shall eat the herb of the field.” Ἀνατελεῖ (“will make-sprout”) is the growth-verb of Genesis 1’s earth bringing-forth, so creation-verbs now serve the curse: the ground’s fertility turns against the tiller who was its commissioned worker. Found n=4 in LXX 1-39: besides here, Proverbs 22:5 (thistles and snares in the way of the perverse), 2 Kingdoms 12:31 — where David’s Ammonite captives are set under the iron τριβόλοις, the tool-word returned as instrument of judgment — and Hosea 10:8, the field ruined to thistles: wherever the word recurs, discipline has failed where growth belonged.</p>"
+    },
+    {
+      "c": 5,
+      "v": 1,
+      "wid": 2387,
+      "id": "G1",
+      "note": "<p><b>βίβλος</b> — βίβλος, “scroll, book,” the word that named Byblos’ papyrus trade and, through Latin biblia, eventually “the Bible” itself. Αὕτη ἡ βίβλος γενέσεως ἀνθρώπων — “This is the book of the origin of men” — is the first “book” of Greek scripture: Adam’s TOLEDOTH (“generations”) is presented as a written register, not a told story. The collocation is famous for good reason: the NT’s first line — βίβλος γενέσεως Ἰησοῦ Χριστοῦ (Matt 1:1) — deliberately re-uses this exact two-word phrase, declaring its story the new generations-book. Found n=12 in LXX 1-39, nearly all in registry-language: a second βίβλος at Gen 2:4 (the becoming of heaven and earth), the law-book of Joshua 1:8 (“this book of the law”), the law-scroll of 2 Chronicles 17:9, Jeremiah’s dictated scroll and its sequel-chapter (Jer 36), the books opened at Daniel’s throne (Dan 7:10; 9:2), the book of the living and its blotting-out (Ps 68:29; Exod 32:32-33) — the word keeps its meaning in the neighborhood of archives.</p>"
+    },
+    {
+      "c": 6,
+      "v": 5,
+      "wid": 2995,
+      "id": "G1",
+      "note": "<p><b>ἐπιμελῶς</b> — ἐπιμελῶς, “diligently, attentively, with care” (the adverb of ἐπιμελής, the person who gives a thing close attention). MT says only “all the day” for the heart’s evil-devising; the Greek adds a whole register of deliberate application: πᾶς τις διανοεῖται ἐν τῇ καρδίᾳ αὐτοῦ ἐπιμελῶς ἐπὶ τὰ πονηρὰ πάσας τὰς ἡμέρας — “every one is planning in his heart, attentively, toward the wicked things, every day.” The word makes evil-practice a full-time devotion — the dark twin of the later confession-idiom of seeking God with the whole heart. Found n=6 in LXX 1-39: also at Gen 8:21, after the flood, where the same adverb returns to the same diagnosis (“the imagination of the heart of the man is evil, carefully, from his youth” — the flood changed the world, not the heart), and in the temple-letters of 1 Esdras 6, where “diligently” does the work of obedience. See the ἐνεθυμήθη note at 6:6 for the God-side answer.</p>"
+    },
+    {
+      "c": 6,
+      "v": 6,
+      "wid": 3003,
+      "id": "G1",
+      "note": "<p><b>ἐνεθυμήθη</b> — ἐνθυμέομαι, “to brood over in one’s mind, ponder, be inwardly stirred” (from θυμός, the chest-seat of feeling: literally “think-in-the-bosom”). Καὶ ἐνεθυμήθη ὁ θεὸς ὅτι ἐποίησεν τὸν ἄνθρωπον ἐπὶ τῆς γῆς, καὶ διενοήθη — “and God pondered that he had made man on the earth, and deliberated.” MT וַיִּתְעַצֵּב (“he grieved to his heart”) is pain-language; the Greek recasts the grief as thought, a weighing — and the second verb διενοήθη keeps the deliberation open. The verb-pair mirrors v. 5 exactly: human hearts διανοεῖται ἐπιμελῶς (“plan attentively”) toward evil, and the divine heart answers with ἐνθύμησις and διάνοια — a mirror of interiority that Greek philosophy made its own. Found n=7 in LXX 1-39, the rest in scenes of inward thinking — Deuteronomy’s captive-law reflections, Isaiah’s Assyrian who “does not think so” (10:7), Ezekiel — always the word for thought working inside a bosom.</p>"
+    },
+    {
+      "c": 8,
+      "v": 22,
+      "wid": 4409,
+      "id": "G1",
+      "note": "<p><b>ἔαρ</b> — ἔαρ, “spring,” the classical Greek season-word (the ancestor of modern Greek Eiar). The Noahic guarantee strings four paired opposites across the year: πάσας τὰς ἡμέρας τῆς γῆς, σπέρμα καὶ θερισμός (sowing and harvest — the agricultural book-ends), ψῦχος καὶ καῦμα (chill and swelter — ψῦχος is the sharp frost-cold, καῦμα heat as fever-burn), θέρος καὶ ἔαρ, ἡμέραν καὶ νύκτα, οὐ καταπαύσουσιν — “they shall not cease.” The one surprise is the last seasonal pair: MT has קַיִץ וָחֹרֶף, “summer and winter,” but the Greek resolves the old agricultural doublet חֹרֶף (the cold sowing-season’s end, the winter-ploughing word) as “spring” — so heaven’s rhythm is heard as a cycle that returns anew, rather than a polarity that hardens. Found n=4 in LXX 1-39: the rest of the uses sit in the same sensory register — first-ripe season, harvest-and-year imagery — so the word never loses its horticultural specificity.</p>"
+    },
+    {
+      "c": 9,
+      "v": 6,
+      "wid": 4539,
+      "id": "G1",
+      "note": "<p><b>εἰκόνι</b> — εἰκών, “image, portrait.” The blood-law’s ground clause: ὁ ἐκχέων αἷμα ἀνθρώπου ἀντὶ τοῦ αἵματος αὐτοῦ ἐκχυθήσεται, ὅτι ἐν εἰκόνι θεοῦ ἐποίησα τὸν ἄνθρωπον — “whoever sheds man’s blood, in place of his blood shall it be shed, for in the image of God I made the man.” The instrumental dative (ἐν εἰκόνι) is the medium in which the man was made, and it links back deliberately across the flood to 1:26’s κατ᾿ εἰκόνα (and 5:1’s κατ᾿ εἰκόνα θεοῦ, in the TOLEDOTH heading): the translator builds an unbroken εἰκών-argument in three verses — creation (1:26), register (5:1), murder-law (9:6) — so that bloodshed is always an act against the divine portrait. εἰκών is found n=31 in LXX 1-39, more than half in Daniel 2-3, where it is the statue-εἰκών of Nebuchadnezzar’s dream and the idol-image of the furnace — the word of made-images consecrated to the one unmade Image, the human.</p>"
+    },
+    {
+      "c": 11,
+      "v": 7,
+      "wid": 5559,
+      "id": "G1",
+      "note": "<p><b>συγχέωμεν</b> — συγχέω, “pour together, stir into confusion,” the vivid compound of χέω (“pour”) plus σύν: languages are not merely “confounded” (MT נָבְלָה) but mixed like liquids poured into one vessel so they can no longer be separated. Δεῦτε καὶ καταβάντες συγχέωμεν ἐκεῖ αὐτῶν τὴν γλῶσσαν, ἵνα μὴ ἀκούσωσιν ἕκαστος τὴν φωνὴν τοῦ πλησίον — “Come, and going down let us pour together their language, that they not each hear the voice of his neighbor” — the divine hortative δεῦτε matches the builders’ own plural plans, and the result-clause centers on hearing, Babel’s real casualty. The name Βαβυλών then sounds like the act of the verb when 11:9 repeats it — “because there the Lord poured-together (συνέχεε) the language of all the earth.” Found n=10 in LXX 1-39, mostly liquid-and-mixture contexts (mingling wine, pouring water, mingling peoples in judgment-sayings) — so its one narrative-theological use is this, the mixed-out moment of human speech.</p>"
+    },
+    {
+      "c": 11,
+      "v": 30,
+      "wid": 5973,
+      "id": "G1",
+      "note": "<p><b>ἐτεκνοποίει</b> — τεκνοποιέω, “to make children, child-produce,” a compound on τέκνον (“child”) plus ποιέω (“make”), with the plain, workmanlike ring of a craft-word. The Sarai clause is stark and small: Καὶ ἦν Σαρα στεῖρα, καὶ οὐκ ἐτεκνοποίει — “Sarai was barren, and was not child-making.” Where MT says simply לֹא יָלְדָה (“she had not borne”), the Greek negates an activity — as though motherhood were a trade she was impeded from plying. That matters because childmaking is the substance of the promise itself: every seed-promise of Genesis 12, 15, 17 runs through this verb’s family, so the barrenness is stated as the obstacle to a productivity the narrative is built to reverse. Found n=7 in LXX 1-39: also Gen 16:2 (Abram’s Hagar-plan turns on the same trade-verb) and 30:3 (“she shall child-make upon my knees”), and Isaiah 65:23’s promise of the renewed earth (“they shall not labor in vain, nor make children for trouble”).</p>"
+    },
+    {
+      "c": 12,
+      "v": 3,
+      "wid": 6093,
+      "id": "G1",
+      "note": "<p><b>ἐνευλογηθήσονται</b> — ἐνευλογέω, “bless in, bless from-within (someone),” an ἐν-compound passive only the LXX uses of this promise-family. For MT’s reflexive הִתְבָּרְכוּ (“bless themselves by you”), the Greek keeps the in-ness: ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς — “all the tribes of the earth shall be blessed-in you” — Abraham as medium in whom the blessing happens, not merely its occasion. The verse’s grammar is a ladder of reciprocation: εὐλογήσω τοὺς εὐλογοῦντάς σε (“I will bless the blessing-you-people”), τοὺς καταρωμένους σε καταράσομαι (“the cursing-you ones I will curse” — καταράομαι in the same strengthened middle the curse-law of Deut 27 uses), and then the compound ἐνευλογηθήσονται — the blessing that cannot be produced by the curse-people because it goes out from Abraham. Found n=7 in LXX 1-39, of which four are the re-given patriarch-promise (18:18, 22:18, 26:4, 28:14) — the covenant-conduit verb.</p>"
+    },
+    {
+      "c": 15,
+      "v": 10,
+      "wid": 7551,
+      "id": "G1",
+      "note": "<p><b>ἀντιπρόσωπα</b> — ἀντιπρόσωπος, “facing, front-to-front” (literally “opposite-faced”; later the word for an official representative who stands before another). The covenant-cutting scene is made spatial: ἔλαβεν δὲ αὐτῷ πάντα ταῦτα καὶ διεῖλεν αὐτὰ μέσα, καὶ ἔθηκεν αὐτὰ ἀντιπρόσωπα ἀλλήλοις — “he took all these and cut them through the middle, and set them opposite one another” — τὰ δὲ ὄρνεα οὐ διεῖλεν, “but the birds he did not cut,” for the birds stay whole as witnesses rather than covenant-parties. The halves, set face-to-face across the blood-lane, answer Hebrew’s בֵּין הַגְּזָרִים, “between the pieces” — and the Greek says it with a picture-word: two rows staring at each other, the walkway between them waiting for the torch-and-furnace of v. 17 to pass. Found n=6 in LXX 1-39: also in the tabernacle-curtain instructions of Exodus 26:3-5, where curtains are set ἀντιπρόσωπα ἑνὶ ἀλλήλοις to loop together — the same face-to-face joining, this time of sanctuary fabric rather than covenant flesh.</p>"
+    },
+    {
+      "c": 15,
+      "v": 16,
+      "wid": 7647,
+      "id": "G1",
+      "note": "<p><b>οὔπω</b> — οὔπω, “not yet,” the small adverb that turns a promise into a clock. Τετάρτη δὲ γενεὰ ἀποστραφήσονται ὧδε — “in a fourth generation they shall turn back here” — οὔπω γὰρ ἀναπεπλήρωνται αἱ ἁμαρτίαι τῶν Αμορραίων, ἕως τοῦ νῦν — “for the sins of the Amorites are not-yet filled-up, until this day.” The delay is measured in moral accounting: Canaan’s judgment waits because an account of sin (ἁμαρτίαι) is still being compiled toward a quota (ἀναπεπλήρωνται is the perfect of ἀναπληρόω, “fill up to the brim” — the verb of ship-loading and debt-settling) — so the perfect says the account is near-full while οὔπω holds the border. This is Scripture’s clearest “patience-for-a-people-not-yet-filled” clause, the grammar underneath the later “the Lord is not slack… but longsuffering” logic of the NT, passingly. Found n=5 in LXX 1-39, all in narrative dialogue — always the word for a held-off until a stated fullness.</p>"
+    },
+    {
+      "c": 15,
+      "v": 17,
+      "wid": 7669,
+      "id": "G1",
+      "note": "<p><b>καπνιζόμενος</b> — καπνίζω, “to smoke, to be wrapped in smoke.” The theophany that walks: ἐπεὶ δὲ ἐγίνετο ὁ ἥλιος πρὸς δυσμαῖς φλὸξ ἐγένετο, καὶ ἰδοὺ κλίβανος καπνιζόμενος καὶ λαμπάδες πυρός, αἳ διῆλθον ἀνὰ μέσον τῶν διχοτομημάτων τούτων — “a flame came, and behold, a smoking furnace and fiery torches, which went through between these cut-halves.” Κλίβανος is the baker’s or potter’s oven (the word of Egypt’s kilns and of Sinai’s furnace-imagery), and the middle participle καπνιζόμενος makes it alive with heat and smoke; λαμπάδες are flickering torches, plural, not one beam. The picture: a furnace-house on the move, passing between the pieces God set for Abram — the covenant-walker is the smoke-source himself. Found n=7 in LXX 1-39, the rest in smoke of awe and judgment: Sinai’s smoking mountain (Exod 19:18) and the people trembling before it (20:18), Isaiah’s smoldering lamp-wick that is not quenched (42:3), and the psalms’ smoke-of-wrath — the word keeps its furnace-heat wherever it recurs.</p>"
+    },
+    {
+      "c": 17,
+      "v": 12,
+      "wid": 8341,
+      "id": "G1",
+      "note": "<p><b>ἀργυρώνητος</b> — ἀργυρώνητος, “bought with silver,” a commercial compound (ἀργύριον, “silver,” plus ὠνέομαι, “buy” — the market-verb whose noun ὠνή is the “price”). The circumcision command reaches two kinds of non-kin male: ὁ οἰκογενὴς τῆς οἰκίας σου (“the house-born one of your house” — slavery by birth) καὶ ὁ ἀργυρώνητος ἀπὸ παντὸς υἱοῦ ἀλλοτρίου (“the silver-bought one from every foreign son,” ὃς οὐκ ἔστιν ἐκ τοῦ σπέρματός σου, “who is not of your seed”). The covenant-sign’s reach is defined entirely in the grammar of the household economy — purchase and birth as the two entries into a patriarchal house, and circumcision as the third, overriding both (παιδίον ὀκτὼ ἡμερῶν, the eighth-day rule, governs all alike). Found n=5 in LXX 1-39: this verse, its 17:13 and 17:23, 17:27 parallels, and Exodus 12:44, where the passover’s table similarly reaches the ἀργυρώνητος — the same silver-bought-and-circumcised logic at both covenant-nights.</p>"
+    },
+    {
+      "c": 24,
+      "v": 22,
+      "wid": 12821,
+      "id": "G1",
+      "note": "<p><b>δραχμὴν</b> — δραχμή, “drachma,” the standard Attic silver coin (from δρασσομαι, “to grasp” — a fistful, fit in the palm; six obols). The servant’s betrothal-gifts: ἔλαβεν ὁ ἄνθρωπος ἐνώτια χρυσᾶ, ἀνὰ δραχμὴν ὁλκῆς — “the man took golden earrings, a drachma in weight each” (ὁλκή is the scale- and anchor-word of “drag-weight”) — καὶ δύο ψέλια ἐπὶ τὰς χεῖρας αὐτῆς (two twisted arm-rings: ψέλιον, the obscure ornament-word, ten of gold by ὁλκή). MT בֶּקַע is the half-shekel weight; the translator converts a patriarchal-era weight into the nearest Hellenistic coin-unit, so a Greek reader prices the gift in his own bazaar-coinage — the first currency-word of Genesis. Found n=2 in LXX 1-39: here, and in the census-tax of Exodus 39:3, where the same coin is the ransom-portion — δραχμὴ μία τῇ κεφαλῇ, one drachma per head, half the holy shekel — so the fistful-coin prices a bride’s ornaments in Genesis and a soul’s registration in Exodus.</p>"
+    },
+    {
+      "c": 24,
+      "v": 63,
+      "wid": 13736,
+      "id": "G1",
+      "note": "<p><b>ἀδολεσχῆσαι</b> — ἀδολεσχέω, “to chat, to prattle,” from ἀδολέσχης, the “gossiper,” literally one that talks on and on — a comic-rhetorical word in Aristophanes and Plato’s descriptions of idle talkers. Ἐξῆλθεν Ισαακ ἀδολεσχῆσαι εἰς τὸ πεδίον τὸ πρὸς δείλης — “Isaac went out to talk in the field toward evening” — while MT has לָשׂוּחַ בַּשָּׂדֶה, “to meditate in the field.” The Greek makes Isaac’s solitude audible: a murmuring of speech where Hebrew had silent prayer. Interpretations divide between idle chattering (a translator’s down-sizing of the patriarch) and spoken prayer or lament (some Greek readers took לשׂוח as uttering aloud — ἀδολεσχέω could cover that too); the verse gives him only ἀναβλέψας after it — he looks up from the talking and sees camels. Found n=10 in LXX 1-39, every other occurrence in the Psalms: the slanderers’ tongue-scenes (Ps 68:13, 76:4-13) and Psalm 118’s attending to God’s words (118:15, 23, 27, 48, 78) — so Isaac alone in narrative inherits a word otherwise the property of busy mouths: his piety has a sound.</p>"
+    },
+    {
+      "c": 25,
+      "v": 22,
+      "wid": 14214,
+      "id": "G1",
+      "note": "<p><b>ἐσκίρτων</b> — σκιρτάω, “to leap, skip,” the prancing verb of young animals and of exulting feet — the joy-leaping of psalms of rescue, and Malachi 3:20, where the delivered “shall go out and skip like stall-fed calves.” The twins in Rebekah’s womb: ἐσκίρτων δὲ τὰ παιδία ἐν αὐτῇ — “the children were skipping about inside her” — while MT says וַיִּתְרֹצֲצוּ, “they crushed-smothered each other” (from רצץ, “to pound”). The Greek changes a violent jostle into a lively dance: Rebekah’s first sensation of rivalry is almost athletic, and her response (εἰ οὕτως μοι μέλλει γίνεσθαι, ἵνα τί μοι τοῦτο; “if so it shall be with me, why is this?”) becomes a puzzled wonder rather than a cry of pain — ἐπορεύθη πυθέσθαι παρὰ κυρίου, she went to inquire of the Lord. Found n=5 in LXX 1-39. The verb is the same σκιρτάω of Luke 1:41, 44, where John leapt in Elizabeth’s womb — an echo this scene’s Greek almost certainly fed to Luke’s Greek.</p>"
+    },
+    {
+      "c": 25,
+      "v": 25,
+      "wid": 14286,
+      "id": "G1",
+      "note": "<p><b>πυρράκης</b> — πυρράκης, “flame-red” (from πυρρός, “fire-colored,” the adjective of embers; the -άκης suffix is a colloquial color-agent ending). Esau’s birth: ἐξῆλθεν δὲ ὁ υἱὸς ὁ πρωτότοκος πυρράκης ὅλος, ὡσεὶ δορὰ δασύς — “the first son came out flame-red, whole, like a hairy hide” — a simile of three vivid words: the color-adjective πυρράκης, δορά (the hide/skin of a flayed animal — the butcher’s word, not the human σάρξ), and δασύς (“shaggy,” the botanist’s word for hairy-edged leaves). A Greek reader meets a newborn wrapped as it were in his own animal-pelt, red as a hide from the hide-market: the look that earns the birth-names Esau and Edom (“red”) and the prophetic echo of Edom’s red clothing in later oracles. Found n=3 in LXX 1-39 — here and in Zechariah’s red-horse visions, where the same fire-colored word colors the apocalyptic riders — so the red that names the brother-nation and the red of judgment-horses share a word.</p>"
+    },
+    {
+      "c": 25,
+      "v": 27,
+      "wid": 14342,
+      "id": "G1",
+      "note": "<p><b>ἄπλαστος</b> — ἄπλαστος, “unmolded, hence plain, simple, guileless” — literally “without-shaping,” the negative of the potter’s πλάσσω (the very verb that made Adam from χοῦν in Gen 2:7). The twins are characterized in contrasting single words: Ἦν Ησαυ ἄνθρωπος εἰδὼς κυνηγεῖν, ἄγροικος (“a man knowing how to hunt, rustic” — ἄγροικος is literally “field-dwelling,” with the shade of “boorish” that the word carries in comedy) — Ιακωβ δὲ ἦν ἄνθρωπος ἄπλαστος, οἰκῶν οἰκίαν (“Jacob was a plain man, dwelling in tents”). MT תָּם (“blameless, wholesome”) is heard in ἄπλαστος as unshaped-by-guile — a word about what has not been worked-on, fitting the indoor brother whom the outdoor brother’s shaping world will prey upon (and whom he himself will later out-shape). Found n=1 in LXX 1-39 — a hapax in Greek scripture, and its only occurrence lands on the man whose whole story runs on the difference between what is plain and what is played-plain.</p>"
+    },
+    {
+      "c": 27,
+      "v": 1,
+      "wid": 15216,
+      "id": "G1",
+      "note": "<p><b>ἠμβλύνθησαν</b> — ἀμβλύνω, “to blunt, dull” — the blacksmith’s verb for taking an edge off a blade, and the rhetorician’s verb for dulling an argument’s point. Isaac’s eyes: ἐγένετο δὲ μετὰ τὸ γηρᾶσαι Ισαακ καὶ ἠμβλύνθησαν οἱ ὀφθαλμοὶ αὐτοῦ τοῦ ὁρᾶν — “after Isaac grew old, his eyes were blunted so that he could not see.” Where MT has כָּהָה, “dimmed/faded,” the Greek chose the world of edged tools: sight as an edge gone slack. The aorist passive keeps the agency unspecified — age or infirmity — and the passive stage-manages the deception about to exploit the dulling (the garment-sniffing test of vv. 21-27 that follows is conducted entirely on blunted eyes). Ἀμβλύνω is a hapax in LXX 1-39 (n=1) — Greek scripture uses the blunting-verb only once, precisely where a patriarch’s blindness becomes the hinge of the whole inheritance-story.</p>"
+    },
+    {
+      "c": 27,
+      "v": 36,
+      "wid": 15962,
+      "id": "G1",
+      "note": "<p><b>ἐπτέρνικεν</b> — πτερνίζω, “to trip by the heel, supplant,” a verb built on πτέρνα, the heel — so the Hebrew pun (Jacob from עָקֵב, “heel”; עָקַב, “to outdo-by-the-heel”) is kept audible in Greek. Esau keeps the wordplay alive: δικαίως ἐκλήθη τὸ ὄνομα αὐτοῦ Ιακωβ, ἐπτέρνικεν γάρ με ἤδη δεύτερον — “rightly is he named Jacob, for he has already twice heeled me” — τοῦτο τά τε πρωτοτόκιά μου εἴληφεν, καὶ νῦν εἴληφεν τὴν εὐλογίαν μου — “this one took my birth-rights, and now he has taken my blessing” — and the father-plea (οὐχ ὑπελίπω μοι εὐλογίαν, πάτερ; “have you not left me a blessing, father?”) makes the εὐλογία the second heel-grip of a brotherhood told in one verb. Found n=7 in LXX 1-39, the rest in the heel-and-shame imagery of prophetic judgment-sayings — so the supplanting-verb’s whole force in Greek scripture belongs to Jacob’s name being true twice.</p>"
+    },
+    {
+      "c": 28,
+      "v": 12,
+      "wid": 16491,
+      "id": "G1",
+      "note": "<p><b>κλίμαξ</b> — κλῖμαξ, “ladder, stairway, ramp,” the practical word of Greek siege-work and sea-boarding; n=3 in LXX 1-39. Jacob’s dream is engineered: καὶ ἐνυπνιάσθη, καὶ ἰδοὺ κλίμαξ ἐστηριγμένη ἐν τῇ γῇ, ἧς ἡ κεφαλὴ ἀφικνεῖτο εἰς τὸν οὐρανόν — “a ladder firmly set on the earth, whose head kept arriving to heaven” — the participle ἐστηριγμένη (“having been made firm,” the settle-verb of the στερεό-root that built the firmament in Gen 1:6 — the same root-word family) makes it a planted ramp rather than a leaning prop, and the imperfect ἀφικνεῖτο (“was arriving,” durative) keeps the arrival continuous: the top never lands, it keeps touching. Οἱ ἄγγελοι τοῦ θεοῦ ἀνέβαινον καὶ κατέβαινον ἐπ᾿ αὐτῆς — the climbing imperfects, ascending and descending — are the picture of a sky with traffic. The scene then names the place: this stone-pillow is the house of God and the gateway of heaven (28:17). Its NT inheritance, passingly, is John 1:51’s “angels ascending and descending upon the Son of Man” — the ramp rerouted onto a person.</p>"
+    },
+    {
+      "c": 30,
+      "v": 11,
+      "wid": 17696,
+      "id": "G1",
+      "note": "<p><b>τύχῃ</b> — τύχη, “fortune, luck” — the word that, personified, was Tyche, the goddess of Hellenistic cities with her wheel and cornucopia. Leah’s birth-cry for Zilpah’s son: Καὶ εἶπεν Λεια, ἐν τύχῃ — “And Leah said, With fortune!” — καὶ ἐπωνόμασεν τὸ ὄνομα αὐτοῦ Γαδ, “and she named his name Gad.” MT בְּגַד comes from the luck-root (בגד, “good fortune” — cognate with Ugaritic gd, “Fortune”); the translator hears it as the Greek goddess’s own word — a remarkable Hellenization inside a tribal genealogy, in the very mouth of a matriarch: Israel’s census-name explained by the luck-word of Greek street-speech. Found n=3 in LXX 1-39 — strikingly Isaiah 65:11, where God indicts those who “prepare a table for Fortune (τῇ τύχῃ),” the divinized luck-word — so Gad, named at a birth, carries through Greek scripture the name of the thing nations worship, here held inside the covenant’s household story.</p>"
+    },
+    {
+      "c": 30,
+      "v": 14,
+      "wid": 17742,
+      "id": "G1",
+      "note": "<p><b>μανδραγόρου</b> — μανδραγόρας, “mandrake,” the ancient fertility-plant, in the compound folk-name μῆλα μανδραγόρου — “mandrake-apples” — the fruit’s little-apple name. The Greek is the pharmacologist’s word: μανδραγόρας in Theophrastus and Dioscorides is the plant of love-potions and womb-opening, a root shaped suggestively like a body and handled with great care for its narcotic strength. Ἐπορεύθη δὲ Ρουβην ἐν ἡμέραις θερισμοῦ πυρῶν (in the days of the wheat-harvest), καὶ εὗρεν μῆλα μανδραγόρου ἐν τῷ ἀγρῷ — “he found mandrakes in the field” — and the scene becomes a folk-medicine market: Rachel asks δός μοι τῶν μανδραγορῶν τοῦ υἱοῦ σου (“give me of your son’s mandrakes”), Leah bargains in nights for the roots (30:15-16), and God’s answer overrides both (30:17 — she conceives the same season). Found n=6 in LXX 1-39, all six in these Genesis verses plus one in the Song’s lovers’ garden (Song 7:14), where the lovers’ garden holds mandrakes too — the word keeps its aphrodisiac reputation wherever Greek scripture plants it.</p>"
+    },
+    {
+      "c": 30,
+      "v": 37,
+      "wid": 18261,
+      "id": "G1",
+      "note": "<p><b>ἐλέπισεν</b> — λέπιζω, “to strip bark off,” from λέπιον, a bark-flake. Jacob’s breeding trick becomes a wood-worker’s operation: ἔλαβεν δὲ ἑαυτῷ Ιακωβ ῥάβδον στυρακίνην χλωρὰν καὶ καρυίνην καὶ πλατάνου — “a rod of storax, green, and of walnut, and of plane-tree” — καὶ ἐλέπισεν αὐτὰς Ιακωβ, λεπίσματα λευκὰ, περισύρων τὸ χλωρόν — “and Jacob peeled them, white bark-flakes, drawing off the green,” so that ἐφαίνετο δὲ ἐπὶ ταῖς ῥάβδοις τὸ λευκὸν, ὃ ἐλέπισεν, ποικίλον — “the white that he had peeled showed variegated on the rods.” The three wood-names are Greek dendrology: στυρακίνη is the storax-shrub, καρύνη the walnut, πλατάνου the plane-tree — for MT’s לִבְנֶה (“white poplar”), which loses its species-name but keeps its whiteness distributed over the operation itself: white flakes, white showing, the peeling white-noise pattern (ποικίλον is the pattern-word of woven cloth). Found n=3 in LXX 1-39, all three in this peeling scene (30:37-38) — a whole mini-vocabulary of bark-craft that exists in Greek scripture for one breeding-trick.</p>"
+    },
+    {
+      "c": 31,
+      "v": 7,
+      "wid": 18549,
+      "id": "G1",
+      "note": "<p><b>παρεκρούσατό</b> — παρακρούω, “to trick, cheat, beguile” — literally “strike-aside,” the word Greek writers used for sliding a verdict or a judgment off course (its noun παράκρουσις is the sophists’ art of misleading an audience’s ear). Jacob’s complaint to the herds: Ὁ δὲ πατὴρ ὑμῶν παρεκρούσατό με, καὶ ἤλλαξεν τὸν μισθόν μου, τῶν δέκα ἀμνῶν — “your father cheated me and changed my wage against the ten lambs” — καὶ οὐκ ἔδωκεν αὐτῷ ὁ θεὸς κακοποιῆσαί με, “and God did not allow him to hurt me.” Laban’s fraud is heard as a forensic irregularity, an offense against a deal rather than a mere unkindness: μισθός is the hired worker’s wage, and the trick-verb gives Laban’s accounting the sound of a misdeed Greek courts adjudicate — an ear-deceit, a slidden judgment. Found n=1 in LXX 1-39 — a hapax: the trickery-word appears once in Greek scripture, exactly where Jacob — himself the heel-supplanter of 27:36 — learns from experience what he had dealt out.</p>"
+    },
+    {
+      "c": 31,
+      "v": 47,
+      "wid": 19512,
+      "id": "G1",
+      "note": "<p><b>μαρτυρίας</b> — μαρτυρία, “testimony, the act of witnessing.” The cairn at Mizpah gets two names in two tongues: ἐκάλεσεν αὐτὸν Λαβαν, Βουνὸς τῆς μαρτυρίας (“Laban called it Heap-of-Witness,” translating the Aramaic יְגַר שָׂהֲדוּתָא); Ιακωβ δὲ ἐκάλεσεν αὐτὸν Βουνὸς μάρτυς — “but Jacob called it Heap-of-Witness” in the Greek form of his own Hebrew גַּלְעֵד — one pile of stones carrying both man’s language of witness: Laban’s Aramaic rendered into Greek, Jacob’s Hebrew rendered into the same Greek court-word. The monument between them is therefore a bilingual oath-table: each man swears by his own tongue’s god (31:53) over a heap of stones that speaks witness in both languages at once — the border-marker as a mutual cross-examination. Found n=6 in LXX 1-39; the word-family’s great honor in the Mosaic books is the “tent of the testimony” (σκηνὴ τοῦ μαρτυρίου), where the covenant’s witness is enshrined in sanctuary-architecture — here the testimony’s first Greek home is a pile of domestic boundary-stones.</p>"
+    },
+    {
+      "c": 32,
+      "v": 25,
+      "wid": 20187,
+      "id": "G1",
+      "note": "<p><b>ἐπάλαιεν</b> — παλαίω, “to wrestle,” the palaestra’s verb (πάλη is the wrestling-ground’s name, the third event of the Greek gymnasium, dust-grappling before spectators). Ὑπελείφθη δὲ Ιακωβ μόνος, καὶ ἐπάλαιεν ἄνθρωπος μετ᾿ αὐτοῦ ἕως πρωί — “Jacob was left alone, and a man was wrestling with him until dawn” — the whole night-long match told in a single durative imperfect of sport, as though the bout would not end at the referee’s call. MT אָבַק is the enigmatic “he wrestled/dusted” (from אָבָק, “dust-cloud” — the fight stirs the ground), and the Greek re-founds it in the gymnasium: the stranger wins by touching Jacob’s thigh-socket, and the loser limps off with a new name and a hip-scar. Ἄνθρωπος — just “a man” — keeps the identity in suspense until 32:30 names it the face of God. Found n=3 in LXX 1-39 — the wrestling-verb appears only in this scene and its v. 26 echo of the touched socket — so the one athletic contest in Greek scripture is a patriarch’s night-dawn match for a name and a blessing.</p>"
+    },
+    {
+      "c": 33,
+      "v": 14,
+      "wid": 20649,
+      "id": "G1",
+      "note": "<p><b>σχολὴν</b> — σχολή, “leisure, ease” — the Greek word for free-time whose later meaning “school” comes from discussion done in the hours one is free of labor; its adverbial idiom κατὰ σχολήν is the language of unhurried conduct. Jacob’s escort-plan: Προελθέτω ὁ κύριός μου ἔμπροσθεν τοῦ παιδός — “my lord shall go on before his servant” — ἐγὼ δὲ ἐνισχύσω ἐν τῇ ὁδῷ κατὰ σχολὴν τῆς πορεύσεως τῆς ἐναντίον μου, καὶ κατὰ πόδα τῶν παιδαρίων — “I will keep pace along the way at the ease-pace of the journey that is before me, and according to the foot of the children” — the convoy slowed to the stride of the smallest walker, the nursing flocks and the toddlers setting the tempo. Esau’s armed company can march; a household with children moves κατὰ σχολήν — peacemaking by logistics rather than by force. Found n=2 in LXX 1-39 — a rare word-pair in Greek scripture; the other use stands likewise in a context of unhurried conduct — so the school-word’s only Genesis appearance is a father negotiating pace for little feet.</p>"
+    },
+    {
+      "c": 34,
+      "v": 12,
+      "wid": 21009,
+      "id": "G1",
+      "note": "<p><b>φερνὴν</b> — φερνή, “bridal-gift, dower” — the Greek legal word for what a bridegroom provides for marriage (φερνή is the φ- of φέρω, “carry/bring”: the thing brought for the bride), a word of Hellenistic marriage-contracts. Shechem’s swollen offer through his father Hamor: πληθύνατε τὴν φερνὴν σφόδρα, καὶ δώσω καθότι ἂν εἴπητέ μοι — “multiply the dower very much, and I will give according to whatever you say to me” — and Dinah’s brothers answer with the circumcision-price that perverts the gift (34:15-24). MT מֹהַר is the same institution — the bride-price owed to the bride’s house (cf. Exod 22:16-17, where the seducer must pay the virgin’s מֹהַר); the translator gives it his era’s contract-vocabulary, so a Greek reader hears a marriage-settlement being negotiated — the very legal genre this violated deal belongs to. Found n=4 in LXX 1-39: also at Exodus 22:16 — “he shall pay silver according to the dower (φερνῆς) of virgins” — the same dower-word pricing the loss of virginity in the Israelite statute-book as in the Greek contract.</p>"
+    },
+    {
+      "c": 38,
+      "v": 17,
+      "wid": 23883,
+      "id": "G1",
+      "note": "<p><b>ἀρραβῶνα</b> — ἀρραβών, “pledge, earnest-payment” — a Greek word adopted from Phoenician, the merchant’s word for a deposit that binds buyer and seller until full payment: the ἀρραβών of the Greek papyri, the word the NT takes as “earnest of the Spirit” (2 Cor 1:22; 5:5; Eph 1:14, passingly). Tamar names her price not in goods but in commitment-pieces: ὁ δὲ εἶπεν, ἐγὼ σοι ἀποστελῶ ἔριφον αἰγῶν ἐκ τῶν προβάτων — “I will send you a kid of the goats from the flock” — ἡ δὲ εἶπεν, ἐὰν δῷς ἀρραβῶνα, ἕως τοῦ ἀποστεῖλαί σε — “if you will give a pledge, until you send it” — and the pledge becomes the seal-ring, the neck-cord and the staff (38:18). The kid never arrives; the three ἀρραβών-pieces do — and they become the forensic evidence that saves Tamar’s life in 38:25-26: Judah must recognize his own pledge. Found n=3 in LXX 1-39, all three in this scene (38:17, 18, 20) — the only earnest-money in Greek scripture belongs to the woman through whom Israel’s royal line runs.</p>"
+    },
+    {
+      "c": 40,
+      "v": 1,
+      "wid": 24772,
+      "id": "G1",
+      "note": "<p><b>ἀρχιοινοχόος</b> — ἀρχιοινοχόος, “chief cupbearer” — an ἀρχι-compound (the “head-” prefix of Greek titles) on οἰνοχόος, the wine-pourer whose duty was to taste the king’s cup before it reached the king’s mouth. Its pair in the same verse is ἀρχισιτοποιός — “chief bread-maker” (σιτοποιός, from σῖτος, “grain”): officer-of-the-cellar and officer-of-the-oven, a paired kitchen-administration. MT names מַשְׁקֶה and אֹפֶה (“cupbearer” and “baker”); the Greek gives the Egyptian palace a Hellenistic court’s staffing-list, exactly the titles a Ptolemaic household would carry — so the reader walks into the scene as into a Greek king’s service-corridor. Ἁμάρτεν ὁ ἀρχιοινοχόος τοῦ βασιλέως Αἰγύπτου καὶ ὁ ἀρχισιτοποιὸς τῷ κυρίῳ αὐτῶν, βασιλεῖ Αἰγύπτου — “the chief cupbearer of the king of Egypt and the chief baker sinned against their lord, the king of Egypt” — and their dream-share in ch. 40 becomes the hinge on which Joseph’s gift reaches the palace. Found n=8 in LXX 1-39, all in this chapter-pair (Gen 40-41), where the cupbearer’s memory-service (41:9-13) is the machinery of Joseph’s rise.</p>"
+    },
+    {
+      "c": 41,
+      "v": 8,
+      "wid": 25389,
+      "id": "G1",
+      "note": "<p><b>ἐξηγητὰς</b> — ἐξηγητής, “interpreter, expositor” — the expert who leads out (ἐξ, “out”) the meaning hidden in a sign: in Greek cities the professional reader of omens and dreams, the man who expounds for the council. Pharaoh summons πάντας τοὺς ἐξηγητὰς Αἰγύπτου καὶ πάντας τοὺς σοφοὺς αὐτῆς (“all the interpreters of Egypt and all its wise men”) — καὶ διηγήσατο αὐτοῖς Φαραω τὸ ἐνύπνιον — and no one can tell him its meaning; at 41:24 he reports the failed consultation: εἶπα οὖν τοῖς ἐξηγηταῖς, καὶ οὐκ ἦν ὁ ἀπαγγέλλων μοι — “I told it to the interpreters, and there was no one announcing to me,” the announcing-officers of ch. 40 unable to speak. For MT’s חַרְטֻמִּים (Egypt’s priest-magicians), the Greek chose a secular-professional word — Egypt’s answer is framed as a whole school of exposition that fails before one God-taught Hebrew; cf. the συγκρίνων of 41:15 (“one who unfolds has not been found”), the skill Pharaoh now knows Joseph has. Found n=3 in LXX 1-39: the two Genesis uses here, and once more in a wisdom-context of matters needing expounding.</p>"
+    },
+    {
+      "c": 41,
+      "v": 32,
+      "wid": 25851,
+      "id": "G1",
+      "note": "<p><b>δευτερῶσαι</b> — δευτερόω, “to do a second time, repeat,” from δεύτερος — a coined-looking interpreter’s word. Περὶ δὲ τοῦ δευτερῶσαι τὸ ἐνύπνιον Φαραω δίς — “as for the dream’s being second-timed to Pharaoh,” in the doubled sense the dream’s repetition itself — ὅτι ἀληθὲς ἔσται τὸ ῥῆμα τὸ παρὰ τοῦ θεοῦ, καὶ ταχυνεῖ ὁ θεὸς τοῦ ποιῆσαι αὐτό — “because the word from God shall be true, and God is hastening to do it.” Joseph turns the doubling itself into revelation: a repeated dream is God’s notarization of the matter, and the speed-word ταχυνεῖ (“will make-hasten,” from ταχύς) adds urgency to certainty — the two things a double-dream certifies, truth and imminence. For MT שָׁנָה (“repeated”), the Greek verb gives the repetition the shade of legal “seconding”: God seconded the motion, so it must pass. Found n=8 in LXX 1-39, mostly in judgment-oracles of “a second time” (the twice-struck cities of prophetic rhetoric, the double-seizure sayings) — the verb of redoubled acts, here doing hermeneutic work instead of destruction.</p>"
+    },
+    {
+      "c": 42,
+      "v": 1,
+      "wid": 26396,
+      "id": "G1",
+      "note": "<p><b>ῥᾳθυμεῖτε</b> — ῥᾳθυμέω, “to act like a ῥᾳθυμος, to be idle, easy-going” — the verb of the soft-spirited (ῥᾳ-, “easily,” plus θυμός, “spirit”: the man whose spirit yields to ease), the character Greek moralists loved to skewer. Jacob to the staring house: Ἰδὼν δὲ Ιακωβ ὅτι ἔστιν πρᾶσις ἐν Αἰγύπτῳ — “seeing that there is buying (πρᾶσις — the market word) to be had in Egypt” — εἶπεν τοῖς υἱοῖς αὐτοῦ, ἵνα τί ῥᾳθυμεῖτε; — “why are you loafing?” MT מַה־תִּרְאוּ (“why do you look at one another?”) reads the brothers as frozen; the translator reads them as lazy — a small interpretive move with real bite, making the scene a comic-sharp portrait of men staring at each other while the market opens without them. Found n=1 in LXX 1-39 — a hapax: the only idler-verb in Greek scripture opens the Joseph-reunion arc, the doorway of a plot in which the idle will have to travel, argue, weep and work.</p>"
+    },
+    {
+      "c": 42,
+      "v": 15,
+      "wid": 26623,
+      "id": "G1",
+      "note": "<p><b>ὑγίειαν</b> — ὑγίεια, “health, soundness” — the Greek medical word for the body’s right condition (ὑγιής, “healthy”; ὑγίεια is also the word for a life going right in Greek ethics). Joseph’s oath is a court-idiom: Ἐν τούτῳ φανεῖσθε, νὴ τὴν ὑγίειαν Φαραω — “by this you shall be tested: by the health of Pharaoh!” — the epic-solemn oath-particle νή pinned to the king’s living body: his soundness is the guarantor that can be sworn by, the way Hellenistic court-oaths were sworn by the king’s fortune and welfare. The testing is juridical by construction: the brothers must prove themselves under oath about the younger brother — an administration of suspicion rather than a trap. Found n=6 in LXX 1-39, the rest in body-and-ethics contexts of restored soundness (Proverbs’ health-sayings, e.g. Prov 3:8’s “health to your flesh”) — the word keeps its register of soundness wherever it recurs.</p>"
+    },
+    {
+      "c": 42,
+      "v": 23,
+      "wid": 26806,
+      "id": "G1",
+      "note": "<p><b>ἑρμηνευτὴς</b> — ἑρμηνευτής, “interpreter” — the noun that gave “hermeneutics” its name (the ἑρμηνευς-family traces to Hermes, the god of speech and of crossing borders between tongues; ordinary Greek wrote διερμηνευτής — the δ-compound — while this form is the shorter poetic-prose variant). The dramatic beat rests on the officer: Αὐτοὶ δὲ οὐκ ᾔδεισαν ὅτι ἀκούει Ιωσηφ, ὁ γὰρ ἑρμηνευτὴς ἀνὰ μέσον αὐτῶν ἦν — “they did not know that Joseph heard, for the interpreter was between them” — every word the brothers speak flows through a hired ear they suppose is not the accused. And ἀνὰ μέσον (“between/among”) is exactly where Joseph stands in the whole arc: the interpreter between Egypt and Canaan, between palace and pit, between the brothers and their own speech coming back at them in another mouth. Found n=1 in LXX 1-39 — a hapax: the only named interpreter in Greek scripture is the silent stand-in for brothers who cannot hear their own words in the governor’s Greek.</p>"
+    },
+    {
+      "c": 43,
+      "v": 32,
+      "wid": 27917,
+      "id": "G1",
+      "note": "<p><b>συνεσθίειν</b> — συνεσθίω, “to eat with,” the commensality-verb: in Greek and in the ancient Mediterranean generally, sharing a table is co-membership, and refusing it is a border. The seating chart is drawn in three separated circles: παρέθηκαν αὐτῷ μόνῳ (“they served him alone”), αὐτοῖς καθ᾿ ἑαυτούς (“them by themselves”), καὶ τοῖς Αἰγυπτίοις τοῖς συνδειπνοῦσιν μετ᾿ αὐτοῦ (“the Egyptians dining-with him,” on συνδειπνέω, the banquet-verb) — καθ᾿ ἑαυτούς again οὐ γὰρ ἐδύναντο οἱ Αἰγύπτιοι συνεσθίειν μετὰ τῶν Εβραίων ἄρτους, βδέλυγμα γάρ ἐστιν τοῖς Αἰγυπτίοις — “for the Egyptians could not eat bread with the Hebrews, for it is an abomination to the Egyptians.” Note the precision: it is eating-bread-with (the verb plus ἄρτους) that is the abomination — the classic Egyptian priests’ horror of foreign food-sharing, the very custom Herodotus reports of sacred table-fellowship. Found n=4 in LXX 1-39, the rest in table-fellowship scenes (e.g. Exodus 18:12’s Jethro-meal with Aaron and the elders “before God”). The Joseph-economy runs on tables: the storehouse feeds, but the table separates — until the reconciliation-meal can erase it.</p>"
+    },
+    {
+      "c": 44,
+      "v": 30,
+      "wid": 28635,
+      "id": "G1",
+      "note": "<p><b>ἐκκρέμαται</b> — ἐκκρέμαμαι, “to hang from, dangle” — ordinary Greek for a weight hanging from a hook, or a body from a noose; a hapax in LXX 1-39 (n=1). Judah makes Benjamin’s place in the family physically graphic: τὸ παιδάριον μὴ ᾖ μεθ᾿ ἡμῶν, ἡ δὲ ψυχὴ αὐτοῦ ἐκκρέμαται ἐκ τῆς τούτου ψυχῆς — “if the lad be not with us… his soul hangs out of this one’s soul” — the boy’s life-soul suspended from the father’s life-soul as from a beam; if he goes down, the father goes with him (44:31, the father will come down with sorrow: “we shall bring down the gray hair of your servant with grief to the grave”). The plea argues in weights and loads: a soul already hanging by a boy, and Judah the guarantor whose own soul substitutes (44:33). The word’s violence is kept at one remove — nothing in the sentence is dying yet, only dangling — which is exactly the suspense the argument needs, and Greek gives it the hook on which to hang.</p>"
+    },
+    {
+      "c": 45,
+      "v": 27,
+      "wid": 29327,
+      "id": "G1",
+      "note": "<p><b>ἀνεζωπύρησεν</b> — ἀναζωπυρέω, “to rekindle, to stir banked coals back into flame” (on ζωπυρέω, “to burn” — the hearth-tender’s verb, with ἀνα- “up, back up”); a hapax in LXX 1-39 (n=1). Jacob’s revival: ἰδὼν δὲ τὰς ἁμάξας, ἃς ἀπέστειλεν Ιωσηφ, ὥστε ἀναλαβεῖν αὐτόν, ἀνεζωπύρησεν τὸ πνεῦμα Ιακωβ τοῦ πατρὸς αὐτῶν — “seeing the wagons which Joseph sent to fetch him, the spirit of Jacob re-kindled, their father’s spirit.” The metaphor is hearth-craft: a fire not extinguished but banked — covered to keep a spark alive through the night — stirs when the draft comes. The report of words alone (πάντα τὰ ῥηθέντα ὑπὸ Ιωσηφ) had not done it; the sight of provision-chariots — the proof of a living son with a capital city’s logistics behind him — is the bellows. The verb is so vivid that the NT keeps it in exactly this sense: ἀναζωπυρεῖν τὸ χάρισμα (2 Tim 1:6, “rekindle the gift of God,” passingly) — embers, not ashes, is the doctrine of both fathers and fire.</p>"
+    },
+    {
+      "c": 46,
+      "v": 34,
+      "wid": 30015,
+      "id": "G1",
+      "note": "<p><b>βδέλυγμα</b> — βδέλυγμα, “abomination,” the noun of things to be vomited out (from βδελύσσω, “to turn one’s stomach”) — in the LXX overwhelmingly the word for idols and for what the Lord hates. Here it voices a real Egyptian social taboo: ἐρεῖτε, ἄνδρες κτηνοτρόφοι ἐσμὲν οἱ παῖδές σου ἐκ παιδὸς ἕως τοῦ νῦν, καὶ ἡμεῖς καὶ οἱ πατέρες ἡμῶν — “you shall say, We are men of cattle-tending, your servants from boyhood (κτηνοτρόφοι — the herd-bosses word), we and our fathers” — ἵνα κατοικήσητε ἐν γῇ Γεσεμ Ἀραβίᾳ — βδέλυγμα γάρ ἐστιν Αἰγυπτίοις πᾶς ποιμὴν προβάτων — “that you may dwell in the land of Goshen of Arabia, for every shepherd of sheep is an abomination to the Egyptians.” The word of cultic abhorrence carries a sociological fact — shepherds of small cattle as the despised caste — and Joseph’s script uses it: tell the truth in the abominating vocabulary, and Egypt will do the separating itself. Found n=104 in LXX 1-39 — its great run is Deuteronomy’s forbidden-things list — and Genesis has only two narrative uses, 43:32 (Egyptians will not eat with Hebrews) and here: both are boundary-words for a people being set apart.</p>"
+    },
+    {
+      "c": 49,
+      "v": 10,
+      "wid": 31621,
+      "id": "G1",
+      "note": "<p><b>προσδοκία</b> — προσδοκία, “waiting, expectation” — the watcher’s word: the posture of one who looks out for what has not yet come (the LXX’s other uses of the word are pious watching for what is promised). The blessing’s climax: Οὐκ ἐκλείψει ἄρχων ἐξ Ιουδα, καὶ ἡγούμενος ἐκ τῶν μηρῶν αὐτοῦ, ἕως ἂν ἔλθῃ τὰ ἀποκείμενα αὐτῷ, καὶ αὐτὸς προσδοκία ἐθνῶν — “a ruler shall not fail from Judah, nor one leading from his thighs, until the things laid-up for him come, and he himself is the expectation of nations.” MT שִׁילֹה (“Shiloh”), the obscure word behind centuries of messianic reading, becomes in Greek a two-part picture: ἀποκείμενα — the things stored up and reserved for him, the deposit-word of treasure-language — and προσδοκία, the nations’ suspended attention. Where Hebrew had a name, Greek has an eschatology: a ruler whose coming is what the nations wait for. Found n=3 in LXX 1-39, the others in the psalmist’s watching for the Lord’s act (Ps 118) and Isaiah’s expectation-language (Isa 66) — the word keeps its register of looking-for.</p>"
+    },
+    {
+      "c": 49,
+      "v": 12,
+      "wid": 31650,
+      "id": "G1",
+      "note": "<p><b>χαροποὶ</b> — χαροπός, “gleaming-bright,” of things flashing with color — in classical literature a poetic color-word of the tragedians (wine’s gleam, armor’s flash), a word whose rarity is the point of using it. The blessing’s physiognomy: χαροποὶ οἱ ὀφθαλμοὶ αὐτοῦ ἀπὸ οἴνου, καὶ λευκοὶ οἱ ὀδόντες αὐτοῦ ἢ γάλα — “his eyes are wine-bright from wine, and his teeth whiter than milk.” For MT חַכְלִלִּי (the red-dark dazzle of “wine-dark eyes”) — a word that simply has no Greek equivalent — the translator chose a Greek poetic chroma-word that readers of drama already carried: brightness as the intoxication of abundance. And the second comparison (ἢ γάλα, “than milk” — the elided comparative “whiter than milk” keeps the Hebrew simplicity) makes Judah’s fullness pastoral: wine in the eyes, milk in the smile, the land’s promise become a face. Found n=1 in LXX 1-39 — a hapax: Greek scripture’s most theatrical color-word falls on Judah, the tribe to whom the “ruler’s staff” belongs (49:10) — the face of plenty belongs to the line of rule.</p>"
+    },
+    {
+      "c": 50,
+      "v": 2,
+      "wid": 32029,
+      "id": "G1",
+      "note": "<p><b>ἐνταφιασταῖς</b> — ἐνταφιαστής, “embalmer,” a professional noun on ἐνταφιάζω, “to prepare-for-burial” (ἐν plus τάφος, “grave”) — the mortician-word of the Egyptian industry. Καὶ προσέταξεν Ιωσηφ τοῖς παισὶν αὐτοῦ τοῖς ἐνταφιασταῖς ἐνταφιάσαι τὸν πατέρα αὐτοῦ, καὶ ἐνεταφίασαν οἱ ἐνταφιασταὶ τὸν Ισραηλ — “Joseph commanded his servants the embalmers to embalm his father; and the embalmers embalmed Israel” — the same trade-word three times in one breath: servants, trade, work. MT names them הָרֹפְאִים (“the physicians”); the Greek replaces the doctors with embalmers, smoothing out the surprise that physicians are the mummifiers (Herodotus describes embalming as its own specialist trade in Egypt) — a small interpretive smoothing that makes the scene read as normal industry rather than odd professional doubling. Found n=2 in LXX 1-39, both here (50:2, twice) — the whole Egyptian mortuary-scene turns on this one trade-word, and the trade exists in Greek scripture only for Jacob.</p>"
+    },
+    {
+      "c": 50,
+      "v": 26,
+      "wid": 32564,
+      "id": "G1",
+      "note": "<p><b>σορῷ</b> — σορός, “coffin” — in ordinary Greek the word for a stone urn or a burial-heap (the σορός over Oedipus at Colonus holds ashes; the word also names a grain-heap on the threshing-floor). Genesis’ last scene: Καὶ ἐτελεύτησεν Ιωσηφ, ἐτῶν ἑκατὸν δέκα (“Joseph died, a hundred and ten years old”) — καὶ ἔθαψαν αὐτὸν, καὶ ἔθηκαν ἐν τῇ σορῷ ἐν Αἰγύπτῳ — “and they buried him, and they placed him in a coffin in Egypt.” The ἐν τῇ σορῷ is exact — the mummified body boxed in coffin-wood — the only coffin in Genesis. Joseph is embalmed (50:2-3, Egypt’s ἐνταφιασμός industry), sworn for Canaan (50:25, “God will surely visit you, and you shall carry up my bones from this place”), and the book’s last word is a box still in Egypt: promise preserved, not yet carried home — a mummified pledge of a land not yet reached, which Exodus 13:19 will shoulder at the exodus. Found n=2 in LXX 1-39, the other at Job 21:32 (the burial-wake of the powerful) — the word keeps its stone-box register wherever it appears.</p>"
+    },
+    {
+      "c": 24,
+      "v": 32,
+      "id": "G1",
+      "note": "<p><b>ἀπέσαξεν τὰς καμήλους</b> — ἀποσάττω, “to sift, strain off”, hapax in LXX books 1–39 (n=1): for MT’s וַיְפַתַּח הַגְּמַלִּים, “he unstrung (unbridled) the camels”, Laban’s household uses a sieve-verb, as if the arrival of the camels at the house were grain passed through a sifter. The image is homely and exact — a caravan unloaded is like a measure sifted — but the choice of a hapax for a stable-chore shows the LXX reaching for the least predictable word in its bag even at the level of unpacking luggage.</p>",
+      "wid": 13023
+    },
+    {
+      "c": 26,
+      "v": 12,
+      "id": "G1",
+      "note": "<p><b>ἑκατοστεύουσαν κριθήν</b> — ἑκατοστεύω, “to yield a hundredfold”, hapax in LXX books 1–39 (n=1): Isaac’s barley in Gerar comes up “bringing the hundred”, a coined verb from ἑκατόν, “hundred”, exactly where MT says שִׁמְאָנִים, “a hundredfold” (מֵאָה־שָׁעָרִים). The same seed-multiplication tradition surfaces in the gospels as soil that bears “thirty, sixty, a hundred” (Matt 13:8), where “a hundred” is the top of the scale; here the LXX’s one coinage makes Isaac’s crop the maximal harvest of the canonical narrative.</p>",
+      "wid": 14746
+    },
+    {
+      "c": 26,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>φάσκοντες αὐτῶν εἶναι τὸ ὕδωρ</b> — φάσκω, “to say, assert (what one cannot prove)”, hapax in LXX books 1–39 (n=1; φαῦσθαι was the older form of φημί): Gerar’s herdsmen “claimed that the water was theirs”. Greek rhetoric knew φάσκω as asserting without warrant, and the choice matters: the quarrel is over a claim, not a fact, and Isaac answers it by moving on rather than by arguing. The same note of mere assertion sounds in the well’s name — Ἀδικία, “Injustice”, a Greek common noun used as a proper name for MT אֶשֶׁק, “quarrel”.</p>",
+      "wid": 14897
+    },
+    {
+      "c": 26,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>Ἐχθρία</b> — ἐχθρία, “enmity, hatred”, hapax in LXX books 1–39 (n=1): the abstract noun for hostility stands as a proper name, for MT שִׂטְנָה, “Accusation”, the second Isaac-well the Philistines contest. The LXX’s choice of a Greek abstract — not a transliteration — means the reader hears the well’s moral charge in its name: a hole in the ground named Hatred. In the NT the same root (ἐχθρά) becomes the word for enmity between flesh and spirit (Gal 5:20 — where ἐχθραί sit in the works of the flesh-list), an irony the Genesis account has already drawn at the level of water-rights.</p>",
+      "wid": 14929
+    },
+    {
+      "c": 26,
+      "v": 22,
+      "id": "G1",
+      "note": "<p><b>Εὐρυχωρία</b> — εὐρυχωρία, “broad-placedness, roominess” (εὐρύς, “wide” + χώρος, “room”), hapax in LXX books 1–39 (n=1): the LXX translates MT רְחֹבוֹת, “Rehoboth, broad places”, by Greek topography instead of transliteration, so the name means what it says and is explained by what follows — “for now the Lord has broadened us (ἐπλάτυνεν) and made us fruitful on the land”, the same πλατ-root in verb form. Name and explanation belong to one root-family: the third Isaac-well is the one whose Greek name states its own etymology.</p>",
+      "wid": 14946
+    },
+    {
+      "c": 31,
+      "v": 15,
+      "id": "G1",
+      "note": "<p><b>κατέφαγεν καταβρώσει</b> — κατάβρωσις, “an eating-away, devouring”, hapax in LXX books 1–39 (n=1), a compound of κατά and the rare εἵβρω/βρώ, “to eat”: Leah and Rachel say of their father, “he has sold us, and eaten our silver with a devouring”. The doubling is the LXX’s rhetorical signature — a devouring verb (κατέφαγεν, from κατεσθίω) followed by an abstract “eating-up” noun as a dative of means — so Laban’s dowry-deal is not waste but consumption, silver turned into flesh on the household’s table. MT makes the same complaint with the common אָכַל, “eat”; the LXX invents a noun for the eating.</p>",
+      "wid": 18763
+    },
+    {
+      "c": 31,
+      "v": 26,
+      "id": "G1",
+      "note": "<p><b>κρυφῇ ἀπέδρας, καὶ ἐκλοποφόρησάς με</b> — κλοποφορέω, “to carry off as a thief’s burden”, hapax in LXX books 1–39 (n=1), a compound of κλέπτης, “thief”, and φορέω, “to carry along”: Laban builds a triple accusation — “you fled secretly, and you stole-thieved me, and you drove my daughters away like captives of war (αἰχμαλώτιδας) with the sword”. The theft-object is a person: Jacob is treated as abducted property, the verb’s formation making him the stolen burden on the camels’ backs. For MT’s תִּגְנֹבֵנִי, “you stole me”, the LXX coined a verb that grammatically keeps the indignity.</p>",
+      "wid": 18972
+    },
+    {
+      "c": 31,
+      "v": 28,
+      "id": "G1",
+      "note": "<p><b>ἀφρόνως ἔπραξας</b> — ἀφρόνως, “foolishly”, an adverb of the ἄφρων-family (“without the mind of a grown man”), hapax in LXX books 1–39 (n=1): Laban’s complaint, “why did you flee secretly and steal me — you have now acted foolishly”, for MT’s עָשִׂית אָהֳלָה, “you have done a foolish thing”, a rare Hebrew noun of the ōlāh-family. The LXX moves the fool-word from a noun into an adverb, so the charge attaches to the deed’s manner rather than to its object; and the verb ἔπραξας (“you acted”) belongs to the doing-not-saying pair (prac-/leg-) Greek used to separate deeds from professions — the exasperation of a landlord watching his son-in-law at night-drive.</p>",
+      "wid": 19009
+    },
+    {
+      "c": 31,
+      "v": 34,
+      "id": "G1",
+      "note": "<p><b>εἰς τὰ σάγματα τῆς καμήλου</b> — σάγμα, “camel’s packsaddle”, hapax in LXX books 1–39 (n=1): Rachel deposits the εἴδωλα — for MT תְּרָפִים, “teraphim” — inside the saddle-bags and sits on top of them, so the household gods become luggage and Rachel becomes the lid that keeps her father from looking. The LXX’s Greek for the search-sequence is all body and animal-words: the teraphim hide “in the packs of the camel”, a word whose only biblical occurrence is in this hiding-tale. Two verses later Laban gropes tent by tent — the saddle keeps its secret.</p>",
+      "wid": 19166
+    },
+    {
+      "c": 32,
+      "v": 32,
+      "id": "G1",
+      "note": "<p><b>αὐτὸς δὲ ἐπέσκαζεν, τῷ μηρῷ αὐτοῦ</b> — ἐπισκάζω, hapax in LXX books 1–39 (n=1), an obscure verb whose base sense is “call up, cry out” and which is elsewhere used of the sun’s rising: for MT’s וַיִּצְעַ עַל־יְרֵכוֹ, “he halted upon his thigh”, the LXX either makes the risen sun the subject — “he shone up upon his thigh” — or reads Jacob as the subject with a sun-like verb, “he flared with pain on his thigh”. The verse is the LXX’s most compressed interpretive crux in the Jacob cycle, and it keeps the ambiguity inside a single untranslatable hapax: the dawn that witnesses Jacob’s limp is also, in Greek, the dawn that “lights it up”.</p>",
+      "wid": 20333
+    },
+    {
+      "c": 32,
+      "v": 33,
+      "id": "G1",
+      "note": "<p><b>τὸ νεῦρον ὃ ἐνάρκησεν</b> — νεῦρον, “sinew, nerve” (n=10 in LXX books 1–39), and ναρκάω, “to be numb, waste” (n=5): the LXX names the sciatic nerve and explains the dietary ban with a verb of benumbment — “the sinew that went numb, which is on the flat (πλάτος) of the thigh” — for MT’s גִּיד הַנָּשֶׁה, “the sinew that shrank”. νεῦρον is the anatomist’s word (later “nerve” in medical Greek and the string of the bow), and the LXX uses it here as an anatomical item, not a bowstring, making the law of Gen 32:33 the first nerve-law in the stream. The doubled explanation — “because he touched the flat of Jacob’s thigh, on the sinew, and benumbed it” — turns the wrestling-wound into a permanent, visible prohibition.</p>",
+      "wid": 20346
+    },
+    {
+      "c": 34,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>ἐνέκειτο γὰρ τῇ θυγατρὶ Ιακωβ</b> — ἔγκειμαι, “to lie on, be laid upon, be set over”, n=3 in LXX books 1–39: the LXX says of Shechem that his heart was “laid on” Jacob’s daughter — the girl’s case was already laid up inside him, so “the young man did not delay to do the thing”. The same verb elsewhere lays a stone under the head (Gen 8:21) in the flood-tale; here it lays a longing under a promise. The LXX’s word for Shechem’s obsession is thus a word of weight and furniture — something put in place, resting — and it is reinforced by the courtly ἐνδοξότατος, “most conspicuous in honor”, which makes the violator a man of standing.</p>",
+      "wid": 21155
+    },
+    {
+      "c": 34,
+      "v": 25,
+      "id": "G1",
+      "note": "<p><b>εἰσῆλθον εἰς τὴν πόλιν ἀσφαλῶς</b> — ἀσφαλῶς, “confidently, securely”, hapax in LXX books 1–39 (n=1), an adverb of the ἀσφαλής-“secure” family: Simeon and Levi enter Shechem “on the third day, when they were in pain (ἐν τῷ πόνῳ) — securely”. The irony is structural: the adverb of safety marks the city of the disabled while its attackers are safe precisely because the others can no longer stand; and the same safety-root is the word for the ark’s bitumen coating (cf. Gen 6:14), Noah’s security. The Bible’s only occurrence of ἀσφαλῶς in the narrative books is a euphemism for a massacre’s advantage — the LXX lets the word say the opposite of what happens.</p>",
+      "wid": 21333
+    },
+    {
+      "c": 35,
+      "v": 16,
+      "id": "G1",
+      "note": "<p><b>ἐδυστόκησεν ἐν τῷ τοκετῷ</b> — δυστοκέω, “to have hard labor in bearing”, hapax in LXX books 1–39 (n=1), a δυσ- compound of the same root as τόκος, “childbirth”: for Rachel, dying at the edge of Bethlehem-land, the LXX coins the medical-Greek word for obstetric crisis (MT בְּחַבְלָה, “in hard travail”). The following verse’s midwife answers in the Greek of encouragement — “take courage (θάρσει), for this son of yours is a boy” — and both notes belong to the same birth-register: δυσ- in the mother, θάρσος in the helper, and then Ben-Oni, “son of my trouble”, renamed Benjamin, “son of (my) right hand”.</p>",
+      "wid": 21873
+    },
+    {
+      "c": 35,
+      "v": 17,
+      "id": "G1",
+      "note": "<p><b>ἐν τῷ σκληρῶς αὐτὴν τίκτειν, εἶπεν αὐτῇ ἡ μαῖα θάρσει</b> — μαῖα, “midwife” (n=9 in LXX books 1–39), with σκληρῶς, “harshly, with hardness” (n=4): the LXX narrates Rachel’s crisis as an adverb-clause — “while she was bearing her harshly” — and puts the midwife’s single word of courage on the record. μαῖα is the standing LXX term, and its largest cluster is the two Hebrew midwives of Exod 1:15-20, who by lying to Pharaoh “built houses”; the same profession attends the birth at Gen 38:28 and Rachel here. The word itself was formed from μαῖα as a nurse’s title, and the LXX makes it the only agent that sees the dying mother’s last prophecy — “another son is coming”.</p>",
+      "wid": 21887
+    },
+    {
+      "c": 37,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>ἐνυπνιαστὴς ἐκεῖνος ἔρχεται</b> — ἐνυπνιαστής, “the dream-specialist”, hapax in LXX books 1–39 (n=1), a noun of agency on ἐνυπνιάζω, “to dream”: the brothers’ mockery for MT’s בַּעַל הַחֲלֹמוֹת, “master of dreams”, comes out as a jeering nickname with a demonstrative — “that dream-technician is coming”. The LXX coinage turns a craft title into an insult: Joseph is a professional of sleep. The word is built like ἐνυπνιαστής on ἐνύπνιον, “a dream”, the same root by which God twice speaks to Jacob, so the brothers’ sneer and the divine speech-medium share one lexical family.</p>",
+      "wid": 23147
+    },
+    {
+      "c": 38,
+      "v": 28,
+      "id": "G1",
+      "note": "<p><b>ὁ εἷς προεξήνεγκεν τὴν χεῖρα</b> — προεκφέρω, “to bring out before, thrust forward”, hapax in LXX books 1–39 (n=1): at Tamar’s birth the LXX pictures the legal problem in one compounded verb — one infant “brought out the hand first”. MT has וַיִּהְיֶה... וַיָּשֶׁב? “he put out his hand”; the LXX’s προ- prefix makes the out-thrust the entire event: Zerah’s hand precedes, and the scarlet thread (κόκκινον) ties priority to a sign. The word’s forward-push belongs to the same courtroom grammar as the verdict that follows — the child who breached (Perez) “came out first (ἐξελεύσεται πρότερος)” — so the prefix of priority is the prefix of the inheritance question.</p>",
+      "wid": 24133
+    },
+    {
+      "c": 39,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>οὐδὲ ὑπεξῄρηται ἀπ᾿ ἐμοῦ οὐδὲν πλὴν σοῦ</b> — ὑπεξαιρέω, “to take away from under (someone)”, hapax in LXX books 1–39 (n=1): Joseph’s defense is an inventory of withheld goods — nothing has been “under-taken away” from him except the wife; MT says אַף הוּא לֹא־מִנַּע מֶגָּנִי, “indeed he has withheld nothing from me except you”. The pre-prefix ὑπερ/ὑπό- gives the Hebrew בִּן/ “from within my domain” a Greek home, and the verb is theft-language: what Joseph refuses to do is secretly extract the one thing not his — hence “how could I do this great evil, and sin against God?”. The only occurrence of the verb in the narrative books is the verse in which one man refuses to “under-lift” another man’s household.</p>",
+      "wid": 24425
+    },
+    {
+      "c": 40,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>ἐν φυλακῇ παρὰ τῷ δεσμοφύλακι</b> — δεσμοφύλαξ, “bonds-keeper”, hapax in LXX books 1–39 (n=1), a compound of δεσμός, “bond, shackle”, and φύλαξ, “guard”: for MT’s שַׂר בֵּית־הָסֹהַר, “chief of the prison house”, the LXX builds a pure Greek jailer-title and pairs it with the place-word δεσμωτήριον, “bond-house”. Where the Egyptian office is Hebrew “house of roundness/captivity”, Greek’s own prison-world names the man by his irons. Two verses later the same compound reappears with the rank-prefix ἀρχι-, ἀρχιδεσμώτης, and both times Joseph is “bound (ἀπῆκτο)” in the place of the bonds — the story of the most trusted prisoner the empire has.</p>",
+      "wid": 24806
+    },
+    {
+      "c": 40,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>τὰ πρόσωπα ὑμῶν σκυθρωπὰ σήμερον</b> — σκυθρωπός, “sullen, with a contracted face” (σκυθρός, “gloomy; wrinkled [of the brow]”), hapax in LXX books 1–39 (n=1), an adjective of the scowling face (from σκύθω, “to pucker the skin”): Joseph reads two officers’ grief off their brows — “why are your faces grim today?” — where MT says רָעִים, “bad/sad”. The LXX chooses facial physiognomy: prison-diagnosis by the contracted muscle. The same scowl becomes the NT’s fast-day mask, when hypocrites “make their faces sullen (σκυθρωπαίνουσιν τῶν προσώπων) that their gloom may appear to men” (Matt 6:16) — the only narrative use of the root in the stream, and the gospels’ own.</p>",
+      "wid": 24896
+    },
+    {
+      "c": 40,
+      "v": 10,
+      "id": "G1",
+      "note": "<p><b>πέπειροι οἱ βότρυες σταφυλῆς</b> — πέπειρος, “ripe, ready-cooked”, hapax in LXX books 1–39 (n=1; from the same family as πέπων, “ripe, cooked”): the cupbearer’s vine in Pharaoh’s dream bears clusters that are already “done” — at full ripeness on the moment of picking. The Greek culinary adjective is the LXX’s dream-logic: the vine of Exod 40:10 does what MT says — בְּצִ֣? “the clusters ripened into grapes” — with a word whose only other home is the kitchen and the physician’s “cooked” (as in πέψις, “digestion”). Ripeness, not growth, is the sign the dream-reader needs: the three “days” of fulfillment are already cooked into the fruit.</p>",
+      "wid": 24955
+    },
+    {
+      "c": 40,
+      "v": 13,
+      "id": "G1",
+      "note": "<p><b>ἀποκαταστήσει σε ἐπὶ τὴν ἀρχιοινοχοΐαν, σου</b> — ἀρχιοινοχοΐα, “chief-cupbearing”, hapax in LXX books 1–39 (n=1), a bureaucratic compound of ἀρχι- and οἰνοχοΐα, “cup-pouring” (from οἰνοχόος, “wine-pourer”): the LXX names the cupbearer’s office as a Greek government posting to which Joseph promises restoration (ἀποκαταστήσει, the word of restitution in Acts 3:21). The next clause makes the office concrete — “you will give Pharaoh’s cup into his hand, according to your first custom, as you were cupbearing (οἰνοχοῶν)” — so the whole dream-future is told in Greek court-officer language: hand, cup, office, restoration.</p>",
+      "wid": 25013
+    },
+    {
+      "c": 41,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>οὐ διάδηλοι ἐγένοντο</b> — διάδηλος, “manifest, plainly evidenced” (διά + δηλόω, “make plain”), hapax in LXX books 1–39 (n=1): the gaunt cows that swallowed the fat ones “gave no plain evidence that they had entered their bellies” — MT says וְלֹא נוֹדַע, “it could not be known”. The LXX renders “knowable” as “shown (δηλ-)”, and the same δηλ-root appears in the verse’s visual logic (αἱ ὄψεις αὐτῶν, “their appearances were ugly”), where dream-logic runs on what can be seen. The unique word is the dream’s own grammar made lexical: a sign that refuses to signify.</p>",
+      "wid": 25646
+    },
+    {
+      "c": 41,
+      "v": 56,
+      "id": "G1",
+      "note": "<p><b>ἀνέῳξεν δὲ Ιωσηφ πάντας τοὺς σιτοβολῶνας</b> — σιτοβολών, “grain-store” (σῖτος, “grain”, + the σίτοβόλος-family’s βάλλω, “to pour/throw”), hapax in LXX books 1–39 (n=1): Joseph opens every grain-throat at once — “and he sold to all the Egyptians”. MT says of the seven years’ produce that he “opened all that were in them”; the LXX names the storehouses by the act of pouring grain into them, a coined compound like a silo’s trade-name. The verb is equally exact: ἀνέῳξεν, from ἀνοίγω, the same opening-verb as the door of Exod 12:23 — the flood-gates of the state’s bread supply, with a hand on every bolt.</p>",
+      "wid": 26358
+    },
+    {
+      "c": 42,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ἠλλοτριοῦτο ἀπ᾿ αὐτῶν</b> — ἀλλοτριόω, “to act as a stranger, treat as alien”, hapax in LXX books 1–39 (n=1), built on ἀλλότριος, “belonging to another”: Joseph, recognizing his brothers, “played the stranger toward them and spoke hard (σκληρὰ) words”. MT has the reflexive הִתְנַכֵּר, “made himself unrecognizable”, and the LXX’s verb is the exact Greek counterpart — a middle voice of performed foreignness — while the same ἀλλότριος-family gave voice to Laban’s complaints that his own daughters had been sold off as “not-ours” (cf. Gen 31:15, “have we not been reckoned to him as aliens?”). The verb the NT later uses for “aliens from the commonwealth” (Eph 2:12, ἀπηλλοτριωμένοι) is this word’s perfect — estrangement as a completed state.</p>",
+      "wid": 26494
+    },
+    {
+      "c": 29,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>ἀπεκύλιον τὸν λίθον ἀπὸ τοῦ στόματος τοῦ φρέατος</b> — ἀποκυλίω, “roll away, roll off”, n=3 in LXX books 1–39, all three in this single well-scene: the shepherds roll the great stone from the well’s mouth at 29:3, decline to roll it at 29:8, and Jacob rolls it away “as if it were nothing” at 29:10. The verb’s κυλ- root gives the stone its rolling mass; the tripled verb is the LXX’s way of letting one rock structure the whole betrothal scene — stone, water, flock, and the arrival of Rachel.</p>",
+      "wid": 16839
+    },
+    {
+      "c": 30,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>δεδώρηταί μοι ὁ θεὸς δῶρον καλόν</b> — δωρέομαι, “give as a gift, endow”, n=4 in LXX books 1–39: Leah names Zebulun with a doubled gift-phrase — perfect of endowment plus noun — for MT’s זְבָדַנִי, “has endowed me”, of a tribe whose name means dwell-with. The gift-verb runs on through the stream: the priest’s portion “given” (Lev 7:15), the Persian king’s gift of Haman’s house to Esther (Esth 8:1), and the father’s “I have given you a good gift, my teaching” (Prov 4:2) — so Leah’s name-coinage takes its place in a chain of gifts both divine and human.</p>",
+      "wid": 17888
+    },
+    {
+      "c": 31,
+      "v": 35,
+      "id": "G1",
+      "note": "<p><b>τὸ κατ᾿ ἐθισμὸν τῶν γυναικῶν μοί, ἐστιν</b> — ἐθισμός, “custom, established habit”, n=2 in LXX books 1–39: Rachel excuses herself to the searching Laban, “I cannot rise before you, for the way of women is upon me” — MT’s דֶּרֶךְ נָשִׁים, “the way of women”, rendered by a noun of habit rather than a noun of way. ἔθος is the Greek of customary practice (its other occurrence is the Baal prophets’ self-lacerating ritual, 1 Kgs 18:28), and the LXX makes the monthly law a matter of regular observance: the teraphim lie under the camel-saddle while custom covers the rider.</p>",
+      "wid": 19189
+    },
+    {
+      "c": 31,
+      "v": 39,
+      "id": "G1",
+      "note": "<p><b>ἐγὼ ἀπετίννυον παρ᾿ ἐμαυτοῦ</b> — ἀποτίννυμι, “to pay back, make restitution”, n=2 in LXX books 1–39 (twin occurrence in a penitential Psalm, Ps 68:5): Jacob the shepherd testifies, “I made the payment myself — whatever was stolen by day and whatever was stolen by night”. The verb is fine-payment language, and around it the doubled noun <b>κλέμματα</b> — κλέμμα, “that which is stolen”, n=4, both uses of book 1 falling in this one verse — turns twenty years of shepherding into an insurer’s ledger; its other two occurrences are the burglary law of Exod 22:2–3. Theft by day, theft by night, restitution from Jacob’s own hand.</p>",
+      "wid": 19293
+    },
+    {
+      "c": 31,
+      "v": 40,
+      "id": "G1",
+      "note": "<p><b>παγετῷ τῆς νυκτός</b> — παγετός, “frost”, n=2 in LXX books 1–39 (a derivative of πάγος, congealing cold; the other use is Jeremiah’s, Jer 43:30 LXX): Jacob’s service-report, “by day the heat consumed me and by night the frost, and my sleep departed”. The noun belongs to ice-formation Greek, and the LXX puts it in the mouth of the man God will rename Israel — pastoral hardship stated as meteorology.</p>",
+      "wid": 19308
+    },
+    {
+      "c": 33,
+      "v": 13,
+      "id": "G1",
+      "note": "<p><b>τὰ πρόβατα καὶ αἱ βόες λοχεύονται</b> — λοχεύω, “be in childbed, be with young”, n=2 in LXX books 1–39 (the other use in Ps 78’s shepherd-psalm, Ps 77:71): Jacob declines Esau’s march at speed because the little ones and the flocks and cows “are with young” — MT’s עָקָה, “heavy with young / tender”, rendered with one rare verb of the midwife’s world (the λοχ- root of λοχία). The LXX chooses delivery-room diction for the barnyard, and adds that the children are ἁπαλώτερα, “more delicate”.</p>",
+      "wid": 20622
+    },
+    {
+      "c": 35,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>Δεββωρα ἡ τροφὸς Ρεβεκκας</b> — τροφός, “nurse, one who feeds”, n=4 in LXX books 1–39: Deborah, Rebekah’s nurse, dies “below Bethel, under the oak”, and Jacob names the place Balanos, “Oak of weeping” — the LXX translating MT’s אַלּוֹן בָּכוּת. A τροφός is a feeder of childhood, and the stream’s nurses carry royalty: the boy-king Joash is hidden with his nurse (2 Kgs 11:2), so Rebekah’s household reaches across a generation to plant a grave-tree in the middle of Jacob’s covenant road.</p>",
+      "wid": 21694
+    },
+    {
+      "c": 37,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>κατήνεγκεν δὲ Ιωσηφ ψόγον πονηρὸν</b> — ψόγος, “blame, censure, an evil report”, n=3 in LXX books 1–39 (the Psalmist’s enemies, Ps 30:14, and Jeremiah’s slanderers, Jer 20:10 LXX): Joseph, seventeen, brings back “an evil complaint” of the sons of Bilhah and Zilpah. ψόγος is the speech-act of blame, not of information: the boy does not report, he indicts. The same noun later sits in the mouths of the psalmist’s and Jeremiah’s enemies — an accusation is a weapon that can boomerang, as the brothers who taunt the dreamer at 37:19 will discover.</p>",
+      "wid": 22807
+    },
+    {
+      "c": 37,
+      "v": 18,
+      "id": "G1",
+      "note": "<p><b>προεῖδον δὲ αὐτὸν μακρόθεν</b> — προοράω, “to see beforehand, see from afar”, n=3 in LXX books 1–39 (the Psalms’ “I have set the Lord always before my face”, Ps 15:8; and “my eyes were toward you”, Ps 138:3): the compound does double duty in the Dothan field — the brothers “saw him from afar, before he came near”. The προ- prefix packs foresight into the verb, as if the LXX wanted both the plain sighting and the brothers’ already-formed purpose: they see before the seeing. A verb whose other occurrences are contemplative sight becomes here the seeing that sets murder in motion.</p>",
+      "wid": 23123
+    },
+    {
+      "c": 37,
+      "v": 25,
+      "id": "G1",
+      "note": "<p><b>ὁδοιπόροι Ισμαηλῖται ἤρχοντο ἐκ Γαλααδ</b> — ὁδοιπόρος, “way-goer, traveler by the road”, n=4 in LXX books 1–39, a compound of ὁδός and the πορεύ- root: the caravan from Gilead appears in the frame of the brothers sitting to eat bread — commerce on the road while the crime is still warm. Their camels are laden with θυμιάματα, ῥητίνη and στακτή, the incense cargo-list that will later scent the tabernacle, so the trade Joseph is sold into is perfume-trade. In Judg 19:17, 2 Sam 12:4 and Prov 6:11 the same word marks travelers whom others watch from doorways and windows.</p>",
+      "wid": 23270
+    },
+    {
+      "c": 38,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>εἴσελθε πρὸς τὴν γυναῖκα τοῦ ἀδελφοῦ σου καὶ γάμβρευσαι αὐτὴν</b> — γαμβρεύω, “to act as brother-in-law, marry in”, n=2 in LXX books 1–39, the technical verb of levirate duty: Judah tells Onan to go in to Tamar “and do the levirate duty for her” — γάμβρος, “son-in-law, bridegroom”, is the word’s home. The verb’s other occurrence is Deut 7:3’s ban on marriage-compacts with the nations, so the LXX’s one γαμβρ- verb belongs to two marriage laws: the duty owed to a dead brother here, the covenant ban there. MT’s יִבְּמֶנָּה is the y-b-m root; Greek instead makes a kinship noun into a verb of family obligation.</p>",
+      "wid": 23642
+    },
+    {
+      "c": 38,
+      "v": 14,
+      "id": "G1",
+      "note": "<p><b>περιελομένη τὰ ἱμάτια τῆς χηρεύσεως ἀφ᾿ ἑαυτῆς</b> ··· <b>καὶ ἐκαλλωπίσατο</b> — χήρευσις, “widowhood”, n=2 in LXX books 1–39, both occurrences inside this one Tamar episode (38:14, 38:19), from χήρα; and καλλωπίζω, “make oneself beautiful”, n=4, a κάλλος-based verb whose other occurrences run through Ps 143:12 and Jeremiah’s adorned idols (Jer 10:4 LXX): Tamar strips her widow-garments, wraps a veil, “made herself up”, and sits by the gate. One rare noun names what she removes, the other verb what she becomes; the LXX’s dress vocabulary narrates a legal costume — inheritance enforcement performed from a disguise.</p>",
+      "wid": 23793
+    },
+    {
+      "c": 39,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ἦν κύριος μετὰ Ιωσηφ, καὶ ἦν ἀνὴρ ἐπιτυγχάνων</b> — ἐπιτυγχάνω, “to attain, hit the mark, succeed”, n=2 in LXX books 1–39 (its twin at Prov 12:27): Joseph is “a man attaining” — the verb of hitting the target, fortune-as-attribute. The formula “the Lord was with Joseph, and he was an attaining man” is the LXX’s prosperity-idiom; success is not accident but character, the theology Joseph’s saga has been staging since the house of Potiphar.</p>",
+      "wid": 24227
+    },
+    {
+      "c": 39,
+      "v": 12,
+      "id": "G1",
+      "note": "<p><b>ἐπεσπάσατο αὐτὸν τῶν ἱματίων</b> — ἐπισπάομαι, “to draw to oneself, snatch hold of a garment”, n=3 in LXX books 1–39 (Isa 5:18, where sinners “draw iniquity upon themselves with cords”, and Hos 3:14): Potiphar’s wife “seized him by his garments”, the same robe-vocabulary as Jacob’s goat-blood deception of Gen 37:31 — the Joseph cycle runs on garments seized, stripped, identified and kept. The ἐπ-ε-σπ- compound makes the garment-hold a directed act of force; and the verb’s Isaiah-life is the same gesture — a grip on cloth as the grip of sin on a person.</p>",
+      "wid": 24491
+    },
+    {
+      "c": 39,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>εἰς τὸ ὀχύρωμα</b> ··· <b>οἱ δεσμῶται τοῦ βασιλέως</b> — δεσμώτης, “bondsman, one wearing fetters”, n=3 in LXX books 1–39, from δεσμός: Joseph is thrown into the ὀχύρωμα, “the fortress-place”, where “the king’s prisoners are kept” — the place-word the same verse uses twice for MT’s house of enclosure. The word’s remaining two occurrences both belong to Jeremiah’s story of the king’s bound men (Jer 24:1; 36:2 LXX) — in the stream the δεσμῶται of kings are Joseph and the figures of Jeremiah’s narrative, court prisoners whose custody becomes a platform for what God discloses.</p>",
+      "wid": 24685
+    },
+    {
+      "c": 39,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>καὶ κατέχεεν αὐτοῦ ἔλεος</b> — καταχέω, “pour out upon, pour down”, n=3 in LXX books 1–39 (Job 41:15, and the Psalmists’ outpoured mercy, Ps 88:46): “the Lord was with Joseph and poured out his mercy upon him, giving him favor before the keeper of the prison”. The verb is libation-language — liquid tipped from a vessel — applied to mercy, so that grace is drenched over a prisoner rather than spoken to him. The figure suits the story it enters: mercy as visible liquid kindness, measurable to the jailer’s eye.</p>",
+      "wid": 24699
+    },
+    {
+      "c": 40,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>οὐχὶ διὰ τοῦ θεοῦ ἡ διασάφησις αὐτῶν ἐστιν;</b> — διασάφησις, “a making utterly plain, interpretation”, n=3 in LXX books 1–39 (the other pair in Ezra’s administrative letters, Ezra 5:6; 7:11): Joseph asks the prisoners whether God “makes plain” their dreams — the noun from διασαφίζω, “to render distinct and public”, where Hebrew has פִּתְרוֹן. The LXX’s choice is documentary Greek: the same vocabulary of official explanation makes dreams legible, so the prisoner-interpreter reads a dream the way a scribe reads a document, and “is not the interpretation God’s business?” is a question the stream later answers again from a court (cf. Dan 2, where Daniel attributes the dream’s telling to God).</p>",
+      "wid": 24919
+    },
+    {
+      "c": 41,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ἐβόσκοντο ἐν τῷ ἄχει</b> — ἄχι, “reed-plot, the reeds of the river”, n=3 in LXX books 1–39 (Gen 41:18’s repeat, and Isaiah’s reed-thicket, Isa 19:7): seven cows, “beautiful in appearance and choice in flesh, grazed in the reeds of the river”. The noun compresses the Nilebank’s plant-world into one word, and it is where the LXX sends the fat kine — a riverside diet the dream will need when the lean kine rise from the same water. Its other life is Isaiah’s Nile landscape, so Pharaoh’s dream and Isaiah’s Egypt share one reed-vocabulary.</p>",
+      "wid": 25276
+    },
+    {
+      "c": 41,
+      "v": 43,
+      "id": "G1",
+      "note": "<p><b>ἐκήρυξεν ἔμπροσθεν αὐτοῦ κῆρυξ</b> — κῆρυξ, “herald”, n=2 in LXX books 1–39: Joseph rides the second chariot with a herald running before him — the verb ἐκήρυξεν and the noun κῆρυξ are the same κηρ- root, so the LXX lets the man and his office cry in one word for MT’s קָרֵא. The noun’s other occurrence is Dan 3:4, Nebuchadnezzar’s herald summoning Babylon to worship the image — the stream’s two heralds both announce a ruler’s absolute authority in public space, the same theatre of proclamation in Egypt and in Babylon.</p>",
+      "wid": 26083
+    },
+    {
+      "c": 41,
+      "v": 45,
+      "id": "G1",
+      "note": "<p><b>Ψονθομφανηχ</b> — Pharaoh’s Egyptian name for Joseph, hapax in LXX books 1–39 (n=1), a long un-Greek transliteration of an Egyptian title, conventionally parsed as something like “the nourisher of the living” or “the discloser of hidden things”, fitting the dream-interpreter; and <b>Ασεννεθ</b>, n=3 (Gen 41:45; 41:50; 46:20), daughter of Potiphera priest of Heliopolis, whom Pharaoh gives Joseph as wife. These two names are Joseph’s window into Egyptian onomastics: his new identity is written in a name the stream never translates, and his marriage into a priestly family is transcribed, not explained — the mother-house of Ephraim and Manasseh.</p>",
+      "wid": 26116
+    },
+    {
+      "c": 42,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>ὑπερείδομεν τὴν θλῖψιν τῆς ψυχῆς αὐτοῦ</b> — ὑπερεῖδον, “to look past, disregard”, n=2 in LXX books 1–39 (the inheritance law of Deut 21:16, where the father must not “look past” the firstborn of the hated wife): the brothers, in their confession, say “we disregarded the distress of his soul when he besought us — therefore this distress has come upon us”. The ὑπερ- prefix makes the wrong a seeing-over. In Deuteronomy the verb guards the firstborn; here the look-over becomes the material of confession, and the question the chapter keeps open is whether they will overlook Benjamin too (cf. 43:8, where Judah finally will not).</p>",
+      "wid": 26753
+    },
+    {
+      "c": 42,
+      "v": 35,
+      "id": "G1",
+      "note": "<p><b>ἐγένετο δὲ ἐν τῷ κατακενοῦν αὐτοὺς τοὺς σάκκους</b> — κατακενόω, “to empty out completely”, n=2 in LXX books 1–39 (2 Sam 13:9, where Amnon’s platter is “emptied” of Tamar’s cakes): as the brothers empty their sacks, each man’s money-bond appears “in his sack, and they feared”. The LXX’s intensifying κατά- on the plain κενόω builds the story’s discovery-language on a root that later, in the NT’s ἐκένωσεν, names God’s own self-emptying (Phil 2:7): silver returned into emptied containers, the economy of the dreams fulfilled in reverse.</p>",
+      "wid": 27063
+    },
+    {
+      "c": 43,
+      "v": 25,
+      "id": "G1",
+      "note": "<p><b>ἐκεῖ μέλλει ἀριστᾶν</b> — ἀριστάω, “to take the morning meal, dine”, n=2 in LXX books 1–39 (the other use in Saul’s army, 1 Sam 14:25): the brothers hear that Joseph “intends to dine at noon”, so they ready their gift “against the coming of Joseph at midday (μεσημβρίαν)”. The verb is daily-meal Greek, the light meal of the ἄριστον; in both its occurrences the meal belongs to people who do not yet know their provider. The noon-court routine makes Joseph’s power look domestic — the governor of Egypt takes ordinary meals at ordinary hours.</p>",
+      "wid": 27759
+    },
+    {
+      "c": 43,
+      "v": 33,
+      "id": "G1",
+      "note": "<p><b>ὁ πρωτότοκος κατὰ τὰ πρεσβεῖα αὐτοῦ καὶ ὁ νεώτερος κατὰ τὴν νεότητα</b> — πρεσβεῖον, “dignity of seniority, right of the elder”, n=2 in LXX books 1–39 (its twin in the old-age prayer of Ps 70:18): the brothers seat themselves in order of age before the Egyptian stranger, “the firstborn according to his seniorities, the youngest according to his youth”, yet Joseph gives Benjamin’s portion fivefold. The noun, built on πρέσβυς, is Greek’s grammar of age-precedence — public seating by birth-order — and the LXX is more precise than Hebrew’s תֹּאֲמֹת, “according to their birthrights”: the table is a courtroom of precedence, and the man who set it is reading it in secret from the throne.</p>",
+      "wid": 27935
+    },
+    {
+      "c": 44,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>τὸ πρωὶ διέφαυσεν</b> — διαφαύσκω, “to shine through, break into light”, n=4 in LXX books 1–39, all four the break of day in narrative scenes (here, and the dawns of Judg 16:2, 1 Sam 14:36 and 2 Sam 2:32): Joseph’s dawn-verb is the LXX’s formula for the moment a plot moves from darkness into public day. διά plus the φαυ- root gives the light a direction: it shines across, through the wall of night. Its placement at the exact hour of the silver-cup discovery makes daybreak itself an officer in the sting — dawn as the moment of truth in all four scenes where the word appears.</p>",
+      "wid": 28036
+    },
+    {
+      "c": 44,
+      "v": 5,
+      "id": "G1",
+      "note": "<p><b>αὐτὸς δὲ οἰωνισμῷ οἰωνίζεται ἐν, αὐτῷ</b> — οἰωνισμός, “bird-divination, augury”, n=3 in LXX books 1–39 (its repeat at 44:15, and Balaam’s “there is no augury against Jacob”, Num 23:23), the noun of οἰωνός, bird of omen: the silver-cup accusation says Joseph “divines by it” — noun and verb inside one clause carry the practice of reading signs into the cup. Numbers 23:23 is the same practice negated — no augury against Israel — so the LXX has Joseph play the diviner in order to test brothers who, in that same stream, need no augury: their God discloses dreams directly. Joseph does not divine; he stages divination.</p>",
+      "wid": 28099
+    },
+    {
+      "c": 45,
+      "v": 18,
+      "id": "G1",
+      "note": "<p><b>καὶ φάγεσθε τὸν μυελὸν τῆς γῆς</b> — μυελός, “marrow”, n=3 in LXX books 1–39 (its other two occurrences are in Job, 21:24; 33:24): Pharaoh’s promise to Jacob’s house — “you shall eat the marrow of the land” — a word whose other home is the anatomy of bone-strength and the richest fat. Marrow is the best thing inside the bone, and Pharaoh speaks it as a diet: Egypt as an anatomy to be eaten. The rare noun is the one the NT later seizes for the Word’s knife that “divides the joints and marrow” (Heb 4:12) — one word spanning Egypt’s fatness and the Scripture’s sharpness.</p>",
+      "wid": 29145
+    },
+    {
+      "c": 46,
+      "v": 10,
+      "id": "G1",
+      "note": "<p><b>Σαουλ υἱὸς τῆς Χανανίτιδος</b> — Χανανῖτις, “Canaanite woman”, the feminine gentilic, n=2 in LXX books 1–39 (its twin in Isa 19:18, where the five Egyptian cities will speak “the tongue of the Canaanite”): Simeon’s son Shaul is named as “son of the Canaanitess”, the only place this genealogy marks an entry by the mother’s ethnicity. The same rare adjective marks Isaiah’s prophecy of a language exchanged — Egypt becomes Canaanitish-sounding — so stream-Greek reserves the word for border figures: a mother who crosses in, a tongue that crosses out.</p>",
+      "wid": 29559
+    },
+    {
+      "c": 48,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ἐγγίζοντός μου κατὰ τὸν ἱππόδρομον χαβραθα</b> — ἱππόδρομος, “horse-course”, n=2 in LXX books 1–39, both occurrences in this single verse: “Rachel died in the land of Canaan as I drew near, at the hippodrome of Ephrath; and I buried her in the road of the hippodrome”. MT has כִּבְרַת הָאָרֶץ, “a stretch of land” (later the rabbis’ Sabbath-limit measure), and the LXX replaces the measure with the place a Hellenized reader knew best: the racetrack where horses ran. The compound appears nowhere else in the stream; Rachel’s tomb is located, once and for all, by a Greek racecourse.</p>",
+      "wid": 31057
+    },
+    {
+      "c": 49,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>ἐξύβρισας ὡς ὕδωρ, μὴ ἐκζέσῃς</b> — ἐξυβρίζω, “to act insolently beyond bounds”, n=2 in LXX books 1–39, the verb of ὕβρις, outrage, with the ἐξ- prefix of excess: Jacob’s verdict on Reuben — “you outraged like water; do not boil over further”. The verb assigns Reuben the Greek moral category of hybris, and the simile heaped on it keeps MT’s פַּחַז כְּמַיִם, “boiling over like water”: a man’s character told as hydraulics, unbounded excess in one ὕβρις-compound.</p>",
+      "wid": 31482
+    },
+    {
+      "c": 49,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ἐπικατάρατος ὁ θυμὸς αὐτῶν ὅτι αὐθάδης, καὶ ἡ μῆνις αὐτῶν ὅτι ἐσκληρύνθη</b> — αὐθάδης, “self-pleasing, headstrong”, n=3 in LXX books 1–39 (also over Reuben’s own verse, Gen 49:3, and the “proud, hard-hearted man” of Prov 21:24); and μῆνις, “wrath”, n=2 — the Homeric word of the Iliad’s first line, whose other occurrence is the murderer’s motive in Num 35:21: Jacob curses Simeon and Levi’s temper with tragic-homeric diction. Their wrath is self-chosen (the compound from αὐτός + ἥδομαι, “pleased with oneself”), their anger a poetic μῆνις, and the curse-word ἐπικατάρατος is the same intensified adjective the serpent hears in Gen 3:14. Two rare words of wrath — Homeric and civic — land on the two tribes whose anger, per 49:7c, must be scattered.</p>",
+      "wid": 31547
+    },
+    {
+      "c": 50,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>οὕτως γὰρ καταριθμοῦνται αἱ ἡμέραι τῆς ταφῆς</b> — καταριθμέω, “count out, reckon down”, n=3 in LXX books 1–39 (the census-language of Num 14:29, and the counting of Levites, 2 Chr 31:19): “forty days were fulfilled for him; for so are the days of embalming counted”, followed by Egypt’s seventy days of mourning. The LXX picks a census-verb for the embalming period — the same verb that counts soldiers and priests — and the numbers forty and seventy bracket the funeral of the last patriarch with the precision of an imperial record.</p>",
+      "wid": 32047
+    },
+    {
+      "c": 50,
+      "v": 25,
+      "id": "G1",
+      "note": "<p><b>συνανοίσετε τὰ ὀστᾶ μου ἐντεῦθεν</b> — συναναφέρω, “carry up together, bear away along with”, n=3 in LXX books 1–39: Joseph’s oath-language, “God will surely visit you; you shall carry up my bones hence together with you”. The compound verb is the word the exodus later acts on, when Moses carries up Joseph’s bones with the departing people (Exod 13:19 — the same rare verb), a single carrying-verb tying the two scenes. The bones are the stream’s most portable covenant: a verb that makes the skeleton part of the people’s luggage, the pledge that the visitation promised will be an exodus.</p>",
+      "wid": 32544
+    },
+    {
+      "c": 23,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ἥ ἐστιν ἐν τῷ κοιλώματι</b> — κοίλωμα, “hollow, cavity”, n=4 in LXX books 1–39: Sarah dies in Kiriat-arba, “which is in the hollow — this is Hebron”, the first named resting-place of the promised land. The same rare word is a temple-architecture hollow (1 Kgs 7:3), Isaiah’s bowing of what is lifted (Isa 2:17), and the hollowed ledges of Ezekiel’s altar (Ezek 43:14). For MT’s הַמַּחְפֵּלָה, “the double cave (of Machpelah)”, the LXX uses a single Greek neuter of the hollow space — the first land-holding in the land of promise, named by a word for emptiness.</p>",
+      "wid": 11887
+    },
+    {
+      "c": 2,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>καὶ ἐφύτευσεν κύριος ὁ θεὸς παράδεισον ἐν Εδεμ κατὰ ἀνατολὰς</b> — Εδεμ, Eden, n=5 in LXX books 1–39: the garden is not “in a place of delight” generically but ἐν Εδεμ, a named spot eastward, whose Hebrew root is conventionally connected to עֵדֶן, “delight”. The name is left untranslated, as a place-name should be; its other stream-lives wander (Gen 2:10, the river that goes out from Eden to water the garden; Gen 4:16, where Cain settles opposite Eden he cannot enter; the destroyed-lands list of 2 Kgs 19:12). Eden is the stream’s one geographic name for a place no pilgrim can visit again — a name kept Greek-sounding precisely because it is a memory rather than an address.</p>",
+      "wid": 902
+    },
+    {
+      "c": 2,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>ἐξανέτειλεν ὁ θεὸς ἔτι ἐκ τῆς γῆς πᾶν ξύλον ὡραῖον εἰς ὅρασιν</b> — ἐξανατέλλω, “to spring up out of the earth”, n=5 in LXX books 1–39: the verb of vegetation’s rising, ἀνατέλλω intensified by the ἐξ- prefix that keeps the ground as source — from the earth, not on it. Its other four occurrences are all Psalms — the grass that springs up and reneweth the earth’s face (Ps 103:14 LXX) and “a shoot from the root” (Ps 111:4) — so the LXX’s creation-verb for the trees of Eden is the same verb the Psalmists use for God’s daily renewal of the field. Paradise is narrated as a first spring.</p>",
+      "wid": 913
+    },
+    {
+      "c": 6,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ἀπαλείψω τὸν ἄνθρωπον ὃν ἐποίησα ἀπὸ προσώπου τῆς γῆς</b> — ἀπαλείφω, “to wipe out, wipe away”, n=6 in LXX books 1–39: the flood-judgment verb, from ἀλείφω, “to smear over” — blottting as a hand wipes a surface clean. Its later lives are judgment-texts: Jerusalem wiped “as the alabaster is wiped and turns against its own face” (2 Kgs 21:13 LXX), iniquities wiped away by Isaiah’s Redeemer (Isa 44:22 LXX), and the seventy-sevenths of Dan 9:24, appointed so that sin may be wiped out (Dan 9:24). The same hand-motion that wills the whole race’s removal in Genesis becomes, in the prophets, the word of mercy — the wiped-out thing is sin rather than the sinner.</p>",
+      "wid": 3019
+    },
+    {
+      "c": 9,
+      "v": 24,
+      "id": "G1",
+      "note": "<p><b>ἐξένηψεν δὲ Νωε ἀπὸ τοῦ οἴνου, καὶ ἔγνω ὅσα ἐποίησεν αὐτῷ ὁ υἱὸς αὐτοῦ ὁ νεώτερος</b> — ἐκνήφω, “to sober up, wake from drunkenness”, n=5 in LXX books 1–39: Noah awakens from wine with the νηφ- root of sober-mindedness, νήφειν being Greek’s word for the watchful, disciplined state. The verb’s other narrative life is Nabal, whose heart “sobered” inside him and became as a stone (1 Sam 25:37) — each use marking a man whose drinking has exposed him. In the flood-survivor the sobering is moral knowledge: he wakes, and “knew what his younger son had done to him”.</p>",
+      "wid": 4905
+    },
+    {
+      "c": 11,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>ἐκλήθη τὸ ὄνομα αὐτῆς Σύγχυσις, ὅτι ἐκεῖ συνέχεεν κύριος τὰ χείλη πάσης τῆς γῆς</b> — σύγχυσις, “confusion, commingling”, n=4 in LXX books 1–39: the city of Babel is renamed in Greek with the noun of mingling (συν- + χέω, “pour together”), matching MT בָּבֶל from בלל, “he confounded”. The word’s other three occurrences are in 1 Samuel: the Philistines’ tumorous panic (5:6; 5:11) and the panic of the camp of Israel turned in battle (1 Sam 14:20). A word built on poured-together liquid names both a city’s tangled tongues and an army’s breakdown — Babel as the stream’s name for disarray wherever it strikes.</p>",
+      "wid": 5596
+    },
+    {
+      "c": 13,
+      "v": 6,
+      "id": "G1",
+      "note": "<p><b>οὐκ ἐχώρει αὐτοὺς ἡ γῆ κατοικεῖν ἅμα</b> — χωρέω, “to make room for, admit, contain”, n=4 in LXX books 1–39: the verb of capacity — Canaan could not “make room” for two patriarchal households. Its other occurrences are Elijah’s trench “that could hold two measures of seed” (1 Kgs 18:32 LXX) and temple-fittings of measured capacity (1 Kgs 7:24; 2 Chr 4:5). The same verb that measures a dug trench measures kinship tension: land as container, Abram and Lot as a volume the soil could not hold — so Lot “lifts up his eyes” and separates.</p>",
+      "wid": 6557
+    },
+    {
+      "c": 15,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>λαβέ μοι δάμαλιν τριετίζουσαν καὶ αἶγα τριετίζουσαν καὶ κριὸν τριετίζοντα, καὶ τρυγόνα καὶ περιστεράν</b> — τριετίζω, “to be third-year”, n=4 in LXX books 1–39, three of them in this verse: the cut-up animals of the covenant are all τριετίζειν — heifer, she-goat, ram — a liturgical age-grade rendered with an intensive of the three-year mark. The verb’s other occurrence is Hannah at Shiloh, the third-year bull she brings up with the child Samuel (1 Sam 1:24 LXX): the covenant’s three-year-olds and the vow-offering share an age-word. In both scenes every year of the animal’s life matters, because both sacrifices hand something over entirely.</p>",
+      "wid": 7528
+    },
+    {
+      "c": 17,
+      "v": 13,
+      "id": "G1",
+      "note": "<p><b>περιτομῇ περιτμηθήσεται, ὁ οἰκογενὴς τῆς οἰκίας σου καὶ ὁ ἀργυρώνητος</b> ··· <b>ἔσται ἡ διαθήκη μου ἐπὶ τῆς σαρκὸς ὑμῶν εἰς διαθήκην αἰώνιον</b> — περιτομή, “circumcision”, n=4 in LXX books 1–39: Abraham’s covenant-sign is a cut in the flesh, and the LXX names it with the noun of the same root as the verb itself (περιτέμνω, “cut around”) — this verse doubles the word as lexeme plus verb. Its other occurrences are Exod 4:25–26, where Zipporah performs the rite on the road to Egypt, and Jer 11:16 LXX. The LXX noun became the church’s word — περιτομή being exactly the term the NT’s great controversy turns on — and its first use here already welds cut, covenant and flesh into one act of marking.</p>",
+      "wid": 8353
+    },
+    {
+      "c": 18,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>Αβρααμ δὲ καὶ Σαρρα πρεσβύτεροι προβεβηκότες ἡμερῶν</b> ··· <b>ἐξέλιπεν δὲ Σαρρα γίνεσθαι τὰ γυναικεῖα</b> — γυναικεῖος, “of, belonging to women”, n=4 in LXX books 1–39: Sarah’s barrenness is stated as “her women’s things had ceased to happen” — the adjective from γυνή pressed into noun of state, τὰ γυναικεῖα. The same adjective sits in Deut 22:5’s law of gendered clothing, and in two of Esther’s women’s-quarters scenes (Esth 2:11; 2:17), so stream-Greek uses it where a law or a court needs to mark and police the line between the sexes. Where MT says דֶּרֶךְ נָשִׁים, “the way of women”, the LXX coins an adjective-state — the same thought as the ἐθισμός of 31:35, the body’s law told as a way and as a habit.</p>",
+      "wid": 8902
+    },
+    {
+      "c": 18,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>μὴ συναπολέσῃς δίκαιον μετὰ ἀσεβοῦς, καὶ ἔσται ὁ δίκαιος ὡς ὁ ἀσεβής</b> — συναπόλλυμι, “to destroy together with, perish along with”, n=7 in LXX books 1–39: Abraham’s intercession begins with the compound verb whose συν- prefix carries exactly his legal worry — not that the wicked die, but that the just die with them. The verb’s other stream-lives keep to that thought: Korah’s warning, “be not destroyed together with the congregation” (Num 16:26 LXX), Deut 29:18’s root of gall “and one be destroyed together with” the sober one, the Davidic Psalms (25:9; 27:3) and Dan 2:13, where the wise men of Babylon are to be “destroyed together with” the house. One prepended syllable does all the theodicy: destruction as contagion, the just perishing by association.</p>",
+      "wid": 9108
+    },
+    {
+      "c": 19,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>εἰσὶν δέ μοι δύο θυγατέρες, αἳ οὐκ ἔγνωσαν ἄνδρα</b> ··· <b>μόνον εἰς τοὺς ἄνδρας τούτους μὴ ποιήσητε μηδὲν ἄδικον, οὗ εἵνεκεν εἰσῆλθον ὑπὸ τὴν σκέπην τῶν δοκῶν μου</b> — δοκός, “roofing-beam, the beam-structure of a house”, n=7 in LXX books 1–39: Lot names the house he is defending by its structural beams — “under the shadow of my door-beams”. The word is carpentry-Greek (a δοκός is the beam against which a door rests), and the stream’s other uses are building and engineering contexts, temple beams included. Here the timber is the only wall against Sodom’s crowd: architecture, doorframe, and a host’s last resort, the beam standing in for every shield the scene lacks.</p>",
+      "wid": 9516
+    },
+    {
+      "c": 19,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>παρεβιάζοντο τὸν ἄνδρα τὸν Λωτ σφόδρα, καὶ ἤγγισαν συντρῖψαι τὴν θύραν</b> — παραβιάζομαι, “to press in upon violently, use force against”, n=7 in LXX books 1–39: the men of Sodom “pressed violently upon Lot”, a verb of force whose παρά- prefix gives the pressure a vector — against, into his person. The verb’s other stream-lives are rebels against God’s command (Deut 1:43), the fear that “pressed upon” Saul’s men (1 Sam 28:23), and armies against gates (2 Kgs 2:17 LXX) — reserve force that will not take no. Its home here is the door about to be broken: the verb already announcing what the beam cannot prevent.</p>",
+      "wid": 9537
+    },
+    {
+      "c": 19,
+      "v": 28,
+      "id": "G1",
+      "note": "<p><b>ἀνέβαινεν φλὸξ τῆς γῆς ὡσεὶ ἀτμὶς καμίνου</b> — ἀτμίς, “vapor, smoke”, n=5 in LXX books 1–39: Abraham looks down on the plain and sees the smoke of Sodom and Gomorrah “like the vapor of a furnace”. The word’s other stream-lives are sanctuary and judgment smoke — the thick incense-vapor that screens the high priest in the inner tent (Lev 16:13 LXX), the smoke of Ezekiel’s idol-chambers (Ezek 8:11), Hosea’s smoke of fleetingness (Hos 13:3 LXX) — so the one rare word for what a furnace breathes marks both the protecting cloud and the erasing smoke. The simile carries the furnace with it: judgment as kiln.</p>",
+      "wid": 9967
+    },
+    {
+      "c": 20,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>ἰδοὺ σὺ ἀποθνῄσκεις περὶ τῆς γυναικός ἧς ἔλαβες</b> ··· <b>αὕτη δέ ἐστιν συνῳκηκυῖα ἀνδρί</b> — συνοικέω, “to dwell together with (as husband and wife)”, n=5 in LXX books 1–39: the dream-word that saves Sarah’s honor — she “is dwelling-with a man”. The verb is the Greek word of the oikos made into a verb of marriage, the state the LXX wants to assert here: co-residence as covenant. Its other occurrences are the Deuteronomy marriage-laws (Deut 22:13; 24:1; 25:5) and Isaiah’s bride-imagery (Isa 62:5 LXX), so in law and prophecy alike the verb functions as evidence: who she dwells with is who she is. God stakes a king’s life on that identity before any court convenes.</p>",
+      "wid": 10318
+    },
+    {
+      "c": 21,
+      "v": 15,
+      "id": "G1",
+      "note": "<p><b>ἐξέλιπεν δὲ τὸ ὕδωρ ἐκ τοῦ ἀσκοῦ, καὶ ἔρριψεν τὸ παιδίον ὑποκάτω μιᾶς ἐλάτης</b> — ἐλάτη, “pine-tree, fir”, n=7 in LXX books 1–39: Hagar casts Ishmael down under one ἐλάτη, the single named tree of her wilderness. Greek’s ἐλάτη is the fir of shipbuilding and temple-craft, and the stream’s other uses are such timber-contexts, so the LXX makes the wilderness a place of named wood: the water fails, the child is thrown beneath one branch, and the angel opens Hagar’s eyes to a well she could not see (21:17–19). The wood stands for exactly the refuge it is not — until the water is found.</p>",
+      "wid": 10938
+    },
+    {
+      "c": 22,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>εἶπεν δὲ Αβρααμ ὁ θεὸς ὄψεται ἑαυτῷ πρόβατον εἰς ὁλοκάρπωσιν, τέκνον</b> — ὀπτάνομαι, “to look upon, observe, see to”, n=8 in LXX books 1–39, all eight in Genesis: the verb of divine providence’s name-coinage — “God shall see for himself a sheep”, and the mountain’s name “κύριος εἶδεν… κύριος ὤφθη” (22:14). The LXX’s consistent choice of ὀπτάνομαι for God’s seeing-to makes it the stream’s word for foresight as provision: Gen 22:8; 22:14; 31:13 (“I am the God who seen you at Bethel” — the same verb, per the stream, of God’s watching Jacob); then Gen 32:21; 35:1; 35:9; 45:28, where Jacob “sees” the wagons and his spirit revives. In this book, to see is to supply: the God who looks upon the ram brings it to be seen.</p>",
+      "wid": 11517
+    },
+    {
+      "c": 23,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>τὸν ἀγρὸν καὶ τὸ σπήλαιον τὸ ἐν αὐτῷ σοι δίδωμι</b> ··· <b>ἐναντίον πάντων τῶν πολιτῶν μου δέδωκά σοι</b> — πολίτης, “citizen, townsman”, n=7 in LXX books 1–39: Ephron speaks like a Greek assemblyman — “I give it in the presence of all my fellow-citizens”. MT’s לְכֹל בְּאֵי שַׁעַר, “before all who go in at the gate”, becomes πολιτῶν: the land-purchase is transacted before a civic body, the cave becoming for a moment a Hellenic ἀγορά. The choice is the LXX’s urbanizing Greek — Sarah is buried by a city-state of witnesses, and the deed Abraham pays for (23:16, the weighed silver) is registered in public before the πολῖται who heard both offer and refusal.</p>",
+      "wid": 12095
+    },
+    {
+      "c": 24,
+      "v": 65,
+      "id": "G1",
+      "note": "<p><b>τίς ἐστιν ὁ ἄνθρωπος ἐκεῖνος ὁ πορευόμενος ἐν τῷ πεδίῳ εἰς συνάντησιν ἡμῖν;</b> ··· <b>ἡ δὲ λαβοῦσα τὸ θέριστρον περιεβάλετο</b> — θέριστρον, “bridal veil, head-cloth”, n=6 in LXX books 1–39, a derivative of θερίζω, “to reap”: Rebekah, seeing Isaac walking in the field, takes down the veil-word and wraps it. The word’s other famous life is Tamar’s three uses in Gen 38 (38:14; 38:19), the stream’s two great betrothal-and-disguise scenes sharing one noun for the cloth that makes a woman unrecognizable or unapproachable (and again at 1 Sam 13:20). The LXX names the garment not by its office (veil) but by its harvest-image — the cloth pulled over a reaper’s face in the summer sun.</p>",
+      "wid": 13793
+    },
+    {
+      "c": 25,
+      "v": 29,
+      "id": "G1",
+      "note": "<p><b>ἥψησεν δὲ Ιακωβ ἕψεμα</b> — ἕψεμα, “a boiling, cooked pottage”, n=7 in LXX books 1–39: Jacob has boiled a stew when Esau comes in faint from the field, and the sale of the birthright is narrated in cooking-Greek — the LXX uses the noun of the act of boiling (from ἕψω), at 25:29, 25:30 and 25:34 (the “red lentil” stew, φακῶν πυρρά). Its other narrative life is Elisha’s poisoned stew at Gilgal (2 Kgs 4:38–40), the death in the pot that one measure of meal heals. The pottage-word, twice in Scripture, sits at a meal that either costs a birthright or nearly kills a guild of sons — and in both, someone must act before the bowl is empty.</p>",
+      "wid": 14364
+    },
+    {
+      "c": 26,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>παρακύψας δὲ Αβιμελεχ ὁ βασιλεὺς Γεραρων διὰ τῆς θυρίδος, εἶδεν τὸν Ισαακ παίζοντα μετὰ Ρεβεκκας τῆς γυναικὸς αὐτοῦ</b> — παρακύπτω, “to stoop and peer, watch through an opening”, n=6 in LXX books 1–39: Abimelech peers through the window and, for one verse of watching, Isaac’s “jesting” with Rebekah undoes Isaac’s own lie. The verb is a watcher’s verb — παρα- + κύπτω, to bend down into a view — and the stream’s other uses are Sisera’s mother watching the road (Judg 5:28), temple- and city-watchers, and Elisha’s servant. A king at a lattice is the LXX’s Greek for truth arriving sideways: over a sill, through a blind (cf. 1 Pet 1:12, the same verb of angels “stooping to look”).</p>",
+      "wid": 14642
+    },
+    {
+      "c": 26,
+      "v": 14,
+      "id": "G1",
+      "note": "<p><b>ἐγένετο δὲ αὐτῷ κτήνη προβάτων καὶ κτήνη βοῶν καὶ γεώργια πολλά. ἐζήλωσαν δὲ αὐτὸν οἱ Φυλιστιιμ</b> — γεώργιον, “tilled plot, ground under cultivation”, n=7 in LXX books 1–39: Isaac grows in Gerar until the Philistines envy him, and the envy’s third cause is his γεώργια — the farm-plots at the valley the Philistines had closed by stopping the wells. The word is agriculture-Greek, a diminutive of γεωργία (the plots are many and small), and its other stream-lives are prophetic and wisdom fields. The LXX gives Isaac’s wealth a worked, dug shape rather than the vaguer Hebrew מִקְנֶה — abundance measured as acres under cultivation.</p>",
+      "wid": 14774
+    },
+    {
+      "c": 27,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>ἔστιν Ησαυ ὁ ἀδελφός μου ἀνὴρ δασύς, ἐγὼ δὲ ἀνὴρ λεῖος</b> — λεῖος, “smooth”, n=5 in LXX books 1–39: Jacob answers his mother with the word that will both bless and beguile him — Esau is “a hairy man (δασύς), I am a smooth man”. λεῖος is the Greek of polish, of stones and of speech; the stream’s other uses are David’s five smooth stones from the brook (1 Sam 17:40, πέντε λίθους λείους) and three proverbial uses of “smooth” — paths, lips and sayings of Proverbs. Jacob’s self-description is one of the smooth things: an accurate statement that flies true like a stone, told of a heart that is not true (cf. 27:22, where the hands are Esau’s and the voice is still λεῖος).</p>",
+      "wid": 15420
+    },
+    {
+      "c": 27,
+      "v": 42,
+      "id": "G1",
+      "note": "<p><b>ἰδοὺ Ησαυ ὁ ἀδελφός σου ἀπειλεῖ σοι τοῦ ἀποκτεῖναί σε</b> — ἀπειλέω, “to threaten”, n=5 in LXX books 1–39: Rebekah hears that Esau “threatens to kill you”, and the verb of menace (ἀπείλη) sends Jacob to Haran. The verb’s other stream-life is theological: Num 23:19, “God is not as a man, that he should threaten” — the LXX knows threatening as the speech of men bound to change, and Balaam’s point is precisely the God who does not threaten nor lie. Esau’s threat is the first ἀπειλή the brothers’ saga hears; Jacob has fled a threat before, and after a ladder and a face-wrestling he will return from the man he feared to face.</p>",
+      "wid": 16156
+    },
+    {
+      "c": 28,
+      "v": 22,
+      "id": "G1",
+      "note": "<p><b>πάντων ὧν ἐάν μοι δῷς, δεκάτην ἀποδεκατώσω αὐτά σοι</b> — ἀποδεκατόω, “to give a tenth, tithe to”, n=6 in LXX books 1–39: Jacob’s vow-coin — the verb of tithing formed as a verb of covenant response, “of all that you give me, I will tithe them to you”. The verb’s other occurrences are the tithe-law itself (Deut 14:22; 26:12) and Samuel’s warning of what a king “will tithe” of Israel’s grain and vineyards (1 Sam 8:15; 8:17 LXX), so Jacob’s Bethel tenth, the law’s tenth to the Lord, and the king’s own tenth share one Greek verb: a tenth to God promised, a tenth to God commanded, a tenth extracted by men. The Bethel-stone house (28:22a) begins with the tenth and the house in one vow.</p>",
+      "wid": 16772
+    },
+    {
+      "c": 29,
+      "v": 22,
+      "id": "G1",
+      "note": "<p><b>συνήγαγεν δὲ Λαβαν πάντας τοὺς ἄνδρας τοῦ τόπου καὶ ἐποίησεν γάμον</b> — γάμος, “wedding-feast, marriage banquet”, n=4 in LXX books 1–39: Laban “made a γάμος” — a gathering, a feast, a night — and in it Jacob receives Leah. Greek’s γάμος is the feast, not the contract; the stream’s other uses are the Persian court-feasts of Esther (1:5; 2:18; 9:22), so the word always carries crowd and wine. Here the feast’s public joy is exactly the instrument of the fraud — Jacob’s bride switched under the γάμος he had earned with seven years (for which the LXX makes him “fulfill the week” of Leah at 29:27, “and I will give you this one also for the work”). The party must be repeated to be discharged.</p>",
+      "wid": 17240
+    },
+    {
+      "c": 30,
+      "v": 42,
+      "id": "G1",
+      "note": "<p><b>ἐγένετο δὲ τὰ ἄσημα τοῦ Λαβαν, τὰ δὲ ἐπίσημα τοῦ Ιακωβ</b> — ἐπίσημος, “marked, branded, notable”, n=3 in LXX books 1–39: the breeding-terminology of Jacob’s flocks — Laban’s are ἄσημα, “unmarked”, Jacob’s ἐπίσημα — is the technical Greek of herdsmen’s earmarks (the prefix ἐπ- makes the mark something visible upon the animal; ἄ- their absence). The stream’s other two uses are in Esther (5:4; 8:12 LXX), notable/marked moments of a court’s record. Marked vs unmarked decides a flock’s ownership in both books: in Genesis the marked ones turn out to be Jacob’s, and in Esther what is ἐπίσημος turns history. For MT’s שָׂחַט (“marked on the flank”), the LXX chose the merchant’s mark-word.</p>",
+      "wid": 18399
+    },
+    {
+      "c": 31,
+      "v": 27,
+      "id": "G1",
+      "note": "<p><b>ἐξαπέστειλα ἄν σε μετ᾿ εὐφροσύνης καὶ μετὰ μουσικῶν, τυμπάνων καὶ κιθάρας</b> — μουσικοί, “musicians”, n=6 in LXX books 1–39: Laban’s would-have-been farewell — “with songs of joy, with musicians, timbrels and lyres” — names the professional players of a celebration. The stream’s other five occurrences tell what such music means where power is: Ezekiel’s music silenced for Tyre (Ezek 26:13 LXX) and four times in Dan 3:5, 7, 10, 15, the herald’s instrument-list of Nebuchadnezzar’s image. Laban would have sent Jacob off with a band; the stream’s musicians otherwise attend an idol. Both are about state sound — the brass that says whom you worship.</p>",
+      "wid": 18993
+    },
+    {
+      "c": 33,
+      "v": 18,
+      "id": "G1",
+      "note": "<p><b>ἦλθεν Ιακωβ εἰς Σαλημ πόλιν Σικιμων, ἥ ἐστιν ἐν γῇ Χανααν</b> — Σαλήμ, Salem, n=3 in LXX books 1–39: Jacob arrives “at Salam, city of the Sichemites”, a name the LXX lets stand. Its first stream-life is Melchizedek, king of Salem and priest of the Most High (14:18), who brought bread and wine; so the stream’s Σαλήμ carries that memory across to this return-leg of Jacob’s journey — the same country, a generation later, a different man walking home with peace (the name’s own שָׁלום echo). Here Jacob buys a parcel of the field in which he spread his tent (33:19), and builds an altar (33:20): Salem, then, is the place where both a king-priest once blessed and a patriarch now plants.</p>",
+      "wid": 20737
+    },
+    {
+      "c": 34,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>ἐπιγαμβρεύσασθε ἡμῖν</b> — ἐπιγαμβρεύω, “to become related by marriage, ally by marriage”, n=7 in LXX books 1–39: Hamor offers Dinah’s brothers the compound of γαμβρός — “become joined to us by marriage” — a marriage-alliance as the frame for intermarriage, land and trade. The verb’s other stream-lives are Saul’s four times in 1 Sam 18:22–27, “become my in-law by marriage”, each offer a net for David — so stream-Greek’s γαμβρ-family verbs mark marriage-offers made in pursuit of political absorption (cf. 38:8, γάμβρευσαι, the levirate’s duty-verb). Shechem’s alliance ends in a covenant of knives; Saul’s, in a double dowry of Philistine foreskins. To “marry in”, in the LXX’s usage, is to marry a trap.</p>",
+      "wid": 20951
+    },
+    {
+      "c": 36,
+      "v": 30,
+      "id": "G1",
+      "note": "<p><b>οὗτοι ἡγεμόνες Χορρι ἐν ταῖς ἡγεμονίαις αὐτῶν ἐν γῇ Εδωμ</b> — ἡγεμονία, “chieftainship, ruled territory”, n=3 in LXX books 1–39: Horite Edom is organized into ἡγεμονίαι (here and at 36:40), and the Greek abstract of rule returns at the marching-camps of Num 1:52 and 2:17. The LXX borrows the language of Greek political geography for Edom’s pre-Israelite clans: the land has already had its ἡγεμόνες before Israel has a state. Edom’s dukes and the tribes’ military standard-formations share one abstract noun — rule as a thing exercised, not yet a king, and centuries before any crown (cf. 36:31, the list of the kings that reigned in Edom before there reigned any king over Israel).</p>",
+      "wid": 22556
+    },
+    {
+      "c": 38,
+      "v": 24,
+      "id": "G1",
+      "note": "<p><b>ἐγένετο δὲ μετὰ τρίμηνον ἀπηγγέλη τῷ Ιουδα λέγοντες ἐκπεπόρνευκεν Θαμαρ ἡ νύμφη σου</b> — τρίμηνος, “a three-month period”, n=5 in LXX books 1–39: Judah hears of Tamar’s pregnancy “after three months” — a countable Greek interval (τρί- + μηνός) whose other stream-lives are reign-lengths (Jehoahaz’s and Jehoiachin’s three-month reigns, 2 Kgs 23:31; 24:8 LXX; cf. 2 Chr 36:2; 36:9 LXX). The word belongs thus to pregnancies and to reigns — both clock-times that decide who inherits. Three months after Judah’s own withholding of Shelah, his signet and cord are returned to him (38:25-26); the τρίμηνος is both the pregnancy’s clock and the judgment’s timer.</p>",
+      "wid": 24032
+    },
+    {
+      "c": 41,
+      "v": 34,
+      "id": "G1",
+      "note": "<p><b>ποιησάτω Φαραω καὶ καταστησάτω τοπάρχας ἐπὶ τῆς γῆς</b> — τοπαρχής, “district-governor, ruler of a τόπος”, n=6 in LXX books 1–39: Joseph’s famine-policy asks Pharaoh to set τοπάρχας over the land, and the LXX uses the word of imperial administration — the Assyrian officers of 2 Kgs 18:24, Esther’s decree of 3:13, Isaiah’s besieged Jerusalem 36:9, and Nebuchadnezzar’s satrap-lists of Dan 3 (3:2; 3:94). The noun is the τόπος made official: a man whose office is literally “of the place”. In Genesis the τοπάρχης is created for grain-storage; in Daniel for image-worship; in both, the district-ruler is how a king’s plan becomes a district’s reality, and Joseph invents the office that will own the grain.</p>",
+      "wid": 25890
+    },
+    {
+      "c": 42,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ἰδοὺ ἀκήκοα ὅτι ἔστιν σῖτος ἐν Αἰγύπτῳ</b> ··· <b>ἵνα ζῶμεν καὶ μὴ ἀποθάνωμεν</b> — πρίαμαι, “to buy, make purchase of”, n=6 in LXX books 1–39, five of them in this grain-negotiation’s chapter (42:2, 3, 10; 43:2, 20): Jacob’s command, “go down and buy us a little food… that we live and not die”. The verb’s other stream-life is the virtuous woman who “buys a field with the fruit of her hands” (Prov 31:16), the only purchase Proverbs narrates. The LXX’s buying-verb spans the famine’s transaction and the wise householder’s: in both, to buy is to keep alive by one’s holdings rather than by one’s hands, and Jacob’s five πρίασθαι are five acts of staying alive.</p>",
+      "wid": 26407
+    },
+    {
+      "c": 42,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>εἰ εἰρηνικοί ἐστε, ἀδελφὸς ὑμῶν εἷς κατασχεθήτω ἐν τῇ φυλακῇ</b> ··· <b>αὐτοὶ δὲ βαδίσατε καὶ ἀπαγάγετε τὸν ἀγορασμὸν τῆς σιτοδοσίας ὑμῶν</b> — ἀγορασμός, “a marketing, the bought goods”, n=4 in LXX books 1–39: Joseph tells the brothers to carry back “the ἀγορασμός of your grain-buying”, a noun built on ἀγορά, agora/purchase, so their buying itself becomes a load to be hauled. Its other stream-lives are Nehemiah’s wood-offering assigned by lot (Neh 10:32-34 LXX) and a proverb of marketplace gluttons (Prov 23:20 LXX), so from temple-provisioning to famine-provisioning the word spans the whole act of bought supply. To the LXX the grain itself is not the load — the going-and-buying is; which is why the returned money in the sacks (42:35) makes the market-lot itself the riddle.</p>",
+      "wid": 26711
+    },
+    {
+      "c": 43,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>λάβετε ἀπὸ τῶν καρπῶν τῆς γῆς ἐν τοῖς ἀγγείοις ὑμῶν, καὶ καταγάγετε τῷ ἀνθρώπῳ δῶρα, τῆς ῥητίνης καὶ τοῦ μέλιτος, θυμίαμα καὶ στακτὴν καὶ τερέμινθον καὶ κάρυα</b> — ῥητίνη, “resin, pine-gum”, n=6 in LXX books 1–39: Jacob’s gift-basket names ῥητίνη first, and the same rare noun is the balm of Gilead in Jeremiah (8:22; 26:11; 28:8 LXX — the healers’s balm) and Ezekiel’s trade-lists (Ezek 27:17). ῥητή, the running flow of the pine, is a connoisseur’s word: the stream uses it where gums are named by merchants who know the grades. The same resin that heals wounds is loaded as Joseph’s ransom-gift; gum becomes both balm and bribe — and the same rare word sits in the spice-list of the caravan that once sold Joseph (37:25, ῥητίνη among the camels’ cargo).</p>",
+      "wid": 27430
+    },
+    {
+      "c": 45,
+      "v": 16,
+      "id": "G1",
+      "note": "<p><b>ἥκασιν οἱ ἀδελφοὶ Ιωσηφ</b> ··· <b>ἐχάρη δὲ Φαραω καὶ ἡ θεραπεία αὐτοῦ</b> — θεραπεία, “attendance, treatment, service”, n=6 in LXX books 1–39: Pharaoh’s joy is a θεραπεία — the word of court-service and of Esther’s year of cosmetic “treatment” (Esth 2:12 LXX; likewise Esth 5:1; 5:2), spanning what a servant does and what a physician does. That Pharaoh’s gladness takes that diction is right for the chapter: Joseph’s brothers have, after twenty-two years, come down to the house that holds him, and the word for the new status of that household is “attendance”. The noun also became, in later Greek, the word for healing itself — so Pharaoh’s θεραπεία already carries the double sense: good news as glad service, and a family’s wounds ministered to rather than avenged.</p>",
+      "wid": 29101
+    },
+    {
+      "c": 47,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>τὸν λαὸν κατεδουλώσατο αὐτῷ εἰς παῖδας, ἀπ᾿ ἄκρων ὁρίων Αἰγύπτου ἕως τῶν ἄκρων</b> — καταδουλόω, “to enslave, bring under the yoke”, n=7 in LXX books 1–39: Joseph makes all Egypt’s people “slaves to Pharaoh” — the LXX’s compound putting the intensifying κατά- on the same root whose noun is Israel’s own bondage. Its other stream-lives are Exod 1:14, where the same verb is Egypt’s bitter service of Israel (and 6:5), Ezra 7:24’s tax-exemptions, Jer 15:14 (“I will make you to serve your enemies”), and Ezekiel’s (29:18; 34:27) — so the enslaving-verb is the exodus-word twice over: first here, Pharaoh’s people becoming his παῖδες; then in Exodus, the very bondage God will shatter. The lexeme is Egyptian policy in both directions, and the Greek knows it.</p>",
+      "wid": 30608
+    },
+    {
+      "c": 49,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>δεσμεύων πρὸς ἄμπελον τὸν πῶλον αὐτοῦ, καὶ τῇ ἕλικι τὸν πῶλον τῆς ὄνου, αὐτοῦ</b> — πῶλος, “colt, foal”, n=7 in LXX books 1–39 (twice in this verse — the foal of the she-ass and the colt of the choice vine); and δεσμεύω, “to bind, tie”, n=7, the verb of Joseph’s dream at 37:7 — “I thought we were binding sheaves in the field” — which Judah’s blessing answers: as the sheaves were bound, so the vineyard will be saddled. The bound working-creature luxuriating in a vineyard is the emblem of Judah’s wine-wealth, and the verb’s other lives keep to bonds: Samson’s green cords (Judg 16:11 LXX), David’s (1 Sam 24:12 LXX), Job’s (Job 26:8 LXX) and the garments taken in pledge (Amos 2:8 LXX) — the stream’s δεσμεύειν is the Bible’s word for what binds. The πῶλος’s own stream-lives are Judg 10:4 and 12:14 (donkey-riding judges), Prov 5:19, and — above all — Zech 9:9, where the king comes “humble and riding on a donkey and on a young colt”: the palm-Sunday word. To bind a foal to the vine is already to write luxury on a harness-verb; Judah’s blessing says it twice, πῶλον upon πῶλον.</p>",
+      "wid": 31623
+    },
+    {
+      "c": 49,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>Γαδ, πειρατήριον πειρατεύσει, αὐτόν</b> ··· <b>αὐτὸς δὲ πειρατεύσει αὐτῶν κατὰ πόδας</b> — πειρατήριον, “ambush-place, raiding-ground”, n=5 in LXX books 1–39 (the other lives are Job’s ambushes, Job 7:1; 10:17; 19:12, and Ps 17:30): Gad, MT גָּד גְּדוּד יְגוּדֶנּוּ, “a troop shall troop upon him”, becomes in Jacob’s saying a doubled pair of πειρ- words (noun of the raiding-ground, verb of the raid), named as Greek likes to state a character: “a raiding-place shall raid him; he shall raid their heel”. The word’s other lives are the ambushes that hunt Job — so in the LXX Gad the tribe shares a noun with the things that lie in wait for a sufferer. The frontier-raider and the ambush share one fate: to raid, and be raided.</p>",
+      "wid": 31741
+    },
+    {
+      "c": 49,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>εἰς ὃν διαβουλευόμενοι ἐλοιδόρουν, καὶ ἐνεῖχον αὐτῷ κύριοι τοξευμάτων</b> — ἐνέχω, “to press upon, plant an obstacle in”, n=4 in LXX books 1–39: Joseph the bough — “the archers have sorely grieved him and shot at him” — is rendered with ἐνέχω, a verb whose Greek life is obstruction: a thing pressed into a place so the way is barred. Its other stream-lives are the deadly pottage of 2 Kgs 4:40, where death is found in the pot, and the idols that stand in the way of the inquirer (Ezek 14:4; 14:7 LXX) — so archery against Joseph, poison in a pot, and idols in the heart share one verb of being “in the way”. The LXX’s “lords of arrows” (κύριοι τοξευμάτων) stands in each: the shaft is where a hostile will has been planted (cf. 49:24, the bough that stays unbent and “his bow abode in strength”).</p>",
+      "wid": 31785
+    },
+    {
+      "c": 50,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>καὶ πᾶσα ἡ πανοικία Ιωσηφ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ πᾶσα ἡ οἰκία ἡ πατρικὴ αὐτοῦ</b> — πανοικία, “the whole household”, n=4 in LXX books 1–39: the funeral-car goes up from Egypt with “Joseph’s whole house, his brothers, and his father’s house” — Greek’s whole-family compound (παν- + οἰκία) reserved for an entourage that is a migration, not a cortege. Its other stream-lives are Exod 1:1, the naming of the sons who came into Egypt at the head of the exodus-book, and a whole-court phrase in Esther, so the compound is the LXX’s word for a family traveling as one unit. In this verse the πανοικία that departs is the exodus’s first rehearsal: the house in chariots, with cattle left behind, and a coffin at its heart.</p>",
+      "wid": 32154
+    },
+    {
+      "c": 50,
+      "v": 15,
+      "id": "G1",
+      "note": "<p><b>μήποτε μνησικακήσῃ ἡμῖν Ιωσηφ, καὶ ἀνταπόδομα ἀνταποδῷ ἡμῖν</b> — μνησικάκέω, “to remember evil, hold a grudge”, n=5 in LXX books 1–39 (the “proud, hard, grudge-keeping” heart of Prov 21:24, Edom’s vengeance, Ezek 25:12 LXX, and Zech 7:10, which forbade remembering evil against a brother): the brothers, their father dead, fear Joseph “will remember evil against us and repay us”. The compound is mnemonics plus kakia — memory with a ledger; the stream’s other uses make it exactly what it is here, the memory that keeps score. Joseph’s rejoinder at 50:19–21 — “you intended evil against me; God intended it for good” — disarms the verb by re-narrating the past it remembers; the same memory, told as providence, cannot function as payback (cf. 50:21, “do not fear: I will nourish you”).</p>",
+      "wid": 32325
+    }
+  ]
+}

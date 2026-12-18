@@ -1,0 +1,29 @@
+{
+ "book": 32,
+ "notes": [
+  {
+   "c": 1,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>Jonah’s answer to the sailors. MT: “I am a <b>Hebrew</b>” (עִבְרִי), “and I fear YHWH, the God of heaven, who made the sea and the dry land.” LXX: “I am a <i>servant of the Lord</i>” (δοῦλος κυρίου) “and I worship the Lord God of heaven.” The ethnic-religious self-designation “Hebrew” is replaced by the confessional title “servant of the Lord” — a well-known divergence.</p>"
+  },
+  {
+   "c": 2,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “I went down to the roots(?) of the mountains; the earth with her bars was about me <b>forever; yet you brought up my life</b> (from the pit), O YHWH my God.” LXX: “I went down to a land whose bars are its holders forever; <i>and let my life’s ruin rise up, Lord my God</i>” (ἀναβήτω φθορὰ ζωῆς μου). The Hebrew celebrates an accomplished rescue from Sheol; the Greek asks for it as a petition — one of Jonah 2’s most debated differences.</p>"
+  },
+  {
+   "c": 3,
+   "v": 4,
+   "id": "D1",
+   "note": "<p>MT: “Yet <b>forty days</b>, and Nineveh shall be overthrown” (נְהֶפָּכֶת). LXX: “Yet <i>three days</i> (ἔτι τρεῖς ἡμέραι), and Nineveh shall be razed.” One of the most famous divergences in Jonah: the forty-day warning becomes three days, matching the three days’ journey through the great city.</p>"
+  },
+  {
+   "c": 4,
+   "v": 4,
+   "id": "D1",
+   "note": "<p>MT: “Do you do well to be <b>angry</b>?” (הַהֵיטֵב חָרָה לָךְ). LXX: “Are you <i>deeply grieved</i>?” (εἰ σφόδρα λελύπησαι σύ). The Greek turns Jonah’s burning anger (חָרָה) into vexation of grief (λύπη) — a shift that recurs with λυπέω throughout ch. 4 and changes the emotion the narrative probes.</p>"
+  }
+ ]
+}

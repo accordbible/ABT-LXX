@@ -1,0 +1,71 @@
+{
+ "book": 33,
+ "notes": [
+  {
+   "c": 1,
+   "v": 10,
+   "id": "D1",
+   "note": "<p>MT: “<b>Tell it not in Gath</b>; weep not at all” (בְּכ֡וֹ אַל תִּבְכּוּ), “in Beth-le-aphrah roll yourself in the dust.” LXX: “<i>men in Gath, do not be puffed up; men in Akim, do not rebuild out of the house; beat the ground, with laughter as it were</i>” (κατὰ γέλωτα γῆν καταπάσασθε). The Greek translates a different set of words behind Micah’s bitter wordplay: the mocking refrain and the “house of dust” pun are entirely transformed.</p>"
+  },
+  {
+   "c": 1,
+   "v": 15,
+   "id": "D1",
+   "note": "<p>MT: “the dispossessor will come to you, O inhabitress of <b>Mareshah</b>” (מָרֵשָׁה). LXX: “until I bring the heirs to you, O inhabitress of <i>Lachis</i>” (Λαχις), “the inheritance as far as Adullam.” The Greek names Lachis — the city it used at 1:13 — where the Hebrew reads Mareshah, transmitting a different place-name (the Greek also inserts “inheriting” for the Hebrew word-play).</p>"
+  },
+  {
+   "c": 2,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: “Woe to those who devise iniquity and work evil on their beds — <b>for (it is) in the power of their hand</b>” (יֶשׁ לְאֵל יָדָם). LXX: “…<i>because they did not lift up their hands to God</i>” (οὐκ ἦραν πρὸς τὸν θεὸν τὰς χεῖρας αὐτῶν). The Hebrew explains that the evildoers act because they have the power; the Greek gives a religious motive — they never raised their hands to God — apparently reading לְאֵל as “to him, God.”</p>"
+  },
+  {
+   "c": 2,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “the <b>women</b> (נְשֵׁי) of my people you drive out from their pleasant houses; from her little children you take my splendor forever.” LXX: “the <i>rulers</i> (ἡγούμενοι) of my people are cast out from the houses of their delight, driven away for their evil practices.” The Greek reads נָשִׁים as a title of leaders rather than “women,” and the clause about despoiling the children has no counterpart — instead the Greek adds “draw near to the everlasting mountains.”</p>"
+  },
+  {
+   "c": 5,
+   "v": 4,
+   "id": "D1",
+   "note": "<p>MT: <b>seven shepherds and eight princes (נְסִיכֵי) of men</b> will be raised against Assyria. LXX: <i>seven shepherds and eight bites/strokes of men</i> (ὀκτὼ δήγματα ἀνθρώπων) shall be stirred up against him. The eight anointed leaders of the Hebrew text become eight wounds — one of the LXX’s odd renderings in the Bethlehem oracle.</p>"
+  },
+  {
+   "c": 5,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: “the remnant of Jacob, among the nations… (is) like <b>showers</b> (כִּרְבִיבִים) <b>upon the grass</b>, which do not wait for man.” LXX: “…<i>like lambs upon the grass</i>” (ὡς ἄρνες ἐπὶ ἄγρωστιν). The picture of fertilizing rain showers becomes lambs grazing — the Greek apparently read a different word from רְבִיבים.</p>"
+  },
+  {
+   "c": 6,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “The voice of YHWH calls to the city — <b>and wisdom is (for him) who fears your name</b> (וְתוּשִׁיָּה יִרְאֶה שְׁמֶךָ); hear, O tribe, and who has appointed it?” LXX: “the voice of the Lord shall be <i>called upon in the city, and he shall save those who fear his name; hear, O tribe, and who shall order the city?</i>” (τίς κοσμήσει πόλιν). The Hebrew’s wisdom-saying becomes a promise of salvation, and the closing question is redirected onto the city.</p>"
+  },
+  {
+   "c": 6,
+   "v": 15,
+   "id": "D1",
+   "note": "<p>MT lists only the four curses: “You will sow but not reap; tread olives but not anoint yourself with oil; tread grapes but not drink wine.” LXX appends: “…wine and you shall not drink <i>and the ordinances of my people shall be wiped away</i>” (ἀφανισθήσεται νόμιμα λαοῦ μου) — a whole closing clause with no Hebrew counterpart here (cf. the similar lost statute in LXX 7:11).</p>"
+  },
+  {
+   "c": 7,
+   "v": 3,
+   "id": "D1",
+   "note": "<p>MT: “the prince asks, and the judge (acts) <b>for a bribe</b>” (בַּשִּׁלּוּם), “and the great one announces the mischief of his soul, and they weave it together.” LXX: “the ruler asks, and the judge <i>spoke words of peace</i>” (εἰρηνικοὺς λόγους ἐλάλησεν) — “it is the sacrifice of his soul, and I will take it away.” The judge taking payment becomes a judge uttering peaceful words, the soul’s “mischief” becomes a sacrificial offering, and “they weave it” becomes “I will remove.”</p>"
+  },
+  {
+   "c": 7,
+   "v": 11,
+   "id": "D1",
+   "note": "<p>MT: “the day of <b>(re)building your walls</b> — in that day the decree/boundary shall be far removed” (יִרְחַק חֹק). LXX: “the day of <i>plastering your brick</i>” (ἡμέρας ἀλοιφῆς πλίνθου) — “that day is your wiping off, and your statute shall be swept away” (ἀποτρίψεται νόμιμά σου). The Greek reads לִבְנוֹת as whitewashing with brick, and the “far removed” enactment becomes a statute being erased — one of the most disputed verses in Micah.</p>"
+  },
+  {
+   "c": 7,
+   "v": 18,
+   "id": "D1",
+   "note": "<p>MT: “who pardons iniquity and passes over transgression…; he does not hold on to his anger <b>forever</b>” (לָעַד), “because he delights in steadfast love.” LXX: “…and he did not restrain his anger <i>for a testimony</i>” (εἰς μαρτύριον). The Hebrew’s point — his anger does not last to eternity — becomes in the Greek a question of a witnessing role: לָעַד is no longer temporal but “for witness.”</p>"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "book": 13,
+ "notes": [
+  {
+   "c": 1,
+   "v": 50,
+   "id": "D1",
+   "note": "<p><b>MT</b>: Baal-hanan died and Hadad reigned in his place, his city was Pai, and his wife was Mehetabel, daughter of Matred, daughter of Mezahab. <b>LXX</b>: <i>καὶ ἀπέθανεν Βαλαεννων υἱὸς Αχοβωρ καὶ ἐβασίλευσεν ἀντ᾿ αὐτοῦ Αδαδ υἱὸς Βαραδ καὶ ὄνομα τῇ πόλει αὐτοῦ Φογωρ</i> — the Greek gives patronymics for both kings (Baal-hanan “son of Achbor”, as in the MT of Gen 36:38-39, and Hadad “son of Barad”), renames the city Phogor, and <b>omits entirely the notice of Hadad’s wife Mehetabel, Matred and Mezahab</b>, so the Edomite king-list it follows differs from the Hebrew.</p>"
+  },
+  {
+   "c": 2,
+   "v": 9,
+   "id": "D1",
+   "note": "<p><b>MT</b>: the sons of Hezron born to him are Jerahmeel, Ram and Chelubai (Caleb). <b>LXX</b>: <i>ὁ Ιραμεηλ καὶ ὁ Ραμ καὶ ὁ Χαλεβ καὶ Αραμ</i> — the Greek lists a <b>fourth son, Aram</b> (καὶ Αραμ), after Caleb, a name the Hebrew genealogy of Hezron does not carry here. The LXX apparently follows a fuller or harmonised Vorlage of the Hezronite genealogy.</p>"
+  },
+  {
+   "c": 4,
+   "v": 17,
+   "id": "D1",
+   "note": "<p><b>MT</b>: after Ezra’s sons (Jether, Mered, Epher, Jalon) the Hebrew says “and <i>she</i> bore Miriam, Shammai and Ishbah, father of Eshtemoa” — the subject is the wife known from v.18 as Bithiah, daughter of Pharaoh, who bore to Mered. <b>LXX</b>: <i>καὶ ἐγέννησεν Ιεθερ τὸν Μαρων καὶ τὸν Σεμαι καὶ τὸν Μαρεθ πατέρα Εσθεμων</i> — the Greek makes <b>Jether</b> the begetter and reads <i>Maron</i> (Μαρων) where MT has <i>Miriam</i>, so the notice that the Egyptian wife bore these sons is absent from the Greek line: a genuinely different genealogy.</p>"
+  },
+  {
+   "c": 4,
+   "v": 19,
+   "id": "D1",
+   "note": "<p><b>MT</b>: the sons of the wife of Hodiah, the sister of Naham, are given simply as “father of Keilah the Garmite” and Eshtemoa the Maacathite. <b>LXX</b>: <i>…ἀδελφῆς Ναχεμ καὶ Δαλια πατὴρ Κεϊλα καὶ Σεμειων πατὴρ Ιωμαν καὶ υἱοὶ Ναημ πατρὸς Κεϊλα Αγαρμι καὶ Εσθεμωη Μαχαθι</i> — the Greek inserts the further names <b>Daliah</b>, father of Keilah, and <b>Semeion</b>, father of Ioman, and adds “the sons of Nahem” as a second heading, so the LXX preserves a fuller and different form of this obscure genealogy verse.</p>"
+  },
+  {
+   "c": 5,
+   "v": 26,
+   "id": "D1",
+   "note": "<p><b>MT</b>: God stirred up Pul (Tiglath-pileser), and he exiled Reuben, Gad and half-Manasseh “to Halah and Habor <b>and Hara</b> and the river of Gozan, unto this day.” <b>LXX</b>: <i>…ἤγαγεν αὐτοὺς εἰς Χαλαχ καὶ Χαβωρ καὶ ἐπὶ ποταμὸν Γωζαν</i> — the place <b>Hara</b> is missing from the Greek list of deportation sites (the Greek of 2 Kgs 17:6 likewise has only Halah, Habor and the river of Gozan), so the LXX reflects a Vorlage whose exile-circuit lacks Hara.</p>"
+  },
+  {
+   "c": 10,
+   "v": 13,
+   "id": "D1",
+   "note": "<p><b>MT</b>: Saul died for his unfaithfulness, for breaching the word of the LORD by not keeping it, and additionally in seeking the medium (אוֹב). <b>LXX</b>: <i>…ὅτι ἐπηρώτησεν Σαουλ ἐν τῷ ἐγγαστριμύθῳ τοῦ ζητῆσαι καὶ <b>ἀπεκρίνατο αὐτῷ Σαμουηλ ὁ προφήτης</b></i> — the Greek states expressly that <b>“Samuel the prophet answered him”</b> through the necromancer, a content point the MT leaves implicit (only 1 Sam 28 narrates Samuel’s speaking); the catalogue of Saul’s failures is correspondingly reshaped.</p>"
+  },
+  {
+   "c": 11,
+   "v": 8,
+   "id": "D1",
+   "note": "<p><b>MT</b>: David built the city round about, from the Millo and around, “and Joab made alive/restored (יְחַיֶּה) the rest of the city.” <b>LXX</b>: <i>καὶ ᾠκοδόμησεν τὴν πόλιν κύκλῳ καὶ ἐπολέμησεν καὶ ἔλαβεν τὴν πόλιν</i> — the Greek has Joab <b>“fought against the city and captured it,”</b> replacing the rebuilding/revival of the remaining city with a battle-and-conquest notice: the well-known divergence in the account of Jerusalem’s construction.</p>"
+  },
+  {
+   "c": 18,
+   "v": 13,
+   "id": "D1",
+   "note": "<p><b>MT</b>: David “put garrisons <b>in Edom</b> (בֶּאֱדֹום), and all Edom became servants to David.” <b>LXX</b>: <i>καὶ ἔθετο ἐν τῇ κοιλάδι φρουράς</i> — the Greek stations the garrisons <b>“in the valley / low-lying ground,”</b> not in Edom itself. The location of the occupation force differs from the Hebrew, presumably reflecting a different Vorlage reading behind the LXX.</p>"
+  },
+  {
+   "c": 25,
+   "v": 4,
+   "id": "D1",
+   "note": "<p><b>MT</b>: the sons of Heman are Bukkiah, Mattaniah, Uzziel, Shebuel, Jerimoth, Hananiah, Hanani, Eliathah, Giddalti, Romamti-Ezer, Joshbekashah, Mallothi, Hothir, Mahazioth. <b>LXX</b>: <i>…Βουκιας καὶ Μανθανιας καὶ Αζαραηλ καὶ Σουβαηλ… Ηλιαθα καὶ Γοδολλαθι…</i> — the Greek preserves <b>a divergent form of the same guild-genealogy</b>: where MT reads <b>Uzziel</b> the LXX has Αζαραηλ, and MT <b>Giddalti</b> appears as Γοδολλαθι, so the two texts do not carry the same genealogy for Heman’s sons.</p>"
+  },
+  {
+   "c": 28,
+   "v": 1,
+   "id": "D1",
+   "note": "<p><b>MT</b>: David gathered the officers of Israel — chiefs of the tribes, chiefs of the <i>divisions that served the king</i>, of the thousands and hundreds, and of all the king’s property and cattle (with his sons, eunuchs and warriors). <b>LXX</b>: <i>ἄρχοντας τῶν κριτῶν καὶ τοὺς ἄρχοντας τῶν ἐφημεριῶν τῶν περὶ τὸ σῶμα τοῦ βασιλέως … τοὺς γαζοφύλακας … τοὺς δυνάστας καὶ τοὺς μαχητὰς τῆς στρατιᾶς</i> — the Greek recasts the convocation as judicial and court-official: “divisions serving the king” becomes “rulers of judges,” and the overseers of the king’s property and cattle become “treasurers (γαζοφύλακες) and officers over his possessions.” The character of the assembly differs — a different Vorlage or a systematic re-reading by the translator.</p>"
+  },
+  {
+   "c": 28,
+   "v": 15,
+   "id": "D1",
+   "note": "<p><b>MT</b>: this verse sets out the lampstand schedule weight by weight: for the golden lampstands and their lamps, “according to the weight of every lampstand and its lamps,” and then for silver lampstands and their lamps “according to the use (עֲבוֹדָה) of every lampstand and its lamps.” <b>LXX</b>: <i>λυχνιῶν τὴν ὁλκὴν ἔδωκεν αὐτῷ καὶ τῶν λύχνων</i> — the Greek says only “the weight of the lampstands and of the lamps he assigned to him.” The clause-by-clause gold/silver specification, including the silver lampstands and the per-lampstand scaling, is <b>omitted</b>, so the Greek carries only a one-line instruction.</p>"
+  }
+ ]
+}

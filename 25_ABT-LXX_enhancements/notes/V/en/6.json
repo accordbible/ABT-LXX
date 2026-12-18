@@ -1,0 +1,35 @@
+{
+ "book": 6,
+ "notes": [
+  {
+   "c": 7,
+   "v": 1,
+   "id": "V1",
+   "note": "<p>The Greek pedigree of Achan reads <b>«Αχαρ υἱὸς Χαρμι υἱοῦ Ζαμβρι υἱοῦ Ζαρα ἐκ τῆς φυλῆς Ιουδα ἀπὸ τοῦ ἀναθέματος»</b> — “Achar, son of Charmi, son of <b>Zambri</b>, son of Zara, of the tribe of Judah, from the devoted thing.” The Hebrew has “Achan, son of Carmi, son of Zabdi, son of Zerah, of the tribe of Judah” — <b>וַיִּקַּח עָכָן בֶּן כַּרְמִי בֶּן זַבְדִּי בֶּן זֶרַח לְמַטֵּה יְהוּדָה</b> — so the grandfather is זַבְדִּי <i>Zabdi</i>, not <i>Zimri</i>. The Greek is consistent, not a slip of the pen: at the identification of 7:18 it again reads <b>«Αχαρ υἱὸς Ζαμβρι υἱοῦ Ζαρα»</b>.</p><p>The variant is real and old. The genealogy of Judah in the Chronicler knows exactly this line-form: among the sons of Zerah it lists <i>Zimri</i> — <b>בְּנֵי זֶרַח זִמְרִי</b> (1 Chr 2:6) — and there the offender is named <i>Achar</i>, “the troubler of Israel” — <b>בְּנֵי כַּרְמִי עָכַר עֹכֵר יִשְׂרָאֵל</b> (1 Chr 2:7), the name the Greek of Joshua carries as <b>Αχαρ</b> against MT עָכָן. So the Greek transmits a Hebrew tradition (shared with the Chronicler) in which the line ran Zerah–Zimri–Carmi–Achar, and the reading is not a mere confusion of זבדי and זמרי in mid-air but a competing genealogy of the family of the troubler of Israel.</p>"
+  },
+  {
+   "c": 10,
+   "v": 42,
+   "id": "V1",
+   "note": "<p>At the close of the southern campaign the Hebrew twice resumes, “Joshua returned, and all Israel with him, to the camp at Gilgal” — <b>וַיָּשָׁב יְהוֹשֻׁעַ וְכָל יִשְׂרָאֵל עִמּוֹ אֶל הַמַּחֲנֶה הַגִּלְגָּלָה</b> — once inside the Makkedah story (MT 10:15, between the sun-and-moon wonder and the kings hiding in the cave) and once after the summary of the victory (MT 10:43). Codex B, the Greek text translated here, has <i>neither</i>. Our chapter ends with <b>«πάντας τοὺς βασιλεῖς αὐτῶν καὶ τὴν γῆν αὐτῶν ἐπάταξεν Ἰησοῦς εἰς ἅπαξ ὅτι κύριος ὁ θεὸς Ισραηλ συνεπολέμει τῷ Ισραηλ»</b> — “he struck all their kings and their land at one stroke, because the Lord the God of Israel fought for Israel” — and then chapter 11 begins; no notice of the return to Gilgal follows, and none stands between 10:14 and the flight of the five kings in 10:16 either. The Greek last mentions the camp at Gilgal when Joshua marched up to Gibeon <b>«εἰσεπορεύθη ἐκ Γαλγαλωv»</b>.</p><p>The double resumption is one of the recognizable shortenings of the B text of Joshua, which regularly drops duplicated transitional notices: the Greek narrative leaves Israel in the field after the battle and remounts no base, while the Hebrew frames the whole Makkedah episode with two returns to Gilgal. Readers of the English must be told that the Hebrew book does not merely repeat itself — it carries material the B tradition cut.</p>"
+  },
+  {
+   "c": 18,
+   "v": 24,
+   "id": "V1",
+   "note": "<p>The B text of the Benjaminite town list ends in a muddle. The Hebrew closes with three names and the total — <b>וּכְפַר הָעַמֹּנָה וְהָעָפְנִי וָגָבַע עָרִים שְׁתֵּים עֶשְׂרֵה וְחַצְרֵיהֶן</b> — “Kefar-ha-ammonah, Ophni and Gaba; twelve cities and their hamlets,” and the fuller Greek tradition (Codex A with the Antiochian group) matches it: <b>«καὶ Αικαρεν καὶ Καφηραμμιν καὶ Γαβαα πόλεις δώδεκα καὶ αἱ κῶμαι αὐτῶν»</b>. Our text (Codex B) instead read <b>«καὶ Καραφα καὶ Κεφιρα καὶ Μονι καὶ Γαβαα πόλεις δέκα δύο καὶ αἱ κῶμαι αὐτῶν»</b>.</p><p>Two corruptions are visible at a glance: the single Hebrew place-name Kefar-ha-ammonah has been split by B into two names (Καραφα and Κεφιρα, with a fragmentary Μονι for the second element), and the round total has collapsed from δώδεκα “twelve” into the broken pair <i>déka dyo</i> “ten — two.” This is the classic instability of the B tradition of Joshua in the tribal town lists (Judah’s list in 15, Benjamin’s here in 18, Naphtali’s in 19), where the Alexandrian text hands on intelligible forms and the count totals the Hebrew still expects.</p>"
+  },
+  {
+   "c": 19,
+   "v": 38,
+   "id": "V1",
+   "note": "<p>In MT the Naphtali list ends “and Irion, and Migdal-el, Horem, and Beth-anath, and Beth-shemesh — nineteen cities and their hamlets” — <b>וְיִרְאוֹן וּמִגְדַּל־אֵל חֳרֵם וּבֵית־עֲנָת וּבֵית שָׁמֶשׁ עָרִים תְּשַׁע עֶשְׂרֵה וְחַצְרֵיהֶן</b>. Codex A (with the Antiochian recension) recites the names exactly so, with the total: <b>«καὶ Ιαριων καὶ Μαγδαλιηλ Ωραμ καὶ Βαιθαναθ καὶ Θασμους πόλεις δέκα ἐννέα»</b>. The B text translated here instead has the broken sequence <b>«καὶ Κερωε καὶ Μεγαλα Αριμ καὶ Βαιθθαμε καὶ Θεσσαμς»</b>: Horem and Migdal-el have fused into “Μεγαλα Αριμ,” and the count of nineteen cities has vanished from the Greek line altogether (our 19:39 goes straight to <b>«αὕτη ἡ κληρονομία φυλῆς υἱῶν Νεφθαλι»</b>).</p><p>The verse belongs with the well-known corruptions of the town lists in the B text of Joshua (cf. the Benjaminite list at 18:24). At such points the alternate Alexandrian tradition — which our edition preserves in the parallel text — preserves the names the Hebrew reader knows, and the B text alone has lost both toponyms and arithmetic here.</p>"
+  },
+  {
+   "c": 20,
+   "v": 3,
+   "id": "V1",
+   "note": "<p>The Hebrew chapter on the cities of refuge includes a short procedural passage in vv. 4-6 which the B text of Joshua (the text translated here) simply does not contain. MT 20:4: the manslayer “shall flee to one of those cities and stand at the entrance of the gate of the city and declare his cause in the ears of the elders of that city; and they shall gather him into the city, and give him a place, and he shall dwell with them” — <b>וְנָס אֶל אַחַת מֵהֶעָרִים הָאֵלֶּה וְעָמַד פֶּתַח שַׁעַר הָעִיר וְדִבֶּר בְּאָזְנֵי זִקְנֵי הָעִיר הַהִיא אֶת דְּבָרָיו וְאָסְפוּ אֹתוֹ הָעִירָה אֲלֵיהֶם וְנָתְנוּ לוֹ מָקוֹם וְיָשַׁב עִמָּם</b>. MT 20:5 brings the pursuit — <b>וְכִי יִרְדֹּף גֹּאֵל הַדָּם אַחֲרָיו</b> — and MT 20:6 the waiting: “he shall dwell in that city until he stands before the congregation for judgment, until the death of the high priest who shall be in those days” — <b>וְיָשַׁב בָּעִיר הַהִיא עַד עָמְדוֹ לִפְנֵי הָעֵדָה לַמִּשְׁפָּט עַד מוֹת הַכֹּהֵן הַגָּדוֹל אֲשֶׁר יִהְיֶה בַּיָּמִים הָהֵם</b>.</p><p>Codex B jumps straight from God’s commands of 20:3 to the list of the six appointed cities — <b>«καὶ διέστειλεν τὴν Καδης ἐν τῇ Γαλιλαίᾳ ἐν τῷ ὄρει τῷ Νεφθαλι ...»</b> (20:7). The three verses are present in Codex Alexandrinus (A), the fuller text; so in the Greek itself the hearing at the gate, the avenger’s pursuit, and the residence until the high priest’s death are known to the tradition only through the A recension. For a reader of the English this matters practically: the Greek text just translated supplies the asylum rules without the procedure the Hebrew gives them, and verse numbering in this chapter skips from 3 to 7.</p>"
+  }
+ ]
+}

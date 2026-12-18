@@ -1,0 +1,17 @@
+{
+ "book": 73,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none — the Hebrew-Aramaic MT of Daniel has twelve chapters and knows no tale of Bel; Bel and the Dragon survives only in Greek as Dan 14, in two distinct Greek forms. LXX main: the Old Greek, which opens with a superscription for the Habakkuk episode to come, “Ἐκ προφητείας Αμβακουμ υἱοῦ Ἰησοῦ ἐκ τῆς φυλῆς Λευι”, and continues “Ἄνθρωπός τις ἦν ἱερεύς ᾧ ὄνομα Δανιηλ υἱὸς Αβαλ συμβιωτὴς τοῦ βασιλέως Βαβυλῶνος”. The edition’s alternate stream (Theodotion-style text, the longer and canonically familiar form) begins with a royal frame altogether absent from the Old Greek: “Καὶ ὁ βασιλεὺς Ἀστυάγης προσετέθη πρὸς τοὺς πατέρας αὐτοῦ καὶ παρέλαβεν Κῦρος ὁ Πέρσης τὴν βασιλείαν αὐτοῦ”. Theodotion carries whole units the Old Greek lacks (its vv 12, 16–17, 29, 32 — see the note at 31), while the Old Greek tells the same two exploits more briefly.</p>"
+  },
+  {
+   "c": 1,
+   "v": 31,
+   "id": "D1",
+   "note": "<p>MT: none — Dan 14 has no Hebrew Vorlage against which to compare, so the meaningful difference is between the two Greek streams themselves. LXX main (Old Greek): “Ἦν δὲ λάκκος ἐν ᾧ ἐτρέφοντο λέοντες ἑπτά” — and the lions are fed “τῶν ἐπιθανατίων σώματα δύο” daily; Daniel is thrown in for “ἡμέρας ἕξ”. The alternate (Theodotion-style) stream at its v 32 adds the motive detail the Old Greek omits — the seven lions normally get “ἐδίδετο αὐτοῖς τὴν ἡμέραν δύο σώματα καὶ δύο πρόβατα”, but “τότε δὲ οὐκ ἐδόθη αὐτοῖς”, so that they will devour Daniel — and its king comes “τῇ ἡμέρᾳ τῇ ἑβδόμῃ” (v 40), where the Old Greek counts a six-day confinement.</p>"
+  }
+ ]
+}

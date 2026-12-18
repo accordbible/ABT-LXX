@@ -1,0 +1,41 @@
+{
+  "book": 4,
+  "notes": [
+    {
+      "c": 3,
+      "v": 47,
+      "id": "U1",
+      "note": "<p><b>λήμψῃ πέντε σίκλους κατὰ κεφαλήν κατὰ τὸ δίδραχμον τὸ ἅγιον λήμψῃ εἴκοσι ὀβολοὺς τοῦ σίκλου</b> - five shekels per head, by the sanctuary didrachm, with the shekel itself spelled out at twenty obols. The <i>shekel</i> weighs about 10-12 g of silver, close to a didrachm (two drachmas, two day-wages); five shekels is some 55-60 g of silver, on the order of five to ten days of a labourer's income.</p><p>Why the scale matters: the firstborn Israelite beyond the Levite count is bought back at a fixed tariff - roughly a fortnight of wages redeems a firstborn son from the sanctuary's ledger. The sum is set precisely enough to be weighed down to obols.</p>"
+    },
+    {
+      "c": 7,
+      "v": 13,
+      "id": "U2",
+      "note": "<p><b>τρυβλίον ἀργυροῦν ἕν τριάκοντα καὶ ἑκατὸν ὁλκὴ αὐτοῦ φιάλην μίαν ἀργυρᾶν ἑβδομήκοντα σίκλων κατὰ τὸν σίκλον τὸν ἅγιον</b> - each tribe's opening gift is one silver dish whose weight is 130 (shekels) and one silver bowl of 70 sanctuary shekels, plus a gold incense dish of ten (<b>θυίσκην μίαν δέκα χρυσῶν πλήρη θυμιάματος</b>, 7:14). At about 10-12 g per shekel that is some 2 kg of silver per tribe - hundreds of day-wages of tableware; the twelve tribes together bring 2,400 shekels, near 26-28 kg of silver (<b>πᾶν τὸ ἀργύριον τῶν σκευῶν δισχίλιοι καὶ τετρακόσιοι σίκλοι ἐν τῷ σίκλῳ τῷ ἁγίῳ</b>, 7:85).</p><p>Why the scale matters: the twelve-day dedication ceremony is a treasure inventory read aloud, one identical offering per tribe, silver weighed dish by dish. Identical weights make the gifts an act of equal standing between tribes, not a competition.</p>"
+    },
+    {
+      "c": 11,
+      "v": 31,
+      "id": "U3",
+      "note": "<p><b>ὡσεὶ δίπηχυ ἀπὸ τῆς γῆς</b> - the quail drift settles about two cubits deep (<i>two-cubit</i>, roughly 0.9-1.0 m) over the camp, for a day's journey out in each direction.</p><p>Why the scale matters: this is not birds to be caught but a metre of birds lying on the ground around the whole camp - a curse dressed as a menu, and the plague of 11:33 arrives while the people are still chewing.</p>"
+    },
+    {
+      "c": 11,
+      "v": 32,
+      "id": "U4",
+      "note": "<p><b>ὁ τὸ ὀλίγον συνήγαγεν δέκα κόρους</b> - the one who gathered least brought ten kors. The <i>kor</i> runs about 200-260 L (ten ephahs), so ten kors is some 2-2.6 cubic metres of quail, spread out to dry in heaps around the camp.</p><p>Why the scale matters: the text measures greed in kors - even the smallest share was months of dried meat nobody needed. The craving of 11:4 (<i>we remember the fish</i>) is granted past the point of benefit, and the number is the indictment.</p>"
+    },
+    {
+      "c": 31,
+      "v": 52,
+      "id": "U5",
+      "note": "<p><b>ἓξ καὶ δέκα χιλιάδες καὶ ἑπτακόσιοι καὶ πεντήκοντα σίκλοι</b> - 16,750 shekels of gold, the officers' war-offering of personal plunder-gold (31:50-51). At a shekel-weight of about 10-12 g, that is roughly 170-200 kg of gold - about five to seven talents. Since a talent of silver approximates twenty years of a labourer's income and gold outruns silver several-fold, this one gift stands on the order of a century or more of a single working lifetime.</p><p>Why the scale matters: the officers weigh out the first-fruits of the campaign from their own spoils before the general division (31:26-27); the sanctuary's gold comes from the commanders' jewelry, not the tax base - devotion measured out in nearly two hundred kilograms.</p>"
+    },
+    {
+      "c": 35,
+      "v": 4,
+      "id": "U6",
+      "note": "<p><b>ἀπὸ τείχους τῆς πόλεως καὶ ἔξω δισχιλίους πήχεις κύκλῳ</b> - from the town wall outward, 2,000 cubits of open ground all around; the <i>cubit</i> at roughly 44-52 cm gives about 0.9-1.0 km.</p><p>Why the scale matters: the Levitical towns live inside a green belt of about a kilometre in radius - pasture for flocks and herds belongs to the ring around the wall, not to the houses; the law sizes a whole urban settlement with one measured distance.</p>"
+    }
+  ]
+}

@@ -1,0 +1,1643 @@
+{
+  "book": 3,
+  "notes": [
+    {
+      "c": 1,
+      "v": 7,
+      "wid": 57514,
+      "id": "G1",
+      "note": "<p><b>ἐπιστοιβάσουσιν</b> — ἐπιστοιβάζω, “pile on” (from στοιβάζω, “stack, heap”): the priests are to heap fresh wood on the altar fire, n=3 in the LXX, all in this rite. A concrete service-verb a Greek would recognize from stacking work; the LXX pictures Levitical altar-tending as skilled manual labor.</p>"
+    },
+    {
+      "c": 1,
+      "v": 9,
+      "wid": 57548,
+      "id": "G1",
+      "note": "<p><b>ἐγκοίλια</b> — ἐγκοίλιος, “inward, of the belly” (κοιλία): a rare adjective turned name for the innards, n=2; the priests wash the entrails and legs in water and burn them with the body. The LXX gives the inner organs a single technical word instead of a phrase for “unclean parts”.</p>"
+    },
+    {
+      "c": 1,
+      "v": 15,
+      "wid": 57721,
+      "id": "G1",
+      "note": "<p><b>στραγγιεῖ τὸ αἷμα</b> — στραγγίζω, “wring out, drain”: only here (n=1) in the LXX, where MT has “drain the blood”. The verb belongs to wringing liquids out of anything — clothes, nets — and the LXX uses it of draining blood at the altar’s base: slaughter as careful emptying, not mere killing.</p>"
+    },
+    {
+      "c": 1,
+      "v": 16,
+      "wid": 57732,
+      "id": "G1",
+      "note": "<p><b>τὸν πρόλοβον σὺν τοῖς πτεροῖς</b> — πρόλοβος, “crop”, hapax (n=1) in the LXX; a bird’s fore-stomach, thrown with the feathers east of the altar onto the ash-heap. A technical bird-word for MT’s unnamed “crop with its feathers”; the LXX names the exact organ the priest tears away.</p>"
+    },
+    {
+      "c": 1,
+      "v": 17,
+      "wid": 57750,
+      "id": "G1",
+      "note": "<p><b>ἐκκλάσει αὐτὸ ἐκ τῶν πτερύγων</b> — ἐκκλάω, “break off, tear away” (κλάω, “snap”), hapax (n=1): the bird is ripped apart at the wings yet “not divided”. The compound keeps the difference between ripping a bird open and cleaving an animal in two — a distinction the sacrifice law cares about.</p>"
+    },
+    {
+      "c": 2,
+      "v": 4,
+      "wid": 57884,
+      "id": "G1",
+      "note": "<p><b>διακεχρισμένα ἐν ἐλαίῳ</b> — διαχρίω, “anoint all over”, n=2 (also 2:7): an intensive perfect participle, “thoroughly smeared with oil”, for the fine-flour wafers. Greek χρίω had cult and athletic uses; the doubled-vowel compound gives the baked offering a coating, not a mere dab, echoing the priestly anointing that shares the same verb.</p>"
+    },
+    {
+      "c": 2,
+      "v": 11,
+      "wid": 58003,
+      "id": "G1",
+      "note": "<p><b>καρπῶσαι κυρίῳ</b> — καρπόω, “present as produce/first-fruit”, n=3; from καρπός, the fruit-word. The infinitive is a LXX coinage-shaped for MT’s “offer it as a first-fruits offering”: bringing first-fruits becomes a distinct cultic verb. Also behind καρπωμάτων and κάρπωμα in the sacrificial lexicon of this book.</p>"
+    },
+    {
+      "c": 2,
+      "v": 13,
+      "wid": 58026,
+      "id": "G1",
+      "note": "<p><b>ἁλὶ ἁλισθήσεται</b> — ἁλίζω, “salt”, n=2: a pleonastic cognate clause, literally “with salt it shall be salted”, where MT says “season with salt” as a covenant clause: “οὐδιαπαύσετε ἅλα διαθήκης” — and διαπαύω, “hold back, cease” (folded verse-mate, n=2), keeps the rare verb here. Salt is covenant-duty, not flavor: the LXX forbids ever letting up (<b>οὐδιαπαύσετε</b>) from it.</p>"
+    },
+    {
+      "c": 2,
+      "v": 14,
+      "wid": 58053,
+      "id": "G1",
+      "note": "<p><b>νέα πεφρυγμένα</b> — φρύγω, “roast over dry heat”, n=2: “freshly roasted”. The perfect participle captures grain still warm from the pan. Folded verse-mates: χίδρα, “kernel-grain/barley” (packet lemma χίδρον, printed form χίδρα), and ἐρεικτός, “pounded/bruised grain”, hapax (n=1) — the LXX assembles a rare trio of grain-processing words for this first-fruits offering.</p>"
+    },
+    {
+      "c": 3,
+      "v": 9,
+      "wid": 58313,
+      "id": "G1",
+      "note": "<p><b>σὺν ταῖς ψόαις περιελεῖ</b> — ψόα (usually ψόη), “tail(-fat), rump”, n=3: the fat tail of the flock offering, cut away whole with the belly-fat. A Greek word normally about animals’ rumps becomes the technical name for the sheep’s fat tail — the delicacy MT keeps for the altar as אַלְיָה.</p>"
+    },
+    {
+      "c": 4,
+      "v": 3,
+      "wid": 58516,
+      "id": "G1",
+      "note": "<p><b>ὁ ἀρχιερεὺς ὁ κεχρισμένος</b> — ἀρχιερεύς, “chief priest”: the LXX’s settled title for MT’s הַכֹּהֵן הַמָּשִׁיחַ, “the anointed priest” — keeping κεχρισμένος, “anointed”, beside the compound title, so both ideas survive. Rare within this book’s count (n=3): the hierarchy vocabulary was still forming in the Pentateuch’s Greek.</p>"
+    },
+    {
+      "c": 4,
+      "v": 6,
+      "wid": 58606,
+      "id": "G1",
+      "note": "<p><b>προσρανεῖ ἀπὸ τοῦ αἵματος ἑπτάκις</b> — προσραίνω, “sprinkle toward”, n=2 (also 4:8): a compound of ῥαίνω, “sprinkle”, with the directional preposition built in — he shall sprinkle from the blood seven times before the veil. The LXX prefers such sprinking-compounds here, making the sacral rite precise in Greek.</p>"
+    },
+    {
+      "c": 4,
+      "v": 12,
+      "wid": 58788,
+      "id": "G1",
+      "note": "<p><b>ἐπὶ τῆς ἐκχύσεως τῆς σποδιᾶς</b> — ἔκχυσις, “pouring-out”, n=2: the abstract noun used concretely for the place where ashes are poured out. Greek ἐ-χύσις is the standard word for liquid libations; the LXX presses it into service for dry ash-disposal by the altar, a small lexical oddity in the sin-offering rite.</p>"
+    },
+    {
+      "c": 4,
+      "v": 28,
+      "wid": 59174,
+      "id": "G1",
+      "note": "<p><b>οἴσει χίμαιραν ἐξ αἰγῶν θήλειαν</b> — χίμαιρα, “she-goat/kid”, n=3: the ordinary Greek word for a young goat, though to Greek ears it also named the mythical fire-breathing Chimera. Here fully domesticated: a female kid from the goats for a sin offering. The LXX’s goat-vocabulary runs χίμαιρα, ἐριφός, τράγος — precise and varied.</p>"
+    },
+    {
+      "c": 5,
+      "v": 1,
+      "wid": 59384,
+      "id": "G1",
+      "note": "<p><b>φωνὴν ὁρκισμοῦ</b> — ὁρκισμός, “adjuration, oath-charge”, n=3: the formal summons of a witness to testify under curse; one who hears it and “or is conscious of it” (σύνοιδεν — folded verse-mate: συνείδω, the verb of shared knowledge) and does not report it, bears his guilt. Greek oath-and-witness vocabulary carries the Hebrew testimony law.</p>"
+    },
+    {
+      "c": 5,
+      "v": 8,
+      "wid": 59586,
+      "id": "G1",
+      "note": "<p><b>ἀπὸ τοῦ σφονδύλου</b> — σφόνδυλος, “neck, nape (of a bird)”, hapax (n=1): the priest tears off the sinning-bird’s head at the neck, “and shall not divide it”. An anatomical word for the joint of severance; the LXX reaches for specialist Greek once more in the bird-rite, where generic words would do.</p>"
+    },
+    {
+      "c": 5,
+      "v": 9,
+      "wid": 59609,
+      "id": "G1",
+      "note": "<p><b>καταστραγγιεῖ ἐπὶ τὴν βάσιν</b> — καταστραγγίζω, “drain down”, hapax (n=1), a compound of στραγγίζω from 1:15: the leftover blood is wrung out onto the altar’s base, “for it is a sin-offering”. The down-direction compound contrasts with the sprinking verbs: what is not flung must be drained to the foot.</p>"
+    },
+    {
+      "c": 5,
+      "v": 19,
+      "wid": 59871,
+      "id": "G1",
+      "note": "<p><b>ἐπλημμέλησεν γὰρ πλημμέλησιν ἔναντι κυρίου</b> — πλημμέλησις, “trespass”, n=2: a cognate accusative, “he has trespassed a trespass”, and the object sits emphatically before ἔναντι κυρίου, “against the LORD”. The Greek double-word construction turns a legal breach into an audibly rhymed confession of guilt.</p>"
+    },
+    {
+      "c": 5,
+      "v": 21,
+      "wid": 59896,
+      "id": "G1",
+      "note": "<p><b>ἐν παραθήκῃ</b> — παραθήκη, “deposit, thing entrusted”, n=2: money or goods placed in another’s keeping — here betrayal of trust that is perjury. Folded verse-mate: κοινωνία, “partnership” (περὶ κοινωνίας), hapax in this sense — two Greek commercial-legal nouns carry the categories of loss covered by the Hebrew reparation law.</p>"
+    },
+    {
+      "c": 6,
+      "v": 3,
+      "wid": 60084,
+      "id": "G1",
+      "note": "<p><b>ἀφελεῖ τὴν κατακάρπωσιν</b> — κατακάρπωσις, “the altar-consumed offering”, n=2 (also 6:6), printed κατακάρπωσιν: coined-looking κατά + καρπόω-family noun, “the fruit-ing-down”, i.e. what is wholly consumed on the altar. The priest in linen removes it and sets it beside the altar’s east side. The LXX’s rare -σις cultic noun makes altar-burning itself a named event.</p>"
+    },
+    {
+      "c": 6,
+      "v": 10,
+      "wid": 60243,
+      "id": "G1",
+      "note": "<p><b>οὐ πεφθήσεται ἐζυμωμένη μερίδα</b> — πέπτω, “bake”, n=2: a perfect-passive future, “shall have been baked”. The priest’s grain offering comes out of the oven; whether leavened or not, it is baked bread given “most holy, like the sin-offering”. The LXX keeps baking-chemistry vocabulary (πέπτω, ζύμη, ζυμόω) in the priest’s portion laws.</p>"
+    },
+    {
+      "c": 6,
+      "v": 14,
+      "wid": 60338,
+      "id": "G1",
+      "note": "<p><b>ἑλικτά</b> — ἑλικτός, “rolled/twisted (cake)”, hapax (n=1), from ἕλκω-ἑλίσσω-family “coil”: the griddle-bread is presented as rolled wafers, “a sacrifice of pieces”. A rare bakery adjective; the LXX’s grain offering vocabulary (ἑλικτός next to πεφυραμένη “kneaded”) is as specialized as the priest’s own trade.</p>"
+    },
+    {
+      "c": 6,
+      "v": 16,
+      "wid": 60366,
+      "id": "G1",
+      "note": "<p><b>πᾶσα θυσία ἱερέως ὁλόκαυτος</b> — ὁλόκαυτος, “wholly burnt”, hapax (n=1) as adjective: while the LXX usually says ὁλοκαύτωμα (“burnt offering”) or θυσία, here a rarely used adjective declares that a priest’s own grain offering must be entirely burned, none eaten. The adjective packs the whole rule into one word.</p>"
+    },
+    {
+      "c": 6,
+      "v": 20,
+      "wid": 60432,
+      "id": "G1",
+      "note": "<p><b>ᾧ ἐὰν ἐπιρραντισθῇ</b> … <b>ὃ ἐὰν ῥαντισθῇ</b> — two sprinkle-verbs in one verse: ἐπιρραντίζω, “sprinkle upon” (hapax, n=1), folded together with ῥαντίζω, “sprinkle” (n=3). Blood on the garment is a upon-sprinkling; the sprinkled cloth washed in a holy place. The LXX’s sacral sprinkle-compound lexicon is at its most precise here.</p>"
+    },
+    {
+      "c": 6,
+      "v": 21,
+      "wid": 60467,
+      "id": "G1",
+      "note": "<p><b>ἐκκλύσει ὕδατι</b> — ἐκκλύζω, “rinse out, flush with water”, hapax (n=1): after scraping the boiling-pot, it must be flushed out. The verb belongs to washing out containers and bilge; the LXX uses it once for the copper pot that stays clean while the earthenware one must be smashed.</p>"
+    },
+    {
+      "c": 7,
+      "v": 13,
+      "wid": 60742,
+      "id": "G1",
+      "note": "<p><b>ἐπ᾿ ἄρτοις ζυμίταις</b> — ζυμίτης, “leavened (bread)”, hapax (n=1), an adjective from ζύμη, “leaven”: loaves of leavened bread accompany the thanksgiving sacrifice — the one place leaven is required after prohibitions elsewhere. A rare baker’s adjective marks the exception.</p>"
+    },
+    {
+      "c": 7,
+      "v": 16,
+      "wid": 60792,
+      "id": "G1",
+      "note": "<p><b>κᾂν</b> — κἄν, the crasis of καὶ ἄν, “even if/whether”: κᾂν εὐχή ἢ ἑκούσιον — “whether a vow or a freewill sacrifice”. A colloquial compact conditional, here given one attestation; the LXX usually spells the pair out, so this crasis is a small token of lively, sermon-like Greek rather than bookish prose.</p>"
+    },
+    {
+      "c": 7,
+      "v": 18,
+      "wid": 60845,
+      "id": "G1",
+      "note": "<p><b>μίασμά ἐστιν</b> — μίασμα, “defilement, polluted thing”, n=3: flesh of the peace offering left to the third day is “not accepted, not reckoned to the offerer — it is a defilement”. Greek μ-words (μίασμα, μιαίνω) describe cultic contamination; the LXX picks the noun that names the thing itself polluted.</p>"
+    },
+    {
+      "c": 8,
+      "v": 7,
+      "wid": 61378,
+      "id": "G1",
+      "note": "<p><b>συνέζωσεν αὐτὸν κατὰ τὴν ποίησιν τῆς ἐπωμίδος</b> — συζώννυμι, “gird together/fasten on”, hapax (n=1): Moses ties Aaron’s sash under the ephod “according to the workmanship of the ephod”. The sun-verb (ζώννυμι, “gird”) turns the investing ceremony into a sequence of dressing-actions, each with its own Greek compound.</p>"
+    },
+    {
+      "c": 8,
+      "v": 9,
+      "wid": 61427,
+      "id": "G1",
+      "note": "<p><b>τὸ πέταλον τὸ χρυσοῦν τὸ καθηγιασμένον ἅγιον</b> — καθαγιάζω, “sanctify wholly”, n=3: the intensive perfect participle marks the gold flower as “made-holy-holy”, for MT’s קֹדֶשׁ לַיהָוָה — “Holiness to YHWH”, though the Greek gives only “made thoroughly holy, holy” without the inscription’s wording. A strong compound doing inscription-duty.</p>"
+    },
+    {
+      "c": 8,
+      "v": 20,
+      "wid": 61692,
+      "id": "G1",
+      "note": "<p><b>ἐκρεανόμησεν κατὰ μέλη</b> — κρεανομέω, “deal out flesh, quarter limb by limb”, hapax (n=1): from κρέας, “meat”, with νέμω, “distribute”. Moses cuts the ram of ordination into its pieces; the LXX coins-or-reserves a butcher’s verb where MT says simply “cut it into pieces”. The compound keeps “flesh-dealing” audible in the act.</p>"
+    },
+    {
+      "c": 9,
+      "v": 5,
+      "wid": 62259,
+      "id": "G1",
+      "note": "<p><b>καθὸ ἐνετείλατο Μωυσῆς</b> — καθό, the relative adverb “according to what”, hapax (n=1): “they took as-what Moses commanded”. A compact crasis-like relative construction (κατά + ὅ) that the LXX otherwise avoids; classicizing prose would write καθὰ or καθ’ ἃ. A small glimpse of the translator reaching for fluent, not literal, Greek.</p>"
+    },
+    {
+      "c": 10,
+      "v": 4,
+      "wid": 62769,
+      "id": "G1",
+      "note": "<p><b>τὸν Μισαδαι</b> — Μισαδαι = Mishael (Heb. מִישָׁאֵל), son of Uzziel, Aaron’s cousin, called with Elizaphan to carry Nadab and Abihu’s bodies out of the sanctuary in their tunics, “outside the camp”. The LXX transliterates the name (n=2); the same Hebrew name belongs to one of Daniel’s three friends — a rare name doing sanctuary-rescue duty here.</p>"
+    },
+    {
+      "c": 10,
+      "v": 6,
+      "wid": 62830,
+      "id": "G1",
+      "note": "<p><b>τὴν κεφαλὴν ὑμῶν οὐκ ἀποκιδαρώσετε</b> — ἀποκιδαρόω, “dishevel the head, let the hair hang loose in mourning”, hapax (n=1), apparently from κίδαρις, the Persian royal head-dress: to “unturban” oneself. Aaron and his surviving sons are forbidden the mourning rite that the whole house of Israel may do (10:6–7).</p>"
+    },
+    {
+      "c": 11,
+      "v": 3,
+      "wid": 63258,
+      "id": "G1",
+      "note": "<p><b>ὀνυχιστῆρας ὀνυχίζον δύο χηλῶν</b> — χήλη, “claw, cloven hoof”, n=2: the clean-animal rule reads “cloven-hoofed, hoof-footed, splitting the hoof, two-clawed”. Greek χήλη is the horny tip of a foot or claw; the LXX stacks four hoof-words where MT has “dividing the hoof”. Precision vocabulary for dietary law.</p>"
+    },
+    {
+      "c": 11,
+      "v": 5,
+      "wid": 63300,
+      "id": "G1",
+      "note": "<p><b>τὸν δασύποδα</b> — δασύπους, “shaggy-footed, hairy-footed”, hapax (n=1): the LXX’s coined-looking compound for the hare of the unclean list, where MT is עַרְנֶבֶת. “Thick-footed” describes the hare’s furry pads exactly; it chews the cud-movement, yet its hoof is not cloven — so unclean. A biologist’s compound in a food-law.</p>"
+    },
+    {
+      "c": 11,
+      "v": 6,
+      "wid": 63314,
+      "id": "G1",
+      "note": "<p><b>τὸν χοιρογρύλλιον</b> — χοιρογρύλλιος, a bizarre compound, roughly “pig-hyrax/boar-mouse”, hapax-plus-one (n=2): the LXX’s word for the rock-badger (שָׁפָן) that chews but has no cloven hoof. To a Greek reader the mash-up of pig and rodent is comic; it is also precise: neither pig nor mouse, a rock-dweller of its own.</p>"
+    },
+    {
+      "c": 11,
+      "v": 13,
+      "wid": 63474,
+      "id": "G1",
+      "note": "<p><b>τὸν γρύπα</b> — γρύψ, “griffin-vulture”, n=2: a word Greek myth filled with the eagle-bodied griffin-guardian of gold; the LXX uses it in the carrion-bird list, beside the folded ἁλιαίετον — ἁλιάετος, “sea-eagle”, n=2. Choosing a semi-mythical name for an unclean bird gives the list an ominous, fabled air the Hebrew names do not have.</p>"
+    },
+    {
+      "c": 11,
+      "v": 14,
+      "wid": 63482,
+      "id": "G1",
+      "note": "<p><b>ἰκτῖνα</b> — ἰκτίν, “kite”, n=2, with ἱεράκινος-ἱέραξ “hawk” and γύπα “vulture” nearby: the carrion-bird list in the LXX reads as a Greek birdwatcher’s inventory. ἰκτίν is Attic everyday Greek (kites scavenging at markets); its placing between vulture and hawk gives the unclean list a familiar Greek ornithology.</p>"
+    },
+    {
+      "c": 11,
+      "v": 16,
+      "wid": 63496,
+      "id": "G1",
+      "note": "<p><b>γλαῦκα</b> — γλαύξ, “owl (little owl)”, n=3, from the glare-word γλαυκός: the squinting night-bird, listed unclean with the folded λάρον — λάρος, “gull” (n=2), and ἱέρακα — ἱέραξ, “hawk” (n=3). The LXX’s night-and-shore birds cluster in one verse; γλαύξ is the owl of athenian coinage too — wisdom’s bird here simply forbidden food.</p>"
+    },
+    {
+      "c": 11,
+      "v": 17,
+      "wid": 63514,
+      "id": "G1",
+      "note": "<p><b>ἶβιν</b> — ἶβις, “ibis”, n=2: the Egyptian sacred bird — a Greek loanword ultimately from Egypt — standing in the unclean list with νυκτικόραξ “night-raven” and καταρράκτης “cormorant”. For a Greek reader the ibis was Thoth’s holy bird; the LXX lists it as forbidden meat without comment, quietly de-sacralizing an Egyptian cult bird.</p>"
+    },
+    {
+      "c": 11,
+      "v": 18,
+      "wid": 63516,
+      "id": "G1",
+      "note": "<p><b>πορφυρίωνα</b> — πορφυρίων, “purple swamphen (water-hen)”, n=2, a diminutive from πορφύρα, the murex purple: the purple-colored marsh bird is unclean, with the folded πελεκάν — πελεκάν, “pelican” (n=3), and κύκνον — κύκνος, “swan” (n=2). Royalty-colored plumage does not make a bird kosher; the purple word is doing color-literal duty.</p>"
+    },
+    {
+      "c": 11,
+      "v": 19,
+      "wid": 63524,
+      "id": "G1",
+      "note": "<p><b>ἐρωδιὸν</b> — ἐρωδιός, “heron”, n=3 (the swamp-stalker bird; Greek also had the sense “weakly person”): folded verse-mates are χαραδριός, “plover/charadrius”, ἔποψ, “hoopoe” (n=2), and νυκτερίς, “bat” (n=3). The list runs heron, plover, hoopoe, bat — marsh, shore, crested, and nocturnal: a Mediterranean wetland bestiary in one breath.</p>"
+    },
+    {
+      "c": 11,
+      "v": 21,
+      "wid": 63567,
+      "id": "G1",
+      "note": "<p><b>πηδᾶν ἐν αὐτοῖς ἐπὶ τῆς γῆς</b> — πηδάω, “leap, spring”, n=2: the jumping-legs criterion for clean winged swarming things — “legs above their feet, to leap with them on the earth”. From the verb for humans and horses leaping; the LXX recasts the locust rule as kinematics: jumping joints, not just many legs, are the mark.</p>"
+    },
+    {
+      "c": 11,
+      "v": 22,
+      "wid": 63586,
+      "id": "G1",
+      "note": "<p><b>τὸν ἀττάκην</b> — ἀττάκης, “a kind of edible locust”, hapax (n=1): folded verse-mate is ὀφιομάχης, “snake-fighter” (n=1), another locus-name. In Aristophanes ἀττάκης is a comic gourmand; in the LXX it is a clean, eatable grasshopper of uncertain species. A colloquial-sounding Greek word is doing official dietary duty.</p>"
+    },
+    {
+      "c": 11,
+      "v": 26,
+      "wid": 63660,
+      "id": "G1",
+      "note": "<p><b>οὐ μαρυκᾶται</b> — from μηρυκάομαι, “chew the cud”; printed here as μαρυκᾶται (alpha for eta), n=1 for the verb: the beast that splits the hoof yet “does not chew the cud” is unclean. The alpha-form is a distinctive variant spelling of the technical cud-word; packet lemma μηρυκάομαι, printed form μαρυκᾶται.</p>"
+    },
+    {
+      "c": 11,
+      "v": 29,
+      "wid": 63732,
+      "id": "G1",
+      "note": "<p><b>ἡ γαλῆ</b> — γαλῆ, “weasel/field-mouse”, n=1, for MT חֹלֶד: first of the creeping unclean animals, with the folded ὁ κροκόδειλος ὁ χερσαῖος — χερσαῖος, “of dry land” (n=1), marking the “land-crocodile” that is a lizard, not the Nile crocodile. Greek γαλῆ was proverbial for timidity; the LXX lets the weasel creep into the law.</p>"
+    },
+    {
+      "c": 11,
+      "v": 30,
+      "wid": 63741,
+      "id": "G1",
+      "note": "<p><b>μυγαλῆ</b> — μυγάλη, “shrew-mouse/jerboa”, hapax (n=1): heads the second creeping-creatures clause with the folded χαμαιλέων, “chameleon” (lit. “ground-lion”), καλαβώτης, a locust-lizard word (n=2), σαύρα, “lizard” (n=1), and ἀσπάλαξ, “mole” (n=1). From μῦς, “mouse”: a mouse-word of sand-country in the unclean register.</p>"
+    },
+    {
+      "c": 11,
+      "v": 34,
+      "wid": 63847,
+      "id": "G1",
+      "note": "<p><b>πᾶν ποτόν</b> — ποτός, “drink, beverage”, n=3: the complement to βρῶμα, “food”: any drink in any vessel is unclean when a carcass-crawler falls into it. A plain but rarely used noun in the LXX; the food-law gets matched food/drink vocabulary — purity categories are symmetrical for liquids.</p>"
+    },
+    {
+      "c": 11,
+      "v": 35,
+      "wid": 63870,
+      "id": "G1",
+      "note": "<p><b>κλίβανοι καὶ κυθρόποδες</b> — κυθρόπους, “pot-foot (footed cooking-pot)”, hapax (n=1), from κύθρα/κύθρος, “pot”, + πούς: with ἀνά? with κλίβανος, the baking-oven, it means the oven and the cauldron on feet must be smashed when made unclean by contact with a carcass. A kitchen-craft compound doing purity law in the cookware aisle.</p>"
+    },
+    {
+      "c": 11,
+      "v": 37,
+      "wid": 63906,
+      "id": "G1",
+      "note": "<p><b>σπέρμα σπόριμον</b> — σπόριμος, “sowable, fit for sowing”, hapax (n=1), from σπείρω: seed that is meant for sowing remains clean when a carcass falls on it — “it shall be clean”. Compare Gen 1:29’s χόρτον σπόριμον: the LXX’s agricultural adjective keeps the purpose of seed (to be planted) inside the purity calculus.</p>"
+    },
+    {
+      "c": 11,
+      "v": 42,
+      "wid": 64009,
+      "id": "G1",
+      "note": "<p><b>ὃ πολυπληθεῖ ποσὶν</b> — πολυπληθέω, “be many-legged/swarm”, n=3: from πολύς + πλήθος, the creeping-thing creeps on “many feet”. The verb turns the Greek compound into a zoological fact for MT’s “goes on all fours”; the winged swarmers that walk on four-or-more feet are unclean “among all the reptiles creeping on the ground”.</p>"
+    },
+    {
+      "c": 12,
+      "v": 2,
+      "wid": 64176,
+      "id": "G1",
+      "note": "<p><b>σπερματισθῇ καὶ τέκῃ</b> — σπερματίζω, “conceive seed”, n=2 (also 12:12): a coined cultic-biological verb for the menstruant who “seeds and bears male”. Folded verse-mate: χωρισμός, “separation/discharge” (τοῦ χωρισμοῦ τῆς ἀφέδρου) — both rare words (n=2) keep the birth-impurity statute in clinical Greek.</p>"
+    },
+    {
+      "c": 13,
+      "v": 23,
+      "wid": 64878,
+      "id": "G1",
+      "note": "<p><b>ἐὰν δὲ κατὰ χώραν μείνῃ τὸ τηλαύγημα</b> — τηλαύγημα, “a bright spot (lit. far-shining)”, hapax (n=1), from τηλαυγής, “shining from afar”: the skin-spot on a burn-scar that stays in place and does not spread is clean, “a scar of the boil”. A strikingly bright-vision word for a dermatological sign — the LXX’s leprosy lexicon at its most poetic.</p>"
+    },
+    {
+      "c": 13,
+      "v": 24,
+      "wid": 64914,
+      "id": "G1",
+      "note": "<p><b>λευκὸν ὑποπυρρίζον</b> — ὑποπυρρίζω, “be reddish beneath”, hapax (n=1): ὑπο- “slightly/under” + the fire-red verb πυρρίζω. The burn-scar shows “bright, clear white with an under-reddening, or pure white” (ἔκλευκον, folded verse-mate, hapax n=1). Clinical color-observation in rare compound Greek.</p>"
+    },
+    {
+      "c": 13,
+      "v": 27,
+      "wid": 64995,
+      "id": "G1",
+      "note": "<p><b>ἐὰν δὲ διαχύσει διαχέηται ἐν τῷ δέρματι</b> — διάχυσις, “spreading-out”, n=3, printed διαχύσει: cognate dative with the verb διαχέηται — “if the spreading spreads in the skin”, the priest pronounces unclean “a touch of leprosy in the boil, it has broken out”. χέω-family medical vocabulary marks outward spread as the outbreak’s criterion of impurity.</p>"
+    },
+    {
+      "c": 13,
+      "v": 28,
+      "wid": 65040,
+      "id": "G1",
+      "note": "<p><b>ὁ γὰρ χαρακτὴρ τοῦ κατακαύματος</b> — χαρακτήρ, “imprint, stamped mark”, hapax (n=1): the burn-scar’s trace; the bright spot that stays and does not spread is “the scar of the burning”, so the man is clean. Greek χαρακτήρ is an engraver’s stamp-mark; disease is read as a legible inscription on skin.</p>"
+    },
+    {
+      "c": 13,
+      "v": 30,
+      "wid": 65072,
+      "id": "G1",
+      "note": "<p><b>ἐγκοιλοτέρα τοῦ δέρματος</b> — ἔγκοιλος, “hollowed-in”, n=2: the head-or-beard scall looks “deeper than the skin”, holding thin yellowing hair (ξανθίζουσα, folded verse-mate: ξανθίζω “yellow”). ἐν + κοῖλος, “hollow”: the diagnosis is depth, stated with Greek cavity morphology; deeper than skin means unclean.</p>"
+    },
+    {
+      "c": 13,
+      "v": 36,
+      "wid": 65261,
+      "id": "G1",
+      "note": "<p><b>τῆς τριχὸς τῆς ξανθῆς</b> — ξανθός, “golden-yellow”, n=1: the healed-scall hair is “not very yellow”; the priest does not look for the yellow hair, “for it is unclean”. The adjective alone carries the verdict — a poetry-grade color word (golden-haired heroes) doing forensic duty in the scall law.</p>"
+    },
+    {
+      "c": 13,
+      "v": 38,
+      "wid": 65300,
+      "id": "G1",
+      "note": "<p><b>αὐγάσματα αὐγάζοντα λευκαθίζοντα</b> — αὔγασμα, “bright effulgence, shining patch”, n=2, from αὐγή, “radiance”: the dull-white spots appearing on body skin are “brightnesses shining whitening” (λευκαθίζοντα, folded verse-mate: λευκαθίζω, n=2). Light-vocabulary for the harmless condition the priest can pronounce clean (“it is ἀλφός”, 13:39).</p>"
+    },
+    {
+      "c": 13,
+      "v": 39,
+      "wid": 65317,
+      "id": "G1",
+      "note": "<p><b>ἀλφός ἐστιν</b> — ἀλφός, “tetter, a benign white skin-condition”, hapax (n=1): the verdict on the dull-white αὐγάσματα — “it is tetter; he is clean”. Greek ἀλφός was the everyday word for harmless scurf; the LXX borrows it precisely to delimit leprosy from its look-alike.</p>"
+    },
+    {
+      "c": 13,
+      "v": 40,
+      "wid": 65333,
+      "id": "G1",
+      "note": "<p><b>ἐὰν δέ τινι μαδήσῃ ἡ κεφαλὴ αὐτοῦ</b> — μαδάω, “pluck out (hair)”, n=3 (also 13:41 of the front-plucked case), printed μαδήσῃ: “if anyone’s head is plucked bare, he is bald — he is clean”; the front-bald verdict is ἀναφάλαντος, and crown-bald is φαλακρός (folded verse-mate, n=3). A pastoral wool/hair verb: hair-loss is misfortune, not impurity.</p>"
+    },
+    {
+      "c": 13,
+      "v": 41,
+      "wid": 65349,
+      "id": "G1",
+      "note": "<p><b>ἀναφάλαντός ἐστιν</b> — ἀναφάλαντος, “forehead-bald”, hapax (n=1), ἀνά + φαλακρός: the front-bald man alongside the crown-bald (φαλακρός, 13:40) — “he is clean”. The prefix decides which scalp region lost hair while the purity verdict stays constant; the LXX turns anatomy into morphology.</p>"
+    },
+    {
+      "c": 13,
+      "v": 42,
+      "wid": 65363,
+      "id": "G1",
+      "note": "<p><b>ἐν τῷ ἀναφαλαντώματι αὐτοῦ</b> — ἀναφάλαντωμα, “the bald front-patch (baldness-spot)”, n=3 (all in this verse-passage 13:42): if a white or reddish plague-spot appears in the bald crown or front-baldness, “it is leprosy breaking out in his baldness”. The rare -μα noun of the baldness condition becomes the locus of diagnosis.</p>"
+    },
+    {
+      "c": 13,
+      "v": 44,
+      "wid": 65413,
+      "id": "G1",
+      "note": "<p><b>μιάνσει μιανεῖ αὐτὸν ὁ ἱερεύς</b> — μίανσις, “defilement”, n=1 (printed μιάνσει, dative of the -σις abstract): “a leper (ἄνθρωπος λεπρός) is he; in-defilement the priest shall pronounce him unclean; in his head is his touch (ἡ ἁφὴ αὐτοῦ)”. The rare noun makes the verdict itself an act of defilement-declaration — declared unclean by declared uncleanness.</p>"
+    },
+    {
+      "c": 13,
+      "v": 45,
+      "wid": 65442,
+      "id": "G1",
+      "note": "<p><b>ἡ κεφαλὴ αὐτοῦ ἀκατακάλυπτος</b> — ἀκατακάλυπτος, “uncovered”, hapax (n=1), ἀ- + κατακάλυπτω: the leper goes with clothes torn, head bare (uncovered), and a cloth over his upper lip, crying “Unclean!”. The negative compound names the visible disheveled sign of the unclean state; the LXX’s prefix-negation marks mourning-style display.</p>"
+    },
+    {
+      "c": 13,
+      "v": 47,
+      "wid": 65489,
+      "id": "G1",
+      "note": "<p><b>ἐν ἱματίῳ στιππυίνῳ</b> — στιππύινος, “of fine linen / of stupe-flax”, n=2 (both in this chapter), printed στιππυίνῳ (packet lemma στίππινος): the fabric-plague rules cover wool or “stipa-linen” garments and warp or weft. A linen-technical word (cf. Greek/Latin stupa, “coarse flax”) — cloth-texture vocabulary applied to garment disease.</p>"
+    },
+    {
+      "c": 13,
+      "v": 48,
+      "wid": 65510,
+      "id": "G1",
+      "note": "<p><b>ἐν παντὶ ἐργασίμῳ δέρματι</b> — ἐργάσιμος, “workable, workable-in-use”, n=2 (both in this chapter): the plague rules extend to “any workable (used-service) leather” — vessels of skin in service. From ἐργάζομαι, “work”; the adjective classifies leather by employment, not material: what is in use can transmit defilement.</p>"
+    },
+    {
+      "c": 13,
+      "v": 49,
+      "wid": 65516,
+      "id": "G1",
+      "note": "<p><b>ἡ ἁφὴ χλωρίζουσα ἢ πυρρίζουσα</b> — χλωρίζω, “be greenish-pale”, n=2, printed χλωρίζουσα: garment-plague spots are “greenish or reddish” in wool, linen, warp, weft, or workable leather — “it is a touch of leprosis; show it to the priest”. χλωρός is the pale-green of shoots and sickness; a living plant-color on cloth or hide is the mark of fabric-plague.</p>"
+    },
+    {
+      "c": 13,
+      "v": 51,
+      "wid": 65601,
+      "id": "G1",
+      "note": "<p><b>λέπρα ἔμμονός ἐστιν</b> — ἔμμονος, “persistent, standing-fast” (ἐν + μένω: the verb of remaining), n=3, printed ἔμμονός: the garment-plague that “spreads in the cloth” after washing is “a persistent leprosy; it is unclean — burn it with fire”. The stay-put participle names the plague’s tenacity; rare compound-of-remaining in verdict language.</p>"
+    },
+    {
+      "c": 13,
+      "v": 56,
+      "wid": 65747,
+      "id": "G1",
+      "note": "<p><b>ἀπορρήξει αὐτὸ ἀπὸ τοῦ ἱματίου</b> — ἀπορρήσσω, “tear off, rip away”, n=3, printed ἀπορρήξει: if the washed spot is dim/dull, the priest cuts out (ἐξαίρει) or tears off the marked part from garment, skin, warp, or weft. An aggressive rending verb; excision of cloth is the remedy when washing does not cleanse the plague.</p>"
+    },
+    {
+      "c": 14,
+      "v": 6,
+      "wid": 65938,
+      "id": "G1",
+      "note": "<p><b>τὸ κλωστὸν κόκκινον</b> — κλωστός, “twisted (scarlet)”, hapax (n=1), from κλῶσις, “wool-twist”: the cleansing-rite needs living bird, cedar-wood, scarlet twist and hyssop, dipped in the bird-blood water. The rare textile word names the twined scarlet; MT says שְׁנִי תוֹלַעַת — the doubled scarlet words become one Greek participle.</p>"
+    },
+    {
+      "c": 14,
+      "v": 8,
+      "wid": 66010,
+      "id": "G1",
+      "note": "<p><b>διατρίψει ἔξω τοῦ οἴκου αὐτοῦ ἑπτὰ ἡμέρας</b> — διατρίβω, “wear through / spend time”, n=2, printed διατρίψει: the cleansed leper tarries outside his house seven days before re-entering. The verb is later Greek’s everyday “sojourn”; here it retains its concrete force — a rubbing-away week of quarantine between purification and homecoming.</p>"
+    },
+    {
+      "c": 14,
+      "v": 9,
+      "wid": 66036,
+      "id": "G1",
+      "note": "<p><b>τὰς ὀφρύας</b> — ὀφρύς, “eyebrow”, n=1: on the seventh day of the cleansed leper’s re-entry rite, the whole head, the beard, the eyebrows — all hair — is shaved before washing body and clothes. An anatomical word from Greek physiognomy; even brow-hair goes under the razor, the same site where scall-hair was once examined (13:30).</p>"
+    },
+    {
+      "c": 14,
+      "v": 34,
+      "wid": 66699,
+      "id": "G1",
+      "note": "<p><b>τῆς γῆς τῆς ἐγκτήτου ὑμῖν</b> — ἔγκτητος, “held in possession”, n=3 (both Lev 14:34 and 15:22?): the house-leprosy statute applies “when you come into Canaan which I give you … in the land held-in-property by you”. ἐν + κτάομαι; Canaanite houses become ἔγκτησις — ownership itself frames house-impurity, matching 25:16’s jubilee vocabulary.</p>"
+    },
+    {
+      "c": 14,
+      "v": 36,
+      "wid": 66723,
+      "id": "G1",
+      "note": "<p><b>ἀποσκευάσαι τὴν οἰκίαν</b> — ἀποσκευάζω, “cart away the contents, empty out”, hapax (n=1), from σκῦλος, “stripped goods”: the priest orders the house emptied before entering, “so that what is in the house not become unclean”. A moving-out verb in a quarantine protocol: possessions evacuated, then inspection.</p>"
+    },
+    {
+      "c": 14,
+      "v": 39,
+      "wid": 66795,
+      "id": "G1",
+      "note": "<p><b>ἐπανήξει ὁ ἱερεὺς τῇ ἡμέρᾳ τῇ ἑβδόμῃ</b> — ἐπανήκω, “come back”, n=3 (in this chapter’s house-inspection rounds): the priest “returns” on the seventh day to see if the plague has spread (διεχύθη) in the walls. A plain ἐπανάγω-compound; the return-visit verb structures the procedure: first visit, scrape, second visit, verdict.</p>"
+    },
+    {
+      "c": 14,
+      "v": 41,
+      "wid": 66840,
+      "id": "G1",
+      "note": "<p><b>ἀποξύσουσιν τὴν οἰκίαν ἔσωθεν κύκλῳ</b> — ἀποξύω, “scrape off”, n=3 (all in this verse-passage, 14:41): stones and plaster scraped out, dust carried beyond the city to an unclean place — the house flayed. ξύω is the tanner’s verb for scraping hides; ritual demolition is described in the language of working leather.</p>"
+    },
+    {
+      "c": 14,
+      "v": 42,
+      "wid": 66861,
+      "id": "G1",
+      "note": "<p><b>ἀντιθήσουσιν ἀντὶ τῶν λίθων</b> — ἀντιτίθημι, “put in place of, replace”, hapax (n=1): other stones “instead of” (ἀντὶ) — the preposition and the verb doubled in one clause (ἀντιθήσουσιν ἀντὶ), a Septuagintal intensification: renewal of stone and dust (χοῦν ἕτερον) to “re-plaster (ἐξαλείψω) the house”. Replacement as ritual vocabulary.</p>"
+    },
+    {
+      "c": 15,
+      "v": 3,
+      "wid": 67220,
+      "id": "G1",
+      "note": "<p><b>ῥέων γόνον ἐκ σώματος αὐτοῦ</b> — γόνος, “offspring; seed-discharge”, hapax (n=1): the man with a running discharge “flows seed from his body” — the word that elsewhere means children. Anatomy and paternity share one term; the flow-law follows him through bedding, vessels, and spittles until counted for washing on the eighth day.</p>"
+    },
+    {
+      "c": 15,
+      "v": 8,
+      "wid": 67347,
+      "id": "G1",
+      "note": "<p><b>προσσιελίσῃ ὁ γονορρυὴς ἐπὶ τὸν καθαρόν</b> — προσσιελίζω, printed προσσιελίσῃ, hapax (n=1): an obscure compound for the discharging man who “presses/leans upon” a clean person — contact renders the other unclean; washing and evening-separation follow. The packet lemma reads προσσιελίζω (cf. οὐλίζω-family “press close”); printed form preserved as-is by the verse.</p>"
+    },
+    {
+      "c": 15,
+      "v": 9,
+      "wid": 67366,
+      "id": "G1",
+      "note": "<p><b>πᾶν ἐπίσαγμα ὄνου</b> — ἐπίσαγμα, “saddle-cloth, riding pad”, hapax (n=1), from ἐπι- + ζεῦγος/ζύγνος-family “yoke-on”: everything the discharging rider’s donkey bears (ἐφ᾿ ὃ ἂν ἐπιβῇ) is unclean till evening. Riding-tack vocabulary in a purity statute: purity law reaches the saddlery.</p>"
+    },
+    {
+      "c": 15,
+      "v": 31,
+      "wid": 67907,
+      "id": "G1",
+      "note": "<p><b>εὐλαβεῖς ποιήσετε τοὺς υἱοὺς Ισραηλ</b> — εὐλαβής, “careful, reverently scrupulous”, n=2: “you shall make the sons of Israel εὐλαβεῖς with regard to their impurities, that they die not defiling my tabernacle among them”. Eusebeia’s cousin-word: fear-of-care instead of fear-of-God; hygiene becomes piety by one adjective.</p>"
+    },
+    {
+      "c": 15,
+      "v": 33,
+      "wid": 67952,
+      "id": "G1",
+      "note": "<p><b>καὶ τῇ αἱμορροούσῃ ἐν τῇ ἀφέδρῳ αὐτῆς</b> — αἱμορροέω, “run with blood”, n=1: the woman hemorrhaging “in her discharge” ends the chapter’s catalogue beside the γονορρυής, the seed-flowing man. Blunt Greek clinical compounds (αἷμα + ῥέω) carry the law; the LXX prefers anatomy-language to euphemism in these statutes.</p>"
+    },
+    {
+      "c": 16,
+      "v": 8,
+      "wid": 68161,
+      "id": "G1",
+      "note": "<p><b>κλῆρον ἕνα τῷ κυρίῳ καὶ κλῆρον ἕνα τῷ ἀποπομπαίῳ</b> — ἀποπομπαῖος, “the sending-away (goat)”, n=2: Aaron casts lots over the two he-goats — one lot for the LORD, one for ἀποπομπαῖος. A coined adjective from ἀποπέμπω; the goat’s fate (ἡ ἀποπομπή, 16:10) is banishment into the desert for Azazel. Greek exile-vocabulary names the scapegoat.</p>"
+    },
+    {
+      "c": 16,
+      "v": 10,
+      "wid": 68206,
+      "id": "G1",
+      "note": "<p><b>εἰς τὴν ἀποπομπήν</b> — ἀποπομπή, “the sending-away, banishment”, hapax (n=1): the live goat is set before the LORD “to make atonement upon it, so as to send it away eis tes apopompes — into the desert”. The abstract noun (ἀποπέμπω) becomes a fate and a place; paired with ἀποπομπαῖος from 16:8, the Azazel-goat’s destiny is Greek exile-vocabulary.</p>"
+    },
+    {
+      "c": 16,
+      "v": 24,
+      "wid": 68632,
+      "id": "G1",
+      "note": "<p><b>τὸ ὁλοκάρπωμα αὐτοῦ</b> — ὁλοκάρπωμα, “the wholly-burnt offering”, n=3, also Num 15:3: from ὅλος + καρπόω-related καρπίζω, the LXX’s coinage (or rare Greek) for the whole-offering burned entire — here the high priest’s own post-rites sacrifice “like that of the priests”. The -κάρπωμα suffix makes the victim the “produce” the fire consumes wholly.</p>"
+    },
+    {
+      "c": 17,
+      "v": 13,
+      "wid": 69256,
+      "id": "G1",
+      "note": "<p><b>θηρεύσῃ θήρευμα θηρίον ἢ πετεινόν</b> — θήρευμα, “caught game”, n=3, from θηρεύω (cf. θηρίον, “wild beast”): the hunter of “catchable beast or bird that may be eaten” must pour out its blood and cover it with dust — blood-law extended to hunting. Cognate accusative again (“catch a catching”); the rare hunting-noun carries MT’s צֵיד.</p>"
+    },
+    {
+      "c": 18,
+      "v": 9,
+      "wid": 69494,
+      "id": "G1",
+      "note": "<p><b>ἐκ πατρός σου ἢ ἐκ μητρός σου ἐνδογενοῦς</b> — ἐνδογενής, “born within (the household)”, hapax (n=1): the half-sister “born in the house” is distinguished from one “born outside” (γεγεννημένης ἔξω); both are forbidden. ἐν + γίγνομαι an insider-birth adjective; household membership, not biology alone, structures the incest law.</p>"
+    },
+    {
+      "c": 18,
+      "v": 11,
+      "wid": 69526,
+      "id": "G1",
+      "note": "<p><b>ὁμοπατρία ἀδελφή σού ἐστιν</b> — ὁμοπατρίιος, “same-fathered”, hapax (n=1): your father’s wife’s daughter is “same-father” — a sister by the father’s side — and her nakedness forbidding stands. ὁμός + πατήρ; the LXX condenses “the daughter of your father’s wife” into one technical kinship compound, legal Greek for pedigree.</p>"
+    },
+    {
+      "c": 18,
+      "v": 18,
+      "wid": 69636,
+      "id": "G1",
+      "note": "<p><b>οὐ λήμψῃ ἀντίζηλον</b> — ἀντίζηλος (as adjective), “rival(-wife)”, hapax (n=1): taking a wife “in addition to her sister as a rival” (ἀντίζηλον?) while the first lives, to uncover her nakedness — Lev 18:18’s polygyny-jealousy clause. ἀντί + ζῆλος; the LXX coins the rivalry-attendant of ζῆλος-ζηλόω language into this rare compound.</p>"
+    },
+    {
+      "c": 18,
+      "v": 20,
+      "wid": 69671,
+      "id": "G1",
+      "note": "<p><b>ἐκμιανθῆναι πρὸς αὐτήν</b> — ἐκμιαίνω, “defile utterly”, n=3 (here 18:20 and 18:23): the intercourse-statutes each close with this intensive infinitive — with your neighbor’s wife “to be utterly-defiled by her”; with any beast “to be defiled by it”. μιαινω + ἐκ-: the LXX’s strongest defile-compound marks unlawful union as contamination of being.</p>"
+    },
+    {
+      "c": 18,
+      "v": 23,
+      "wid": 69712,
+      "id": "G1",
+      "note": "<p><b>τὴν κοίτην σου εἰς σπερματισμὸν ἐκμιανθῆναι</b> — σπερματισμός, “seeding, emission of seed”, hapax (n=1), a rare medical noun: one shall give no beast one’s bed “for seed-emission to be defiled by it”. Folded verse-mates: βιβάζω, printed βιβασθῆναι, “mount, be ridden” (n=2), and μυσερός, “loathsome, unclean” (printed μυσερὸν γάρ ἐστιν, n=1). The holiness code’s boundary kept in three terms: seed, mounting, loathing.</p>"
+    },
+    {
+      "c": 18,
+      "v": 26,
+      "wid": 69786,
+      "id": "G1",
+      "note": "<p><b>ὁ προσγενόμενος προσήλυτος</b> — προσγίνομαι, “come to, attach oneself”, n=3 (also Num 15:14): “the native (ἐγχώριος) and the one who has joined-you, a proselyte (προσήλυτος) in your midst” must keep the statutes. Verb and noun from the coming-to idea stand in apposition — almost redundant, and deliberately so: incorporation itself is the law’s category.</p>"
+    },
+    {
+      "c": 19,
+      "v": 7,
+      "wid": 69968,
+      "id": "G1",
+      "note": "<p><b>ἄθυτόν ἐστιν</b> — ἄθυτος, “uneaten / not-to-be-eaten”, hapax (n=1): peace-offering flesh that “is eaten on the third day” is ἄθυτον — “not accepted” (οὐ δεχθήσεται). An α-privative “food-refused” adjective; the LXX’s negative compounds (ἄθυτον, ἄσιμον-family) convert verdicts into single words: day-three meat is no longer food.</p>"
+    },
+    {
+      "c": 19,
+      "v": 9,
+      "wid": 69994,
+      "id": "G1",
+      "note": "<p><b>ἐκθεριζόντων ὑμῶν τὸν θερισμὸν τῆς γῆς ὑμῶν</b> — ἐκθερίζω, “reap out, clear-harvest”, n=3 (also at 19:9? in-verse doubled: ἐκθερίζαι), printed ἐκθερίζαι: “when you harvest-out the harvest of your land, you shall not complete-harvest (συντελέσετε) your field’s corner” — gleaning left for poor and proselyte. Intensified θερίζω: the compound marks the field’s edge as not-yours.</p>"
+    },
+    {
+      "c": 19,
+      "v": 10,
+      "wid": 70022,
+      "id": "G1",
+      "note": "<p><b>τὸν ἀμπελῶνά σου οὐκ ἐπανατρυγήσεις</b> — ἐπανατρυγάω, “glean-after (the grapes)”, n=2, printed ἐπανατρυγήσεις: from τρυγάω, “pluck grapes”, with two prepositions stacked (ἐπι- + ἀνα-). The fallen ῥώγες (folded verse-mate: ῥώξ, “grape-berry”, n=3) are likewise not to be gathered — they belong to poor and proselyte. The LXX’s most baroque vintage-verb.</p>"
+    },
+    {
+      "c": 19,
+      "v": 18,
+      "wid": 70175,
+      "id": "G1",
+      "note": "<p><b>οὐκ ἐκδικᾶταί σου ἡ χείρ</b> — ἐκδικάζω, “exact satisfaction, avenge”, n=2, printed ἐκδικᾶται: “the hand shall not avenge for you” — vengeance is barred in impersonal form. With the folded verse-mate μηνίω (μηνιεῖς, “bear a grudge”, n=3, same verse), both vengeance-verbs are negated in one clause: no retaliation, no resentment — then “love your neighbor as yourself”.</p>"
+    },
+    {
+      "c": 19,
+      "v": 19,
+      "wid": 70205,
+      "id": "G1",
+      "note": "<p><b>οὐ κατοχεύσεις ἑτεροζύγῳ</b> — κατοχεύω, “breed, mate-with”, hapax (n=1), with folded adjective ἑτερόζυγος, “different-yoked” (n=1); the vineyard “not to be sown (κατασπερεῖς, from κατασπείρω, n=3) with mixed seed (διάφορον, from διάφορος, ‘assorted, different’, n=3)”; and the two-stuff woven cloth κίβδηλον, from κίβδηλος, “spurious, adulterated” (n=2). Three mixture-laws — animals, seed, fabric — wear three rare Greek words; κίβδηλος belongs to coinage-fraud, so mixed cloth is counterfeit.</p>"
+    },
+    {
+      "c": 19,
+      "v": 20,
+      "wid": 70242,
+      "id": "G1",
+      "note": "<p><b>ἢ ἐλευθερία οὐκ ἐδόθη αὐτῇ</b> — ἐλευθερία, “freedom, manumission”, n=1: the betrothed slave-girl (ἡ οἰκέτις, folded verse-mate, “a woman’s serving-girl set apart for a man”) who is neither redeemed with money nor given freedom, then lain with — guilt (ἐπισκοπή), yet not death. The abstract noun (ἐλεύθερος + -ία) names formal release; legal-Greek register in one rare word. Bounded by the manumission-verb of its last clause: ἀπηλευθερώθη, from ἀπελευθερόω, “set free as a freedman”, hapax (n=1) — the girl “was not freed”, and freedom’s own law-word indicts the trespass.</p>"
+    },
+    {
+      "c": 19,
+      "v": 23,
+      "wid": 70312,
+      "id": "G1",
+      "note": "<p><b>καταφυτεύσετε πᾶν ξύλον βρώσιμον</b> — βρώσιμος, “eatable”, n=3, printed βρώσιμον: fruit-trees planted in the land are “eatable-trees”, but their first three years’ fruit is ἀπερικάθαρτος, uncircumcised-unclean — not eaten (the verb βρώσιμος anticipates οὐ βρωθήσεται). From βιβρώσκω-βρώσκω; an -σιμος edibility-adjective marking what may become food only after ritual time.</p>"
+    },
+    {
+      "c": 19,
+      "v": 25,
+      "wid": 70351,
+      "id": "G1",
+      "note": "<p><b>πρόσθεμα ὑμῖν τὰ γενήματα αὐτοῦ</b> — πρόσθεμα, “added-gain, increase”, n=2: the fifth year’s fruit is “added-gain for you” — its produce increase you may eat. πρός + τίθημι-family noun; the LXX frames the first edible harvest as a bonus granted over the three clean-years wait: fruit as interest accruing to the planter.</p>"
+    },
+    {
+      "c": 19,
+      "v": 26,
+      "wid": 70371,
+      "id": "G1",
+      "note": "<p><b>οὐκ οἰωνιεῖσθε οὐδὲ ὀρνιθοσκοπήσεσθε</b> — ὀρνιθοσκοπέομαι, “observe birds (for omens)”, hapax (n=1), printed ὀρνιθοσκοπήσεσθε: alongside οἰωνίζομαι (οἰωνεῖσθε), both bird-divination arts banned “on the mountains” — Augury by flight and by sight. The LXX’s pair of Greek mantic compounds marks pagan bird-practice as foreign even by name.</p>"
+    },
+    {
+      "c": 19,
+      "v": 27,
+      "wid": 70374,
+      "id": "G1",
+      "note": "<p><b>οὐ ποιήσετε σισόην</b> — σισόη, “a rounded/curved tonsure”, hapax (n=1), printed σισόην: “you shall not make a rounded-cut (σισόην) of the hair of your head, nor spoil the sight of your beard’s edge”. A Greek word of uncertain, possibly non-Greek shape for the forbidden mourning-hairstyle; the LXX keeps it bluntly unexplained, paired with the beard rule.</p>"
+    },
+    {
+      "c": 19,
+      "v": 28,
+      "wid": 70400,
+      "id": "G1",
+      "note": "<p><b>γράμματα στικτὰ</b> — στικτός, “punctured, dotted (with marks)”, hapax (n=1): the tattoo clause of 19:28 — “you shall not make tattoo-marks (ἐντομίδας, folded verse-mate, n=3) on your body” nor cut “spotted marks” in yourselves. Greek στίζω-punctuation applied to skin; incision and ink both forbidden together.</p>"
+    },
+    {
+      "c": 19,
+      "v": 32,
+      "wid": 70460,
+      "id": "G1",
+      "note": "<p><b>ἀπὸ προσώπου πολιοῦ ἐξαναστήσῃ</b> — πολιός, “gray-headed, hoary”, n=1: “before the gray head you shall rise, and you shall honor the face of the elder”. πολιός is the gray of hair and of age — Greek poetry’s dignifying color-word; standing up before whiteness becomes standing before God (φοβηθήσῃ τὸν θεόν σου).</p>"
+    },
+    {
+      "c": 20,
+      "v": 4,
+      "wid": 70655,
+      "id": "G1",
+      "note": "<p><b>ὑπερόψει ὑπερίδωσιν</b> — ὑπερόψις, “a looking-past, overlooking”, hapax (n=1) in the LXX: a doubled cognate construction — “if the natives of the land look-past the man with their eyes” — the man who gives his seed to Molech. Greek ὑπεροράω spans “ignore” and “look down on”; both senses indict the neighbors’ shut eyes. The law forbids even this silent connivance, and the LXX names it with a rare sight-noun.</p>"
+    },
+    {
+      "c": 20,
+      "v": 5,
+      "wid": 70698,
+      "id": "G1",
+      "note": "<p><b>πάντας τοὺς ὁμονοοῦντας αὐτῷ</b> — ὁμονοέω, “agree in purpose, be of one mind”, n=3: the Molech-offender and “all who concur with him to prostitute themselves to the Molech-rulers” are destroyed. Greek ὁμονοεῖν is political harmony-language (the concord ideal); the LXX uses it of conspiracy in idolatry — concord of evil.</p>"
+    },
+    {
+      "c": 20,
+      "v": 15,
+      "wid": 70876,
+      "id": "G1",
+      "note": "<p><b>ὃς ἂν δῷ κοιτασίαν αὐτοῦ ἐν τετράποδι</b> — κοιτασία, “lying-with, coition”, hapax (n=1), from κοίτη, “bed”: the man who gives his “lying-with” (lit. his bedding) to a beast is executed, and the beast killed. A euphemism built on the bed-word; the LXX’s holiness code uses bed-vocabulary (κοίτη, κοίτη σπέρματος) throughout this chapter’s sexual laws.</p>"
+    },
+    {
+      "c": 20,
+      "v": 19,
+      "wid": 70988,
+      "id": "G1",
+      "note": "<p><b>τὴν γὰρ οἰκειότητα</b> — οἰκειότης, “kinship, being-one’s-own”, n=1, from οἰκεῖος, “of the household”: “I am the LORD”? — the verse says: uncovering a paternal-aunt “for their kinship (τὴν οἰκειότητα) they have uncovered; sin they bear”. The abstract noun makes blood-tie into a legal object — the very thing that is violated.</p>"
+    },
+    {
+      "c": 21,
+      "v": 4,
+      "wid": 71258,
+      "id": "G1",
+      "note": "<p><b>εἰς βεβήλωσιν αὐτοῦ</b> — βεβήλωσις, “profanation”, hapax (n=1), from βεβηλόω/βέβηλος “accessible, profane”: the priest may not defile himself suddenly among his people “to profane him(self?)” — wait, the antecedent: the priest does not defile himself “for profanation of himself? of it” — the holiness of the priest over against common things. The noun makes profanation itself the object of avoidance.</p>"
+    },
+    {
+      "c": 21,
+      "v": 18,
+      "wid": 71528,
+      "id": "G1",
+      "note": "<p><b>ἢ κολοβόρριν</b> — κολοβόριν, “cut short, stunted”, hapax (n=1), from κολοβός, “curtailed”: a priest-candidate “lame, or blind, or stunted, or ear-cut (ὠτότμητος, folded verse-mate, n=2)” may not approach to offer. The same κολοβός-family compounds recur among the blemished sacrificial animals of 22:22-23; the LXX’s blunt medical compounds keep priests and offerings on one scale of wholeness.</p>"
+    },
+    {
+      "c": 21,
+      "v": 20,
+      "wid": 71543,
+      "id": "G1",
+      "note": "<p><b>ἢ κυρτὸς ἢ ἔφηλος ἢ πτίλος</b> — κυρτός, “bent, hunch-backed”, n=2, heads the list with folded verse-mates: ἔφηλος, “blear-eyed” (hapax n=1), πτίλος τοὺς ὀφθαλμοὺς, “film-eyed” (hapax n=1), ψώρα ἀγρία, “wild scurf” (ψώρα, n=3; also 21:26), λιχήν, “ringworm-itch” (n=2; also 21:22), and μόνορχις, “one-testicled” (hapax n=1). A one-verse medical lexicon — spine, eye, skin, gland — bars the blemished priest from God’s table.</p>"
+    },
+    {
+      "c": 22,
+      "v": 4,
+      "wid": 71740,
+      "id": "G1",
+      "note": "<p><b>λεπρᾷ</b> — printed λεπρᾷ, adjective of the λεπρός, “leprous”, family (the packet lemma λεπράω looks mislabeled for this adjective form), n=3 in the LXX: the Aaronide who is “leprous or gonorrhoea-flowing (γονορρυής) may not eat the holy things until he is clean”. The printed dative form carries old priestly-exclusion language: skin and discharge, both named, suspend a priest from the sanctuary’s bread.</p>"
+    },
+    {
+      "c": 22,
+      "v": 18,
+      "wid": 72050,
+      "id": "G1",
+      "note": "<p><b>κατὰ πᾶσαν αἵρεσιν αὐτῶν</b> — αἵρεσις, “choice, taking” (here of the priest’s share chosen), n=3, also at 22:22 in the same register: offerings brought “according to every obligation, or according to every act of choosing”. The everyday Greek word for choosing — not yet the “party/school” sense — names the freewill side of votive-giving.</p>"
+    },
+    {
+      "c": 22,
+      "v": 22,
+      "wid": 72128,
+      "id": "G1",
+      "note": "<p><b>γλωσσότμητον</b> — γλωσσότμητος, “tongue-cut”, hapax (n=1), from γλῶσσα + τέμνω, with folded verse-mates μυρμηκιῶντα, from μυρμηκιάω, “gnawed as by ants” (hapax n=1), and ψωραγριῶντα, from ψωραγριάω, “over-run with scurf” (hapax n=1): offerings that are “blind, or crushed, or tongue-cut, or ant-gnawed, or scurf-ridden, or holding itch-scabs” may never reach the altar. A carved -τμητος compound names the hurt member exactly; the verb-forms are the LXX’s own coinages.</p>"
+    },
+    {
+      "c": 22,
+      "v": 23,
+      "wid": 72159,
+      "id": "G1",
+      "note": "<p><b>κολοβόκερκον</b> — κολοβόκερκος, “curtailed at the tail”, hapax (n=1), from κολοβός, “cut short”, + κέρκος, “tail”: “a calf or sheep with the ear-cut (ὠτότμητον) or the tail-curtailed” may be slaughtered as ordinary meat (σφάγια ποιήσεις) but never taken as a vow — “for a vow of yours it will not be accepted”. A compound found nowhere else in Greek names the hurt tail; vowed animals must be whole.</p>"
+    },
+    {
+      "c": 22,
+      "v": 24,
+      "wid": 72170,
+      "id": "G1",
+      "note": "<p><b>θλαδίαν</b> — θλαδίας, “crushed (in the testicles)”, n=2, from θλάω, “crush”, with folded verse-mate ἐκτομίαν, ἐκτομία, “an excision, cutting-out” (hapax n=1): an animal with testicles “crushed, or torn (ἐκτεθλιμμένον), or excised (ἐκτομίαν), or torn away (ἀπεσπασμένον)” may not be offered — and no such mutilating practice may be done in your land. Four blunt compounds in one clause: the sanctuary requires unwounded stock, by law of the land itself.</p>"
+    },
+    {
+      "c": 22,
+      "v": 25,
+      "wid": 72204,
+      "id": "G1",
+      "note": "<p><b>φθάρματά</b> — φθάρμα, “a corrupted/spoiled thing”, hapax (n=1), from φθείρω, “spoil, corrupt”: gifts brought “from the hand of an outsider (ἀλλογενής)” are “corrupted things” with a fault (μῶμος) in them — “they will not be accepted of you”. Moral corruption-language, not merely blemish-vocabulary: another nation’s offering is by definition decayed goods; the altar rejects imported worship.</p>"
+    },
+    {
+      "c": 25,
+      "v": 10,
+      "wid": 73798,
+      "id": "G1",
+      "note": "<p><b>διαβοήσετε ἄφεσιν ἐπὶ τῆς γῆς</b> — διαβοάω, “proclaim abroad”, n=2 (both at 25:10): with the verb of shouting through (δια-) a herald proclaims ἄφεσις — “release” — across the land. The Jubilee proclamation becomes Greek town-crier practice; the word ἄφεσις here is the LXX’s release-vocabulary at its most public.</p>"
+    },
+    {
+      "c": 25,
+      "v": 16,
+      "wid": 73929,
+      "id": "G1",
+      "note": "<p><b>ἐλαττονώσῃ τὴν κτῆσιν αὐτοῦ</b> — ἐλαττονόω, “make less, diminish”, n=2 (both in Lev 25:16,25): the jubilee valuation rule — fewer years left, the less a purchase is worth. A -όω verb built on ἔλαττον, “less”; the LXX turns the Hebrew redemption arithmetic into Greek comparative economics: time itself prices the land.</p>"
+    },
+    {
+      "c": 25,
+      "v": 30,
+      "wid": 74227,
+      "id": "G1",
+      "note": "<p><b>κυρωθήσεται ἡ οἰκία</b> — κυρόω, “ratify, make valid”, n=3: the walled-house not redeemed by a full year “shall be confirmed inalienably to its buyer for generations, and shall not go out in the jubilee”. Greek legal language (κυρόω, βεβαίως) — conveyancing terms for the one property that does not return.</p>"
+    },
+    {
+      "c": 1,
+      "v": 3,
+      "wid": 57427,
+      "id": "G1",
+      "note": "<p><b>ὁλοκαύτωμα</b> — “that which is burnt whole,” the LXX’s fixed title of the Hebrew עֹלָה, lit. “that which goes up (in smoke)”: the entire victim is given to God and none is eaten (ὁλοκαύτωματος, 9:17). The translators adopted the rare Greek compound of the cult handbooks and made it a bookkeeping word of the Pentateuch; Leviticus alone uses it dozens of times. From here it passes into biblical Greek generally, including the argument of Hebrews 10 that the standing annual ὁλοκαυτώματα can never take sin away.</p>"
+    },
+    {
+      "c": 1,
+      "v": 5,
+      "wid": 57484,
+      "id": "G1",
+      "note": "<p><b>θυσιαστήριον</b> — “place of sacrifice,” the LXX’s invariable word for the Israelite altar (מִזְבֵּחַ). The translators reserve the ordinary Greek word for an altar, βωμός, for pagan structures, so the vocabulary itself separates acceptable worship from idolatry. The noun passes into Christian usage in the same technical sense (Heb. 13:10), where the Levitical altar-vocabulary is reapplied.</p>"
+    },
+    {
+      "c": 2,
+      "v": 1,
+      "wid": 57785,
+      "id": "G1",
+      "note": "<p><b>θυσίαν</b> — θυσία, “a sacrifice”: no animal is in view. The Hebrew offers a קָרְבַּן מִנְחָה, a grain “gift-offering” of fine flour, oil and frankincense; the LXX writes ψυχὴ ἐὰν προσφέρῃ δῶρον θυσίαν, “offer a sacrifice as a gift,” and closes θυσία ἐστίν, “it is a sacrifice.” The translators stretch the Greek sacrificial vocabulary to cover a bloodless offering: θυσία here means any approach-offering to God, not necessarily a slaughter.</p>"
+    },
+    {
+      "c": 4,
+      "v": 2,
+      "wid": 58498,
+      "id": "G1",
+      "note": "<p><b>ἀκουσίως</b> — ἀκουσίως, “unwittingly”: the LXX's standing tag for unintentional sin through the sin-offering laws, here for בִּשְׁגָגָה, “in error.” A Greek reader would hear the distinction drawn by Greek law between deeds done ἑκών, “willingly,” and ἄκων, “unwillingly,” which reduced liability; the translators import that legal frame, so unwitting sin is a real offense but formally a lesser one, answered by a lesser victim.</p>"
+    },
+    {
+      "c": 5,
+      "v": 15,
+      "wid": 59746,
+      "id": "G1",
+      "note": "<p><b>λήθη</b> — λήθη, “forgetfulness” (the ἐπιλανθάνομαι family, “to forget”): the Hebrew charges the offender with תִּמְעֹל מַעַל, “an act of treachery, a breach of trust” — the same word the Jealousy rite uses of a wife’s unfaithfulness — erring בִּשְׁגָגָה, “in error.” The LXX dissolves the betrayal language: ψυχὴ ἐὰν λάθῃ αὐτὸν λήθη, “if a soul forgets in forgetfulness,” and adds ἀκουσίως, “unwittingly.” What the Hebrew called faithlessness to God, the Greek calls a lapse of memory.</p>"
+    },
+    {
+      "c": 8,
+      "v": 8,
+      "wid": 61402,
+      "id": "G1",
+      "note": "<p><b>δήλωσιν</b> — δήλωσις, “making clear, revelation”: the LXX’s rendering of the אוּרִים וְתֻמִּים set in the priestly breastpiece (חֹשֶׁן, here called λογεῖον, an “oracle-pouch”). A Hebrew name meaning roughly “lights and perfections,” which even ancient readers left untranslated, becomes an abstraction — “the manifestation and the truth” — as though the stones were instruments of plain divine speech. δῆλος and δήλωσις are the standard words for what an oracle makes clear: the high priest’s chestpiece is hereby defined as the place where God speaks distinctly.</p>"
+    },
+    {
+      "c": 12,
+      "v": 4,
+      "wid": 64223,
+      "id": "G1",
+      "note": "<p><b>ἁγιαστήριον</b> — ἁγιαστήριον, a rare neuter noun, “place of consecration”: the woman after childbirth may not enter τὸ ἁγιαστήριον until her days of טָהֳרָה, “purification” (here ἡμέραι καθάρσεως), are complete. The LXX passes over its usual sanctuary words and takes an ἁγιάζω-derivative that a Greek reader would hear as “the hallowed place” — folding what the Hebrew treats as purity law into the language of consecration.</p>"
+    },
+    {
+      "c": 16,
+      "v": 21,
+      "wid": 68537,
+      "id": "G1",
+      "note": "<p><b>ἀνομίας</b> — ἀνομία, “lawlessness”: the high priest recites over the scapegoat a Greek sin-ladder, ἀνομίας... ἀδικίας... ἁμαρτίας — “lawlessnesses, injustices, sins” — for the Hebrew’s עָוֹן, פֶּשַׁע and חַטָּאת. ἀνομία is the strongest term: breach of the law’s whole order, the word later fixed in 2 Thess. 2:7 as “the mystery of lawlessness”; then ἀδικία, settled crookedness, and ἁμαρτία, a missing of the mark. The verb ἐξαγορεύσει — “he shall recite out” — is a courtroom word: the confession is spoken aloud over the goat.</p>"
+    },
+    {
+      "c": 17,
+      "v": 11,
+      "wid": 69204,
+      "id": "G1",
+      "note": "<p><b>ἐξιλάσκεσθαι</b> — ἐξιλάσκομαι, “to make atonement for”: the charter-verse of Leviticus — “the life of all flesh is its blood; I have given it to you on the altar to atone for your lives, for the blood itself shall atone for the life.” The verb renders the Hebrew root כִּפֶּר, “to cover, wipe clean, pay off,” and the phrase ἀντὶ τῆς ψυχῆς, “in place of the life,” makes the substitution explicit to a Greek reader: a life is paid where a life fell. The nouns ἐξιλασμὸς and ἱλασμὸς carry onward from this one verb.</p>"
+    },
+    {
+      "c": 19,
+      "v": 31,
+      "wid": 70449,
+      "id": "G1",
+      "note": "<p><b>ἐκμιανθῆναι</b> — ἐκμιαίνω, “to be utterly defiled,” a strengthened compound of the plain μιαίνω, “to pollute”: the Hebrew says לְטָמְאָה בָהֶם, “do not seek to be defiled by them”; the Greek adds the prefix ἐκ-, as though contact with ghosts and ventriloquists pushed a person outside the ordinary category of impurity — a defilement that ordinary washing cannot lift. The compound is rare in the LXX, kept for the cult of the dead.</p>"
+    },
+    {
+      "c": 23,
+      "v": 17,
+      "wid": 72643,
+      "id": "G1",
+      "note": "<p><b>ἐζυμωμένοι</b> — ἐζυμωμένος, “leavened” — the participle of ζυμόω, “to leaven,” from ζύμη, “leaven”: the two loaves of the wheat firstfruits must be baked with leaven (חָמֵץ), the one Levitical offering that is commanded leavened, while leaven itself is banned from the altar (2:11). The loaves present harvest bread as households actually eat it, not the pure altar-cake. ζύμη is the noun whose paradox Paul’s midrash exploits: “a little leaven leavens the whole lump” (1 Cor. 5:6; Gal. 5:9).</p>"
+    },
+    {
+      "c": 23,
+      "v": 27,
+      "wid": 72850,
+      "id": "G1",
+      "note": "<p><b>ἐξιλασμοῦ</b> — ἐξιλασμὸς, the abstract noun “atonement”: the tenth day of the seventh month is ἡμέρα ἐξιλασμοῦ, “day of atonement” (יוֹם הַכִּפֻּרִים), the one fast day of the Levitical year, with no work and strict afflicting of soul. The un-compounded ἱλασμὸς, from the same root, names the same day inside the Jubilee law (25:9) — two abstract nouns of one verb circulate for one festival. ἐξιλασμός became the technical term for reconciliation with an offended God.</p>"
+    },
+    {
+      "c": 23,
+      "v": 40,
+      "wid": 73121,
+      "id": "G1",
+      "note": "<p><b>ἄγνου</b> — ἄγνος, here a noun: the chaste-tree, Vitex agnus-castus, a shrub whose Greek name also served as an adjective, “pure, chaste,” a poetic virtue-word. The Hebrew lists עֲרָבֵי נַחַל, “willows of the brook,” among the four plants carried at the ingathering festival; the LXX substitutes ἄγνου κλάδους, “branches of chaste-tree from the wadi.” A Greek ear could hear both possibilities at once — a common shrub-name and the word purity itself — so the festival bouquet carries the sound of innocence.</p>"
+    },
+    {
+      "c": 24,
+      "v": 7,
+      "wid": 73305,
+      "id": "G1",
+      "note": "<p><b>ἀνάμνησιν</b> — ἀνάμνησις, “a bringing to mind, remembrance”: the frankincense on each row of the showbread makes the bread לְאַזְכָּרָה, “for a memorial,” from זָכַר, “to remember” — the sacrificial device for triggering covenant faithfulness. ἀνάμνησις is the standard Greek noun of remembrance, and it is exactly the noun Jesus uses of the meal that replaces the table’s memorial: “do this εἰς τὴν ἐμὴν ἀνάμνησιν” (Luke 22:19; cf. 1 Cor. 11:24).</p>"
+    },
+    {
+      "c": 25,
+      "v": 9,
+      "wid": 73782,
+      "id": "G1",
+      "note": "<p><b>ἱλασμοῦ</b> — ἱλασμὸς, “propitiation, atonement”: the Jubilee trumpet is sounded τῇ ἡμέρᾳ τοῦ ἱλασμοῦ, “on the day of atonement,” the LXX’s rendering of בְּיוֹם הַכִּפֻּרִים in the same verse. Leviticus 16 had used the compound ἐξιλασμὸς for this day; 25:9 picks the bare ἱλασμός from the same root — the noun NT writers use for the propitiatory work of Christ (Rom. 3:25 ἱλαστώριον; 1 John 2:2, 4:10). The un-compounded form belongs to the vocabulary of personal reconciliation.</p>"
+    },
+    {
+      "c": 25,
+      "v": 31,
+      "wid": 74270,
+      "id": "G1",
+      "note": "<p><b>λυτρωταὶ</b> — λυτρωταὶ, plural of λυτρωτὴς, “redeemer, buyer-back”: for village houses without walls the LXX says λογισθήτωσαν λυτρωταὶ διὰ παντὸς — “let them be reckoned as redeemable at all times” — an agent noun, “redeemers,” where the Hebrew has גְּאֻלָה, “redemption.” A Greek reader meets the vocabulary of the גֹּאֵל, the family kinsman who buys back land, the role of Ruth and Job 19:25. λυτρωτὴς is the noun of Luke 24:21, where the disciples “hoped that it was he who would redeem Israel” — a noun of hope that begins in a real-estate clause.</p>"
+    },
+    {
+      "c": 26,
+      "v": 1,
+      "wid": 74802,
+      "id": "G1",
+      "note": "<p><b>σκοπὸν</b> — σκοπὸς, “watcher, sentinel”: the LXX’s rendering of אֶבֶן מַשְׂכִּית, the “figured stone” — וְאֶבֶן מַשְׂכִּית לֹא תִתְּנוּ, “a figured stone you shall not set in your land to bow down to it.” σκοπὸς normally names a lookout or sentinel-post; the translators stretch it to the watching figure itself, so that the idol reads as a stone effigy keeping guard in the field, receiving the prostration owed to God alone.</p>"
+    },
+    {
+      "c": 1,
+      "v": 1,
+      "id": "G1",
+      "wid": 57384,
+      "note": "<p><b>ἀνεκάλεσεν Μωυσῆν, καὶ ἐλάλησεν κύριος αὐτῷ ἐκ τῆς σκηνῆς τοῦ μαρτυρίου</b> — ἀνακαλέω, “call up, summon”: the book opens not with sacrifice but with a summons. In Ex 40:35 Moses could not enter the newly filled tabernacle; here the LXX pictures YHWH calling for Moses rather than Moses drawing near (MT simply has קָרָא, “he called”). Found n=6 in LXX 1–39; the summons-frame makes approach to the holy a permission granted from inside the tent, never presumed from outside.</p>"
+    },
+    {
+      "c": 1,
+      "v": 2,
+      "id": "G1",
+      "wid": 57422,
+      "note": "<p><b>ἄνθρωπος ἐξ ὑμῶν ἐὰν προσαγάγῃ δῶρα τῷ κυρίῳ</b> — προσάγω / προσφέρω, “bring near, bring forward”: Leviticus’ offering vocabulary is consistently approach-language (MT הִקְרִיב, “bring near”). The LXX pairs the act verb προσαγω / προσφέρω — both built on a prefix of drawing near — with δῶρα, “gifts”, rather than θυσία. Worship here is framed as someone presenting a gift to a king; the nearest Greek word for “offer” is “bring near”.</p>"
+    },
+    {
+      "c": 1,
+      "v": 4,
+      "id": "G1",
+      "wid": 57458,
+      "note": "<p><b>δεκτὸν αὐτῷ ἐξιλάσασθαι περὶ αὐτοῦ</b> — δεκτός, “accepted, welcome” (from δέχομαι, “receive”): the whole logic of the laying on of hands, “he shall lay his hand on the head of the ὁλοκαύτωμα”, hangs on this word for acceptance — MT’s לְרָצוֹנוֹ, “to his (its) acceptance”. Found n=31 in LXX 1–39, densest in the Levitical offering laws and 1–2 Kgs. The worshipper’s hand transfers nothing mechanically; it presents the victim so that it is received.</p>"
+    },
+    {
+      "c": 1,
+      "v": 6,
+      "id": "G1",
+      "wid": 57495,
+      "note": "<p><b>ἐκδείραντες τὸ ὁλοκαύτωμα, μελιοῦσιν αὐτὸ κατὰ μέλη</b> — ἐκδέρω, “skin, flay” (ἐκ + δέρω, “strip the hide off”), n=4 in LXX 1–39 (here and in 2 Sam/Kgs flaying and Song), one of a series of butchering verbs in the burnt-offering prescription (cf. 1:12 διαιρέω). The participle is the offerer’s work, not the priest’s: skinning precedes the cutting up “along the members” (κατὰ μέλη) that only a careful anatomy of the verb chain can reconstruct.</p>"
+    },
+    {
+      "c": 1,
+      "v": 8,
+      "id": "G1",
+      "wid": 57527,
+      "note": "<p><b>τὰ διχοτομήματα καὶ τὴν κεφαλὴν καὶ τὸ στέαρ</b> — διχοτόμημα, “a thing cut in two” (διχοτομέω, διχοτόμος, “cut in half”), one of the LXX’s rare -μα coinages (n=6 in LXX 1–39, mostly Lev 1). The burnt offering is not simply killed but bisected, head and fat then stacked on the wood; the abstract, almost surgical noun for the halves gives the rite a butchery-by-regulation feel that the plain Hebrew נִתַּח leaves to the reader’s imagination.</p>"
+    },
+    {
+      "c": 1,
+      "v": 10,
+      "id": "G1",
+      "wid": 57590,
+      "note": "<p><b>ἄρσεν ἄμωμον προσάξει αὐτὸ</b> — ἄμωμος, “blemish-free, faultless” (ἄ + μῶμος, “no spot or blame”): the animal adjective that Judaism and the NT both transfer to persons. Found n=79 in LXX 1–39, three-quarters of them in the cultic purity laws. NT echoes: 1 Pet 1:19 speaks of Christ as “a lamb without blemish (ἀμώμου) or spot”, and Eph 5:27 applies ἄμωμος to the church, reading Leviticus’ slaughterhouse adjective straight into moral language.</p>"
+    },
+    {
+      "c": 1,
+      "v": 11,
+      "id": "G1",
+      "wid": 57602,
+      "note": "<p><b>σφάξουσιν αὐτὸ ἐκ πλαγίων τοῦ θυσιαστηρίου πρὸς βορρᾶν</b> — σφάζω, “slaughter, cut the throat”, the blood-word of the altar (n=80 in LXX 1–39, nearly all in sacrificial law). The northern side is itself a ritual datum: the victim dies northward before YHWH. The NT keeps the verb where a death is sacrificial — Rev 5:6 “a lamb standing, as though slain (ἐσφαγμένον)” — so that Leviticus’ butchery verb becomes the language of the slain Lamb.</p>"
+    },
+    {
+      "c": 1,
+      "v": 12,
+      "id": "G1",
+      "wid": 57627,
+      "note": "<p><b>διελοῦσιν αὐτὸ κατὰ μέλη, καὶ τὴν κεφαλὴν καὶ τὸ στέαρ</b> — διαιρέω, “divide, cut up” — here technical: jointing the animal “along the members” (κατὰ μέλη), a phrase the LXX repeats in the sin-offering law of 4:6. Found n=33 in LXX 1–39. The same verb appears in the NT in the opposite register — “divided tongues as of fire” (Acts 2:3) — a reminder that the oldest Greek readers of Leviticus were also the first readers of Acts.</p>"
+    },
+    {
+      "c": 1,
+      "v": 13,
+      "id": "G1",
+      "wid": 57676,
+      "note": "<p><b>κάρπωμά ἐστιν θυσία, ὀσμὴ εὐωδίας τῷ κυρίῳ</b> — εὐωδία, “good smell, sweet odor” (εὖ + ὀσμή), the LXX’s standing equivalent of Hebrew נִיחוֹחַ (רֵיחַ־נִיחֹחַ, “odor of rest”), n=48 in LXX 1–39 and heavily concentrated in the offering laws. The phrase does not describe fragrance but acceptance — an odor that quiets YHWH’s wrath. NT: Phil 4:18 calls a monetary gift “a sacrifice, acceptable, well-pleasing (ἐύωδίαν)”, and Eph 5:2 applies the whole formula to Christ’s self-giving.</p>"
+    },
+    {
+      "c": 1,
+      "v": 14,
+      "id": "G1",
+      "wid": 57693,
+      "note": "<p><b>ἀπὸ τῶν τρυγόνων ἢ ἀπὸ τῶν περιστερῶν τὸ δῶρον αὐτοῦ</b> — τρυγών, “ring-dove, turtledove” (n=16 in LXX 1–39, most in Gen and Lev), paired with περιστερά, “pigeon”: the only bird offering, and the poorest worshipper’s. Hebrew distinguishes תֹּר (turtledove) from יוֹנָה (pigeon); the LXX tracks the distinction with two common Greek bird-names. Luke 2:24, “a pair of turtledoves (δύο τρυγόνας) or two young pigeons”, quotes this very pair from the purification rite of Lev 12.</p>"
+    },
+    {
+      "c": 2,
+      "v": 2,
+      "id": "G1",
+      "wid": 57819,
+      "note": "<p><b>δραξάμενος ἀπ᾿ αὐτῆς πλήρη τὴν δράκα</b> — δράξ, “a hand-grasp, handful” (verb δράσσομαι, “to grasp”), n=9 in LXX 1–39 and almost wholly cultic: the memorial handful of the grain offering. The Greek noun names not a measure but a pinch — whatever the closed hand can carry from the fine flour, oil and frankincense — the one part the priest burns while the rest feeds the priests. A word for the gesture itself, kept where Hebrew has a verb (קָמַץ, “to pinch off”).</p>"
+    },
+    {
+      "c": 2,
+      "v": 5,
+      "id": "G1",
+      "wid": 57891,
+      "note": "<p><b>θυσία ἀπὸ τηγάνου τὸ δῶρόν σου</b> — τηγανον/τήγανον, “frying-pan, flat bake-pan” (from τηγάνη, itself from τήγω, “melt”) — n=7 in LXX 1–39, all in offering recipes (Lev, Num 6). The grain offering is cooked three ways at three hearths — oven (2:4), pan (2:5), griddle (2:7) — and the LXX keeps three distinct utensil-words where MT has two (מַחֲבַת and מַרְחֶשֶׁת). Kitchen metalware becomes liturgical equipment.</p>"
+    },
+    {
+      "c": 2,
+      "v": 6,
+      "id": "G1",
+      "wid": 57904,
+      "note": "<p><b>διαθρύψεις αὐτὰ κλάσματα</b> — κλάσμα, “broken piece, fragment” (κλάω, “break”), n=7 in LXX 1–39, nearly all in the baked-grain-offering variants. The LXX stacks a rarer verb (διαθρύπτω, n=4) on a rarer noun: the oven-baked offering is broken into pieces and anointed with oil, as MT’s לְפִתִּים says. ἡ κλάσις “the breaking” — the noun from the same root — became the church’s word for the bread of the Supper (1 Cor 10:16); this Levitical recipe is part of that root’s history.</p>"
+    },
+    {
+      "c": 2,
+      "v": 7,
+      "id": "G1",
+      "wid": 57917,
+      "note": "<p><b>θυσία ἀπὸ ἐσχάρας τὸ δῶρόν, σου</b> — ἐσχάρα, “cooking-grate, hearth-pan” (ἐσχάρη, “hearth, fire-bed”), n=13 in LXX 1–39 across the offering recipes and Num 6. The third mode of preparing the grain offering: not an oven’s interior (2:4) nor a fat pan (2:5) but a grate over fire — fine flour in oil, “it shall be made”. A domestic word for cooking over embers ends up in the temple manual; the LXX declines both Hebrew cooking-terms with Greek kitchen vocabulary.</p>"
+    },
+    {
+      "c": 4,
+      "v": 11,
+      "id": "G1",
+      "wid": 58757,
+      "note": "<p><b>πᾶσαν αὐτοῦ τὴν σάρκα σὺν τῇ κεφαλῇ καὶ τοῖς ἀκρωτηρίοις</b> — ἀκρωτήριον, “end-part, extremity” (ἄκρος, “uttermost” + τεῖρος/τριμάω, “cut”), n=5 in LXX 1–39, here for the animal’s four feet (MT אַחֲרִית, “its after-parts”; the LXX generalizes the limbs). The same rare compound in the NT appears in Eph 2:13’s famous reading — “you who once were far off (μακρὰν)” — where ἀκρωτήριον at the altar belongs to the lexicon that “far off, brought near” draws upon.</p>"
+    },
+    {
+      "c": 4,
+      "v": 13,
+      "id": "G1",
+      "wid": 58797,
+      "note": "<p><b>ἀκουσίως, καὶ λάθῃ ῥῆμα ἐξ ὀφθαλμῶν τῆς συναγωγῆς</b> — ἀγνοέω, “be ignorant, fail to recognize” (n=9 in LXX 1–39; most occurrences in the sin-ignorance laws of Lev 4–5 and Num 15): the whole nation can transgress without knowing — the command “escapes from the eyes of the congregation” (MT נִשְׁכַח מִלִּפְנֵי, “was hidden from the eyes of the assembly”). The LXX gives corporate unwitting sin a cognitive verb: not hidden from YHWH, but hidden from sight of the assembly.</p>"
+    },
+    {
+      "c": 4,
+      "v": 17,
+      "id": "G1",
+      "wid": 58903,
+      "note": "<p><b>ῥανεῖ ἑπτάκις ἔναντι κυρίου κατενώπιον τοῦ καταπετάσματος τοῦ ἁγίου</b> — κατενώπιον, “directly in front of, over against”, ἑπτακίς, “seven times”: the priest sprinkles the blood sevenfold before YHWH, before the veil. Κατενώπιον (n=5 in LXX 1–39) is a stricter word than ἔναντι, “in the presence of” — sight-line vocabulary for ritual geometry. The LXX distinguishes presence in the sanctuary (ἔναντι) from precise placement before measured furniture (κατενώπιον), a distinction the English text flattens.</p>"
+    },
+    {
+      "c": 4,
+      "v": 27,
+      "id": "G1",
+      "wid": 59162,
+      "note": "<p><b>ψυχὴ μία ἁμάρτῃ ἀκουσίως ἐκ τοῦ λαοῦ τῆς γῆς</b> — πλημμηλέω, “err, miss the mark”, the rarer twin of πλημμελέω (n=4 vs n=22 in LXX 1–39; the LXX text of Lev 4 alternates between the two freely). Both translate the Hebrew idiom מִן־פְּנֵי כָל מִצְוׇת, “from (aside from) any of the commandments” — sin as deviation from a target line. The doublet shows the LXX translator reaching for two spellings of one idea — the ordinary “do wrong” and the loftier “go astray” — for the same statute.</p>"
+    },
+    {
+      "c": 4,
+      "v": 34,
+      "id": "G1",
+      "wid": 59321,
+      "note": "<p><b>ἐπὶ τὰ κέρατα τοῦ θυσιαστηρίου τῆς ὁλοκαυτώσεως</b> — ὁλοκαύτωσις, “whole-burning, holocaust” (ὅλος, “whole” + καίω, “burn”), the standing LXX equivalent of עֹלָה, the offering that ascends entire. Found n=81 in LXX 1–39, nearly all in Leviticus and Exodus. A subtlety hides in the Greek: the “altar of holocaust” is also the place a sin offering’s blood is put — the LXX, unlike many modern summaries, does not make the holocaust one category and atonement another, but puts purification’s blood right on the horns of the burnt-offering altar.</p>"
+    },
+    {
+      "c": 5,
+      "v": 2,
+      "id": "G1",
+      "wid": 59407,
+      "note": "<p><b>θνησιμαίου ἢ θηριαλώτου ἀκαθάρτου</b> — θνησιμαῖος, “carcass of a dead thing” (adjective built on θνήσκω / θνητός, “mortal”), a LXX cult-lexeme (n=32 in LXX 1–39, twenty of them here in Leviticus) paired in the same verse with θῃριαλώτος, “carcass of a beast” (n=? — the two form a fixed collocation). Where MT says “carcass of unclean cattle” and “carcass of unclean creeping thing” with two different Hebrew plurals, the LXX binds the categories into a matching Greek pair of -αλος compounds: mortality itself, as a contagious class.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "id": "G1",
+      "wid": 59439,
+      "note": "<p><b>καὶ ἔλαθεν αὐτόν, μετὰ τοῦτο δὲ γνῷ, καὶ πλημμελήσῃ</b> — λανθάνω, “escape notice, be hidden from” (n=12 in LXX 1–39): the second of the three unwitting-sin scenarios (a corpse of beast, man, or unclean thing touched and gone unnoticed). The Greek verb is not about ignorance (cf. ἀγνοέω, 4:13) but about forgetting in the plain sense — it slipped past him, “and afterwards he knows and incurs guilt (πλημμελήσῃ)”. The LXX loves this verb for things forgotten precisely until ritual memory returns.</p>"
+    },
+    {
+      "c": 5,
+      "v": 7,
+      "id": "G1",
+      "wid": 59552,
+      "note": "<p><b>ἐὰν δὲ μὴ ἰσχύσῃ ἡ χεὶρ αὐτοῦ τὸ ἱκανὸν εἰς τὸ πρόβατον</b> — νεοσσός, “nestling, young bird” (from νεός, “new”; n=20 in LXX 1–39): the sin offering of the penultimate tier. If his hand does not suffice (ἀδυνατέω, “be without means”) for a lamb, the worshipper brings “two turtledoves or two young pigeons” — one for sin, one for holocaust. The LXX’s three-step income scale (lamb, birds, fine flour — 5:11) puts the vocabulary of poverty (ἀδυνατέω, ἱκανός) right inside the sacrifice manual.</p>"
+    },
+    {
+      "c": 5,
+      "v": 11,
+      "id": "G1",
+      "wid": 59662,
+      "note": "<p><b>τὸ δέκατον τοῦ οιφι σεμίδαλιν</b> — οἰφί, the LXX’s transliteration of Hebrew עֵיפָה, ephah, the dry measure (n=10 in LXX 1–39, all in Ezekiel’s vision measures and the Levitical laws): a tenth of an ephah of fine flour for the poorest sin offering. The translator declines to substitute a Greek measure word — not a κοτύλη or a μεδίμνος — and simply carries the Hebrew measure into Greek with its native sound. The poorest offering is measured in a word left untranslated so it can stay exactly itself.</p>"
+    },
+    {
+      "c": 5,
+      "v": 12,
+      "id": "G1",
+      "wid": 59692,
+      "note": "<p><b>δραξάμενος ὁ ἱερεὺς ἀπ᾿ αὐτῆς πλήρη τὴν δράκα</b> — πλήρης, “full” (from πίμπλημι, “fill”): the priest takes from the flour a ἦν πλήρη — a full handful — a term the LXX repeats for a handful of every offering (n=104 in LXX 1–39, mostly adjectivally in ordinary prose, but with this cultic collocation of πλήρης + δράξ/δράξάμενος running through Lev 2 and 5). Where MT simply says “his handful”, the LXX insists the pinch be πλήρης — not a pinch that happens to be taken, but a handful taken full.</p>"
+    },
+    {
+      "c": 5,
+      "v": 16,
+      "id": "G1",
+      "wid": 59786,
+      "note": "<p><b>καὶ τὸ ἐπίπεμπτον προσθήσει ἐπ᾿ αὐτὸ</b> — ἐπίπεμπτος, “over and above, attached additional” (ἐπί + πέμπω, “sent on top of”), n=8 in LXX 1–39, all in the restitution laws (Lev 5–6, Num 28, 29 — where it is a fifth of extra offerings on feast days in Num 28 and 29). It renders Hebrew חָמִישׁוֹ, “its fifth”: reparation is the principal plus a fifth. The Greek coinage says the same thing from the payer’s side — a fifth part sent along on top of what he owes.</p>"
+    },
+    {
+      "c": 5,
+      "v": 18,
+      "id": "G1",
+      "wid": 59858,
+      "note": "<p><b>περὶ τῆς ἀγνοίας αὐτοῦ ἧς ἠγνόησεν καὶ αὐτὸς οὐκ ᾔδει</b> — ἄγνοια, “ignorance”, noun of ἀγνοέω/ἀγνοήσω (n=17 in LXX 1–39): the LXX here piles up cognates — ignorance, he was ignorant, he did not even perceive it — for the unwitting trespass whose guilt comes with restitution of the principal plus a fifth (the ἐπίπεμπτον of 5:16, the verse before). Guilt is located not in the deed but in the discovering; the law about what one did not know is framed throughout as a law of when one comes to know.</p>"
+    },
+    {
+      "c": 6,
+      "v": 2,
+      "id": "G1",
+      "wid": 60066,
+      "note": "<p><b>τὸ πῦρ τοῦ θυσιαστηρίου καυθήσεται ἐπ᾿ αὐτοῦ οὐ σβεσθήσεται</b> — σβέννυμι, “quench, extinguish” (n=36 in LXX 1–39): the altar fire must never be put out — the holocaust burns on it “all night until morning”. The verb belongs to ordinary fire-management vocabulary but is charged here as pure prohibition; Jewish and Christian tradition both heard in it the standing image of a fire kept alive by feeding. Paul’s μὴ σβένυτε, “do not quench the Spirit” (1 Th 5:19), uses the same verb in the same grammar of a flame kept burning by what is laid on it.</p>"
+    },
+    {
+      "c": 9,
+      "v": 1,
+      "id": "G1",
+      "wid": 62192,
+      "note": "<p><b>καὶ τὴν γερουσίαν Ισραηλ</b> — γερουσία, “senate, council of elders” (γέρων, “old man”): the LXX summons Israel’s elders to the inauguration of the priesthood as a senatorial body (n=27 in LXX 1–39, mostly the wilderness books, Ps 106/107 and Num 11). The Greek word belongs to Sparta and Rome — the gerousia of elders who deliberate — and is chosen over the plainer πρεσβύτεροι precisely on the day Nadab and Abihu’s generation of priests has already misfired: the office is being set up before a Greek-style standing council of witnesses.</p>"
+    },
+    {
+      "c": 9,
+      "v": 3,
+      "id": "G1",
+      "wid": 62235,
+      "note": "<p><b>μοσχάριον καὶ ἀμνὸν ἐνιαύσιον εἰς ὁλοκάρπωσιν, ἄμωμα</b> — ὁλοκάρπωσις, “whole-offering of fruit or flock” (ὅλος, “whole” + καρπός, “fruit, yield, young”), n=10 in LXX 1–39, standing beside the far commoner ὁλοκαύτωσις (n=81) in the same verse. The translator is pairing the verb of 1:2 (ὁλοκαρπῶσαι) with its own abstract noun: the ὁλοκαύτωσις names the animal consumed whole, the ὁλοκάρπωσις the entire produce of the flock given over. Two near-identical compounds do one day’s work — the LXX’s richest lexical experiment in the whole sacrificial chapter.</p>"
+    },
+    {
+      "c": 9,
+      "v": 17,
+      "id": "G1",
+      "wid": 62505,
+      "note": "<p><b>καὶ ἔπλησεν τὰς χεῖρας ἀπ᾿ αὐτῆς</b> — πλήθω, “fill” (var. of πίμπλημι, n=104 in LXX 1–39) — here the idiom that Hebrew uses throughout the ordination chapters: מִלֵּא יָדוֹ, “he filled his hand”, the phrase behind יד מלאת (“in the day the hand was filled,” Ex 29). Filling the hand is what makes a priest a priest; the LXX keeps the image in πλήθω every time (Lev 8–9, 2 Chr 13:9 “no hand-filling of priests…”), so that Aaron’s installation reads as a hand literally loaded with offering. That the daily morning holocaust is excepted — “apart from the morning holocaust” — marks the whole scene as an ordinary day’s service doubled.</p>"
+    },
+    {
+      "c": 10,
+      "v": 1,
+      "id": "G1",
+      "wid": 62701,
+      "note": "<p><b>Ναδαβ καὶ Αβιουδ ἕκαστος τὸ πυρεῖον αὐτοῦ</b> — Ναδαβ and Ἀβιούδ (Heb. נָדָב, “noble, willing/willing”, and אֲבִיהוּא, “he is my father”, the LXX’s Αβιουδ hearing אֲבִיהוּא as “Abihu”), n=20 and n=13 in LXX 1–39: the two oldest sons of Aaron who, at the very climax of an eight-day installation, bring each his own censer (πυρεῖον) with strange fire (πῦρ ἀλλότριον, “fire that was not ordered”). Two names that both speak of generosity and fatherhood — the willing son and the father’s heir — fall in the first narrative after the ordination the LXX has just called a “filling of the hand”.</p>"
+    },
+    {
+      "c": 10,
+      "v": 3,
+      "id": "G1",
+      "wid": 62761,
+      "note": "<p><b>ἐν τοῖς ἐγγίζουσίν μοι ἁγιασθήσομαι, καὶ ἐν πάσῃ τῇ συναγωγῇ δοξασθήσομαι</b> — δοξάζω, “glorify” (δόξα, n=70 in LXX 1–39): Moses’ one-sentence verdict on Nadab and Abihu pairs two futures over two degrees of nearness — among those who draw near (ἐγγίζω) he “shall be sanctified”, and over the whole congregation “glorified”. MT quotes God’s old word: בִּקְרֹבַי אֶקָּדֵשׁ; the LXX has expanded the second half into δοξάζω, so that the deaths of the priests become the first place in the Old Greek where YHWH is δοξαζόμενος — the verb the NT will later take to the Son (Joh 8:54; 14:13).</p>"
+    },
+    {
+      "c": 10,
+      "v": 9,
+      "id": "G1",
+      "wid": 62898,
+      "note": "<p><b>οἶνον καὶ σικερα οὐ πίεσθε</b> — σίκερα, the LXX’s transliteration of Hebrew שֵׁכָר, shekar, “strong drink” (n=13 in LXX 1–39, in Num 6, Lev 10, Deut 14; NT: Luk 1:15 “wine and strong drink (σίκερα) he shall not drink” — John the Baptist as a Nazirite-type priest according to this very statute). Shekar is not a species of wine but a category of any inebriating grain or date drink; the LXX keeps the Hebrew sound rather than guess a Greek equivalent, for the same reason Num 6 does: the ban is on drunkenness at the sanctuary, and the word must remain as wide as the phenomenon.</p>"
+    },
+    {
+      "c": 11,
+      "v": 4,
+      "id": "G1",
+      "wid": 63275,
+      "note": "<p><b>ἀπὸ τῶν ἀναγόντων μηρυκισμὸν καὶ ἀπὸ τῶν διχηλούντων τὰς ὁπλὰς</b> — μηρυκισμός, “chewing the cud, rumination” (μηρυκάζω, from μῆρυξ, “muttering, grinding the jaws”), n=11 in LXX 1–39, all in the clean-animal laws (Lev 11; Deut 14). Where MT has a participle (“whatever parts the hoof and chews the cud”), the LXX reaches for a technical Greek husbandry noun — the ruminant’s re-chewing — and binds it to the parallel participles διχηλούντων, “splitting the hooves” (διχηλέω, also Lev 11:3, 26), and ὀνυχιστῆρας, “dividing the claws”. Dietary law as comparative zoology in abstract nouns.</p>"
+    },
+    {
+      "c": 11,
+      "v": 9,
+      "id": "G1",
+      "wid": 63376,
+      "note": "<p><b>πάντα ὅσα ἐστὶν αὐτοῖς πτερύγια καὶ λεπίδες ἐν τοῖς ὕδασιν</b> — λεπίς, “scale, flake” (λεπτός, “peeled, fine”; n=6 in LXX 1–39, four of them in Lev 11): the criterion of clean sea-creatures alongside πτερύγια, “fins”. Greek natural history used λεπίς for anything that peels — potsherds, bark, scales of fish — and the LXX deploys it as the fixed pair-member of the aquatic rule that MT states with קַשְׂקֶשֶׂת. It is the same word the Septuagint uses in Job 41 for the leviathan’s scales: the fish-scale, the armor-scale, and the dietary criterion share one word.</p>"
+    },
+    {
+      "c": 11,
+      "v": 10,
+      "id": "G1",
+      "wid": 63413,
+      "note": "<p><b>ἀπὸ πάντων ὧν ἐρεύγεται τὰ ὕδατα</b> — ἐρεύγομαι, “belch out, cast up” — n=5 in LXX 1–39, four of them here in Lev 11 (the waters “belching up” their swarming creatures: the fish, frogs and mollusks the sea spews). The verb is vivid body-language — the water brings up its creatures as a body brings up what it cannot keep — where MT has the modest verb שָׁרַץ, “swarm”. The LXX’s choice makes the water a living producer, and its creatures what a body ejects; from the same root comes the LXX’s word for the sea “casting forth” in Jon 2 and for the vomiting land elsewhere.</p>"
+    },
+    {
+      "c": 11,
+      "v": 33,
+      "id": "G1",
+      "wid": 63824,
+      "note": "<p><b>πᾶν σκεῦος ὀστράκινον εἰς ὃ ἐὰν πέσῃ ἀπὸ τούτων ἔνδον</b> — ἔνδον, “inside” (ἕνδον, adverb of place from ἐν), n=4 in LXX 1–39, all in Lev 11 and Num 5: it fixes the whole point of the earthen-vessel law. It is not the vessel’s touch that defiles the potter’s clay but what falls into it and stays there — “whatever is ἔνδον in it shall be unclean, and it (ἐκεῖνο) itself shall be broken” (συντριβήσεται; cf. 11:35). The adverb carries the legal distinction between porous clay (irrecoverable) and smooth wood (rinseable, 11:32) that the English “therein” barely suggests.</p>"
+    },
+    {
+      "c": 11,
+      "v": 36,
+      "id": "G1",
+      "wid": 63884,
+      "note": "<p><b>πλὴν πηγῶν ὑδάτων καὶ λάκκου καὶ συναγωγῆς ὕδατος</b> — λάκκος, “pit, cistern, vat” (n=63 in LXX 1–39): the third of the exempted waters — springs, cisterns, the “gathering of water” (MT מִקְוֵה מַיִם, whence the LXX’s συναγωγή, its most ordinary word for “assembly”, applied to a drawn pool of rainwater). A carcass falling into a מִקְוֶה does not defile it, because the water is stored, not poured out; the LXX’s rendering lets the law’s logic ride on standing volume, and it is from this verse that Greek-speaking readers first meet a mikveh-like reservoir under the word for a gathering.</p>"
+    },
+    {
+      "c": 12,
+      "v": 5,
+      "id": "G1",
+      "wid": 64245,
+      "note": "<p><b>ἀκάθαρτος ἔσται δὶς ἑπτὰ ἡμέρας κατὰ τὴν ἄφεδρον</b> — ἄφεδρος, “seat, bench; state of sitting” (ἀ- + ἕδρα, “seat”), n=11 in LXX 1–39, nearly all in the birth laws, here and in Num 5 for a woman’s confinement. The LXX hears Hebrew דְּמֵי טֹהֳרָה (12:4) and the sitting-days idiom as literal posture: she remains “according to the sitting-state” of her blood for two sevens (for a girl, doubled to fourteen). The couch-word gives the whole purification a domestic furniture-feel the English “separate” removes.</p>"
+    },
+    {
+      "c": 12,
+      "v": 6,
+      "id": "G1",
+      "wid": 64261,
+      "note": "<p><b>ὅταν ἀναπληρωθῶσιν αἱ ἡμέραι καθάρσεως αὐτῆς</b> — κάθαρσις, “purification, cleansing” (from καθαίρω, “purge”; n=4 in LXX 1–39: Lev 12 and 14 twice), the abstract noun behind the adjective καθαρός, “clean”. The days of purification for a mother (33 for a boy, 66 for a girl, 12:4-5) end when their completion (ἀναπληρόω — the same verb Paul uses of “completing the law”, Rom 8:4) brings the lamb and the bird to the tent-door. The LXX’s four uses of κάθαρσις are all in this book; NT Greek uses the same noun in Heb 1:3 of Christ’s “purification of sins” (Heb 1:3), a word it otherwise never needed.</p>"
+    },
+    {
+      "c": 13,
+      "v": 2,
+      "id": "G1",
+      "wid": 64377,
+      "note": "<p><b>ἁφὴ λέπρας</b> — ἁφή, “inflammation, scald, bright infected spot” (ἅπτω, “kindle, take fire”), n=69 in LXX 1–39 — essentially the technical term of the entire leprosy corpus (Lev 13–14), where it stands for Hebrew נֶגַע, “plague”. The noun is not “touching” (that is ἥψις or ἀφή of hands) but a burning-up of the skin, an idea the Greek word keeps visible whenever the priest must decide whether the plague is ἀπαλής, “raw”, or turned scald-white. The chapter’s very first verdict — whether a bright spot is “scalded leprosy” — is framed in fire-language.</p>"
+    },
+    {
+      "c": 13,
+      "v": 3,
+      "id": "G1",
+      "wid": 64401,
+      "note": "<p><b>τὴν ἁφὴν ἐν δέρματι τοῦ χρωτὸς αὐτοῦ</b> — χρώς, “flesh, the surface of the living body” (from χρυάζω, “tint, touch”; n=15 in LXX 1–39, fourteen of them in Lev 13–14): the LXX’s own anatomical layer between δέρμα, “skin/hide”, and σάρξ, “flesh”. The doubled phrase δέρμα τοῦ χρωτός — “the skin of the body-surface” — is not tautology: it locates a plague one stratum under the hide, precisely the depth of MT’s בְּעוֹר הַבָּשָׂר. The verse’s rule — the hair turned white and the spot deeper than the χρώς — is a depth-photograph in Greek anatomy.</p>"
+    },
+    {
+      "c": 13,
+      "v": 4,
+      "id": "G1",
+      "wid": 64463,
+      "note": "<p><b>αὐτὴ δέ ἐστιν ἀμαυρά</b> — ἀμαυρός, “wan, faded, dim” (from amaurós, “darkened”; n=6 in LXX 1–39, five of them in Lev 13 for the low-grade plaque whose color is fading but not bright): the word the LXX uses in 2 Cor 3:10’s cousin sense — “that which had been made glorious had no glory, by reason of the glory that excels (τὸ δεδοξασμένον… οὐ δεδόξασται)”. Here it is the middle degree between τηλαυγής, “distinctly bright (scalded white)” and ταπεινή, “depressed below the skin”: a spot that is merely dim — the reason a doubtful case gets seven days’ quarantine rather than an immediate declaration.</p>"
+    },
+    {
+      "c": 13,
+      "v": 11,
+      "id": "G1",
+      "wid": 64625,
+      "note": "<p><b>λέπρα παλαιουμένη ἐστίν</b> — παλαιόω, “be old, age, grow stale” (παλαιός, “old”; n=22 in LXX 1–39, half in the leprosy laws, where the LXX turns the verb into the term for a chronic case): the priest declares the man clean — the old leprosy is “aging”, not acute. Hebrew צָרַעַת נוֹשֶׁנֶת says the same with a participle “grown old”; the LXX’s verb — the future “shall become old” of the covenant laws at the other end of the book (26:34) — makes chronicity sound active, as if the plague were aging into the skin itself.</p>"
+    },
+    {
+      "c": 13,
+      "v": 12,
+      "id": "G1",
+      "wid": 64646,
+      "note": "<p><b>ἐὰν δὲ ἐξανθοῦσα ἐξανθήσῃ ἡ λέπρα ἐν τῷ δέρματι</b> — ἐξανθέω, “bloom out, blossom” (ἐξ + ἀνθέω, “to flower”; n=21 in LXX 1–39, six in Lev 13): the paradox of 13:12-13, a disease that flourishes — the plague blossoming from head to foot and turning the whole skin white. The verb is a garden word for a horror, and its very oddness is the point: a fully bloomed leprosy is legally clean (13:13), because the priest may only declare “unclean” what is still developing — an infected man whose skin has gone entirely white is clean, for the disease has spent itself.</p>"
+    },
+    {
+      "c": 13,
+      "v": 18,
+      "id": "G1",
+      "wid": 64772,
+      "note": "<p><b>σὰρξ ἐὰν γένηται ἐν τῷ δέρματι αὐτοῦ ἕλκος</b> — ἕλκος, “wound, ulcer” (from ἕλκω, “to drag”; n=14 in LXX 1–39, most in Lev 13): the LXX’s word for the burn-boil of MT (מִכְוה, “a burning”) and then for the wound that heals into a bright or dim spot (13:18-19). The noun keeps the dragging pain of an ulcer visible in the diagnosis; the priest must judge not the pain but the healed spot’s new color — a wound that turns “white reddish” is ἡ ἁφὴ λέπρας. Job 2:7 uses ἕλκος for the sores that Satan strikes Job with — the book of the afflicted man speaks in Leviticus’ clinical noun.</p>"
+    },
+    {
+      "c": 13,
+      "v": 25,
+      "id": "G1",
+      "wid": 64942,
+      "note": "<p><b>ἐν τῷ κατακαύματι ἐξήνθησεν</b> — κατάκαυμα, “burn-mark, scab of a burn” (κατά + καίω, “burned down to”), n=10 in LXX 1–39, all in Lev 13 — the clinical equivalent of MT’s מִכְוה, the burn-boil. The verse binds it to ἐξανθέω again (ἐξήνθησεν, “it has blossomed out”), and to the bright hair (θρὶξ λευκὴ εἰς τὸ αὐγάζον, “white, turned shining”): the burn is both a wound and a suspected leprosy, and the LXX gives the priest two fire-words (ἁφή, κατάκαυμα) to keep the two diagnoses apart.</p>"
+    },
+    {
+      "c": 13,
+      "v": 31,
+      "id": "G1",
+      "wid": 65110,
+      "note": "<p><b>οὐχ ἡ ὄψις ἐγκοιλοτέρα τοῦ δέρματος</b> — ἔγκοιλος, “hollowed in, sunken” (ἐν + κοιλία, “belly-side”; n=2 in LXX 1–39, both in Lev 13:30-31), here in the comparative ἐγκοιλοτέρα, “more sunken”: the decision-criterion for a scaly spot on head or chin (MT שָׁחַת מִן הָעוֹר, “deeper than the skin”). Where the plague of the body (13:3) made the priest look for a spot “taeper than the skin”, the scalp cases must be sunken — the LXX has a second, stronger comparative ready so that scalp and skin plagues do not share a verdict-word.</p>"
+    },
+    {
+      "c": 13,
+      "v": 37,
+      "id": "G1",
+      "wid": 65275,
+      "note": "<p><b>θρὶξ μέλαινα ἀνατείλῃ ἐν αὐτῷ, ὑγίακεν τὸ θραῦσμα</b> — μέλας, “black, black-haired” (n=5 in LXX 1–39, most in Lev 13, also Zech 6:6 of the black horses and Cant 1:5 “black but comely”): the recovered scab is clean when black hair grows up in it (ἀνατέλλω — the dawn-verb for hair “rising” as a sun rising). From the same word NT Greek calls the darkness “outermost blackness” (Matt 8:12), while Lev 13 uses the blackness of ordinary hair as the legal sign of health — the same adjective, in both corpora, the boundary between plague and healing.</p>"
+    },
+    {
+      "c": 13,
+      "v": 43,
+      "id": "G1",
+      "wid": 65400,
+      "note": "<p><b>ἐν τῷ φαλακρώματι αὐτοῦ ἢ ἐν τῷ ἀναφαλαντώματι, αὐτοῦ</b> — ἀναφαλάντωμα, “a baldness on the ridge, forehead-baldness” (ἀνά + φαλός, “bald” + -μα noun; n=3 in LXX 1–39, all in this verse’s pair of terms with φαλάκρωμα), for Hebrew קָרַחַת/מֻדָבָר — front-baldness and back-baldness of the scalp. The LXX carries its Greek -μα coinages over into medicine: the priest examines the two baldness-words to decide whether the bright spot rising in them (ἡ ὄψις τῆς ἁφῆς λευκὴ πυρρίζουσα, “white tinged with red”) is a skin-leprosy or a scalp one.</p>"
+    },
+    {
+      "c": 14,
+      "v": 4,
+      "id": "G1",
+      "wid": 65907,
+      "note": "<p><b>ξύλον κέδρινον καὶ κεκλωσμένον κόκκινον καὶ ὕσσωπον</b> — ὕσσωπος, “hyssop” (Heb. אֵזוֹב), n=10 in LXX 1–39: the third member of the leper’s rite (cedar wood, scarlet-dipped stuff, hyssop — the same triad of Num 19’s red-cow rite). The plant is small, humble, and springy enough to dip; David’s phrase “purge me with hyssop and I shall be clean” (Ps 50:9 LXX ῥαντιεῖς με… ὑσσώπῳ) quotes this instrument straight from this chapter, and Heb 9:19’s summary of all the purifications with “wool dyed scarlet and hyssop” puts the plant of Lev 14 in the line to Christ (John 19:29, ὕσσωπον — the hyssop at the cross of the Lamb who cleanses).</p>"
+    },
+    {
+      "c": 14,
+      "v": 10,
+      "id": "G1",
+      "wid": 66080,
+      "note": "<p><b>καὶ τρία δέκατα σεμιδάλεως εἰς θυσίαν πεφυραμένης ἐν ἐλαίῳ, καὶ κοτύλην ἐλαίου μίαν</b> — κοτύλη, “cup, kotyle”, a Greek dry/liquid measure (from κότλη, “a small cup”; n=8 in LXX 1–39, mostly the leper’s offering and Num 6): one kotyle of oil for the cleansed leper. The LXX does not translate Hebrew לֹג, log — a sixth of a hin — but sets beside it a Greek household vessel-word: the cup you drink from becomes the measure you pour from at the sanctuary. It is the one place in the Levitical measures (ephah, shekel, homer) where the Greek text openly goes Greek.</p>"
+    },
+    {
+      "c": 14,
+      "v": 21,
+      "id": "G1",
+      "wid": 66363,
+      "note": "<p><b>ἐὰν δὲ πένηται καὶ ἡ χεὶρ αὐτοῦ μὴ εὑρίσκῃ</b> — πένομαι, “be poor, toil for subsistence” (from πένης, “a man who works for his bread”; n=5 in LXX 1–39, most in the scaled-down offerings of Lev 14:21 and Num 6): the verb states a status, not an event — he is a πένης. The leper’s graduated scale (lamb and three-tenths for the able, one lamb and a tenth for the πένης — “if the hand does not find”, MT לֹא־תַשִּׂיג יָדוֹ, “his hand does not reach”) puts the theology of access first: poverty reduces the price of purification, never the possibility of it.</p>"
+    },
+    {
+      "c": 14,
+      "v": 45,
+      "id": "G1",
+      "wid": 66920,
+      "note": "<p><b>καὶ καθελοῦσιν τὴν οἰκίαν</b> — καθαιρέω, “pull down, demolish” (κατά + αἱρέω, “take down”; n=67 in LXX 1–39, most in narrative, but here in the plague-house law): a house with a persistent leprosy is not repaired but razed — stones, timber, all the dust (χουν, MT עֵץ, עַשְׁפֵּ?) carried out to an unclean place outside the city. The same verb God uses of tearing down the proud (Ps 51/52:7, “he pulled down and rooted him out” — καθεῖλεν) and JerLXX of pulling down what YHWH built (Jer 24:6? LXX 31:6? — cf. Jer 24:6, καθελεῖν), so that demolition of one infected house and demolition of a nation’s pride share one Greek verb.</p>"
+    },
+    {
+      "c": 14,
+      "v": 49,
+      "id": "G1",
+      "wid": 67023,
+      "note": "<p><b>λήμψεται ἀφαγνίσαι τὴν οἰκίαν δύο ὀρνίθια</b> — ἀφαγνίζω, “purify, purgate ritual impurity” (a LXX cult-coinage from ἁγνός, “pure, clean”; n=10 in LXX 1–39, of which five are in the plague-house law and one in Num 8:21 for the Levites’ cleansing): the verb says exactly what its parts say — remove the ἁγνός-offense. The two birds, cedar, scarlet, hyssop (the same kit as 14:4 and Num 19) are the recipe not just for a man but for rooms and doorposts; NT ἀγνίζω appears only in Joh 11:55 (“to purify themselves before the Passover”), a verb built on the same ἁγνός.</p>"
+    },
+    {
+      "c": 17,
+      "v": 7,
+      "id": "G1",
+      "wid": 69093,
+      "note": "<p><b>τοῖς ματαίοις, οἷς αὐτοὶ ἐκπορνεύουσιν ὀπίσω, αὐτῶν</b> — ἐκπορνεύω, “play the harlot after, go whoring after” (ἐκ + πορνεύω; n=43 in LXX 1–39, most in Lev and Num): the compound of Lev 17:7 for Israel slaying sacrifices to goat-demons (ματαῖοι, “empty powers”). The prefix ἐκ- makes the idolatry a movement out of fidelity; Hosea’s book builds its whole imagery on this same זָנַח-verb — sacrifice is fidelity, misdirected sacrifice is fornication.</p>"
+    },
+    {
+      "c": 18,
+      "v": 6,
+      "id": "G1",
+      "wid": 69451,
+      "note": "<p><b>οὐ προσελεύσεται ἀποκαλύψαι ἀσχημοσύνην</b> — ἀσχημοσύνη, “unseemliness, shameless indecency” (ἀ- + σχῆμα, “form, figure”), n=41 in LXX 1–39, and here the fixed LXX equivalent of Hebrew עֶרְוָה, “nakedness”: every kinship-law of ch. 18 and 20 forbids “uncovering ἀσχημοσύνη”. The Greek word is drawn from public life — what is unbecoming to be seen — and it is the word NT Greek keeps in the same register (1 Cor 13:5, love “does not behave ἀσχημόνως”; 1 Cor 7:36, ἀσχημοσύνη in marriage). Incest law in the Septuagint is therefore stated not as biology but as decorum before God.</p>"
+    },
+    {
+      "c": 18,
+      "v": 19,
+      "id": "G1",
+      "wid": 69650,
+      "note": "<p><b>πρὸς γυναῖκα ἐν χωρισμῷ ἀκαθαρσίας, αὐτῆς</b> — χωρίσμος, “separation” (from χωρίζω, “sever”; n=2 in LXX 1–39, both in Lev 18:19 and 20:18): the LXX’s noun for the menstruous woman’s legal condition, ἀκαθαρσία attached to it as a genitive of quality. The word is the same root Paul uses for the marital separation debate (1 Cor 7:15, μὴ χωρίζεται, “not enslaved”) and for the “separation” of Jew and Greek that Christ abolishes — here it is the only thing standing between a man and his wife, and only for the days of her ἀκαθαρσία.</p>"
+    },
+    {
+      "c": 19,
+      "v": 17,
+      "id": "G1",
+      "wid": 70160,
+      "note": "<p><b>οὐ μισήσεις τὸν ἀδελφόν σου τῇ διανοίᾳ, σου</b> — διάνοια, “faculty of thought, the mind’s intent” (διά + νοέω, “to think through”; n=44 in LXX 1–39, a favorite of Deut and Isaiah): the command is not “do not hate” but “do not hate in your intent” — hatred in the place where intentions form, Hebrew בִּלְבָּבְךָ, “in your heart”. The same noun is Jesus’ first commandment’s partner (“ ἐξ ὅλης τῆς διανοίας σου”, Mat 22:37, from Deut 6:5) and Paul’s ἀγαπᾶν ἐξ διανοίας (Eph 6:6); Lev 19:17 is where the LXX first uses it for what a person does with hatred instead of rebuke (ἐλέγξῃ ἐλέγχῳ — ἐλέγχω, “convict, correct”).</p>"
+    },
+    {
+      "c": 20,
+      "v": 2,
+      "id": "G1",
+      "wid": 70613,
+      "note": "<p><b>λιθοβολήσουσιν αὐτὸν ἐν λίθοις</b> — λιθοβολέω, “stone to death” (λίθος, “stone”; n=27 in LXX 1–39, all in the Mosaic penalty laws): the LXX’s coinage for Hebrew רָגַם, rgm, which classical Greek had no verb for. The doubling in the verse — θανάτῳ θανατούσθω … λιθοβολήσουσιν — stacks the death-penalty formula over the instrument; the participle ἔνοχος θανάτου (Lev 20:27, “held by death”) and Num 15’s ἐνοχος will later run through the trial narratives. This is the verb of John 8:5 (“ὅτι ἐν τῷ νόμῳ ἐνετείλατο ἡμῖν λιθάζειν” — the same verb, in its other form λιθάζω, from this chapter’s law of the child who “gives his seed to Molech”).</p>"
+    },
+    {
+      "c": 20,
+      "v": 27,
+      "id": "G1",
+      "wid": 71184,
+      "note": "<p><b>ἐγγαστρίμυθος ἢ ἐπαοιδός</b> — ἐπαοιδός, “enchanter” (ἐπί + ᾠδή, “a singer over” — one who croons a formula over a victim; n=15 in LXX 1–39, most in Deut 18’s list of forbidden magicians): the second of the pair Lev 20:27 condemns, the whisperer-over paired with the ventriloquist ἐγγαστρίμυθος, “belly-talker” (the word for the python-spirits of Endor, 1 Sam 28 LXX ἐγγαστρίμυθος — hence “Python” in Acts 16:16). The particle ἐπί names the technique — a formula chanted on top of a thing — and the same root supplies τοῦ ᾄδειν ἐπικαλέσασθαι, the idol-singer Isaiah mocks (Isa 19:3).</p>"
+    },
+    {
+      "c": 21,
+      "v": 5,
+      "id": "G1",
+      "wid": 71281,
+      "note": "<p><b>ἐπὶ τὰς σάρκας αὐτῶν οὐ κατατεμοῦσιν ἐντομίδας</b> — κατατέμνω, “cut up, cut into” (κατά + τέμνω; n=4 in LXX 1–39, most in Lev 19:28 and 21:5): the verb of the Canaanite mourning-gash, ἐντομίδας here the LXX’s vivid coinage for the cuts (MT שֶׂרֶט), “cut-on-objects” for the priestly body. The same root makes κατατεμνόμενα the idolatrous limb-cutting of 1 Kgs 18:28 — the priests of Baal “cut themselves (κατετέμνοντο) after their custom”. The law keeps the priest’s skin intact because his body is the offering-table of the sanctuary.</p>"
+    },
+    {
+      "c": 22,
+      "v": 11,
+      "id": "G1",
+      "wid": 71887,
+      "note": "<p><b>οἱ οἰκογενεῖς αὐτοῦ</b> — οἰκογενής, “home-born, born in the house” (οἶκος + γίγνομαι; n=10 in LXX 1–39, all in Lev 22): the technical term of the priest’s household — the home-born slave may eat the holy things the hired worker may not (22:10-11). The compound is the LXX’s answer to Hebrew יְלִיד בָּיִת (“one born in the house”) and is precisely the word of NT baptismal language in reverse: οἰκογενής marks membership not by purchase (ἀργυρίου, 22:11) but by birth in the master’s house — a household image the NT will take up with οἰκεῖοι τῆς πίστεως, “members of the household of the faith” (Gal 6:10).</p>"
+    },
+    {
+      "c": 22,
+      "v": 19,
+      "id": "G1",
+      "wid": 72065,
+      "note": "<p><b>δεκτὰ ὑμῖν, ἄμωμα ἄρσενα ἐκ τῶν βουκολίων</b> — βουκόλιον, “a herd of cattle, kine-fold” (βοῦς + κολλάω, “herd together”; n=15 in LXX 1–39, most in Num): the LXX’s pastoral-noun for Hebrew בָּקָר — not one ox but the herd as a fold, the animal-group the herdsman pens. The same noun is the “cow-stalls” of Amos 6:4 (βουκόλια) and Hab 3:17 (“no herd in the stalls”, εἰ βουκολίων). Here it frames the sacrificial rule as a herd-inspection: whichever from the fold is blameless male — δεκτὸς, “acceptable”, from δέχομαι, “receive with welcome”.</p>"
+    },
+    {
+      "c": 23,
+      "v": 5,
+      "id": "G1",
+      "wid": 72402,
+      "note": "<p><b>ἐν τῇ τεσσαρεσκαιδεκάτῃ ἡμέρᾳ τοῦ μηνὸς</b> — τεσσαρεσκαιδέκατος, “the fourteenth” (one Greek compound for a number Greek normally writes in three words — τεσσαρεσκαιδέκατος is the LXX’s calendrical coinage, n=26 in LXX 1–39, all in the festival chapters of Lev and Num): the count of the Passover lamb’s selection from the tenth to the fourteenth, and then “ἀνὰ μέσον τῶν ἑσπερινῶν”, “between the two evenings” — the LXX’s exacting rendering of Hebrew בֵּין הָעַרְבַּיִם. The compound numeral will later carry the Pascha date into Christian reckoning (Paschalion) by name.</p>"
+    },
+    {
+      "c": 23,
+      "v": 7,
+      "id": "G1",
+      "wid": 72441,
+      "note": "<p><b>κλητὴ ἁγία ἔσται ὑμῖν, πᾶν ἔργον λατρευτὸν οὐ ποιήσετε</b> — λατρευτός, “of service, servile” (λατρεύω, “serve for hire, minister”; n=13 in LXX 1–39, all in the festival lists of Lev 23 and Num 28-29): the adjective marks the class of labor that may not interrupt a feast. The LXX built two festival adjectives here — κλητός, “convoked”, and λατρευτός, “labor-servitude” — The verb’s stem runs into the heart of NT religion (Paul, Rom 1:9, “whom I serve in my spirit” uses the noun λατρεία in the plural); in Lev 23 it fences the feast-day from daywork.</p>"
+    },
+    {
+      "c": 23,
+      "v": 10,
+      "id": "G1",
+      "wid": 72494,
+      "note": "<p><b>καὶ οἴσετε δράγμα ἀπαρχὴν τοῦ θερισμοῦ ὑμῶν</b> — δράγμα, “a handful-glean, first clutch of the harvest” (a poetic coinage from δρέπω, “pluck”; n=17 in LXX 1–39, half in the Lev 23 sheaf-law and its echo in Num 15): the LXX’s word for Hebrew עֹמֶר, the first omer-sheaf. The noun is taken straight from Homer (δράγμα, “what is plucked in a sweep of the hand”), and the LXX makes it the technical term of the firstfruit-rite that fixes Pentecost’s date (ἀπὸ τοῦ δράματος ἀριθμήσετε, 23:15). The word appears in Deut 24:19-21, “do not reap ἄλλο δράγμα” — gleanings law and first-fruits law share the one poetic noun.</p>"
+    },
+    {
+      "c": 23,
+      "v": 13,
+      "id": "G1",
+      "wid": 72553,
+      "note": "<p><b>καὶ σπονδὴν αὐτοῦ τὸ τέταρτον τοῦ ιν οἴνου</b> — σπονδή, “drink-offering, libation” (σπένδω, “pour a libation”; n=64 in LXX 1–39, mostly Lev and Num): the LXX’s standard noun for Hebrew נֶסֶךְ. The verb σπένδω is at home in the Greek symposium and treaty-rite — the gods drink after the treaty (Homeric σπονδάς); here the fourth of a hin of wine is measured out beside the lamb and its flour. The noun crosses to NT religion twice: Phil 2:17, where Paul pours out his own life as a σπονδή upon the sacrifice of their faith, and 2 Tim 4:6 (σπένδομαι).</p>"
+    },
+    {
+      "c": 23,
+      "v": 15,
+      "id": "G1",
+      "wid": 72613,
+      "note": "<p><b>ἑπτὰ ἑβδομάδας ὁλοκλήρους</b> — ὁλόκληρος, “whole in every part, complete” (ὅλος, “whole” — properly “of whole limbs”, from κλῆς, “limb”; n=6 in LXX 1–39, in the festival arithmetic of Lev 23 and Num 28): the adjective that makes seven weeks a complete unit for counting to Pentecost. Greek used ὁλοκλήρος of an animal with no limb missing (for sacrifice), and of a whole year; the LXX here extends it to a block of weeks — seven whole sevens — and from the same compound Gospels use ὁλόκληρον of the healed man “whole” (Acts 4:10, ὁλόκληρος ὑγίησεν). What is counted to God must be counted whole.</p>"
+    },
+    {
+      "c": 23,
+      "v": 34,
+      "id": "G1",
+      "wid": 72969,
+      "note": "<p><b>τῇ πεντεκαιδεκάτῃ τοῦ μηνὸς τοῦ ἑβδόμου</b> — πεντεκαιδέκατος, “the fifteenth”, the twin compound of Lev 23:5’s τεσσαρεσκαιδέκατος (n=19 in LXX 1–39, all in festival calendars): the LXX’s single-word rendering of Hebrew חֲמִשָּׁה עָשָׂר in a date. The pair of coined numerals brackets the annual cycle — the fourteenth (Passover) and the fifteenth (σκηνῶν, Tabernacles) — in compounds that Greek prose had never used before this book; the same coinages reappear in Num 29, Jos 5, 2 Chr’s Hezekiah and Ezra’s feast, so that the whole Old Greek calendar speaks in these two long numerals.</p>"
+    },
+    {
+      "c": 24,
+      "v": 2,
+      "id": "G1",
+      "wid": 73215,
+      "note": "<p><b>καῦσαι λύχνον διὰ παντός</b> — λύχνος, “lamp” (n=41 in LXX 1–39, spread across Ex, Lev and the poetry): the LXX’s domestic word for Hebrew נֵר, the everyday clay lamp, not the fixed λυχνία (lampstand) of Ex 25, whose Hebrew counterpart מְנוֹרָה this chapter does not use. The command is that the olive oil be κεκομμένον, “beaten” (κόπτω — crushed, not pressed, so it burns clear), and it is the word Jesus takes up: “ὁ λύχνος τοῦ σώματός ἐστιν ὁ ὀφθαλμός” (Mat 6:22), and the parable of the ten λύχνοι (Mat 25) whose oil makes them burn — the same everyday object God’s law asks Israel to keep always lit.</p>"
+    },
+    {
+      "c": 24,
+      "v": 6,
+      "id": "G1",
+      "wid": 73278,
+      "note": "<p><b>ἐπιθήσετε αὐτοὺς δύο θέματα</b> — θέμα, “a thing set down, deposit” (from τίθημι, “set”; n=6 in LXX 1–39, all in the shewbread law of Lev 24 and Num 4): the LXX’s noun for Hebrew מַעֲרֶכֶת, the “arrangement, row” of shewbread. Two θέματα of six loaves each are “set upon the clean table ἔναντι κυρίου” — the loaves stay in position a full week, then the priests eat them ἐν τῷ ἁγίῳ (24:9). The noun’s root is the same as that of the NT θεμέλιος, “foundation”, and the “setting” of the loaves is the table-ritual the Letter to the Hebrews reads with τράπεζα καὶ ἡ πρόθεσις τῶν ἄρτων (Heb 9:2).</p>"
+    },
+    {
+      "c": 24,
+      "v": 11,
+      "id": "G1",
+      "wid": 73380,
+      "note": "<p><b>καὶ ἐπονομάσας ὁ υἱὸς τῆς γυναικὸς τῆς Ισραηλίτιδος τὸ ὄνομα</b> — ἐπονομάζω, “to name upon, give a name to” (ἐπί + ὀνομάζω; n=36 in LXX 1–39, in narrative): the only place in the Torah’s narrative where a layman speaks the Name, and the LXX marks it with this precise verb — he “named it on” the Name, uttered it with YHWH pinned to it (κατηράσατο, “he cursed”). The verb’s other uses name enemies in psalms (Ps 43/44:16, “ἐπονομασίων ὑβριστῶν”), so that the single narrative of Lev 24:10-16 is framed as the case-law of what blasphemous ἐπονομασία is.</p>"
+    },
+    {
+      "c": 24,
+      "v": 22,
+      "id": "G1",
+      "wid": 73552,
+      "note": "<p><b>δικαίωσις μία ἔσται τῷ προσηλύτῳ καὶ τῷ ἐγχωρίῳ</b> — δικαίωσις, “judgment that establishes right, case precedent” (from δικαιόω, “justify”; n=1 in LXX 1–39 — a hapax in the whole Old Greek books 1–39, right here): one word does the work of the repeated “one law for the native and the stranger”. The noun belongs to courtroom speech — a ruling handed down that binds alike the ἐγχώριος, “the man of the land”, and the προσηλύτης, the one who has “come over” to Israel. Rom 5:18 takes the same abstract noun once more ( “justify-ment of life”, δικαίωσις ζωῆς) to make one ruling cover all men.</p>"
+    },
+    {
+      "c": 25,
+      "v": 5,
+      "id": "G1",
+      "wid": 73691,
+      "note": "<p><b>τὴν σταφυλὴν τοῦ ἁγιάσματός σου οὐκ ἐκτρυγήσεις</b> — ἐκτρυγάω, “tread out the vintage” (ἐκ + τρυγάω, from τρύγη, “ripe cluster”; n=1 in LXX 1–39 — a hapax, found only in this verse): a single Greek verb carries the sabbatical year’s wine-law, next to its twin coinage ἐκθερίσεις (from ἐκθέριζω, “harvest out”) in the same line. The noun σταφυλή — “the cluster of your ἅγιασμα” — keeps the holy produce in language: what must not be trodden out is not merely grapes but consecrated grapes, and the vineyard’s rest is stated as the vine’s own sabbath.</p>"
+    },
+    {
+      "c": 25,
+      "v": 14,
+      "id": "G1",
+      "wid": 73882,
+      "note": "<p><b>ἐὰν δὲ ἀποδῷ πρᾶσιν τῷ πλησίον σου</b> — πρᾶσις, “a sale” (πίπραμι/πράσσω, “sell”; n=17 in LXX 1–39, most in the jubilee chapter): the abstract noun that names the transaction Lev 25 is about to regulate from every side (πρᾶσις 25:14; the πράσις price, 25:50; διάπρασις, 25:33). The verse’s rule is moral before it is economic — μὴ θλιβέτω ἄνθρωπος τὸν πλησίον, “let no man distress his neighbor” (θλιβέτω from θλίβω, “press, squeeze” — the same verb Paul uses in 2 Cor 1:6 and of tribulation). Every sale in the LXX’s world happens under this one caution.</p>"
+    },
+    {
+      "c": 25,
+      "v": 19,
+      "id": "G1",
+      "wid": 73989,
+      "note": "<p><b>καὶ φάγεσθε εἰς πλησμονὴν</b> — πλησμονή, “satiety, plenty” (from πίμπλημι, “fill”; n=23 in LXX 1–39, a fifth of them in the jubilee laws): the abstract noun of satisfaction — the land “shall yield its ἐκφόρια αὐτῆς, its own products (from ἐκφόριον, “what the soil bears of itself”), and you shall eat εἰς πλησμονήν. The identical phrase returns in the parallel blessing-law (Lev 26:5), and it is the standing sign of covenant well-being — eating to fullness on soil that is at rest.</p>"
+    },
+    {
+      "c": 25,
+      "v": 24,
+      "id": "G1",
+      "wid": 74084,
+      "note": "<p><b>καὶ κατὰ πᾶσαν γῆν κατασχέσεως, ὑμῶν, λύτρα δώσετε τῆς γῆς</b> — κατάσχεσις, “holding, possession” (from κατέχω, “hold fast”; n=66 in LXX 1–39, concentrated in the land-law chapters): the abstract noun that names Israel’s tenure in the land — not ownership in fee simple but a held possession, which is why the verse continues “λύτρα δώσετε”, “you shall give ransom-money” (λύτρον — the redemption-price of Lev 25 and of Mark 10:45, “λύτρον ἀντὶ πολλῶν”). Land never leaves the family beyond the jubilee because the land, too, is under a redemption-clause.</p>"
+    },
+    {
+      "c": 25,
+      "v": 25,
+      "id": "G1",
+      "wid": 74113,
+      "note": "<p><b>καὶ λυτρώσεται τὴν πρᾶσιν τοῦ ἀδελφοῦ αὐτοῦ</b> — λυτρόω, “ransom, redeem” (λύτρον, “ransom”; n=98 in LXX 1–39, ubiquitous from the exodus narratives to the redemption of the firstborn): the verb of the kinsman-redeemer (רֹ־לֵר הַגָּאֵל) acting on a brother’s lost field (25:25) or self (25:49). It is a word with a long future: Luke 24:21, “we hoped that it was he who was going to λυτροῦσθαι Israel”, and Tit 2:14, Christ “who gave himself for us, that he might λυτρώσηται us” — the same commercial verb of the book of Leviticus, pressed into the gospel’s center.</p>"
+    },
+    {
+      "c": 25,
+      "v": 26,
+      "id": "G1",
+      "wid": 74125,
+      "note": "<p><b>ἐὰν δὲ μὴ ᾖ τινι ὁ ἀγχιστεύων</b> — ἀγχιστεύω, “to stand near as kinsman, act next-of-kin” (from ἐγγίζω/ἀγχί, “near”; n=32 in LXX 1–39, most in Lev 25 and Ruth 4): the LXX’s compact verb for Hebrew גָּאַל in its kinship sense — the one who is close enough to buy back. The verse sets up the whole ladder of the kinsman law: first the ἀγχιστεύων ἐγγίζων ἔγγιστα, “the redeemer nearest in proximity” (25:25 uses three near-words in one clause), then the failing hand that “εὐπορηθῇ”, finds ability (εὐπορέω, from εὔπορος, “well-supplied”) and buys the field itself.</p>"
+    },
+    {
+      "c": 25,
+      "v": 29,
+      "id": "G1",
+      "wid": 74200,
+      "note": "<p><b>ἐὰν δέ τις ἀποδῶται οἰκίαν οἰκητὴν ἐν πόλει τετειχισμένῃ</b> — οἰκητός, “habitable, fit for dwelling” (οἰκέω, “inhabit”; n=1 in LXX 1–39 — a hapax): the adjective that marks the walled-city house as a category of its own in the law — houses “ἐν πόλει τετειχισμένῃ” (from τεῖχος, “wall”; τετειχισμένῃ the perfect participle, “having been walled about”) can be redeemed only for a year, and after that the sale is perpetual (25:30), unlike land, which returns at jubilee. What is built by man is treated like what man disposes of; what God gave (the land) is never finally alienable.</p>"
+    },
+    {
+      "c": 25,
+      "v": 33,
+      "id": "G1",
+      "wid": 74305,
+      "note": "<p><b>ἐξελεύσεται ἡ διάπρασις αὐτῶν οἰκιῶν πόλεως κατασχέσεως αὐτῶν ἐν τῇ ἀφέσει</b> — διάπρασις, “a selling away, outright disposal” (διά + πέρθω/πράσσω; n=1 in LXX 1–39 — a hapax, beside the commoner πρᾶσις): the second sale-noun in the jubilee chapter, reserved for Levite-property where the ordinary rules do not reach. The clause ends ἐν τῇ ἀφέσει, “at the release” (ἄφεσις, from ἀφίημι, “send away, forgive” — the NT word for the forgiveness of sins, used here for release of property every fiftieth year): the Levites’ houses ἐν τῇ ἀφέσει return, as debts are sent away at release.</p>"
+    },
+    {
+      "c": 25,
+      "v": 35,
+      "id": "G1",
+      "wid": 74349,
+      "note": "<p><b>ἀδυνατήσῃ ταῖς χερσὶν παρὰ, σοί</b> — ἀδυνατέω, “be without power, have a failing hand” (ἀ- + δύναμαι; n=11 in LXX 1–39, of the poor whose hand gives out): the phrase is Hebrew’s idiom put in Greek motion — πένηται ὁ ἀδελφός σου καὶ ἀδυνατήσῃ, “your brother grows poor and his hands fail beside you”. The LXX’s verb makes poverty a weakness to be reinforced, and the remedy is ἀντιλήμψῃ, “lay hold of him so as to support” (ἀντιλαμβάνομαι — the verb Paul uses of “bearing one another’s burdens”, Gal 6:2). You are not to profit from his weakness but to hold him up ὡς προσηλύτου καὶ παροίκου, like the resident stranger and settler.</p>"
+    },
+    {
+      "c": 25,
+      "v": 36,
+      "id": "G1",
+      "wid": 74371,
+      "note": "<p><b>οὐ λήμψῃ παρ᾿ αὐτοῦ τόκον οὐδὲ ἐπὶ πλήθει</b> — τόκος, “interest, lit. offspring (of money)” (from τίκτω, “give birth”; n=18 in LXX 1–39, most in the debt-laws of Lev 25, Deut 23, Ps 14:5): the metaphor is the point — money breeds, and Israel must not take the children of money. The verse pairs it with ἐπὶ πλήθει, “over the increase” (πλῆθος — the LXX’s word for the “increase” Hebrew רִבִּית), and the two words of the prohibition in Greek are the two halves of financial exploitation: the τόκος that grows and the πλῆθος that piles. The same word is Paul’s in Rom 6:23 — the wage death pays is not τόκος but ὀψώνια.</p>"
+    },
+    {
+      "c": 25,
+      "v": 43,
+      "id": "G1",
+      "wid": 74498,
+      "note": "<p><b>οὐ κατατενεῖς αὐτὸν ἐν τῷ μόχθῳ</b> — μόχθος, “hard toil, wearing labor” (μόχθος, n=39 in LXX 1–39, a fifth in the prophets): the noun that marks the difference between the Israelite servant and the foreign slave — over the brother you shall not κατατενεῖς (from κατατείνω, “stretch tight, rack”), not stretch him on the rack of labor. Paul writes of the apostles’ ἐν μόχθῳ (1 Thess 2:2, at the low end of a life spent in labor), and Isaiah’s servant-speaks of toil beside κόπος: the Greek language of drudgery, deployed by the jubilee laws as the boundary a Hebrew master cannot cross.</p>"
+    },
+    {
+      "c": 25,
+      "v": 46,
+      "id": "G1",
+      "wid": 74566,
+      "note": "<p><b>καὶ ἔσονται ὑμῖν κατόχιμοι εἰς τὸν αἰῶνα</b> — κατόχιμος, “held-down, enslaved” (a LXX coinage from κάτοχος, “held, possessed”; n=1 in LXX 1–39 — a hapax found only here): the single adjective that distinguishes the foreign slave from the Hebrew servant — they shall be yours κατόχιμοι, held as property, while the brother is never to be worked ἐν τοῖς μόχθοις (25:46b repeats μόχθος in the plural). The word is built from the same κατέχω as the noun κατάσχεσις, “possession” (25:24): one verb covers both Israel’s hold on the land and the Israelite’s hold on a foreign slave — and the brother is never brought under that hold.</p>"
+    },
+    {
+      "c": 25,
+      "v": 47,
+      "id": "G1",
+      "wid": 74614,
+      "note": "<p><b>τῷ προσηλύτῳ ἢ τῷ παροίκῳ τῷ παρὰ σοὶ ἐκ γενετῆς</b> — γενετή, “stock, lineage” (from γίγνομαι; n=2 in LXX 1–39, both in Lev 25): the phrase ἐκ γενετῆς, “of the stock” — a stranger’s child born already among them — is the hinge of the most delicate rule in the chapter: a Hebrew sold to a resident foreigner keeps his redemption-right alive, because his kinsman remains at hand. The noun is rare and poetic; here it does legal work, distinguishing the sojourner of one generation (προσήλυτος, παροίκος) from one “of stock”, i.e. a settled foreign lineage — and the law binds the Israelite’s right of ransom to that distinction.</p>"
+    },
+    {
+      "c": 26,
+      "v": 4,
+      "id": "G1",
+      "wid": 74845,
+      "note": "<p><b>καὶ δώσω τὸν ὑετὸν ὑμῖν ἐν καιρῷ, αὐτοῦ</b> — ὑετός, “rain” (from ὕω, “rain on”; n=71 in LXX 1–39, frequent in the prophets): the first item of the covenant blessings, and it is timed — ἐν καιρῷ, “in its season”. The word belongs to nature-religion’s rain-giver, and the LXX keeps it for Israel’s covenant God — ὁ ὁ θεὸς ὑμῶν is the ὑετός-giver; James 5:17-18 names ὑετός again, Elias praying and “ὁ οὐρανὸς ὑετὸν ἔδωκεν”. Rain as covenant response is the theology of this verb.</p>"
+    },
+    {
+      "c": 26,
+      "v": 12,
+      "id": "G1",
+      "wid": 74998,
+      "note": "<p><b>καὶ ἐμπεριπατήσω ἐν ὑμῖν καὶ ἔσομαι ὑμῶν θεός</b> — ἐμπεριπατέω, “walk about in, walk to and fro within” (ἐν + περιπατέω — the ordinary NT verb for Christian “walk”, here intensified by ἐν-; n=6 in LXX 1–39, half in the covenant-blessing of Lev 26 and its echo in Ezek 37:27): in the middle of the promise-list, God moves from giving to residing — he walks about ἐν ὑμῖν, within you. Rev 21:3 takes the sentence directly (“ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων … ὁ θεὸς μετ᾿ αὐτῶν ἔσται”) and 2 Cor 6:16 cites this very verse by its own compound’s root (“ἐμπεριπατήσω ἐν αὐτοῖς”): Paul’s ἡμεῖς ναὸς θεοῦ ἐσμεν is Lev 26:12 in citation.</p>"
+    },
+    {
+      "c": 26,
+      "v": 13,
+      "id": "G1",
+      "wid": 75036,
+      "note": "<p><b>συνέτριψα τὸν δεσμὸν τοῦ ζυγοῦ ὑμῶν καὶ ἤγαγον ὑμᾶς μετὰ παρρησίας</b> — παρρησία, “outspokenness, freedom of speech, boldness” (πᾶν + ῥῆσις, “all telling”; n=6 in LXX 1–39): the exodus in one Greek civic word — Israel came up out of Egypt “with παρρησία”, with the freedom to speak that the Greek citizen had and the slave had not. The LXX’s civic choice of noun makes Egypt’s end a liberty of speech; the NT keeps the noun alive exactly in this register (Acts 4:13, τὴν παρρησίαν τῶν ἀποστόλων; Heb 4:16, παρρησία before the throne), and it is the same word by which the redeemed are described in this verse.</p>"
+    },
+    {
+      "c": 26,
+      "v": 16,
+      "id": "G1",
+      "wid": 75090,
+      "note": "<p><b>σφακελίζοντας τοὺς ὀφθαλμοὺς ὑμῶν</b> — σφακελίζω, “bring to sphacelus, mortify” (Greek medical term from σφάκελος, “gangrene, dry rot of tissue”; n=2 in LXX 1–39, both in Lev 26): the curse-formula opens with two skin-plagues and this verb: eyes and soul ἐκτήκουσαν, “wasted away”. Medical Greek — the word of the physician describing necrosis — is borrowed for covenant discipline, and the noun σφάκελος is the word Paul uses when he says of a spreading evil: “ὁ λόγος ὡς καρκίνος” in 2 Tim 2:17 — the same medical register of something that mortifies as it spreads.</p>"
+    },
+    {
+      "c": 26,
+      "v": 19,
+      "id": "G1",
+      "wid": 75157,
+      "note": "<p><b>καὶ συντρίψω τὴν ὕβριν τῆς ὑπερηφανίας, ὑμῶν</b> — ὑπερηφανία, “overweening pride” (ὑπερήφανος, “showing oneself above others”; n=26 in LXX 1–39, much in Proverbs and Isaiah): the abstract noun YHWH says he will συντρίψω, “crush” (συντρίπτω — the LXX’s verb for shattering, Ps 2:9), together with ὕβρις, the Greek word for outrage and insolent excess. The pairing is a full Greek moral vocabulary, and NT Greek keeps both: ὑπερηφανία appears on Paul’s list of the last days (2 Tim 3:4), and 2 Tim 2:17’s judgment on spreading evil is drawn from the same medical-Greek world — pride’s shattering is the theme of both testaments in one noun.</p>"
+    },
+    {
+      "c": 27,
+      "v": 25,
+      "id": "G1",
+      "wid": 76265,
+      "note": "<p><b>εἴκοσι ὀβολοὶ ἔσται τὸ δίδραχμον</b> — ὀβολός, “obol, small Attic silver coin” (n=7 in LXX 1–39, all in the valuation-law of Lev 27): one drachma divided into six ὀβολοί, so the sacred shekel’s δίδραχμον (two drachmas, Ex 30:13) is spelled out in the smallest Greek denomination Israel used. The LXX does here what it almost never does — it names Greek money inside the law; and this ὀβολός-arithmetic is the small change behind the temple-tax of Mat 17:24, where the δίδραχμον is again the coin at stake.</p>"
+    },
+    {
+      "c": 27,
+      "v": 28,
+      "id": "G1",
+      "wid": 76330,
+      "note": "<p><b>πᾶν δὲ ἀνάθεμα ὃ ἐὰν ἀναθῇ ἄνθρωπος τῷ κυρίῳ</b> — ἀνατίθημι, “set up, place in the hands of” (ἀνά + τίθημι; n=6 in LXX 1–39, here as the verb behind the Hebrew of the ban): the act of the ἀνάθεμα — the votive ban, both the thing “set up” for God and the thing “devoted” (חֵרֶם) to destruction. The noun ἀνάθεμα is the word Paul then uses for himself (“ἀνάθεμα εἶναι ἀπὸ Χριστοῦ”, Rom 9:3, quoting the law of this chapter) and Gal 1:8-9; the noun ἅγιον ἁγίων, “holy of holies”, ends the clause — the ἀνάθεμα passes not as an offering that can be redeemed but as a thing irredeemably God’s own.</p>"
+    },
+    {
+      "c": 27,
+      "v": 31,
+      "id": "G1",
+      "wid": 76398,
+      "note": "<p><b>ἐὰν δὲ λυτρῶται λύτρῳ ἄνθρωπος τὴν δεκάτην, αὐτοῦ</b> — δεκάτη, “tithe, a tenth-part” (δέκα, “ten”; n=9 in LXX 1–39, in Lev 27, Num 18, Deut 14): the word for the tenth of herd and grain that is ἅγιον τῷ κυρίῳ (27:32), and the only tithe-law that specifies a redemption-surcharge — whoever buys back his tithe adds τὸ ἐπίπεμπτον, “the fifth part” ( ἐπίπεμπτος, the LXX’s coinage from πίμπλημι+πέμπω for a 20-percent penalty). The noun later names the whole Jewish tax — the δεκατεῦσαι of Mat 23:23 (“you tithe mint and dill and cummin”) — in Greek speech about what belongs to God by title.</p>"
+    }
+  ]
+}

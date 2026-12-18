@@ -1,0 +1,41 @@
+{
+ "book": 34,
+ "notes": [
+  {
+   "c": 1,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “YHWH is good, <b>a stronghold</b> (מָעוֹז) in the day of distress, and he knows those who take refuge in him.” LXX: “The Lord is <i>good to those who wait for him</i> (τοῖς ὑπομένουσιν αὐτὸν) in the day of distress, and knows those who revere him.” The attribute “a stronghold” is turned into benefaction toward enduring persons, and YHWH’s “refuge-seekers” (חֹסֵי) become his “reverers” (εὐλαβουμένους).</p>"
+  },
+  {
+   "c": 1,
+   "v": 12,
+   "id": "D1",
+   "note": "<p>MT: “Though they are at full strength and so numerous, so they shall be cut down and pass away — and <b>though I have afflicted you, I will afflict you no more</b>” (לֹא אֲעַנֵּך עוֹד). LXX: “…so they shall be torn apart, and <i>your report shall not be heard again</i>” (ἡ ἀκοή σου οὐκ ἐνακουσθήσεται ἔτι). The closing promise to Judah — no further chastening — becomes the end of her being heard or proclaimed (the opening “at full strength, numerous” is reworked as an image of “many waters”).</p>"
+  },
+  {
+   "c": 2,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: “for the <b>worthless one</b> (בְלִיַּעַל) shall no more pass through you; he is utterly cut off.” LXX: “…they shall not pass through you again; <i>wrestling(?) is completed and torn away</i> (εἰς παλαίωσιν συντετέλεσται, ἐξῆρται). The enemy whom the Hebrew names as Belial disappears: the Greek parses the phrase differently, so no “worthless one” is named.</p>"
+  },
+  {
+   "c": 2,
+   "v": 4,
+   "id": "D1",
+   "note": "<p>MT: “the shields of his mighty men are <b>red</b>, the warriors <b>in crimson</b>; with fire the steel(?) chariots in the day of his preparation, and the cypress spears wave.” LXX: “their weapons of power are from men, mighty men sporting in fire; the chariots’ (reins are) in the day of his preparation, and the horsemen shall be troubled.” Nothing in the Greek corresponds to the red and crimson of the Hebrew panoply, and “cypress spears” becomes “horsemen.”</p>"
+  },
+  {
+   "c": 3,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: “Are you <b>better than No-Amon</b> (הֲתֵיטְבִי מִנֹּא אָמוֹן), who sits by the Nile(?) — waters round about her, whose rampart was the sea…?” LXX: “<i>prepare a portion, stretch a cord/string(?) … prepare a portion, Amon</i>, her who dwells in the rivers.” The rhetorical comparison with No-Amon vanishes: the Greek apparently parsed the opening words as imperatives, so “No” never appears as the city of Thebes.</p>"
+  },
+  {
+   "c": 3,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “Ethiopia and Egypt — her strength without limit” (וְאֵין קֵצֶה) — “<b>Put</b> and the Libyans were among your helpers.” LXX: “Ethiopia is her strength, and Egypt, and <i>there is no limit to her flight</i>” (οὐκ ἔστιν πέρας τῆς φυγῆς), “and the Libyans became her helpers.” The LXX omits Put altogether, and the boundless strength of the allies becomes boundless flight.</p>"
+  }
+ ]
+}

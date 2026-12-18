@@ -1,0 +1,35 @@
+{
+ "book": 13,
+ "notes": [
+  {
+   "c": 3,
+   "v": 19,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “וּבְנֵי <b>פְדָיָה</b> זְרֻבָּבֶל וְשִׁמְעִי” — “the sons of <b>Pedaiah</b>: Zerubbabel and Shimei.” <b>LXX</b>: “Καὶ υἱοὶ <b>Σαλαθιηλ</b>· Ζοροβαβελ καὶ Σεμεϊ” — “the sons of <b>Shealtiel</b>: Zerubbabel and Shimei.”</p><p>This is the celebrated genealogical discrepancy over Zerubbabel's father. The Hebrew Chronicles alone makes him a son of <i>Pedaiah</i> (so a nephew of Shealtiel, both grandsons of the captive king Jeconiah of 3:17), while every other Hebrew witness — Ezra 3:2, 5:2 and the postexilic lists — calls him “the son of <i>Shealtiel</i>.” The Greek tradition of Chronicles reads exactly that: the LXX either harmonizes with the Ezra tradition or follows a Vorlage that had already made Zerubbabel Shealtiel's son, and so removes the puzzle every commentator must address. At the same verse the Greek also reads “υἱοὶ Ζοροβαβελ <b>Μοσολλαμος</b> καὶ Ανανια” — plural “the sons of Zerubbabel” — where MT has the singular “and a son of Zerubbabel” (וּבֶן) — a further feature of the differing genealogy.</p>"
+  },
+  {
+   "c": 11,
+   "v": 11,
+   "id": "V1",
+   "note": "<p><i>MT</i>: Jashobeam the chief of the thirty, “עֹרֵר אֶת־<b>חֲנִיתוֹ</b> עַל שְׁלֹשׁ מֵאוֹת חָלָל בְּפַעַם אֶחָת” — “he <b>brandished his spear</b> over three hundred slain in one thrust.” <b>LXX</b>: “οὗτος <b>ἐσπάσατο τὴν ῥομφαίαν</b> αὐτοῦ ἅπαξ ἐπὶ τριακοσίους τραυματίας ἐν καιρῷ ἑνί” — “he <b>drew his ῥομφαία</b> (broad blade) once over three hundred wounded.”</p><p>The weapon the two texts read differs: Hebrew spear (חֲנִית), Greek ῥομφαία — and the Greek recurrences are consistent within Chronicles, for Abishai's notice at 11:20 likewise reads “οὗτος ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ” against MT's “וְהוּא עֹורֵר אֶת־חֲנִיתוֹ.” In the Samuel parallel, by contrast, the Greek keeps the spear-word at 2 Sam 23:18 (“ἐξήγειρεν τὸ δόρυ αὐτοῦ”), even though it too reads ῥομφαία at 23:8 — so the weapon-word is not stable in the transmission, and the Greek Chronicles alone consistently reads the drawn blade.</p><p>Whether the Greek reflects a Vorlage reading a different weapon-word or its translator's renderings, the tradition transmits a different picture of the great deed: three hundred felled with one drawn sword-arm rather than a brandished spear. The same instability of the tradition appears in the name-form: Greek <b>Ιεσεβααλ υἱὸς Αχαμανι</b> (“Jesebaal son of Ahamani”) against MT <b>יָשָׁבְעָם בֶּן חַכְמוֹנִי</b> (Jashobeam son of Hachmoni).</p>"
+  },
+  {
+   "c": 20,
+   "v": 3,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “וְכֵן יַעֲשֶׂה דָּוִיד לְכֹל <b>עָרֵי</b> בְנֵי עַמּוֹן” — “so David did to all the <b>cities</b> of the sons of Ammon.” <b>LXX</b>: “καὶ οὕτως ἐποίησεν Δαυιδ τοῖς πᾶσιν <b>υἱοῖς Αμμων</b>” — “so David did to all the <b>sons of Ammon</b>.” The Greek reads the people, not their towns, as the object of the saws and the iron tools.</p><p>The variant touches one of the darkest verses of the David story: the reading decides whether MT's “cities” (destruction delivered to towns and their inhabitants) or the Greek's “sons of Ammon” (the treatment applied to the Ammonites themselves) is what the text claims. The parallel Samuel tradition, both Hebrew (“לְכֹל עָרֵי בְנֵי עַמּוֹן,” cf. 2 Sam 12:31) and Greek (“πάσαις ταῖς πόλεσιν υἱῶν Αμμων”), reads the cities — the Greek tradition of Chronicles alone transmits the people-wording. The same verse shows further drift: Greek “διέπρισεν πρίοσιν καὶ ἐν σκεπάρνοις σιδηροῖς” (cut them with saws and iron axes) against MT's three-instrument list, and no trace of the Samuel-Greek clause “and made them pass through the brick-kiln.” The Greek Chronicles stands here in a distinct textual line.</p>"
+  },
+  {
+   "c": 21,
+   "v": 1,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “וַיַּעֲמֹד <b>שָׂטָן</b> עַל־יִשְׂרָאֵל וַיָּסֶת אֶת־דָּוִיד לִמְנוֹת אֶת־יִשְׂרָאֵל” — “a <b>satan</b> (adversary) stood up against Israel and incited David to number Israel.” <b>LXX</b>: “Καὶ ἔστη <b>διάβολος</b> ἐν τῷ Ισραηλ, καὶ ἐπέσεισεν τὸν Δαυιδ τοῦ ἀριθμῆσαι τὸν Ισραηλ” — “a <b>devil/slanderer</b> stood up in Israel and incited David to number Israel.”</p><p>The parallel tells a different story: MT 2 Sam 24:1 knows no satan at all — “וַיֹּסֶף אַף־יְהוָה לַחֲרוֹת בְּיִשְׂרָאֵל” (“the anger of the LORD was added, to burn against Israel”) — and the Greek Samuel likewise reads “Καὶ προσέθετο <b>ὀργὴ Κυρίου</b> ἐκκαῆναι ἐν Ισραηλ.” The variant decides the oldest account of who incited the census: divine anger in Samuel, an adversary-figure in Chronicles. The Antiochian/Lucianic recension of Samuel is reported in the critical literature to read here with the devil-word (ὁ διάβολος) as well, an early harmonization toward the Chronicles wording. The Greek tradition of Chronicles, reading διάβολος rather than transliterating a proper name, preserves the adversary as <i>the accuser/slanderer</i> — this verse is the classic crux for tracing how the figure of Satan grew in the transmission between Samuel and Chronicles.</p>"
+  },
+  {
+   "c": 21,
+   "v": 12,
+   "id": "V1",
+   "note": "<p><i>MT</i>: Gad's threefold offer: “אִם שָׁלֹשׁ שָׁנִים רָעָב, וְאִם שְׁלֹשָׁה חֳדָשִׁים <b>נִסְפֶּה</b> מִפְּנֵי צָרֶיךָ וְחֶרֶב אוֹיְבֶךָ לִמְשַׂגֶת” — “three years of famine, or three months <b>swept away</b> before your enemies, and the sword of your enemy overtaking you.” <b>LXX</b>: “ἢ τρεῖς μῆνας <b>φεύγειν σε</b> ἐκ προσώπου ἐχθρῶν σου, καὶ μάχαιραν ἐχθρῶν σου τοῦ ἐξολεθρεῦσαι” — “or three months <b>to flee you</b> from before your enemies, and the sword of your enemies to destroy you.”</p><p>The Greek Chronicles reads “flee” — and that is precisely the wording of the Samuel parallel in the Hebrew (רָעָב … אִם שְׁלֹשָׁה חֳדָשִׁים <b>נֻסְךָ</b> לִפְנֵי צָרֶיךָ, “three months fleeing before your enemies,” in Gad's offer of 2 Sam 24:13) and of the Greek Samuel (“τρεῖς μῆνας φεύγειν σε ἔμπροσθεν τῶν ἐχθρῶν σου”), whereas the Hebrew Chronicle reads the crux נִסְפֶּה, a word of disputed sense usually rendered “swept away.” So in the middle option of Gad's offer the Greek tradition transmits a reading harmonized with Samuel — the same drift toward the Samuel wording that this census chapter displays in the Satan-verse (21:1) and elsewhere. (The Samuel tradition also differs in length of the famine option: “שֶׁבַע שָׁנִים רָעָב” — seven years — against Chronicles' three.)</p>"
+  }
+ ]
+}

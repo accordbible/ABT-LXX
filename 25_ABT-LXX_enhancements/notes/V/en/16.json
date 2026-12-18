@@ -1,0 +1,35 @@
+{
+ "book": 16,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “ἐγένετο ἐν μηνὶ Χασεηλου ἔτους εἰκοστοῦ” and “υἱοῦ Αχαλια” — the month is transcribed Χασεηλου and Nehemiah's father as Αχαλια (υἱοῦ Αχαλια). The MT itself is split: the ketiv writes כסלו, the qere reads כִּסְלֵיו֙ (Chislev), and the father is חֲכַלְיָ֑ה (Hacaliah).</p><p><b>The Greek witnesses diverge:</b> Codex Alexandrinus preserves Χασεηλου — the spelling behind Rahlfs' printed text — reflecting the Hebrew <i>ketiv</i> כסלו, while Sinaiticus (in original and corrected state, together with Bc) shows the metathesized σεχεηλου ; the Syro-hexaplaric marginal correction (cpamph) in Sinaiticus has χεσελευ, which by dissimilation became χασαλευ in the Lucianic manuscripts (mss 19, 108, 93) and χασελευ in the a- and b-group manuscripts (mss 71, 74, 106, 107, 120, 121, 130, 134, 236, 314, 370, 762 and 46, 64, 98, 243, 248, 381, 728, 731 respectively) — a spelling that reflects the Hebrew <i>qere</i> כִּסְלֵיו (P. Myers, BASP 55, collation of 2 Esd 11:1).</p><p><b>Significance:</b> a single word of the date-line exposes a whole chain of textual development — Rahlfs' Χασεηλου preserves the old uncial transcription of the Hebrew <i>ketiv</i>, while the hexaplaric correction and the Lucianic and a/b recensions corrected it toward the Hebrew <i>qere</i>; Marvel's text is therefore the older, pre-correction Greek form.</p>"
+  },
+  {
+   "c": 2,
+   "v": 10,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Σαναβαλλατ ὁ, Αρωνι” — Sanballat is given the meaningless epithet Ἀρωνι, with no equivalent in Greek. The MT reads סַנְבַלַּ֣ט הַחֹרֹנִ֗י (<i>Sanballat the Horonite</i>). The same verse also reads Τωβια ὁ δοῦλος ὁ Αμμωνι, where the MT has טֹֽובִיָּה֙ הָעֶ֣בֶד הָֽעַמֹּנִ֔י (<i>Tobiah the servant, the Ammonite</i>).</p><p><b>The Greek witnesses diverge:</b> Myers' collation of 2 Esd 12:10 (= Neh 2:10) shows A and Rahlfs reading αρωνι; Codex Sinaiticus has ανρωνει, already corrected by its hexaplaric corrector ca to αρωνει (and B reads αρωνει without its ca); the Lucianic manuscript 93 reads ωρωνιτης — the Greek noun form Ὠρωνίτης, “the Horonite,” matching the MT gentilic הַחֹרֹנִ֗י. Elsewhere in the same book the epithet survived in full form: 2 Esd 23:28 (Neh 13:28) reads τοῦ Ωρωνίτου in Marvel's own text.</p><p><b>Significance:</b> at Neh 2:10 the Lucianic recension alone preserves the sense of the Hebrew Vorlage (“the Horonite”), which the hexaplaric correction reached only partially (ἄρωνει); Rahlfs' Αρωνι transmits the unintelligible older form. Marvel reads the ancient transcription, so the gloss “the Horonite” needs to be supplied from the parallel witnesses.</p>"
+  },
+  {
+   "c": 11,
+   "v": 14,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> the list of able fighters of Benjamin ends “καὶ ἐπίσκοπος ἐπ᾿ αὐτῶν Βαδιηλ” (<i>their overseer was Badiel</i>); the MT reads וּפָקִ֣יד עֲלֵיהֶ֔ם זַבְדִּיאֵ֖ל בֶּן־הַגְּדֹולִֽים (<i>their officer was Zabdiel son of the magnates</i>).</p><p><b>The Greek witnesses diverge radically:</b> Myers' collation of 2 Esd 21:14 (= Neh 11:14) gives A ζοχριηλ, B βαδιηλ (the reading followed by Rahlfs), S βαζιηλ, cpamph ζεχριηλ, Lucianic 108 ζεχριηλ, and 243 ζοχριηλ. Myers notes that cpamph's ζεχριηλ “reflects a different Vorlage (*זכריאל)” — that is, a Hebrew reading Zechariel rather than MT Zabdiel. The spellings Βαδιηλ/ζοχριηλ/βαζιηλ are transcriptions of the MT consonants זַבְדִּיאֵ֖ל; ζεχριηλ cannot be derived from them.</p><p><b>Significance:</b> this is a case in which part of the Greek tradition (the Sinaiticus hexaplaric correction, shared by the Lucianic manuscript 108) presupposes a Hebrew text that read something like *זְכַרְיֵאל instead of MT's זַבְדִּיאֵ֖ל, while Rahlfs' Βαδιηλ (with B) transcribes the MT consonants. Marvel follows the B-type transcription.</p>"
+  },
+  {
+   "c": 12,
+   "v": 22,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Οἱ Λευῖται ἐν ἡμέραις Ελιασιβ, Ιωαδα καὶ Ιωαναν καὶ Ιδουα…” — four successive high-priestly names, matching the MT exactly: בִּימֵ֨י אֶלְיָשִׁ֜יב יֹויָדָ֤ע וְיֹוחָנָן֙ וְיַדּ֔וּעַ (<i>in the days of Eliashib, Joiada, Johanan and Jaddua</i>).</p><p><b>The Old Greek witnesses add a name:</b> Codex Alexandrinus, Codex Vaticanus and the original text of Sinaiticus all read καὶ Ιωὰ (“and Ioe”) between Ιωαδα and Ιωαναν, giving five names; Hanhart's critical text retains it — NETS renders 2 Esd 22:22: “The Leuites, in the days of Eliasib, Ioada and Ioa and Ioanan and Idoua, were recorded…” Rahlfs omitted Ιωὰ from his edition. In Myers' collation, the word is removed again in Sinaiticus by a hexaplaric correction (a c-type corrector erases ιωα, “a word that is not present in either the Tiberian text or the Gᴸ tradition”), and the Lucianic manuscripts likewise lack it.</p><p><b>Significance:</b> the extra priestly-list unit Ιωὰ — plausibly a separate priest named Ioe/Ioah unknown to the Hebrew tradition of Neh 12:22 — is well attested in the oldest uncials (A, B, and uncorrected S) and is restored in Hanhart's edition, but Marvel, following Rahlfs, prints the shortened four-name list; the MT and the oldest Greek thus attest different lengths of the same list.</p>"
+  },
+  {
+   "c": 13,
+   "v": 28,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Καὶ ἀπὸ υἱῶν Ιωαδα τοῦ Ελισουβ τοῦ ἱερέως τοῦ μεγάλου νυμφίου τοῦ Σαναβαλλατ ·τοῦ Ωρωνίτου καὶ ἐξέβρασα αὐτὸν ἀπ᾿ ἐμοῦ” — with the word <b>νυμφίου</b> in the genitive, which grammatically attaches the son-in-law relationship to the person just named, high priest Eliashib: “from the sons of Ioada of Eliashib the great priest — [Eliashib?] the son-in-law of Sanballat the Horonite.” The MT is unambiguous: וּמִבְּנֵ֨י יֹויָדָ֤ע בֶּן־אֶלְיָשִׁיב֙ הַכֹּהֵ֣ן הַגָּדֹ֔ול חָתָ֖ן לְסַנְבַלַּ֣ט הַחֹרֹנִ֑י (<i>one of the sons of Joiada son of Eliashib the high priest was son-in-law to Sanballat the Horonite</i>).</p><p><b>The variant:</b> the Lucianic manuscripts read the demonstrably correct nominative <b>νυμφίος</b> — “one of the sons of Ioada… he was the son-in-law of Sanaballat the Horanite” — and Hanhart adopts it; NETS renders the restored text: “And one of the sons of Ioada the son of Elisoub, the great priest — he was the son-in-law of Sanaballat the Horanite — and I chased him away from me.” Hanhart's choice is highlighted in J. VanderKam's review of <i>Text und Textgeschichte: Das zweite Esrabuch</i> (THLZ). Marvel/Rahlfs prints the corrupt genitive, which misplaces the marriage alliance on the high priest himself.</p><p><b>Significance:</b> here the Lucianic tradition, not Rahlfs' main text, preserves the reading that makes sense of the verse and matches the Hebrew: it was <i>one of Joiada's sons</i> who married Sanballat's daughter, and Nehemiah expelled him. Readers comparing Marvel's text with the MT need the Lucianic nominative to parse the verse correctly.</p>"
+  }
+ ]
+}

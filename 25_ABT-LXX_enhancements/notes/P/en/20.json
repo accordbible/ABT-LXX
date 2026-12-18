@@ -1,0 +1,35 @@
+{
+  "book": 20,
+  "notes": [
+    {
+      "c": 1,
+      "v": 1,
+      "id": "P1",
+      "note": "<p>The title <b>παροιμίαι Σαλωμῶντος υἱοῦ Δαυιδ, ὃς ἐβασίλευσεν ἐν Ισραηλ</b> fixes the book as Solomonic for all the early readers. Origen wrote a commentary on Proverbs, of which only fragments and catena excerpts on the opening chapters survive, and in them he treats the <i>παροιμίαι</i> as uttered in a deliberately obscure, parabolic manner that forces the hearer to dig for the spiritual sense. Didymus the Blind likewise worked through the LXX book verse by verse in his commentary on Proverbs (surviving in fragments from the Tura codices and in the old digests); he takes the <i>παροιμία</i> as speech that conceals doctrine under an everyday image, so that the whole book is a schooling in reading symbols. Jerome's <i>Commentarius in Proverbia</i> is the fullest Latin treatment; he states in his preface that he writes from the <i>hebraica veritas</i>, and he repeatedly marks in the commentary where the Septuagint adds material the Hebrew lacks or reorders the collections, the two features that set this Marvel text apart from the MT arrangement.</p>"
+    },
+    {
+      "c": 3,
+      "v": 34,
+      "id": "P2",
+      "note": "<p>The LXX's distinctive word is <i>χάριν</i>: <b>κύριος ὑπερηφάνοις ἀντιτάσσεται, ταπεινοῖς δὲ δίδωσιν χάριν</b>. Philo cites this proverb in its Septuagintal form (for example in <i>De gigantibus</i>) when he sets the proud, who build themselves up like giants out of their own strength, against the soul that receives rather than produces, so that God's antagonism to the proud and his gift of grace to the lowly becomes one of Philo's standing axioms about the difference between self-sufficiency and dependence on the Cause of all. The same Greek wording is what James (4:6) and 1 Peter (5:5) echo; that New Testament use belongs to the X-note.</p>"
+    },
+    {
+      "c": 8,
+      "v": 25,
+      "id": "P3",
+      "note": "<p>Proverbs 8 is the most contested chapter of the book in the fourth century, and the fight was carried on with these very Greek words. The Arians took <b>κύριος ἔκτισέν με, ἀρχὴν ὁδῶν, αὐτοῦ εἰς ἔργα αὐτοῦ</b> (Marvel 8:22) as Wisdom's own confession that he is a creature; they then pressed the birth-language of this verse, <b>πρὸ τοῦ ὄρη ἑδρασθῆναι, πρὸ δὲ πάντων βουνῶν γεννᾷ με</b>, as marking a fixed moment of generation before the world. Athanasius answered at length in <i>Contra Arianos</i> 2.44-46: the clause <i>εἰς ἔργα αὐτοῦ</i> shows that Wisdom 'was created' <i>for</i> his works, that is, for the economy, the created nature he condescended to make and assume; Wisdom is the agent of the works, not one of them, and the Arians are reading a verse about the Lord's condescension as though it were a biographical report. Basil makes the same turn in Epistle 52, pointing out that the passage itself says Wisdom was beside God and rejoicing before him (8:30), which no creature is, and taking <i>ἔκτισέν με</i> of the assumption of created human nature for our sake. Whatever one makes of these moves, they are the patristic reading of exactly this Greek text, and they exist because the LXX wording gave the anti-Nicenes their strongest prooftext.</p>"
+    },
+    {
+      "c": 32,
+      "v": 1,
+      "id": "P4",
+      "note": "<p>This verse, <b>αὗται αἱ παιδεῖαι σαλωμῶντος αἱ ἀδιάκριτοι ἃς ἐξεγράψαντο οἱ φίλοι Εζεκιου τοῦ βασιλέως τῆς Ιουδαίας</b>, is the Septuagint's own heading for the collection that follows (MT Prov 25:2 onward), a heading the Hebrew text has only as a title-line. Ancient Jewish tradition already knew of a Hezekian edition of Solomon: the Babylonian Talmud (Bava Batra 15a) states that Hezekiah and his companions transmitted Proverbs, Ecclesiastes and the Song for the people, and the Tosefta (Yadayim 2:14) names Isaiah among the scribes of Hezekiah's court by whom the collections were written out. Jerome's commentary on Proverbs, treating the Hezekiah collection, works with this tradition of a courtly recension under Hezekiah. Note the Marvel arrangement: the numbers 25-29 are reserved (the LXX does not carry MT chs 25-29 as separate chapters), and the Septuagint's scattered, reordered Hezekiah material fills Marvel chs 32-36, beginning here.</p>"
+    },
+    {
+      "c": 32,
+      "v": 21,
+      "id": "P5",
+      "note": "<p>The LXX reads <b>ἐὰν πεινᾷ ὁ ἐχθρός σου τρέφε αὐτόν, ἐὰν διψᾷ πότιζε αὐτόν</b>, and adds at 32:22 <b>τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ, ὁ δὲ κύριος ἀνταποδώσει σοι ἀγαθά</b>. The closing promise of repayment is an addition to the Hebrew here, and Augustine, in his <i>Enarrationes in Psalmos</i> (treating the 'coals of fire' elsewhere in his psalm exegesis), takes the heaped coals not as the enemy's torment but as kindnesses: the benefactions that melt the enemy's frozen malice and shame him into repentance, so that the church's mercy is the fire. Jerome's <i>Commentarius in Proverbia</i>, commenting on this verse of the Hezekiah collection, likewise weighs the double sense — coals that burn the enemy's guilt away, or increase his condemnation if he remains hard — while acknowledging that the apostle (Rom 12:20) has already claimed the verse; the apostolic citation itself is an X-note here.</p>"
+    }
+  ]
+}

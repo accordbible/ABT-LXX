@@ -1,0 +1,19 @@
+{
+ "book": 24,
+ "notes": [
+  {
+   "c": 26,
+   "v": 2,
+   "id": "F1",
+   "stream": "main",
+   "note": "<p>The Greek rearrangement of Jeremiah begins with the nations oracles: Hebrew chapters 46–51 stand here in Greek 26–31, re-ordered (26 = He 46 Egypt; 29 = He 47 Philistines; 31 = He 48 Moab; 27–28 = the Babylon material He 50–51), and Greek 32 takes the cup-of-wrath oracle of Hebrew 25:15–38.</p>"
+  },
+  {
+   "c": 33,
+   "v": 1,
+   "id": "F1",
+   "stream": "main",
+   "note": "<p>From here the Greek returns to the Hebrew sequence: Greek 33 = Heb 26, Greek 34 = Heb 27 … and the whole Hebrew 26–45 runs to Greek 51 (Greek 52 = Heb 52). Hence Greek chapter numbers differ from the Hebrew by as much as seven between Greek 33 and 51.</p>"
+  }
+ ]
+}

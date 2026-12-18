@@ -1,0 +1,41 @@
+{
+ "book": 7,
+ "notes": [
+  {
+   "c": 5,
+   "v": 28,
+   "id": "V1",
+   "note": "<p>In the Song of Deborah Sisera’s mother looks out and waits. MT 5:28: “Through the window she looked, Sisera’s mother cried out through the lattice: Why is his chariot so long in coming?” — <b>בְּעַד הַחַלּוֹן נִשְׁקְפָה וַתְּיַבֵּב אֵם סִיסְרָא בְּעַד הָאֶשְׁנָב מַדּוּעַ בֹּשֵׁשׁ רִכְבּוֹ לָבֹוא</b>. The B text translated here loses the second of the two openings: <b>«διὰ τῆς θυρίδος παρέκυψεν μήτηρ Σισαρα ἐκτὸς τοῦ τοξικοῦ διότι ᾐσχύνθη ἅρμα αὐτοῦ»</b> — “through the window she leaned out … why was his chariot disgraced?” — no lattice, and no cry through it. Codex A with the Antiochian recension keeps both: <b>«διὰ τῆς θυρίδος διέκυπτεν ἡ μήτηρ Σισαρα διὰ τῆς δικτυωτῆς ἐπιβλέπουσα ἐπὶ τοὺς μεταστρέφοντας μετὰ Σισαρα»</b> — “through the window the mother of Sisera kept peering, through the lattice watching for the company returning with Sisera.”</p><p>The variant belongs to the well-known recensional splitting of the Song’s stanzas in the Greek Judges: here the A tradition preserves the double picture of the Hebrew (window and lattice; peering and watching for the returning chariots), while B abbreviates the stanza. The difference is felt even in imagery — the mother of the defeated enemy scanning the horizon — and readers of the B text lose the lattice entirely.</p>"
+  },
+  {
+   "c": 11,
+   "v": 5,
+   "id": "V1",
+   "note": "<p>Between Jephthah’s outlawry among the “empty men” of Tob and the elders’ embassy to fetch him home, the Hebrew sets one verse of transition: “after some days it came about that the Ammonites made war with Israel” — <b>וַיְהִי מִיָּמִים וַיִּלָּחֲמוּ בְנֵי עַמּוֹן עִם יִשְׂרָאֵל</b> (MT 11:4). Codex B, the text translated here, has no such verse: from <b>«ᾤκησεν ἐν γῇ Τωβ καὶ συνεστράφησαν πρὸς Ιεφθαε ἄνδρες κενοὶ καὶ ἐξῆλθον μετ᾿ αὐτοῦ»</b> (11:3) the Greek passes directly to <b>«καὶ ἐγένετο ἡνίκα παρετάξαντο οἱ υἱοὶ Αμμων μετὰ Ισραηλ καὶ ἐπορεύθησαν οἱ πρεσβύτεροι Γαλααδ λαβεῖν τὸν Ιεφθαε»</b> (11:5). The fuller text of Codex A / the Antiochian recension carries the transition as a verse of its own — <b>«καὶ ἐγένετο μεθ᾿ ἡμέρας καὶ ἐπολέμησαν οἱ υἱοὶ Αμμων μετὰ Ισραηλ»</b> — which is one reason chapter 11 numbers 40 verses there against 39 in B.</p><p>B, the shorter witness, thins out the interval between Jephthah’s flight and the crisis that brings the Gileadites to him; A stands nearer the Hebrew line. Readers of the B text meet the Ammonite host already on the field, with no word that weeks had passed.</p>"
+  },
+  {
+   "c": 18,
+   "v": 9,
+   "id": "V1",
+   "note": "<p>When the Danite spies report back, Codex B (the text translated here) gives them only the curt call: <b>«ἀνάστητε καὶ ἀναβῶμεν ἐπ᾿ αὐτούς ὅτι εἴδομεν τὴν γῆν καὶ ἰδοὺ ἀγαθὴ σφόδρα, καὶ ὑμεῖς ἡσυχάζετε μὴ ὀκνήσητε τοῦ πορευθῆναι καὶ εἰσελθεῖν τοῦ κληρονομῆσαι τὴν γῆν»</b> — “Arise, let us go up against them, for we saw the land, and behold, it is very good; and you, be still, do not delay to go and enter and inherit the land.” The text of Codex A with the Antiochian group prefixes the whole reconnaissance report: <b>«εἰσήλθαμεν καὶ ἐνεπεριεπατήσαμεν ἐν τῇ γῇ ἕως Λαισα καὶ εἴδομεν τὸν λαὸν τὸν κατοικοῦντα ἐν αὐτῇ ἐν ἐλπίδι κατὰ τὸ σύγκριμα τῶν Σιδωνίων καὶ μακρὰν ἀπέχοντες ἐκ Σιδῶνος καὶ λόγος οὐκ ἦν αὐτοῖς μετὰ Συρίας»</b> — “we entered and walked about in the land as far as Laish, and saw the people dwelling in it in security after the manner of the Sidonians, far off from Sidon, and they had no dealings with Syria.”</p><p>In the Hebrew that intelligence belongs to the first report, at 18:7 — “they dwelt in security after the manner of the Sidonians, quiet and confident” — <b>יֹושֶׁבֶת לָבֶטַח כְּמִשְׁפַּט צִדֹנִים שֹׁקֵט וּבֹטֵחַ</b> — and A’s insertion repeats it on the spies’ lips at 18:9. The variant is a typical Antiochian harmonization: the fuller recension doubles the description of Laish so that the final exhortation is supported by the survey. B here is the tighter text nearer the Hebrew verse-by-verse line.</p>"
+  },
+  {
+   "c": 18,
+   "v": 17,
+   "id": "V1",
+   "note": "<p>In Codex B (the text translated here) the verse is one bare clause: <b>«καὶ ἀνέβησαν οἱ πέντε ἄνδρες οἱ πορευθέντες κατασκέψασθαι τὴν γῆν»</b> — “and the five men who had gone to spy out the land went up.” The Hebrew verse says much more: the five men “entered there, took the graven image and the ephod and the teraphim and the molten image, while the priest stood at the entrance of the gate, and the six hundred men girded with weapons of war” — <b>בָּאוּ שָׁמָה לָקְחוּ אֶת הַפֶּסֶל וְאֶת הָאֵפוֹד וְאֶת הַתְּרָפִים וְאֶת הַמַּסֵּכָה וְהַכֹּהֵן נִצָּב פֶּתַח הַשַּׁעַר וְשֵׁשׁ מֵאוֹת הָאִישׁ הֶחָגוּר כְּלֵי הַמִּלְחָמָה</b>. The fuller text of Codex A / the Antiochian recension carries all of it here: <b>«ἐπελθόντες ἐκεῖ ἔλαβον τὸ γλυπτὸν καὶ τὸ εφουδ καὶ τὸ θεραφιν καὶ τὸ χωνευτόν καὶ ὁ ἱερεὺς ἐστηλωμένος παρὰ τῇ θύρᾳ τοῦ πυλῶνος καὶ οἱ ἑξακόσιοι ἄνδρες οἱ περιεζωσμένοι σκεύη πολεμικά»</b>.</p><p>B defers the theft of Micah’s shrine objects to its 18:18 (<b>«καὶ εἰσῆλθον εἰς οἶκον Μιχαια ... καὶ ἔλαβον τὸ γλυπτὸν καὶ τὸ εφωδ καὶ τὸ θεραφιν καὶ τὸ χωνευτόν»</b>) and keeps the six hundred armed men at 18:16 only. So in B the raid on the sanctuary happens one step later and the priest “standing by the door of the gate” is missing; in A — and already in the Hebrew — the priest is caught at the gate while the shrine is emptied.</p>"
+  },
+  {
+   "c": 18,
+   "v": 30,
+   "id": "V1",
+   "note": "<p>The genealogy of Jonathan the priest of Dan is textually loaded. Codex B, the text translated here, reads <b>«Ιωναθαμ υἱὸς Γηρσομ υἱὸς Μανασση αὐτὸς καὶ οἱ υἱοὶ αὐτοῦ ἦσαν ἱερεῖς τῇ φυλῇ Δαν ἕως ἡμέρας ἀποικίας τῆς γῆς»</b> — “Jonath(a)m son of Gershom son of <i>Manasseh</i>.” The text of Codex A / the Antiochian recension says <b>«Ιωναθαν υἱὸς Γηρσωμ υἱοῦ Μωυσῆ»</b> — “Jonathan son of Gershom son of <i>Moses</i>.” The Hebrew carries the same secret in its own writing: the consonantal text reads “son of Gershom son of <i>Moses</i>” (משה) with a suspended letter נ placed above the name, which the Masoretic pointing vocalizes as <b>מְנַשֶּׁה</b>, “Manasseh” — <b>וִיהוֹנָתָן בֶּן גֵּרְשֹׁם בֶּן מְנַשֶּׁה</b> in the printed text.</p><p>The suspended nun is a famous Masoretic device: the tradition knew that Jonathan was a descendant of Moses, and inserted the letter נ to convert the patronymic into “Manasseh” — distancing Moses’ grandson from the idolatrous Dan shrine while leaving the true reading visible on the page. Codex B accepts the converted “Manasseh”; Codex A preserves the exposed “Moses.” The variant decides whether the apostate priest of Dan is a Levite of obscure stock or Moses’ own descendant — and here the Hebrew scribes and the Greek recensions point different ways.</p>"
+  },
+  {
+   "c": 20,
+   "v": 27,
+   "id": "V1",
+   "note": "<p>MT reads: “and the Israelites inquired of the LORD — for there was the ark of the covenant of God in those days” — <b>וַיִּשְׁאֲלוּ בְנֵי יִשְׂרָאֵל בַּיהוָה וְשָׁם אֲרוֹן בְּרִית הָאֱלֹהִים בַּיָּמִים הָהֵם</b>. The B text translated here reduces the verse to the parenthesis alone: <b>«ὅτι ἐκεῖ κιβωτὸς διαθήκης κυρίου τοῦ θεοῦ»</b> — “for there (was) the ark of the covenant of the Lord God” — with no inquiry at all. In B the asking of the Lord appears only a verse later, at 20:28 (<b>«καὶ ἐπηρώτησαν οἱ υἱοὶ Ισραηλ ἐν κυρίῳ λέγοντες εἰ προσθῶμεν ἔτι ἐξελθεῖν εἰς παράταξιν»</b>), joined to Phinehas standing before the ark. Codex A with the Antiochian recension keeps the Hebrew order: <b>«καὶ ἐπηρώτησαν οἱ υἱοὶ Ισραηλ ἐν κυρίῳ καὶ ἐκεῖ ἡ κιβωτὸς διαθήκης κυρίου ἐν ταῖς ἡμέραις ἐκείναις»</b>.</p><p>In the fuller tradition the sequence is: they ask, and the answer comes through Phinehas; in B, the question and the oracle are compressed into the following verse. The variant is a small but telling instance of the B text dropping a clause that the A recension and the Hebrew both carry — and of the oracle’s placement shifting within the narrative.</p>"
+  }
+ ]
+}

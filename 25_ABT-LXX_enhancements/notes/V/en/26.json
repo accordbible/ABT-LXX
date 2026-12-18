@@ -1,0 +1,35 @@
+{
+ "book": 26,
+ "notes": [
+  {
+   "c": 25,
+   "v": 5,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel):</b> <i>καὶ δώσω τὴν πόλιν τοῦ Αμμων ... καὶ ἐπιγνώσεσθε διότι ἐγὼ κύριος</i> - \"I will give the city of Ammon for a camp of camels ... and you shall <b>recognize</b> that I am the Lord.\" In the Marvel Greek the whole of chapter 25 uses <i>ἐπιγινώσκω</i> (\"recognize, acknowledge\") in its recognition formula - at 25:5, 7, 11, 14 and 17 - and it reads <i>διότι</i> (\"that\") at 25:5, 7, 11 and 17.</p><p>The ancient papyrus <b>P967</b>, the great pre-hexaplaric witness to Ezekiel (preserved for this chapter in the Cologne sections, which Ziegler did not have at hand for his 1952 edition), reads otherwise: it has the simple <i>γινώσκω</i> (\"know\") in all five verses of the chapter, and <i>ὅτι</i> where Rahlfs prints διότι (Lust). His point is that with the papyrus in view, neat arguments built on this verb choice collapse: \"know\" versus \"acknowledge\" follows context rather than a different translator's hand (Israel knew the Lord but failed to acknowledge him; the nations must still acquire the knowledge), and the particle preference is largely a matter of scribal habit.</p><p><b>MT</b> reads <b>וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃</b> - \"and you shall <i>know</i> that I am the LORD\" - consistently, with no \"recognize\" nuance. The variant is small, but it is a case where the oldest Greek witness changes what readers infer about the translator and his Vorlage.</p>"
+  },
+  {
+   "c": 26,
+   "v": 6,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel):</b> <i>καὶ γνώσονται ὅτι ἐγὼ κύριος</i> - \"and they shall know that I <b>the</b> Lord\" - the recognition formula without the verb \"am\". The Marvel Greek follows Codex Vaticanus and Ziegler's Göttingen edition, which omit the auxiliary εἰμί here. <b>P967</b>, the second-century Egyptian papyrus, <b>preserves the εἰμί</b> (\"I am\") at this verse, supported in that reading by the Alexandrian group of manuscripts, including Codex Alexandrinus (Lust). <b>MT</b> reads <b>וְיָדְע֖וּ כִּי־אֲנִ֥י יְהוָֽה׃</b> - \"and they shall know that I AM the LORD.\"</p><p>The omission of the auxiliary εἰμί in Ezekiel 1-25 (against its consistent insertion in chapters 26-39) had been used by Thackeray as an argument for different translators in different parts of the book. The old papyrus shows that the omission was not systematic even within the early chapters, since P967 keeps the εἰμί here. A small variance - but one that touches the \"know that I am the Lord\" formula, the backbone of Ezekiel's theology, and shows the mainstream Greek tradition at this point to be slightly more Hebraising than the Old Greek.</p>"
+  },
+  {
+   "c": 32,
+   "v": 25,
+   "id": "V1",
+   "note": "<p>Marvel / Rahlfs keeps the verse, but in the most contracted form imaginable: <i>ἐν μέσῳ τραυματιῶν</i> - \"in the midst of the wounded\" - nothing more. That is already a contraction of <b>MT</b>, which opens the verse <b>בְּתֹ֣וךְ חֲ֠לָלִים נָתְנ֨וּ מִשְׁכָּ֥ב לָהּ֙</b> - \"in the midst of the slain they made a bed for her...\" - and goes on to describe her grave encircled by all her multitude. The section Ezekiel 32:24-26 (Egypt, Elam, Meshech and Tubal among the uncircumcised slain in Sheol) is materially shortened in the mainstream Greek.</p><p>The oldest Greek witness goes much further: <b>P967 lacks 32:25-26 altogether</b> - one of its three documented minuses against the mainstream Greek (with 12:26-28 and the large block 36:23c-38). Lust's case study of the papyrus argues that these verses are themselves modified variants of verse 24 (inserting Meshech and Tubal), that omission by parablepsis is possible - the minus is bracketed by repeated phrases - but that a shorter parent text is the better explanation; in his view the longer Greek of the mainstream manuscripts, like the longer Hebrew, is secondary. So the mainstream Greek transmits the verses (in contracted form), while the second-century papyrus witnesses a shorter textual edition that omits them entirely.</p>"
+  },
+  {
+   "c": 33,
+   "v": 12,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel):</b> the verse opens directly with the command - <i>εἰπὸν πρὸς τοὺς υἱοὺς τοῦ λαοῦ σου</i> (\"say to the sons of your people: the righteousness of the righteous...\"). <b>MT</b> opens with the address <b>וְאַתָּ֣ה בֶן־אָדָ֗ם</b> - \"and you, son of man\". The vast majority of Greek witnesses have the address too, agreeing with the Hebrew; but it is absent from Codex Vaticanus, from P967, from the Coptic version, and from two Alexandrian manuscripts (239 and 306). Ziegler prints the shorter text, and the old papyrus confirms that the Old Greek began this verse without the son-of-man address (van Rooy).</p><p>The variant is a small slice of a larger pattern: P967's Ezekiel makes it clear that even before the Hexapla the Greek text was being aligned toward the Hebrew, and verse-initial addresses of the \"and you, son of man\" type were exactly the kind of place where such alignment happened. Here the alignment has been carried out in most Greek copies, while the papyrus preserves the translator's briefer opening.</p>"
+  },
+  {
+   "c": 33,
+   "v": 15,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel, Ziegler's text):</b> <i>καὶ ἐνεχύρασμα ἀποδῷ καὶ ἅρπαγμα ἀποτείσῃ ἐν προστάγμασιν ζωῆς διαπορεύηται τοῦ μὴ ποιῆσαι ἄδικον</i> - \"and shall give back his pledge, and restore the spoil; he shall walk in the statutes of life, so as not to do injustice.\" The old witnesses read these small points differently: <b>P967</b> has the masculine <i>ἐνεχυρασμόν</i> (with the Lucianic manuscripts; the neuter ἐνεχύρασμα of Ziegler's text occurs in the Old Greek only at Exodus 22:26, while chapter 18 of Ezekiel uses the masculine - the gender evidently follows the parallels in Ezekiel 18); optative <i>ἀποδοι</i> agreeing with Codex Vaticanus, and <i>ἀποτείσει</i> with Codex Alexandrinus, the Lucianic recension and the Catenae, where Ziegler prints subjunctives; and the singular <i>προστάγματι</i> (\"in a statute\"), carried by P967 and by the Alexandrian, Lucianic and Catenae groups, where Ziegler prints the plural προστάγμασι(ν) that matches the Hebrew plural.</p><p>None of this touches the Hebrew Vorlage; it is Greek-internal variation (verbal moods, noun genders, singular versus plural). But the pattern matters: the two oldest witnesses, Codex Vaticanus and P967, repeatedly agree against Ziegler's reconstruction at junctures like these, and van Rooy argues some of Ziegler's choices must be revisited. At this clause the papyrus may well preserve the translator's own grammar where the printed edition has normalized it.</p>"
+  }
+ ]
+}

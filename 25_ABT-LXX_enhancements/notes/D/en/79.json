@@ -1,0 +1,17 @@
+{
+ "book": 79,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none — the Letter of Jeremiah is in no Hebrew canon and no Hebrew Vorlage survives; the MT contains nothing corresponding to its 72 verses. LXX main opens: “Διὰ τὰς ἁμαρτίας ἃς ἡμαρτήκατε ἐναντίον τοῦ Θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσορ βασιλέως τῶν Βαβυλωνίων”. In the Greek tradition the Letter travels as chapter 6 of Baruch (the Latin canon likewise, Baruch 6), while this edition presents it as an independent book — so the note-worthy fact for D-type comparison is precisely the Greek-only transmission and its attachment history: every verse of the book lacks an MT row, and its canonical placement, not its wording, is where the Hebrew tradition could even be invoked.</p>"
+  },
+  {
+   "c": 1,
+   "v": 9,
+   "id": "D2",
+   "note": "<p><i>MT</i>: none — the Letter of Jeremiah stands in no Hebrew canon; the nearest Hebrew-canon relative is the idol satire of Jeremiah 10, whose logic this verse transforms. LXX main: <b>ἔστι δὲ καὶ ὅτε ὑφαιρούμενοι οἱ ἱερεῖς ἀπὸ τῶν θεῶν αὐτῶν χρυσίον καὶ ἀργύριον εἰς ἑαυτοὺς καταναλώσουσιν δώσουσιν δὲ ἀπ᾿ αὐτῶν καὶ ταῖς ἐπὶ τοῦ τέγους πόρναις.</b> (27 tokens). The canonical satire is theological: Jeremiah 10:14, <i>MT</i>: כִּ֛י שֶׁ֥קֶר נִסְכֹּ֖ו וְ לֹא ר֥וּחַ בָּֽם — “for their image is falsehood and there is no breath in them” (Hebrew copied exactly from the Marvel-numbered morphology table, book 24; the LXX chapter coincides here), echoed in Greek: <b>ἐμωράνθη πᾶς ἄνθρωπος ἀπὸ γνώσεως, κατῃσχύνθη πᾶς χρυσοχόος ἐπὶ τοῖς γλυπτοῖς,</b> (Jeremiah 10:14, this edition book 24; cross-book citation). The Letter keeps the target — the breathless gods — but changes the ammunition from doctrine to scandal: the priests strip gold and silver from their own temple idols, consume it (καταναλώσουσιν) and hand part of it to the rooftop prostitutes, the very rooftops where the Hebrew canon locates apostate worship (Jeremiah 19:13 and 32:29, prose). Idols that cannot breathe are served by men who can — and do so badly.</p><p>Why this Greek form: the whole work is framed as prophecy (cf. the D note at 1:1), so the accusations come in the prophetic future — καταναλώσουσιν, δώσουσιν (“they will consume … they will give”) — the idiom of exilic warning, even though the satire's content is timeless. Vorlage: none survives; transmission runs wholly through the Greek, which also knew a shorter and a longer form of the Letter. Reception: the Letter travelled as Baruch's sixth chapter in Codex Vaticanus and in the Latin canon (Baruch 6), so Western tradition met this expose as part of Baruch's book, while this edition prints it separately (cf. the D note at 1:1); the New Testament never cites it, but its idiom of gold-clad lifeless gods belongs to the same stream as Wisdom of Solomon 13–14. Modern analogy: the pivot is like updating an old editorial with new evidence — Jeremiah makes his case in 17 Hebrew tokens about falsehood and breath (20 tokens in the Greek echo), while this Letter verse spends 27 Greek tokens, none repeating the Hebrew wording, to add temple ledgers and rooftop brothels to the argument; the target is unchanged, the evidence base is entirely new.</p>"
+  }
+ ]
+}

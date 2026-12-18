@@ -1,0 +1,131 @@
+{
+ "book": 5,
+ "notes": [
+  {
+   "c": 6,
+   "v": 4,
+   "id": "X1",
+   "note": "<p>Verbal quotation in Mark 12:29: 'Ἄκουε, Ἰσραήλ, κύριος ὁ θεὸς ἡμῶν, κύριος εἷς ἐστιν' (Hear, Israel; the Lord our God is one Lord). Jesus cites this Shema opening in the LXX wording as the basis of the greatest commandment that follows (Deut 6:5).</p>"
+  },
+  {
+   "c": 6,
+   "v": 5,
+   "id": "X1",
+   "note": "<p>Quoted in the greatest-commandment debate: Mark 12:30 reproduces this LXX wording, ἐξ ὅλης τῆς καρδίας... καὶ ἐξ ὅλης τῆς δυνάμεώς σου (heart, soul and strength); Matt 22:37 and Luke 10:27 quote the same command and add 'with all your mind' (διανοία), a term absent from the LXX of this verse.</p>"
+  },
+  {
+   "c": 6,
+   "v": 13,
+   "id": "X1",
+   "note": "<p>Jesus' reply to the devil, 'Γέγραπται· Κύριον τὸν Θεόν σου προσκυνήσεις, καὶ αὐτῷ μόνῳ λατρεύσεις' (you shall worship the Lord your God, and him only shall you serve; Matt 4:10 // Luke 4:8), is drawn from the LXX of this verse, repeated at 10:20; the main Greek text reads φοβήσῃ (fear), so the NT follows the variant with 'worship'.</p>"
+  },
+  {
+   "c": 6,
+   "v": 16,
+   "id": "X1",
+   "note": "<p>Direct quotation in Matt 4:7 and Luke 4:12: 'Οὐκ ἐκπειράσεις Κύριον τὸν Θεόν σου' (you shall not test the Lord your God) follows the LXX rendering of the Hebrew idea of putting God to the proof. Paul echoes the same command against Corinth: 'μηδὲ ἐκπειράζωμεν τὸν Χριστόν' (let us not test Christ, 1 Cor 10:9).</p>"
+  },
+  {
+   "c": 8,
+   "v": 3,
+   "id": "X1",
+   "note": "<p>Direct quotation in Matt 4:4 and Luke 4:4, the first wilderness temptation: 'Οὐκ ἐπ᾽ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος' (man shall not live by bread alone). The NT keeps the LXX wording, ἐπὶ παντὶ ῥήματι τῷ ἐκπορευομένῳ διὰ στόματος θεοῦ (every word that proceeds through the mouth of God), where the Hebrew reads 'from the mouth of the LORD'.</p>"
+  },
+  {
+   "c": 5,
+   "v": 16,
+   "id": "X1",
+   "note": "<p>Eph 6:2-3 cites the fifth commandment and quotes its LXX promise, Ἵνα εὖ σοι γένηται... μακροχρόνιος ἐπὶ τῆς γῆς (that it may go well with you, and that you may be long-lived on the earth), following this Greek rendering; Paul then calls the command 'first with a promise'.</p>"
+  },
+  {
+   "c": 19,
+   "v": 15,
+   "id": "X1",
+   "note": "<p>Direct quotation in 2 Cor 13:1: 'Ἐπὶ στόματος δύο μαρτύρων καὶ τριῶν σταθήσεται πᾶν ῥῆμα' (by the mouth of two or three witnesses every word shall be confirmed), reproducing the LXX, where the Hebrew says 'the matter shall be established'. Matt 18:16 applies the same rule to a dispute with a brother.</p>"
+  },
+  {
+   "c": 32,
+   "v": 21,
+   "id": "X1",
+   "note": "<p>Direct quotation in Rom 10:19: Moses' threat, 'Ἐγὼ παραζηλώσω ὑμᾶς ἐπ᾽ οὐκ ἔθνει, ἐπ᾽ ἔθνει ἀσυνέτῳ παροργιῶ ὑμᾶς' (I will provoke you to jealousy by a foolish nation), follows the LXX and becomes Paul's proof that Gentile salvation now stirs Israel to jealousy (cf. Rom 11:11, παραζηλῶσαι).</p>"
+  },
+  {
+   "c": 32,
+   "v": 43,
+   "id": "X1",
+   "note": "<p>Direct quotation twice from the LXX: Rom 15:10, 'Εὐφράνθητε ἔθνη μετὰ τοῦ λαοῦ αὐτοῦ' (rejoice, you nations, with his people), in Paul's chain of texts for the Gentiles; and Heb 1:6, 'προσκυνησάτωσαν αὐτῷ πάντες ἄγγελοι Θεοῦ' (let all the angels worship him). The Hebrew text lacks this closing line, so the NT follows the Greek form.</p>"
+  },
+  {
+   "c": 25,
+   "v": 4,
+   "id": "X1",
+   "note": "<p>Direct quotation in 1 Cor 9:9 and 1 Tim 5:18, where Paul applies the law 'Οὐ φιμώσεις βοῦν ἀλοῶντα' (you shall not muzzle the ox while it treads out the grain) to providing for Christian workers. First Timothy reproduces this LXX order; most Greek witnesses of 1 Corinthians read the variant κημώσεις.</p>"
+  },
+  {
+   "c": 4,
+   "v": 11,
+   "id": "X1",
+   "note": "<p>Allusion in Heb 12:18, which re-creates this theophany while contrasting Sinai with Zion: the assembly came to 'ψηλαφωμένῳ καὶ κεκαυμένῳ πυρὶ καὶ γνόφῳ καὶ ζόφῳ καὶ θυέλλῃ' (something touchable, blazing fire, gloom, darkness, tempest), drawing on the LXX terms γνόφος (gloom) and θύελλα (tempest) in this verse.</p>"
+  },
+  {
+   "c": 9,
+   "v": 3,
+   "id": "X1",
+   "note": "<p>Direct quotation in Heb 12:29: 'καὶ γὰρ ὁ Θεὸς ἡμῶν πῦρ καταναλίσκον' (our God is a consuming fire) reproduces the LXX phrase of this verse — the Lord goes before Israel as a consuming fire — also used at Deut 4:24, closing Hebrews' Sinai-and-Zion contrast with its warning.</p>"
+  },
+  {
+   "c": 18,
+   "v": 15,
+   "id": "X1",
+   "note": "<p>Direct quotation in Acts 3:22, where Peter identifies the risen Jesus as the prophet like Moses: 'Προφήτην ὑμῖν ἀναστήσει κύριος ὁ θεὸς ὑμῶν ἐκ τῶν ἀδελφῶν ὑμῶν ὡς ἐμέ... αὐτοῦ ἀκούσεσθε'. Stephen repeats the quotation in Acts 7:37; both connect it with the warning of 18:19 against refusing to listen.</p>"
+  },
+  {
+   "c": 18,
+   "v": 19,
+   "id": "X1",
+   "note": "<p>Adapted in Acts 3:23: 'ἔσται δὲ πᾶσα ψυχὴ ἥτις ἐὰν μὴ ἀκούσῃ τοῦ προφήτου ἐκείνου, ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ' (every soul that will not hear that prophet shall be destroyed from among the people) keeps the LXX opening of this verse, while taking 'shall be destroyed from the people' from the parallel threat of Lev 23:29 LXX.</p>"
+  },
+  {
+   "c": 21,
+   "v": 23,
+   "id": "X1",
+   "note": "<p>Direct quotation in Gal 3:13: 'ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου' (cursed is everyone who hangs on a tree) follows the LXX κρέμασθαι and ξύλον. Paul transfers this law of the hanged body to crucifixion: Christ 'becoming a curse for us' bore the covenant curse on the 'tree' to redeem those under the law.</p>"
+  },
+  {
+   "c": 27,
+   "v": 26,
+   "id": "X1",
+   "note": "<p>Direct quotation in Gal 3:10: 'ἐπικατάρατος πᾶς ὅσος οὐ μὲν ἐμμένει τοῖς ῥήμασιν τοῦ νόμου τούτου τοῦ ποιῆσαι αὐτά'. The NT follows the LXX, which renders the Hebrew 'does not confirm (qwm) the words' as 'does not abide in (ἐμμενεῖ) the words'; Paul's form has ῥήμασιν where the main Greek text reads ἐν πᾶσιν τοῖς λόγοις.</p>"
+  },
+  {
+   "c": 30,
+   "v": 12,
+   "id": "X1",
+   "note": "<p>Rom 10:6 quotes this rhetorical question as the voice of faith: 'Μὴ εἴπῃς ἐν τῇ καρδίᾳ σου· Τίς ἀναβήσεται εἰς τὸν οὐρανόν;' (who shall ascend into heaven?), following the LXX; Paul's gloss (τοῦτ᾽ ἔστιν Χριστὸν καταγαγεῖν) reads it as proof that the word need not be fetched down from heaven.</p>"
+  },
+  {
+   "c": 30,
+   "v": 13,
+   "id": "X1",
+   "note": "<p>Rom 10:7 re-uses this question in parallel: 'Τίς καταβήσεται εἰς τὴν ἄβυσσον;' (who shall descend into the abyss?), replacing the LXX's 'who shall cross the sea' (τίς διαπεράσει... τὸ πέραν τῆς θαλάσσης). Paul re-reads the verse as pointing to the Christ who has already come up from the dead.</p>"
+  },
+  {
+   "c": 30,
+   "v": 14,
+   "id": "X1",
+   "note": "<p>Direct quotation in Rom 10:8: 'ἐγγύς σου τὸ ῥῆμά ἐστιν, ἐν τῷ στόματί σου καὶ ἐν τῇ καρδίᾳ σου' (the word is very near you, in your mouth and in your heart) follows the LXX, omitting the final clause 'and in your hands, to do it'; Paul applies the nearness of the word to the message of faith he preaches.</p>"
+  },
+  {
+   "c": 32,
+   "v": 35,
+   "id": "X1",
+   "note": "<p>Behind Rom 12:19 and Heb 10:30: 'Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω' (vengeance is mine, I will repay). The verb ἀνταποδώσω is this LXX line's own word (ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω), while the 'vengeance is mine' frame renders the Hebrew directly, since the main Greek text lacks that opening formula.</p>"
+  },
+  {
+   "c": 32,
+   "v": 36,
+   "id": "X1",
+   "note": "<p>Direct quotation in Heb 10:30: 'κρίνα κύριος τὸν λαὸν αὐτοῦ' (the Lord shall judge his people), reproducing this LXX line κρινεῖ κύριος τὸν λαὸν αὐτοῦ; paired with the threat of Deut 32:35, it warns that the Song of Moses' judgment stands over covenant-breakers, even while the Lord relents towards his servants.</p>"
+  }
+ ]
+}

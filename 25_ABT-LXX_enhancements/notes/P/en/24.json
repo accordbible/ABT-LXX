@@ -1,0 +1,35 @@
+{
+  "book": 24,
+  "notes": [
+    {
+      "c": 1,
+      "v": 1,
+      "id": "P1",
+      "note": "<p>The Septuagint opens <b>τὸ ῥῆμα τοῦ θεοῦ ὃ ἐγένετο ἐπὶ Ιερεμιαν τὸν τοῦ Χελκιου, ἐκ τῶν ἱερέων, ὃς κατῴκει ἐν Αναθωθ ἐν γῇ Βενιαμιν</b>, and at 24:1:2 dates the word of God to him <b>ἐν ταῖς ἡμέραις Ιωσια υἱοῦ Αμως βασιλέως Ιουδα, ἔτους τρισκαιδεκάτου ἐν τῇ βασιλείᾳ αὐτοῦ</b>. This whole book follows the Septuagint's own order: the sections the Hebrew text arranges MT-style as chs 25-52 are redistributed, so that the passages the church reads as 'Jeremiah' are at different Marvel chapter-numbers (the new-covenant oracle of MT 31:31-34, for instance, stands here at Marvel 38:31). Jerome states the difference plainly in the preface to his <i>Commentarius in Hieremiam</i>: he had rendered the prophet from the Hebrew according to the <i>hebraica veritas</i>, which is both longer than the Septuagint's and set in a different order, while freely acknowledging that the Septuagint's Jeremiah is the version the Greek churches actually read — a shorter text by roughly an eighth, as he computes. Origen, for his part, preached extensively on the Greek text: his homilies on Jeremiah survive in Greek (a substantial series, edited from the manuscripts), and they are patristic exegesis of precisely this LXX wording.</p>"
+    },
+    {
+      "c": 1,
+      "v": 5,
+      "id": "P2",
+      "note": "<p>Origen's opening homilies on Jeremiah are built on this verse: <b>πρὸ τοῦ με πλάσαι σε ἐν κοιλίᾳ ἐπίσταμαί σε, καὶ πρὸ τοῦ σε ἐξελθεῖν ἐκ μήτρας ἡγίακά σε, προφήτην εἰς ἔθνη τέθεικά σε</b>. The Greek reads 'before I formed you in the womb I <i>knew</i> you, and before you came out of the womb I <i>sanctified</i> you', and Origen presses the before-forming sanctification as the prophet's own confession that the consecration antedates his embodied life: the soul appointed to the prophetic office was known and set apart before it took flesh, a reading that carries Origen's wider doctrine of the soul's pre-temporal relation to God. He also takes the last clause — <i>προφήτην εἰς ἔθνη τέθεικά σε</i>, 'a prophet to the nations' — as the description of the preaching office transposed into the church: one who speaks for God to the peoples, the very office he assigns to the Christian teacher in his homilies. The verse was also cited early against those who denied the unborn their status.</p>"
+    },
+    {
+      "c": 12,
+      "v": 1,
+      "id": "P3",
+      "note": "<p>The LXX reads <b>δίκαιος εἶ, κύριε, ὅτι ἀπολογήσομαι πρὸς σέ· πλὴν κρίματα λαλήσω πρὸς σέ. τί ὅτι ὁδὸς ἀσεβῶν εὐοδοῦται; εὐθήνησαν πάντες οἱ ἀθετοῦντες ἀθετήματα;</b> — 'just are you, Lord, that I would plead with you; yet let me speak judgments with you: why is the way of the ungodly made prosperous?' Origen took this verse up in his homilies on Jeremiah as the prophet's model of honest prayer: the prophet does not accuse God but brings the case — the prosperity of the wicked is the hardest judgment-question open to the believer, and Jeremiah is the pattern of bringing it <i>to</i> God rather than against him. The homily on this chapter treats the <i>εὐοδοῦται</i> (made prosperous) ironically, the way faring well being the way perishing, and turns the prophet's complaint into a lesson about judging the ways of God before their end. It is one of the classic patristic treatments of the problem of the prospering wicked, worked out on the Greek wording.</p>"
+    },
+    {
+      "c": 23,
+      "v": 5,
+      "id": "P4",
+      "note": "<p><b>ἰδοὺ ἡμέραι ἔρχονται, λέγει κύριος, καὶ ἀναστήσω τῷ Δαυιδ ἀνατολὴν δικαίαν, καὶ βασιλεύσει βασιλεὺς καὶ συνήσει καὶ ποιήσει κρίμα καὶ δικαιοσύνην ἐπὶ τῆς γῆς</b>. Jerome's <i>Commentarius in Hieremiam</i> expounds the 'rising' (<i>ἀνατολή</i>, the orient) for the Christ, the sun of righteousness that God raises from David's house to execute justice and judgment on the earth; the LXX's rendering, in which the shoot is called an 'east' or 'rising', fed the fathers' sun-imagery for the incarnate Word. The name given him at 23:6 in this text — <b>καὶ τοῦτο τὸ ὄνομα αὐτοῦ ὃ καλέσει αὐτὸν κύριος Ιωσεδεκ</b>, the LXX's transliteration of 'the Lord our righteousness' — Jerome reads in his commentary as the righteousness not of the Christ only but of his people in him, so that the shoot raised to David is the Church's justification. Tertullian cites this oracle among the promises that the Christ comes of David's root before the temple's restoration, in the anti-Jewish apologetic (<i>Adversus Judaeos</i>).</p>"
+    },
+    {
+      "c": 38,
+      "v": 31,
+      "id": "P5",
+      "note": "<p>In this LXX arrangement the oracle stands here (MT Jer 31:31-34): <b>ἰδοὺ ἡμέραι ἔρχονται, φησὶν κύριος, καὶ διαθήσομαι τῷ οἴκῳ Ισραηλ καὶ τῷ οἴκῳ Ιουδα διαθήκην καινήν</b>, with 38:33's inner writing, <b>διδοὺς δώσω νόμους μου εἰς τὴν διάνοιαν αὐτῶν, καὶ ἐπὶ καρδίας αὐτῶν γράψω αὐτούς</b>. Irenaeus (<i>Contra Haereses</i> 4.9 and 4.13) uses this passage as a main proof against the Jews that the old covenant's times ran out and a new one was foretold for the same God's people: the promise says the Lord will 'complete' (the LXX's future of <i>διατίθημι</i> carries renewal, as Irenaeus reads it) not abolish, and the two testaments belong to one and the same house-building God. The Greek wording of 38:33 — laws into the <i>διάνοια</i> and writing on the hearts — is what the fathers took as the definition of the new covenant's inwardness: not tablets, but the mind and heart inscribed, and the passage was read with the Spirit's working in view long before its citation in Hebrews (which belongs to the X-note). Jerome's commentary, treating the same oracle from the Hebrew, makes the same point about the interior newness — knowing the Lord (38:34) no longer by teaching each his neighbour but by all knowing him.</p>"
+    }
+  ]
+}

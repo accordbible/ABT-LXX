@@ -1,0 +1,17 @@
+{
+ "book": 75,
+ "notes": [
+  {
+   "c": 1,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: none — MT Daniel has twelve chapters; Susanna stands in the Greek tradition as Dan 13 and exists in two Greek forms. LXX main: the Old Greek (Chisianus-type), the markedly shorter form, which in this alignment begins at “Καὶ ἤρχοντο κρίσεις ἐξ ἄλλων πόλεων πρὸς αὐτούς”. The edition’s alternate stream (Theodotion-style text, vv 1–64, the form familiar from the canon and from most apocrypha) opens differently: “Καὶ ἦν ἀνὴρ οἰκῶν ἐν Βαβυλῶνι καὶ ὄνομα αὐτῷ Ιωακιμ”. The verse numbering is an alignment device only: large stretches of Theodotion (its vv 1–5, 8, 11, 14–18, 24–27) have no numbered Old Greek counterpart, so the two streams also tell the opening — the elders’ posts, the plotting, the bath scene and the arrest — with different blocks of text, and the Hebrew-vs-Greek question cannot even arise here because no Hebrew Vorlage exists.</p>"
+  },
+  {
+   "c": 1,
+   "v": 44,
+   "id": "D1",
+   "note": "<p>MT: none — Susanna has no Hebrew Vorlage, so the difference to flag is between the two Greek forms. LXX main (Old Greek): “Καὶ ἰδοὺ ἄγγελος κυρίου ἐκείνης ἐξαγομένης ἀπολέσθαι καὶ ἔδωκεν ὁ ἄγγελος καθὼς προσετάγη πνεῦμα συνέσεως νεωτέρῳ ὄντι Δανιηλ” — an angel of the Lord, as commanded, gives Daniel “<b>πνεῦμα συνέσεως</b>” (“a spirit of understanding”). The alternate (Theodotion-style) stream at its v 45: “Καὶ ἀπαγομένης αὐτῆς ἀπολέσθαι ἐξήγειρεν ὁ Θεὸς τὸ πνεῦμα τὸ ἅγιον παιδαρίου νεωτέρου ᾧ ὄνομα Δανιηλ” — God himself stirs <b>τὸ πνεῦμα τὸ ἅγιον</b> within a young boy. Agent and gift both differ between the streams: the Old Greek has an angel bestowing “a spirit of understanding”, Theodotion has God awakening “the Holy Spirit” in the boy Daniel — a divergence that matters theologically and that no Hebrew text arbitrates.</p>"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "book": 81,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none — although 1 Maccabees was originally composed in Hebrew, as its heavily Hebraizing translation Greek and the ancient tradition (Jerome) attest, no Hebrew Vorlage survives anywhere; the Greek is the only preserved form of the book. LXX main: “Καὶ ἐγένετο μετὰ τὸ πατάξαι Ἀλέξανδρον τὸν Φιλίππου Μακεδόνα ὃς ἐξῆλθεν ἐκ γῆς Χεττιιμ καὶ ἐπάταξεν τὸν Δαρεῖον βασιλέα Περσῶν καὶ Μήδων καὶ ἐβασίλευσεν ἀντ᾿ αὐτοῦ πρότερον ἐπὶ τὴν Ἑλλάδα”. There is also no MT book covering this period at all: the Hebrew canon closes centuries before these events, so the whole span from Alexander’s conquests to the Hasmonaean dynasty has a Greek witness only — every verse is Greek-only, and the noteworthy fact is the loss of the original rather than any verse-level difference.</p>"
+  },
+  {
+   "c": 4,
+   "v": 52,
+   "id": "D2",
+   "note": "<p><i>MT</i>: none — the Hebrew Vorlage of 1 Maccabees is attested from antiquity (the book's Hebraizing translation Greek; Jerome's preface names a Hebrew copy) but is entirely lost, so this verse's own Greek is the evidence. LXX main: <b>καὶ ὤρθρισαν τὸ πρωὶ τῇ πέμπτῃ καὶ εἰκάδι τοῦ μηνὸς τοῦ ἐνάτου οὗτος ὁ μὴν Χασελευ τοῦ ὀγδόου καὶ τεσσαρακοστοῦ καὶ ἑκατοστοῦ ἔτους.</b> (23 tokens). Three Hebraisms betray translation: ὤρθρισαν τὸ πρωὶ, the bare Semitic “they rose at morning”, which Greek historical prose would not build this way; the stacked genitive chain τοῦ μηνὸς τοῦ ἐνάτου (“of the month, the ninth”), which reproduces Hebrew date syntax word-order for word-order; and Χασελευ, the Hebrew month name Kislev (cf. Nehemiah 1:1) transliterated intact into Greek — the translator's technique of keeping proper dating terms as foreign bodies rather than converting them into Greek month names. The date itself — the 25th of Kislev, year 148 of the Seleucid era, i.e. December 164 BCE — is the earliest fixed witness to the origin of the festival of lights.</p><p>Internal cross-text dialogue: 2 Maccabees 10:5 (this edition book 82) recounts the rededication from its own Greek account — same day, same ninth month, opposite narrative style; see the D note at 2 Maccabees 10:5. Reception: John 10:22 finds Jesus walking in the temple at “the feast of the Dedication” (τὰ ἐγκαίνια, prose) — the feast founded on the date in this verse, kept from 25 Kislev for eight days ever since, in both Jewish Hanukkah and Christian memory of the event. Vorlage note: every divergence one might test against Hebrew is untestable here — the Vorlage is gone — so this D-note works from the Greek's internal evidence, exactly the situation the book's translator created. Modern analogy: writing “25 Kislev 148” instead of “December 164 BCE” is what this Greek sentence does: one token in twenty-three (over four percent of the wording) is carried over untranslated, because a covenant community's calendar is part of its identity, not a piece of data to be converted.</p>"
+  }
+ ]
+}

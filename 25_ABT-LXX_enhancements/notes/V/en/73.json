@@ -1,0 +1,23 @@
+{
+ "book": 73,
+ "notes": [
+  {
+   "c": 1,
+   "v": 2,
+   "id": "V1",
+   "note": "<p><b>Main display text (Bel LXX - the Old Greek):</b> after a heading line, <i>ἐκ προφητείας Αμβακουμ υἱοῦ Ἰησοῦ ἐκ τῆς φυλῆς Λευι.</i> — “from the prophecy of Habakkuk son of Jesus, of the tribe of Levi” — the story opens: <i>ἄνθρωπός τις ἦν ἱερεύς ᾧ ὄνομα Δανιηλ υἱὸς Αβαλ συμβιωτὴς τοῦ βασιλέως Βαβυλῶνος.</i> — “there was a <b>priest</b> whose name was <b>Daniel son of Abal</b>, companion (σύμβιοτος) of the king of the Babylonians.” <b>Alternate stream (Bel Th - the Theodotion-style text):</b> <i>καὶ ὁ βασιλεὺς Ἀστυάγης προσετέθη πρὸς τοὺς πατέρας αὐτοῦ καὶ παρέλαβεν Κῦρος ὁ Πέρσης τὴν βασιλείαν αὐτοῦ.</i> — “king <b>Astyages was gathered to his fathers, and Cyrus the Persian received his kingdom</b>; and <i>καὶ ἦν Δανιηλ συμβιωτὴς τοῦ βασιλέως καὶ ἔνδοξος ὑπὲρ πάντας τοὺς φίλους αὐτοῦ.</i> — Daniel was a companion of the king, honored <b>above all his friends</b>.”</p><p>The two streams open the same story two entirely different ways. The Old Greek gives Daniel a priestly pedigree (son of Abal) and a court post, and says nothing of any change of reign; the Theodotion-style text drops the pedigree and the priesthood, and instead supplies a royal transition — Astyages of Media succeeded by Cyrus of Persia — that sets the episode inside the Daniel narratives of the eastern court (where, in Greek Bibles, Bel and the Dragon was transmitted as Daniel 14). The edition’s Old-Greek stream, which fills 37 of the skeleton’s 42 verse numbers, is not merely a shorter copy of the other: it is a different literary presentation of Daniel’s last Babylonian trial. The heading itself (“from the prophecy of Habakkuk…”) only makes sense inside the Old-Greek stream’s arrangement, since Habakkuk appears in person later in the episode.</p>"
+  },
+  {
+   "c": 1,
+   "v": 3,
+   "id": "V1",
+   "note": "<p><b>Main text (Bel LXX):</b> the idol Bel was fed <i>ἀνηλίσκετο δὲ αὐτῷ καθ᾿ ἑκάστην ἡμέραν σεμιδάλεως ἀρτάβαι δέκα δύο καὶ πρόβατα τέσσαρα καὶ ἐλαίου μετρηταὶ ἕξ.</i> — “there was spent on him each day <b>twelve artabas of fine flour, four sheep, and six metretes of oil</b>.” <b>Alternate text (Bel Th):</b> <i>ἐδαπανῶντο εἰς αὐτὸν ἑκάστης ἡμέρας σεμιδάλεως ἀρτάβαι δώδεκα καὶ πρόβατα τεσσαράκοντα καὶ οἴνου μετρηταὶ ἕξ.</i> — “there were spent on him each day twelve artabas of fine flour, <b>forty</b> sheep, and six metretes of <b>wine</b>.”</p><p>The two Greek forms report Bel’s daily rations differently: sheep four or forty, and the liquid six metretes of <b>oil</b> (Old Greek) or of <b>wine</b> (Theodotion-style). Small numbers, but they are the whole engine of the plot — the “spending” (δαπάνη) on Bel is what the king counts, seals and investigates, and the discrepancy shows that at least one of the two streams has altered the inventory in transmission. It is exactly the kind of doublet a reader should notice when the two texts stand side by side in this edition: the episode’s comic bookkeeping is more elaborate in the Theodotion-style stream, which was the form that reached the Vulgate and the later Greek Bibles.</p>"
+  },
+  {
+   "c": 1,
+   "v": 36,
+   "id": "V1",
+   "note": "<p><b>Main text (Bel LXX):</b> the angel seizes Habakkuk “the hair of his head” and <i>τῆς κόμης αὐτοῦ τῆς κεφαλῆς ἔθηκεν αὐτὸν ἐπάνω τοῦ λάκκου τοῦ ἐν Βαβυλῶνι.</i> — “set him <b>over the den that was in Babylon</b>.” <b>Alternate text (Bel Th):</b> <i>βαστάσας τῆς κόμης τῆς κεφαλῆς αὐτοῦ ἔθηκεν αὐτὸν εἰς Βαβυλῶνα ἐπάνω τοῦ λάκκου ἐν τῷ ῥοίζῳ τοῦ πνεύματος αὐτοῦ.</i> — “taking him by the crown of his head, <b>and carrying him by the hair of his head, he set him in Babylon over the den, with the rush (ῥοῖζος) of the breath/spirit</b> — a detail the Old Greek does not have; and the Theodotion-style stream had already added at its v 33 the note that <i>ἦν Αμβακουμ ὁ προφήτης ἐν τῇ Ιουδαίᾳ</i> — “Habakkuk the prophet <b>was in Judah</b>,” making the transport a journey through the air from one country to another.</p><p>The famous ἐν τῷ ῥοίζῳ τοῦ πνεύματος — Habakkuk carried “in the rush of the wind/spirit” — is one of the wording details for which the Theodotion-style Bel has been best known from antiquity: the phrase lets the angel whisk the prophet from his field in Judah over the den in Babylon in a moment, and it became the version of the story readers knew through later Bibles and commentaries. The Old Greek is more matter-of-fact: it locates the den in Babylon and never says how fast Habakkuk arrived. The two readings also share the double naming “by the crown/hair of his head” that each stream handles a little differently — another small witness to the same episode passing through two recensions.</p>"
+  }
+ ]
+}

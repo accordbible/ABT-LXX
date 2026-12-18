@@ -1,0 +1,23 @@
+{
+ "book": 20,
+ "notes": [
+  {
+   "c": 8,
+   "v": 22,
+   "id": "V1",
+   "note": "<p><b>MT</b>: “The LORD <b>קָ֭נָנִי</b> (qanani) at the beginning of his way, before his works of old” — the verb is from the root <i>qnh</i>, “acquire / possess”, and MT’s own lexical tradition points it “The LORD <b>possessed me</b>”. <b>LXX (Rahlfs)</b>: “Κύριος <b>ἔκτισέν</b> με ἀρχὴν ὁδῶν αὐτοῦ, εἰς ἔργα αὐτοῦ” — “The Lord <b>created</b> me, as the beginning of his ways for his works”. The hexaplaric tradition gives renderings on the side of possession, not creation: Aquila and Symmachus render the Hebrew verb by words meaning “the Lord <b>possessed / acquired</b> me”, and Jerome’s Vulgate follows the Hebrew directly with <i>Dominus possedit me</i>.</p><p>The choice of verb decides the theology of the verse, and it is for this reason that Proverbs 8:22 became the single most contested Old Testament text of the patristic age: in the Arian controversy the LXX’s “The Lord <i>created</i> me” was the Arians’ chief proof-text for the creaturehood of Wisdom (Christ), while the defenders of the Son’s full deity appealed precisely to the alternative renderings — Aquila’s and Symmachus’s “possessed me” and Jerome’s <i>possedit</i> — as expressing the Hebrew more exactly. The variant is therefore not a marginal manuscript quirk but a case where the Greek textual tradition itself carried two irreconcilable exegeses of the same Hebrew word, and where the fate of the doctrine of Christ hung on which reading one followed.</p>"
+  },
+  {
+   "c": 22,
+   "v": 20,
+   "id": "V1",
+   "note": "<p><b>MT</b>: the introductory verse of the “words of the wise” collection (22:17–24:22) turns on a single disputed number-word: “Have I not written for you <b>שָׁלִישִׁ֑ים</b> in counsels and knowledge?” The form is a <i>sh-l-sh</i> derivative whose sense was already uncertain: the scholarly tradition commonly reads it as the numeral “<b>thirty</b>” — the basis for counting the sayings that follow as a set of thirty, in deliberate analogy with the Egyptian Instruction of Amenemope and its “thirty chapters” — while other understandings (“threefold”; the DB’s own lexical gloss is “adjutant”/“officer”) have also been defended. <b>LXX (Rahlfs)</b>: “καὶ σὺ δὲ ἀπόγραψαι αὐτὰ σεαυτῷ <b>τρισσῶς</b> εἰς βουλὴν καὶ γνῶσιν ἐπὶ τὸ πλάτος τῆς καρδίας σου” — “and you, write them down for yourself <b>threefold</b>, for counsel and knowledge, on the breadth of your heart”.</p><p>The Greek reading is itself an attested ancient variant interpretation of the Hebrew word: along with Jerome’s Vulgate (<i>tria</i>, “three(things)”), it testifies that a Greek-speaking exegetical tradition took the word as “threefold / thrice-repeated” rather than as the numeral “thirty”. The difference is not trivial: on the “thirty” reading the verse is a literary title counting a collection; on the Greek tradition’s reading it is an instruction about repeated copying and memorization. The old Greek thus preserves the state of the question before the modern “thirty sayings” hypothesis existed.</p>"
+  },
+  {
+   "c": 30,
+   "v": 19,
+   "id": "V1",
+   "note": "<p><b>MT</b>: the fourth of the four things too wonderful to know — “and the way of a man <b>בְּ עַלְמָֽה</b> (be-almah)” — traditionally understood, “the way of a man <b>with a maiden</b>”. <b>LXX (Rahlfs)</b>: “καὶ ὁδοὺς ἀνδρὸς <b>ἐν νεότητι</b>” — “and the ways of a man <b>in his youth</b>”. <b>Vulgate</b>: “et viam viri <i>in adolescentia</i>” — exactly the Greek reading, not the conventional Hebrew one.</p><p>Two ancient traditions thus read the ambiguous Hebrew בעלמה differently: the Greek (and Jerome with it) construes the word as a noun phrase of time, “in the prime of youth” (root <i>‘lm</i>, “to be young / to be concealed”), while the received pointing makes the enigma erotic (“a man with a young woman”). Since the whole point of the saying is that this fourth “way” cannot be traced, the variant decides what is untraceable: the mystery of youthful ardour, or the mystery of the union of man and maiden. The Greek–Jerome witness is substantive evidence that the Hebrew word was capable of the other construal in antiquity.</p>"
+  }
+ ]
+}

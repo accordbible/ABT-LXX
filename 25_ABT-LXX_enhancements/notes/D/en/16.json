@@ -1,0 +1,89 @@
+{
+ "book": 16,
+ "notes": [
+  {
+   "c": 3,
+   "v": 14,
+   "id": "D1",
+   "note": "<p><i>MT</i>: at the Dung Gate, “Malchiah son of Rechab, ruler of the district of Beth-haccherem, <b>he himself repaired it</b> (ה֣וּא יִבְנֶ֔נּוּ)”. <b>LXX</b>: “Μελχια υἱὸς Ρηχαβ … <b>αὐτὸς καὶ οἱ υἱοὶ αὐτοῦ καὶ ἐσκέπασαν αὐτὴν</b>” — <i>he and his sons covered/roofed it</i>. The Greek adds explicitly that his sons joined the work and shifts the verb from “built/repaired” to “covered (roofed)” — apparently from a different Hebrew Vorlage.</p>"
+  },
+  {
+   "c": 3,
+   "v": 15,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the Fountain Gate itself is repaired by “<b>Shallun son of Col-hozeh, ruler of the district of Mizpah</b> — he built it and roofed it, and set its doors, bolts and bars; <i>and also</i> the wall of the pool of Shelach, by the garden of the king…”. <b>LXX</b>: the Greek verse begins straightway with only that appended wall-work: “καὶ τὸ τεῖχος κολυμβήθρας τῶν κωδίων τῇ κουρᾷ τοῦ βασιλέως καὶ ἕως τῶν κλιμάκων τῶν καταβαινουσῶν ἀπὸ πόλεως Δαυιδ”. Shallun and his whole repair of the Fountain Gate are absent in the Greek — only the wall by the king's garden and the stairway down from the city of David remain.</p>"
+  },
+  {
+   "c": 4,
+   "v": 1,
+   "id": "D1",
+   "note": "<p><i>MT</i> (Neh 4:7): when Sanballat, Tobiah <b>the Arabs, the Ammonites and the Ashdodites</b> (הָאַשְׁדּוֹדִים) heard the repairs had begun, they were very angry. <b>LXX</b>: “Σαναβαλλατ καὶ Τωβια καὶ οἱ Ἄραβες καὶ οἱ Αμμανῖται … καὶ πονηρὸν αὐτοῖς ἐφάνη σφόδρα” — the Ashdodites are missing from the list of alarmed enemies, though the anger follows as in the Hebrew; the Greek leaves only four peoples.</p>"
+  },
+  {
+   "c": 4,
+   "v": 2,
+   "id": "D1",
+   "note": "<p><i>MT</i> (Neh 4:8): “All of them <b>conspired</b> (וַיִּקְשְׁרוּ) together to come and fight against Jerusalem <b>and to do him harm</b> (וְלַעֲשׂוֹת לוֹ תּוֹעָה)”. <b>LXX</b>: “καὶ συνήχθησαν πάντες ἐπὶ τὸ αὐτὸ ἐλθεῖν παρατάξασθαι ἐν Ιερουσαλημ” — <i>they all gathered to come and draw up in battle array in Jerusalem</i>. The hostile purpose clause “to do him harm” is dropped and the conspiracy is softened into an assembling — the enemy's declared intent is different in the Greek.</p>"
+  },
+  {
+   "c": 4,
+   "v": 6,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “the wall was joined together <b>to half its height</b>, and the people had a <b>mind to work</b>”. <b>LXX</b>: this spot holds different material — “καὶ ἐγένετο ὡς ἤλθοσαν οἱ Ιουδαῖοι οἱ οἰκοῦντες ἐχόμενα αὐτῶν καὶ εἴποσαν ἡμῖν <b>ἀναβαίνουσιν ἐκ πάντων τῶν τόπων ἐφ᾿ ἡμᾶς</b>” — when the Jews dwelling round about came they told us, <i>from every place they rise up against us</i> (the content of MT 4:12, but without “ten times”). So in the Greek the progress report on the half-built wall is absent; the harmonized arrangement stands in for it with the neighbours' warning.</p>"
+  },
+  {
+   "c": 4,
+   "v": 7,
+   "id": "D1",
+   "note": "<p><i>MT</i> (Neh 4:13): “I set men <b>in the lowest parts of the place behind the wall, in the open (בַּצְּחִיחִים) places</b>”. <b>LXX</b>: “καὶ ἔστησα εἰς τὰ κατώτατα τοῦ τόπου κατόπισθεν τοῦ τείχους <b>ἐν τοῖς σκεπεινοῖς</b>” — <i>in the covered/sheltered places</i>. The two readings are opposite: the Hebrew stations the defenders in exposed ground before the breach; the Greek hides them under shelter, so the defensive disposition described is different — apparently a different Vorlage reading of צחיח.</p>"
+  },
+  {
+   "c": 6,
+   "v": 6,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the forged letter reads, “It was reported among the nations, <b>and Geshem says</b>: you and the Jews are planning to rebel… and you are to be their king, <b>according to these words</b>”. <b>LXX</b>: “καὶ ἦν γεγραμμένον ἐν αὐτῇ ἐν ἔθνεσιν ἠκούσθη ὅτι σὺ καὶ οἱ Ιουδαῖοι λογίζεσθε ἀποστατῆσαι … καὶ σὺ γίνῃ αὐτοῖς εἰς βασιλέα” — the charge of rebellion stands, but Geshem is not named as the informant and the closing formula “according to these words” is gone; the accusation rests on one anonymous report rather than on Geshem attesting it.</p>"
+  },
+  {
+   "c": 7,
+   "v": 19,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “sons of Bivai (בִגְוַי), <b>2,067</b>” (אַלְפַ֖יִם שִׁשִּׁ֥ים וְשִׁבְעָֽה). <b>LXX</b>: “υἱοὶ Βαγοι <b>δισχίλιοι ἑξήκοντα ἑπτά</b>” — 2,007. In this parallel census list (Neh 7, matching the Ezra 2 list), the Greek drops the “sixty” — a changed number of returnees, cf. the matching Ezra 2 entries where both texts agree.</p>"
+  },
+  {
+   "c": 7,
+   "v": 70,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “some heads of fathers gave to the work; the Tirshatha gave to the treasury <b>a thousand darics of gold, fifty basins, and 530 priestly garments</b> (שְׁלֹשִׁים וַחֲמֵשׁ מֵאוֹת)”. <b>LXX</b>: “…ἔδωκαν εἰς τὸ ἔργον τῷ Νεεμια εἰς θησαυρὸν χρυσοῦς χιλίους φιάλας πεντήκοντα καὶ χοθωνωθ τῶν ἱερέων <b>τριάκοντα</b>” — gold 1,000, bowls 50, priestly vestments only <i>30</i>. The count of garments differs by five hundred (530 vs 30); the Greek also credits the gift to the leading fathers with Nehemiah rather than to the governor alone.</p>"
+  },
+  {
+   "c": 8,
+   "v": 7,
+   "id": "D1",
+   "note": "<p><i>MT</i>: thirteen helpers read the law to the people — Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, Pelaiah — and “the <b>Levites</b> instructed the people in the law”. <b>LXX</b>: “καὶ <b>Ἰησοῦς καὶ Βαναιας καὶ Σαραβια</b> ἦσαν συνετίζοντες τὸν λαὸν εἰς τὸν νόμον καὶ ὁ λαὸς ἐν τῇ στάσει αὐτοῦ” — the Greek names only three (Jeshua, Vanaias, Sarabia) and drops both the other ten names and the Levitic identity of the instructors.</p>"
+  },
+  {
+   "c": 9,
+   "v": 3,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “they read in the book of the law of YHWH their God <b>a fourth of the day, and another fourth</b> (רְבִעִ֣ית הַיּוֹם וּרְבִעִית֙) they were confessing and worshipping”. <b>LXX</b>: “καὶ ἔστησαν ἐπὶ στάσει αὐτῶν καὶ ἀνέγνωσαν ἐν βιβλίῳ νόμου κυρίου θεοῦ αὐτῶν καὶ ἦσαν ἐξαγορεύοντες τῷ κυρίῳ καὶ προσκυνοῦντες …” — the reading and confession are kept, but the time-fractions are gone; the Greek does not say how long the assembly lasted.</p>"
+  },
+  {
+   "c": 9,
+   "v": 37,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “and <b>its abundant produce (וּתְבוּאָתָ֣הּ מַרְבָּ֗ה)</b> goes to the kings you set over us because of our sins, and they rule over our bodies”. <b>LXX</b>: the verse starts directly “τοῖς βασιλεῦσιν οἷς ἔδωκας ἐφ᾿ ἡμᾶς ἐν ἁμαρτίαις ἡμῶν …” — the clause about the land yielding its harvest to foreign kings as tribute is omitted; in the Greek the complaint is about ruling persons and cattle only, not about the crop that the kings take.</p>"
+  },
+  {
+   "c": 10,
+   "v": 29,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the covenanters are “all who <b>separated</b> (הַנִּבְדָּל) <i>from</i> the peoples of the lands to the law of God, their wives, sons and daughters, all who know and understand”. <b>LXX</b>: “…καὶ <b>πᾶς ὁ προσπορευόμενος ἀπὸ λαῶν τῆς γῆς πρὸς νόμον τοῦ θεοῦ</b> …” — everyone <i>coming near</i> from the peoples of the land <i>to</i> the law of God. Instead of separating from the nations, the Greek speaks of persons approaching out of the nations toward the law — a quite different conception of who joined the covenant.</p>"
+  },
+  {
+   "c": 12,
+   "v": 47,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “all Israel <b>in the days of Zerubbabel and in the days of Nehemiah</b> (וּבִימֵ֣י נְחֶמְיָ֗ה) gave the portions of the singers and the gatekeepers…”. <b>LXX</b>: “καὶ πᾶς Ισραηλ <b>ἐν ἡμέραις Ζοροβαβελ</b> διδόντες μερίδας …” — only Zerubbabel's days remain; the mention of Nehemiah and his era is dropped, so the Greek attributes the whole arrangement solely to the age of Zerubbabel.</p>"
+  }
+ ]
+}

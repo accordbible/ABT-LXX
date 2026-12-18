@@ -1,0 +1,59 @@
+{
+  "book": 19,
+  "notes": [
+    {
+      "c": 51,
+      "v": 1,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the title names the occasion of the psalm — David's coming to the house of Ahimelech, reported to Saul by Doeg the Edomite. <b>LXX</b>: “εἰς τὸ τέλος· συνέσεως τῷ Δαυιδ”. Difference: the Greek omits the whole historical superscription about Doeg the Edomite, keeping only the generic “for understanding, of David”.</p>"
+    },
+    {
+      "c": 59,
+      "v": 1,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the title recounts the historical setting — David's fight with Aram-naharaim and Aram-zobah, and Joab striking twelve thousand Edomites in the Valley of Salt. <b>LXX</b>: “εἰς τὸ τέλος τοῖς ἀλλοιωθησομένοις, ἔτι, εἰς στηλογραφίαν τῷ Δαυιδ, εἰς διδαχήν”. Difference: the Greek drops the entire historical note, rendering the rest as “for an inscription… to David, for instruction”.</p>"
+    },
+    {
+      "c": 143,
+      "v": 1,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the title reads simply לְדָוִד, “of David”. <b>LXX</b>: “Τῷ Δαυιδ, πρὸς τὸν Γολιαδ” — “of David, against Goliath”. Difference: the Greek adds the occasion, naming Goliath as the psalm's opponent — an interpretive title with no counterpart in the Hebrew.</p>"
+    },
+    {
+      "c": 93,
+      "v": 1,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the psalm has no superscription; it opens directly with אֵל נְקָמֹות יְהוָה. <b>LXX</b>: “Ψαλμὸς τῷ Δαυιδ, τετράδι σαββάτων” — “a psalm of David, for the fourth day of the week”. Difference: the Greek supplies a liturgical title assigning the psalm to a weekday of the synagogue cycle, wholly absent from the Hebrew.</p>"
+    },
+    {
+      "c": 96,
+      "v": 1,
+      "id": "D1",
+      "note": "<p><b>MT</b>: no superscription; the psalm opens directly יְהוָה מָלָךְ תָּגֵל הָאָרֶץ. <b>LXX</b>: adds the historical title “ὅτε ἡ γῆ αὐτοῦ καθίσταται” — “when his land is restored/established”. Difference: the Greek supplies an occasion note with no counterpart in the Hebrew, like the historical titles of the Hasmonean era.</p>"
+    },
+    {
+      "c": 32,
+      "v": 10,
+      "id": "D1",
+      "note": "<p><b>MT</b>: two clauses — “יְהוָה הֵפִיר עֲצַת גֹּויִם, הֵנִיא מַחְשְׁבֹות עַמִּים” (the LORD frustrates the counsel of nations, brings to nothing the plans of peoples). <b>LXX</b>: extends the series with a third clause, “καὶ ἀθετεῖ βουλὰς ἀρχόντων” — “and annuls the counsels of rulers”. Difference: an added object not present in the Hebrew.</p>"
+    },
+    {
+      "c": 10,
+      "v": 4,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “עֵינָיו יֶחֱזוּ, עַפְעַפָּיו יִבְחֲנוּ בְנֵי־אָדָם” — his eyes see, his eyelids test the sons of men. <b>LXX</b>: “οἱ ὀφθαλμοὶ αὐτοῦ εἰς τὸν πένητα ἀποβλέπουσιν” — “his eyes look upon the poor man”. Difference: the Greek inserts, before the general statement, God's gaze fixed on the humble/poor — a clause absent from the Hebrew.</p>"
+    },
+    {
+      "c": 95,
+      "v": 5,
+      "id": "D1",
+      "note": "<p><b>MT</b>: all the gods of the peoples are אֱלִילִים, “worthless idols”. <b>LXX</b>: “πάντες οἱ θεοὶ τῶν ἐθνῶν δαιμόνια” — “all the gods of the nations are demons”. Difference: a famous substantive rewording — the Greek characterises pagan deities as demons rather than mere no-gods, an interpretive (or Vorlage) reading that changed the verse's theology.</p>"
+    },
+    {
+      "c": 118,
+      "v": 28,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “my soul melts from תּוּגָה” (מִתּוּגָה, grief/sorrow). <b>LXX</b>: “ἔσταξεν ἡ ψυχή μου ἀπὸ ἀκηδίας” — “my soul drips from heedlessness/languor”. Difference: the Greek reads a word for negligent languor where the Hebrew has grief — a different Vorlage/reading that changes the nature of the psalmist's complaint.</p>"
+    }
+  ]
+}

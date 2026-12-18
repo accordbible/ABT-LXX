@@ -1,0 +1,17 @@
+{
+ "book": 80,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "V1",
+   "note": "<p><b>Rahlfs text (Marvel Judith 1:1):</b> <i>ἔτους δωδεκάτου τῆς βασιλείας Ναβουχοδονοσορ ὃς ἐβασίλευσεν Ἀσσυρίων ἐν Νινευη τῇ πόλει τῇ μεγάλῃ ἐν ταῖς ἡμέραις Αρφαξαδ ὃς ἐβασίλευσεν Μήδων ἐν Ἐκβατάνοις.</i> — “In the twelfth year of the reign of Nebuchadnezzar, who ruled as king of the Assyrians in Nineveh the great city; in the days of Arphaxad, who ruled as king of the Medes in Ecbatana.”</p><p>The Greek behind this verse is a single ancient translation, but it did not circulate as one fixed text. The Greek tradition of Judith splits into two forms — an older, shorter form (essentially what Rahlfs printed, in this edition’s display text) and a secondary recension that expands and smooths the narrative — and Judith is one of the apocrypha where the two Greek streams differ noticeably in length and wording (the secondary group’s expansions are felt in the court-speeches and in the closing chapters). Alongside them stands a wholly independent ancient witness: the pre-Hieronymian <b>Old Latin</b> Bible text, made from Greek, which in places agrees with the old shorter Greek over against Jerome’s <b>Vulgate</b> — Jerome’s Judith being by his own account much expanded from a single old “Chaldaean” (Aramaic) volume rather than from the Greek. A reader of ABT-LXX’s Judith is therefore reading the elder, leaner Greek frame of a story whose fuller forms lived on in the Vulgate Bible and whose shorter forms the Old Latin preserved.</p>"
+  },
+  {
+   "c": 1,
+   "v": 1,
+   "id": "V2",
+   "note": "<p>Verse 1 is also where Judith’s deepest textual question is visible: <b>what language was the story first told in?</b> Jerome’s prologue to Judith claims that he found one old volume in “Chaldaean” (Aramaic) and rendered Latin from it, not from the Greek. A tiny group of Aramaic fragments from Qumran cave 4 (<b>4Q550a-c</b>) has been proposed as echoes of a Judith-related Aramaic tradition, though the identification is debated and the pieces are far too small to reconstruct a text. The overwhelming majority of modern scholarship nevertheless treats the Greek before us as the original form of the book as we have it — the deliberately unhistorical opening before us (Nebuchadnezzar “reigning in Nineveh,” Arphaxad and Ecbatana reshuffled) being a storyteller’s invention, not a translation slip — while acknowledging a Semitic narrative background behind its Hebrew-style names and idioms. The Old Latin is the one second-language witness old enough to matter for the text, and it is the reason the edition’s leaner Greek can be checked, verse by verse, against a Latin tradition that had no Greek Vorlage but the same book.</p>"
+  }
+ ]
+}

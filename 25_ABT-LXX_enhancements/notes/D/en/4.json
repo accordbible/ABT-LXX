@@ -1,0 +1,59 @@
+{
+ "book": 4,
+ "notes": [
+  {
+   "c": 1,
+   "v": 53,
+   "id": "D1",
+   "note": "<p>MT: the Levites encamp around the tabernacle “so that there be no <b>wrath</b> (qeṣep) upon the congregation of Israel.” LXX: “so that there be no <b>sin</b> (ἁμαρτία) in the sons of Israel.” The Greek apparently read חַטָּא in its Vorlage: the Hebrew warns of divine wrath, the Greek of Israelite guilt.</p>"
+  },
+  {
+   "c": 7,
+   "v": 88,
+   "id": "D1",
+   "note": "<p>MT: “This was the dedication of the altar, after it was anointed.” LXX: “This was the dedication of the altar after <b>filling his hands</b> (μετὰ τὸ πληρῶσαι τὰς χεῖρας αὐτοῦ) and after anointing it.” The Greek adds the priestly consecration idiom, which the Hebrew lacks at this point.</p>"
+  },
+  {
+   "c": 14,
+   "v": 23,
+   "id": "D1",
+   "note": "<p>MT: “all who provoked me shall not see it” — nothing about who inherits. LXX inserts a whole clause: “but their <b>children</b> who are with me here, <i>who know neither good nor evil</i>, to them I will give the land.” As in Deut 1:39, the Greek expands the promise to the innocent young generation.</p>"
+  },
+  {
+   "c": 16,
+   "v": 5,
+   "id": "D1",
+   "note": "<p>MT: “In the morning the LORD will show who are his and who are holy, and bring him near.” LXX: “<i>God has visited and knows</i> (ἐπέσκεπται καὶ ἔγνω) those who are his and the holy ones.” The Greek drops “morning” and apparently reads the verb pāqad, turning the promise of revelation into a statement of God’s knowledge.</p>"
+  },
+  {
+   "c": 24,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT opens the simile “like <b>wadis</b> stretched out, like gardens along a river, like tents the LORD has planted, like cedars by the water.” LXX opens “like <b>shady groves</b> (νάπαι σκιάζουσαι).” Here the first simile differs — spreading streams versus shaded valleys — while the remaining imagery matches.</p>"
+  },
+  {
+   "c": 26,
+   "v": 43,
+   "id": "D1",
+   "note": "<p>MT lists here two clans of Benjamin — that of <b>Shupham</b> and that of <b>Huppam</b>; the LXX has only the clan of <i>Sophan</i> (ὁ Σωφανι). The Huppam clan is missing from the Greek census, an omission of a whole entry (the Greek list here corresponds to Hebrew 26:39).</p>"
+  },
+  {
+   "c": 33,
+   "v": 52,
+   "id": "D1",
+   "note": "<p>MT: “you shall <b>dispossess</b> (הוֹרַשְׁתֶּם) all the inhabitants of the land from before you.” LXX: “you shall <b>destroy</b> (ἀπολεῖτε πάντας τοὺς κατοικοῦντας ἐν τῇ γῇ πρὸ προσώπου ὑμῶν).” The Greek renders the verb of ירש inheritance-taking as outright annihilation — the well-known harsher reading of the conquest commands.</p>"
+  },
+  {
+   "c": 33,
+   "v": 53,
+   "id": "D1",
+   "note": "<p>MT: “you shall <b>dispossess</b> the land and dwell in it.” LXX: “and you shall <b>destroy</b> (ἀπολεῖτε) all who inhabit the land, and you shall dwell in it.” As in verse 52, the Greek reads the Hebrew ירש “dispossess” as annihilation of the occupants — a materially harsher conquest command than the Hebrew.</p>"
+  },
+  {
+   "c": 35,
+   "v": 14,
+   "id": "D1",
+   "note": "<p>MT closes: “three cities you shall give beyond the Jordan … and three cities you shall give in the land of Canaan; <b>they shall be cities of refuge</b> (עָרֵי מִקְלָט תִּהְיֶינָה).” LXX retains the two three-city commands but omits the closing clause assigning them the sanctuary/asylum function.</p>"
+  }
+ ]
+}

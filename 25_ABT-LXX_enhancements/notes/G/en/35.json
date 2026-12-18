@@ -1,0 +1,317 @@
+{
+ "book": 35,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "wid": 497147,
+   "id": "G1",
+   "note": "<p><b>Αμβακουμ</b>, Habakkuk (Hebrew חֲבַקּוּק, a root of debated sense — often \"embrace\"). The name is found twice in the LXX 1–39, both in this book; here it headlines τὸ λῆμμα ὃ εἶδεν — not a heard word but an oracle the prophet <i>saw</i>, ὁ προφήτης.</p>"
+  },
+  {
+   "c": 1,
+   "v": 4,
+   "wid": 497191,
+   "id": "G1",
+   "note": "<p><b>οὐ διεξάγεται εἰς τέλος κρίμα</b> — \"justice never goes out to completion.\" διεξάγω, \"carry through, work out to the end\" (found twice), pairs with two more δι'-verbs: νόμος διεσκέδασται, law is scattered, and the verdict leaves the court διεστραμμένον, twisted. A justice that runs through nothing.</p>"
+  },
+  {
+   "c": 1,
+   "v": 5,
+   "wid": 497209,
+   "id": "G1",
+   "note": "<p><b>ἴδετε οἱ καταφρονηταί</b> — \"Look, you despisers!\" A rare agent-noun in -τής from καταφρονέω, found 3 times and only in Habakkuk and Zephaniah. The scornful are called to watch a work they will not credit ἐάν τις ἐκδιηγῆται — even if one were to tell it out in full.</p>"
+  },
+  {
+   "c": 1,
+   "v": 6,
+   "wid": 497248,
+   "id": "G1",
+   "note": "<p><b>τὸ ταχινὸν</b> — \"the swift nation,\" an adjective of speed found 3 times. The Chaldeans are τοὺς μαχητάς, τὸ ἔθνος τὸ πικρὸν καὶ τὸ ταχινὸν, \"the bitter and the swift,\" sweeping ἐπὶ τὰ πλάτη τῆς γῆς — over the shoulders of the earth — to inherit dwellings not their own.</p>"
+  },
+  {
+   "c": 1,
+   "v": 8,
+   "wid": 497293,
+   "id": "G1",
+   "note": "<p><b>ἐξιππάσονται οἱ ἱππεῖς αὐτοῦ</b> — \"their horsemen spurt forth like horses.\" ἐξιππάζομαι, built straight onto ἵππος, is found only here in the LXX 1–39. The verse reaches for speed from every side: chargers swifter than leopards, wolves, and πετασθήσονται ὡς ἀετὸς <i>πρόθυμος</i> εἰς τὸ φαγεῖν — an \"eager, dashing\" eagle in to eat.</p>"
+  },
+  {
+   "c": 1,
+   "v": 10,
+   "wid": 497329,
+   "id": "G1",
+   "note": "<p><b>τύραννοι παίγνια αὐτοῦ</b> — \"tyrants are his playthings.\" παίγνιον, \"toy, trifle,\" found only here in the LXX 1–39; its child's-game ring makes the mockery sharper: ἐν βασιλεῦσιν ἐντρυφήσει — he sports with kings — and ἐμπαίξεται εἰς πᾶν ὀχύρωμα, mocking every stronghold with thrown earth.</p>"
+  },
+  {
+   "c": 1,
+   "v": 11,
+   "wid": 497346,
+   "id": "G1",
+   "note": "<p><b>τότε μεταβαλεῖ τὸ πνεῦμα</b> — \"then the wind/spirit shifts.\" πνεῦμα, the LXX's standing render of Hebrew ר֣וּחַ (287 times in the LXX 1–39), keeps its double face here: the invader's gusty impetus — breath, wind, temper — turns and passes on, and the sentence of that strength ends τῷ θεῷ μου, before Habakkuk's God.</p>"
+  },
+  {
+   "c": 1,
+   "v": 15,
+   "wid": 497438,
+   "id": "G1",
+   "note": "<p><b>ἐν ταῖς σαγήναις αὐτοῦ</b> — \"in his seine-nets.\" σαγήνη, the deep-water drag-net, found only here; the verse already used ἀγκίστρῳ (hook) and ἀμφιβλήστρῳ (cast-net), so the fisher-king works every tackle at once, and ἀνέσπασεν — hauled up — his catch, εὐφρανθήσεται καὶ χαρήσεται ἡ καρδία αὐτοῦ.</p>"
+  },
+  {
+   "c": 1,
+   "v": 17,
+   "wid": 497472,
+   "id": "G1",
+   "note": "<p><b>ἀμφιβαλεῖ τὸ ἀμφίβληστρον αὐτοῦ</b> — \"he will cast round his casting-net\" — verb and object are a matched pair, and both are found only here in this sense. The circle-net closes around no catch but peoples: ἀποκτέννειν ἔθνη διὰ παντὸς οὐ φείσεται, killing nations without sparing, without end.</p>"
+  },
+  {
+   "c": 2,
+   "v": 1,
+   "wid": 497493,
+   "id": "G1",
+   "note": "<p><b>ἀποσκοπεύσω</b> — \"I will watch out afar,\" from ἀποσκοπέυω (found 3 times). Habakkuk plants himself ἐπὶ τῆς φυλακῆς, at his watch-post, and climbs the rock to peer toward what God will say — τί λαλήσει ἐν ἐμοὶ — the picket's word for scanning the horizon before an answer comes.</p>"
+  },
+  {
+   "c": 2,
+   "v": 2,
+   "wid": 497517,
+   "id": "G1",
+   "note": "<p><b>γράψον ὅρασιν καὶ σαφῶς ἐπὶ πυξίον</b> — write the vision and make it <i>clearly legible</i> on the boxwood tablet. σαφῶς (found 3 times) renders Hebrew בַּאֵ֥ר, engrave; compare Deut 27:8 where the law-stones are written σαφῶς σφόδρα. The clarity serves speed: ὅπως διώκῃ ὁ ἀναγινώσκων αὐτά.</p>"
+  },
+  {
+   "c": 2,
+   "v": 5,
+   "wid": 497567,
+   "id": "G1",
+   "note": "<p><b>ὁ δὲ κατοινωμένος</b> — \"the man be-wined,\" from κατοινόομαι (found only here), the οἶνος root made a passive: soaked through with wine. The figure stands — κατοινωμένος καὶ καταφρονητὴς ἀνὴρ ἀλαζών — and is judged by what he cannot do: οὐδὲν μὴ περάνῃ, he will bring nothing to completion, for his soul widened like Sheol and is never filled.</p>"
+  },
+  {
+   "c": 2,
+   "v": 6,
+   "wid": 497613,
+   "id": "G1",
+   "note": "<p><b>πρόβλημα εἰς διήγησιν αὐτοῦ</b> — \"a riddle, a tale for telling of him.\" διήγησις, \"narration, full account\" (found twice): the tyrant's victims take him up παραβολὴν κατ᾿ αὐτοῦ λήμψονται, as a parable. They taunt the one βαρύνων τὸν κλοιὸν αὐτοῦ στιβαρῶς, piling his pledge-freight <i>stoutly</i> — στιβαρῶς (found only here) with its classical ring of heavy firmness.</p>"
+  },
+  {
+   "c": 2,
+   "v": 9,
+   "wid": 497674,
+   "id": "G1",
+   "note": "<p><b>ὦ ὁ πλεονεκτῶν πλεονεξίαν κακὴν</b> — \"O you who profit an evil profit.\" πλεονεκτέω, \"make gain, overreach\" (found 3 times), doubles its own derived noun πλεονεξία: gain heaped on gain. The woe names the house that set its nest εἰς ὕψος — to be snatched down (ἐκσπασθῆναι) out of the hand of harm.</p>"
+  },
+  {
+   "c": 2,
+   "v": 10,
+   "wid": 497696,
+   "id": "G1",
+   "note": "<p><b>συνεπέρανας λαοὺς πολλούς</b> — \"you have brought many peoples to their end.\" συμπεραίνω, the συν-prefixed form of περαίνω, \"finish off,\" is found only here; the prefix makes the ruler's havoc sound like bookkeeping — a task seen through. The ledger balances otherwise: ἐβουλεύσω αἰσχύνην τῷ οἴκῳ σου, and ἐξήμαρτεν ἡ ψυχή σου.</p>"
+  },
+  {
+   "c": 2,
+   "v": 11,
+   "wid": 497710,
+   "id": "G1",
+   "note": "<p><b>κάνθαρος ἐκ ξύλου φθέγξεται</b> — \"the beetle out of the wood will chirp.\" κάνθαρος, \"chafer,\" found only here; the wall and its timber fixtures turn into chinking witnesses — λίθος ἐκ τοίχου βοήσεται, a stone from the wall will cry, and the beetle answers — small gnawing witnesses to the plunder built in.</p>"
+  },
+  {
+   "c": 2,
+   "v": 13,
+   "wid": 497741,
+   "id": "G1",
+   "note": "<p><b>ὠλιγοψύχησαν</b> — \"they became faint-hearted,\" from ὀλιγοψυχέω, \"be little-souled\" (found twice; elsewhere Ps 76:4). ἐξέλιπον λαοὶ ἱκανοὶ ἐν πυρί — peoples went out in the fire — and nation after nation lost heart altogether. The compound says it in one word: their souls ran small.</p>"
+  },
+  {
+   "c": 2,
+   "v": 15,
+   "wid": 497762,
+   "id": "G1",
+   "note": "<p><b>ἀνατροπῇ θολερᾷ</b> — \"with muddying ruin.\" θολερός, \"muddy, turbid,\" found only here; the cup poured out is wine muddied by <i>ἀνατροπῇ</i>, a \"throwing-over\" (found only here) — ὦ ὁ ποτίζων τὸν πλησίον αὐτοῦ … καὶ μεθύσκων: you who ply your neighbor with drink in order to gaze upon their σπήλαια.</p>"
+  },
+  {
+   "c": 2,
+   "v": 16,
+   "wid": 497779,
+   "id": "G1",
+   "note": "<p><b>διασαλεύθητι καὶ σείσθητι</b> — \"be shaken through, and be shaken!\" διασαλεύω, \"convulse, shake apart,\" found only here, is doubled with the common shaking verb for a double drinker's stagger: πλησμονὴν ἀτιμίας ἐκ δόξης πίε — drink shame instead of glory — from ἐκύκλωσεν ἐπὶ σὲ ποτήριον δεξιᾶς κυρίου.</p>"
+  },
+  {
+   "c": 2,
+   "v": 19,
+   "wid": 497860,
+   "id": "G1",
+   "note": "<p><b>ἔλασμα</b> — \"a plate of metal beaten out\" for an idol, found only here: τοῦτο δέ ἐστιν ἔλασμα χρυσίου καὶ ἀργυρίου. The oracle's verdict rides on the ordinary LXX word <i>πνεῦμα</i>: πᾶν πνεῦμα οὐκ ἔστιν ἐν αὐτῷ — and no breath at all is in it — the god addressed as τῷ ξύλῳ, ἔκνηψον, is wood.</p>"
+  },
+  {
+   "c": 3,
+   "v": 2,
+   "wid": 497929,
+   "id": "G1",
+   "note": "<p><b>ἐν ὀργῇ ἐλέους μνησθήσῃ</b> — \"in wrath, remember mercy.\" ἔλεος (244 times in the LXX 1–39) stands in the genitive here, wrath and mercy set inside one phrase — remember mercy even in the wrath. The trembling verse pairs it with ἀναδειχθήσῃ, \"you shall be shown forth\" (ἀναδείκνυμι, found 3 times), as the years draw near.</p>"
+  },
+  {
+   "c": 3,
+   "v": 5,
+   "wid": 497979,
+   "id": "G1",
+   "note": "<p><b>ἐν πεδίλοις οἱ πόδες αὐτοῦ</b> — \"his feet go out in sandals.\" πέδιλον, the classical sandal word, found only here in the LXX 1–39: before him πορεύσεται λόγος, a word goes on ahead, while the judge himself comes ἐν πεδίλοις — theophany on dusty, everyday feet.</p>"
+  },
+  {
+   "c": 3,
+   "v": 6,
+   "wid": 497990,
+   "id": "G1",
+   "note": "<p><b>ἔθνη διετάκη</b> — \"the nations melted down.\" διατήκω, \"melt through, flow apart,\" found only here; διεθρύβη τὰ ὄρη βίᾳ, and the everlasting hills — βουνοὶ αἰώνιοι — ἐτάκησαν, melted the same way. Earth stands ἔστη καὶ ἐσαλεύθη and beholds while nations run like wax.</p>"
+  },
+  {
+   "c": 3,
+   "v": 8,
+   "wid": 498038,
+   "id": "G1",
+   "note": "<p><b>ἡ ἱππασία σου σωτηρία</b> — \"your riding-forth is salvation.\" ἱππασία, \"cavalry-charge\" (found twice; the other place Jer 8:16, where it carries panic), is reversed here: ὅτι ἐπιβήσῃ ἐπὶ τοὺς ἵππους σου — you mount your horses and your ride is rescue, ἐν θαλάσσῃ τὸ ὅρμημά σου, your onrush over sea.</p>"
+  },
+  {
+   "c": 3,
+   "v": 17,
+   "wid": 498185,
+   "id": "G1",
+   "note": "<p><b>συκῆ οὐ καρποφορήσει</b> — \"the fig tree shall not fruit-bear.\" καρποφορέω, \"bear fruit,\" is found only here in the LXX 1–39; the list of failure runs on — no γενήματα in the vines, the olive's work a lie (ψεύσεται ἔργον ἐλαίας), no βρῶσις from πεδία, no βόες ἐπὶ φάτναις — before the song answers with joy.</p>"
+  },
+  {
+   "c": 3,
+   "v": 19,
+   "wid": 498243,
+   "id": "G1",
+   "note": "<p><b>ἐπιβιβᾷ με τοῦ νικῆσαι ἐν τῇ ᾠδῇ αὐτοῦ</b> — \"he makes me mount the heights, to overcome in his song.\" νικάω, found 3 times, closes a book that trembled: κύριος ὁ θεὸς δύναμίς μου, who τάξει τοὺς πόδας μου εἰς συντέλειαν — sets my feet surely, to purpose — ἐπὶ τὰ ὑψηλὰ, on high places.</p>"
+  },
+  {
+   "c": 1,
+   "v": 7,
+   "wid": 497263,
+   "id": "G1",
+   "note": "<p><b>ἐπιφανής</b>, 'conspicuous, imposing' — φοβερὸς καὶ ἐπιφανής ἐστιν: dreadful and conspicuous he is; the Chaldean's whole presence is visibility, horses that outrun leopards and evening wolves. The adjective is court and festival Greek — found 9 times in the LXX: Esther's throned king, Joel's terrible day, and Malachi's closing 'the great and manifest day' (3:22). Habakkuk hands the honor-title to the invader: the first glory-word in the book belongs to Babylon, irony wearing robes.</p>"
+  },
+  {
+   "c": 1,
+   "v": 16,
+   "wid": 497457,
+   "id": "G1",
+   "note": "<p><b>ἀμφιβλήστρῳ</b>, 'casting-net' — ἕνεκεν τούτου θύσει τῇ σαγήνῃ αὐτοῦ καὶ θυμιάσει τῷ ἀμφιβλήστρῳ, αὐτοῦ: he sacrifices to his seine and burns incense to his casting-net. The verse completes 1:15's net-suite, and in the LXX the nets are nearly all Habakkuk's: ἀμφίβληστρον is found 5 times, three of them here in 1:15-17, with single spots in Psalm 140 and Ecclesiastes. Means have become cult: the dragnet receives the liturgy once carried to altars.</p>"
+  },
+  {
+   "c": 2,
+   "v": 3,
+   "wid": 497539,
+   "id": "G1",
+   "note": "<p><b>ὑστερήσῃ</b>, 'it should lag, fall short' — καὶ ἀνατελεῖ εἰς πέρας καὶ οὐκ εἰς κενόν· ἐὰν ὑστερήσῃ, ὑπόμεινον αὐτόν: the vision springs to its end and will not come to nothing — if it lags, wait for it. The verb's usual sense is 'come short of, be in want' — found 12 times in the LXX — and the LXX presses the want-word into time: a lagging oracle treated like a debt that must be paid, tardiness no ground for unbelief.</p>"
+  },
+  {
+   "c": 2,
+   "v": 4,
+   "wid": 497550,
+   "id": "G1",
+   "note": "<p><b>ὑποστείληται</b>, 'should shrink back' — the pivot on which the book turns: ἐὰν ὑποστείληται, οὐκ εὐδοκεῖ ἡ ψυχή μου ἐν, αὐτῷ· ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται. The verb is found 5 times in the LXX, and two of the other spots are courtroom commands to judges — defer to no face, do not shrink back. Habakkuk's complaint of 1:2-4 becomes doctrine here: the draw-back soul and the man made alive by faith are split by one clause of verbs.</p>"
+  },
+  {
+   "c": 2,
+   "v": 7,
+   "wid": 497639,
+   "id": "G1",
+   "note": "<p><b>ἐκνήψουσιν</b>, 'they will wake sober' — ἐξαίφνης ἀναστήσονται δάκνοντες αὐτόν, καὶ ἐκνήψουσιν οἱ ἐπίβουλοί, σου, καὶ ἔσῃ εἰς διαρπαγὴν αὐτοῖς: suddenly your debtors rise and bite, your creditors sober up and wake as plotters. ἐκνήφω, 'sleep wine off, come to one's senses,' is found 5 times in the LXX. Here a whole economy sleeps drunk on what it has levied — <i>ἐπίβουλος</i>, the creditor as plotter (found 4 times), and <i>ἐξαίφνης</i> for suddenness: plunder arrives as the collector at the door.</p>"
+  },
+  {
+   "c": 2,
+   "v": 18,
+   "wid": 497836,
+   "id": "G1",
+   "note": "<p><b>πλάσμα</b>, 'a molded thing' — ἔπλασαν αὐτὸ χώνευμα, φαντασίαν ψευδῆ, ὅτι πέποιθεν ὁ πλάσας ἐπὶ τὸ πλάσμα αὐτοῦ: the idol is a casting, a false phantom, and its own molder trusts his molded thing. The verse triples the πλασ- family — molder, molded, molding — and adds <i>χώνευμα</i>, 'a poured-cast piece' (found 5 times): an idol that is pouring all the way down. πλάσμα is found 4 times in the LXX; the tragedy is the maker's confidence — trust deposited in one's own hands.</p>"
+  },
+  {
+   "c": 3,
+   "v": 3,
+   "wid": 497947,
+   "id": "G1",
+   "note": "<p><b>ἀρετὴ</b>, 'excellence, brightness' — the God comes from Teman, the Holy One from ὄρους κατασκίου, δασέος — a shadow-black, thicketed mountain — and ἐκάλυψεν οὐρανοὺς ἡ ἀρετὴ αὐτοῦ: his excellence covered the heavens. ἀρετὴ is the Greek excellence of heroes and kings, found 7 times in the LXX; here it is God's radiance, the virtue-word made splendor. <i>κατασκίου</i>, 'shadow-dark,' is found 4 times, and <i>δασέος</i>, 'thick, bushy,' 9 times: foliage dense enough that shade becomes sanctuary.</p>"
+  },
+  {
+   "c": 3,
+   "v": 4,
+   "wid": 497967,
+   "id": "G1",
+   "note": "<p><b>ἀγάπησιν</b>, 'love' — κέρατα ἐν χερσὶν αὐτοῦ, καὶ ἔθετο ἀγάπησιν κραταιὰν ἰσχύος αὐτοῦ: horns — rays — in his hands, and he set there the strong love of his power. The abstract ἀγάπησις is found 8 times in the LXX, and the usage is startling: for the flash that darts from God's hand the Greek reaches for the love-noun, so that power and affection share one lightning-image. A Greek reader hears both terror and tenderness in a single ray.</p>"
+  },
+  {
+   "c": 3,
+   "v": 10,
+   "wid": 498060,
+   "id": "G1",
+   "note": "<p><b>σκορπίζων</b>, 'scattering' — σκορπίζων ὕδατα πορείας· αὐτοῦ ἔδωκεν ἡ ἄβυσσος φωνὴν αὐτῆς, ὕψος φαντασίας αὐτῆς: waters scattered on the march, the abyss giving her voice, lifting her height in show. The verb is the LXX's wasting-verb for victors and fools — found 9 times; here God scatters water as he strides. The abyss 'uttering her voice' is storm-psalm vocabulary, and her <i>φαντασίας</i> — the height of her display — makes the deep a creature gesturing toward him.</p>"
+  },
+  {
+   "c": 3,
+   "v": 11,
+   "wid": 498085,
+   "id": "G1",
+   "note": "<p><b>βολίδες</b>, 'arrows' — ἐπήρθη ὁ ἥλιος, καὶ ἡ σελήνη ἔστη ἐν τῇ τάξει, αὐτῆς· εἰς φῶς βολίδες σου πορεύσονται: sun hoisted, moon held at her station, and your light-arrows march on — εἰς φέγγος ἀστραπῆς ὅπλων σου, to the gleam of your lightning arms. βολίς, the shot of bow or sling, is found 13 times in the LXX. In this theophany the cosmos does not merely witness; it stands at attention for the volley, sun and moon posted like sentries.</p>"
+  },
+  {
+   "c": 3,
+   "v": 12,
+   "wid": 498094,
+   "id": "G1",
+   "note": "<p><b>ἀπειλῇ</b>, 'in menace' — ἐν ἀπειλῇ ὀλιγώσεις γῆν, καὶ ἐν θυμῷ κατάξεις ἔθνη: in menace you thresh the earth, in anger you thresh nations. ἀπειλή is normally a verbal threat, the swagger-word of bullies and imperial letters — found 8 times in the LXX — but here it is God's threshing-instrument: not an ox-led sled but menace itself. The two κατά-verbs grind grain-fashion; earth and nations are threshing-floors under one fury.</p>"
+  },
+  {
+   "c": 3,
+   "v": 14,
+   "wid": 498136,
+   "id": "G1",
+   "note": "<p><b>λάθρᾳ</b>, 'in secret' — διανοίξουσιν, χαλινοὺς αὐτῶν ὡς ἔσθων πτωχὸς λάθρᾳ: they open their reins — the bridle-line — like one who devours a poor man privily. λάθρᾳ marks deeds done out of sight — found 6 times in the LXX, for Deuteronomy's secret inciter and Job's hidden things. Here the mighty feast on the poor unobserved, and judgment opens the bridle-image wide: the devourers' own mouths loosen, and the unseen meal is seen.</p>"
+  },
+  {
+   "c": 3,
+   "v": 15,
+   "wid": 498138,
+   "id": "G1",
+   "note": "<p><b>ἐπεβίβασας</b>, 'you mounted' — καὶ ἐπεβίβασας εἰς θάλασσαν τοὺς ἵππους, σου, ταράσσοντας ὕδωρ πολύ: you set your horses on the sea, ones churning up much water. ἐπιβιβάζω is the plain verb for setting a rider on a beast — found 10 times in the LXX — and its object here is the sea itself: the divine charioteer takes the flood for his road, Red Sea language reopened for judgment. The churning participle keeps it violent — no calm path but a ridden storm.</p>"
+  },
+  {
+   "c": 3,
+   "v": 16,
+   "wid": 498170,
+   "id": "G1",
+   "note": "<p><b>ἕξις</b>, 'condition, state' — ὑποκάτωθέν μου ἐταράχθη, ἡ ἕξις μου: beneath me my very condition was shaken. ἕξις is an abstract Greek noun — one's settled state, color, bearing — found 6 times in the LXX, and here it is made to tremble: not belly or bones named directly but the state of the whole man quaking underfoot. Then the prophet steadies himself to await the day of trouble — fear and faith in two clauses of one verse.</p>"
+  },
+  {"c": 1, "v": 2, "wid": 497153, "id": "G1",
+   "note": "<p><b>κεκράξομαι</b>, 'I shall cry out' — ἕως τίνος, κύριε, κεκράξομαι, καὶ οὐ μὴ εἰσακούσῃς; βοήσομαι πρὸς σὲ ἀδικούμενος, καὶ οὐ σώσεις; — until when, Lord, shall I cry out and you never hear? I cry to you, wronged; will you not save? κράζω, cry, is found 97 times in the LXX — and its perfect here has duration built into it: a crying already years deep. βοάω, shout aloud, 137 times, is the second name it takes in one verse. εἰσακούω, hear in answer, 236 times, is denied; ἀδικέω, be wronged, 68 times, is the prophet's legal self-description. The book opens with two petitions and two refusals — the LXX's grammar of unanswered prayer in a single sentence.</p>"},
+  {"c": 1, "v": 3, "wid": 497169, "id": "G1",
+   "note": "<p><b>κόπους</b>, 'toils' — ἵνα τί μοι ἔδειξας κόπους καὶ πόνους ἐπιβλέπειν, ταλαιπωρίαν καὶ ἀσέβειαν; — why have you shown me toil and pain to look at, misery and ungodliness? κόπος, wearisome toil, is found 35 times in the LXX, paired with πόνος, pain, 93 times, a two-word inventory of what violence produces. ἐπιβλέπω, look upon, 109 times — the looking demanded of the seer becomes the looking he cannot bear. ταλαιπωρία, misery, 29 times, and its dark twin ἀσέβεια, ungodliness, 73 times, close the verse as a couplet: what he sees and what caused it. The lament of 1:2 continues as a viewing-problem: the prophet was hired to watch, and this is the footage.</p>"},
+  {"c": 1, "v": 9, "wid": 497308, "id": "G1",
+   "note": "<p><b>συντέλεια</b>, 'a coming-to-end' — συντέλεια εἰς ἀσεβεῖς ἥξει, ἀνθεστηκότας προσώποις αὐτῶν ἐξ ἐναντίας, καὶ συνάξει ὡς ἄμμον αἰχμαλωσίαν. — a consummation is coming upon the ungodly, on those who resisted them face to face, and it will gather captivity like sand. συντέλεια, the finished end, is found 81 times in the LXX — Jesus Sirach's word for destiny, here the Chaldeans' own momentum. ἥκω, arrive, 233 times, intransitive: the Babylonian army is not sent, it simply arrives. ἀνθίστημι, resist, 71 times, and συνάγω, gather, 361 times, pack their faces and their captives. ἄμμος, sand, 32 times; αἰχμαλωσία, captivity, 125 times — exile counted like a beach, and the count is for the future perfect: already sand.</p>"},
+  {"c": 1, "v": 12, "wid": 497374, "id": "G1",
+   "note": "<p><b>τέταχας</b>, 'you have appointed' — οὐχὶ σὺ ἀπ᾿ ἀρχῆς, κύριε ὁ θεὸς, ὁ ἅγιός μου; καὶ οὐ μὴ ἀποθάνωμεν. κύριε, εἰς κρίμα τέταχας αὐτόν· καὶ ἔπλασέν με τοῦ ἐλέγχειν παιδείαν αὐτοῦ. — are you not from of old, Lord, my holy God? We shall never die. Lord, for judgment you have assigned him; and you formed me for proving his discipline. τάσσω, assign a station, is found 76 times in the LXX — a military verb: Babylon is on God's duty-roster. κρίμα, verdict, 248 times; πλάσσω, form like a potter, 52 times. ἐλέγχω, prove-and-reprove, 65 times, paired with παιδεία, discipline, 115 times: the LXX reads the prophet's formation as curricular — he was shaped to grade a superpower's homework.</p>"},
+  {"c": 1, "v": 13, "wid": 497383, "id": "G1",
+   "note": "<p><b>καθαρὸς</b>, 'pure' — καθαρὸς ὀφθαλμὸς τοῦ μὴ ὁρᾶν πονηρά καὶ ἐπιβλέπειν ἐπὶ πόνους οὐ; δυνήσῃ; — pure is your eye, so as not to look at evil, and to gaze on tribulation you are not able; why do you look upon the treacherous? will you keep silence when the ungodly swallows one more righteous than himself? καθαρός, pure, 155 times, is the cult-cleanliness word moved to an eye; ὀφθαλμός, eye, 637 times, the most-watched organ of Scripture. παρασιωπάω, keep an enforced silence, 20 times, and καταπίνω, swallow down, 40 times, give the outrage its physics. δίκαιος, righteous, 420 times, is the object being swallowed — cf. Joseph in the pit, the Psalms' sea-monster verses: one ὀφθαλμός, and the watching is the theology.</p>"},
+  {"c": 1, "v": 14, "wid": 497413, "id": "G1",
+   "note": "<p><b>ἰχθύας</b>, 'fishes' — καὶ ποιήσεις τοὺς ἀνθρώπους ὡς τοὺς ἰχθύας τῆς θαλάσσης, καὶ ὡς τὰ ἑρπετὰ τὰ οὐκ ἔχοντα ἡγούμενον; — and you will make men like the fishes of the sea, like creeping things that have no ruler? ποιέω, make, 3206 times in the LXX — Genesis's creation-verb deployed here as a protest: the maker's newest creature is the fish in the net. ἰχθύς, fish, 35 times; ἑρπετόν, creeping thing, 44 times; ἡγεμών, ruler-guide, 84 times — the missing office. The verse is creation-narrative inverted: dominion was given in Genesis, and here it is asked for again on behalf of a species being dragged ashore by superpower fishermen.</p>"},
+  {"c": 2, "v": 8, "wid": 497650, "id": "G1",
+   "note": "<p><b>ἐσκύλευσας</b>, 'you plundered' — διότι σὺ ἐσκύλευσας ἔθνη πολλά, σκυλεύσουσίν σε πάντες οἱ ὑπολελειμμένοι λαοὶ, δι᾿ αἵματα ἀνθρώπων καὶ ἀσεβείας γῆς καὶ πόλεως καὶ πάντων τῶν κατοικούντων αὐτήν. — because you plundered many nations, all the leftover peoples shall plunder you, because of the bloods of men and the ungodliness of the land, the city, and all who dwell in it. ὑπολείπω, leave behind, 83 times, gives the remnant-peoples their name here. λαός, people, 1961 times, is covenant vocabulary turned to a coalition of the robbed. ἀσέβεια, ungodliness, 73 times; κατοικέω, dwell-settle, 631 times. The woe's logic is a mirror-sentence: the participle of the robber is simply conjugated one step further — into the future tense.</p>"},
+  {"c": 2, "v": 12, "wid": 497717, "id": "G1",
+   "note": "<p><b>οἰκοδομῶν</b>, 'who builds' — οὐαὶ ὁ οἰκοδομῶν πόλιν ἐν αἵμασιν, καὶ ἑτοιμάζων πόλιν ἐν ἀδικίαις. — woe to him who builds a city with bloods, and prepares a city with unrighteousnesses. οἰκοδομέω, build, 448 times in the LXX — Babel's word and Jerusalem's word, here Babylon's. ἑτοιμάζω, prepare, 173 times, is John-Baptist's verb turned to mortar. αἷμα, blood, 396 times, plural 'bloods' as in Micah 3:10 — cf. there, where Zion had the same architect; ἀδικία, unrighteousness, 215 times, pluralized likewise. The woe-sentence has two clauses and two cities' worth of materials: founding as pouring-out, and the foundation is the dead.</p>"},
+  {"c": 2, "v": 14, "wid": 497743, "id": "G1",
+   "note": "<p><b>πλησθήσεται</b>, 'shall be filled' — ὅτι πλησθήσεται ἡ γῆ τοῦ γνῶναι τὴν δόξαν κυρίου, ὡς ὕδωρ κατακαλύψει αὐτούς. — for the earth shall be filled with the knowing of the glory of the Lord, as the waters cover over them. πληρόω, fill, 107 times in the LXX — the verb of the tabernacle filled with glory, here given to the whole earth. γινώσκω, know, 691 times, is the covenant's intimate verb set as the flood's content; δόξα, glory, 439 times. ὕδωρ, water, 656 times, and κατακαλύπτω, cover down, 25 times — cf. Isaiah 11:9, where the same promise runs: the woe-lists pause for one verse and the future pours in like a sea.</p>"},
+  {"c": 2, "v": 17, "wid": 497802, "id": "G1",
+   "note": "<p><b>ταλαιπωρία</b>, 'misery' — διότι ἀσέβεια τοῦ Λιβάνου καλύψει σε, καὶ ταλαιπωρία θηρίων πτοήσει, σε, διὰ αἵματα ἀνθρώπων — for the ungodliness of Lebanon shall cover you, and the misery of beasts shall rout you, because of the bloods of men. ταλαιπωρία — the same word of the Micah 2:4 dirge — is found 29 times in the LXX and here is booked as a charge. Λίβανος, the cedar-forest, 101 times: the LXX reads the Hebrew's forest-violence as the mountain having its own ἀσέβεια, 73 times. θηρίον, wild beast, 141 times; πτοέω, terrorize-into-flight, 37 times; καλύπτω, cover, 89 times. Lebanon's felled cedars get the syntax of a verdict: what the empire did to a forest is filed under the same heading as what it did to bloods.</p>"},
+  {"c": 2, "v": 20, "wid": 497878, "id": "G1",
+   "note": "<p><b>εὐλαβείσθω</b>, 'let it keep reverent silence' — ὁ δὲ κύριος ἐν ναῷ ἁγίῳ, αὐτοῦ· εὐλαβείσθω ἀπὸ προσώπου αὐτοῦ πᾶσα ἡ γῆ. — but the Lord is in his holy temple: before his face let all the earth hush. ναός, temple-proper, is found 112 times in the LXX, the inner house rather than the whole precinct — the Lord has a location in this verse, and it is the opposite end of the empire's world. ἅγιος, holy, 794 times; εὐλαβέομαι, keep wary devotion, 38 times — Habakkuk's word from 1:7, now preached back to the planet. πρόσωπον, face, 1240 times. The woe-list ends and the liturgy starts: the response to a loud empire is a hushed globe.</p>"},
+  {"c": 3, "v": 1, "wid": 497885, "id": "G1",
+   "note": "<p><b>προσευχὴ</b>, 'prayer' — προσευχὴ Αμβακουμ τοῦ προφήτου, μετὰ ᾠδῆς. — a prayer of Habakkuk the prophet, with a song. προσευχή, prayer-toward, is found 109 times in the LXX and is the chapter-3 superscription's whole argument: the lament of chapter 1 (ἕως τίνος, κύριε) has been re-formatted. ᾠδή, song, 85 times — psalmody's word: the book ends by teaching that the same content can be sung. προφήτης, prophet, 323 times. The heading is liturgy's stage-direction — voice, instrument, and text — and the LXX preserved the musical apparatus (διάψαλμα at 3:9 and 3:13, the pauses of performance) that the prophecy needed to become psalm.</p>"},
+  {"c": 3, "v": 7, "wid": 498005, "id": "G1",
+   "note": "<p><b>σκηνώματα</b>, 'tents' — πορείας αἰωνίας αὐτοῦ ἀντὶ κόπων εἶδον σκηνώματα Αἰθιόπων· πτοηθήσονται καὶ αἱ σκηναὶ γῆς Μαδιαμ. — under his eternal journeys instead of toils I saw the tents of Ethiopia: the tents of the land of Midian, they too shall tremble. πορεία, journeying, is found 33 times in the LXX; αἰώνιος, everlasting, 153 times, gives God's march an age-long verb-tense. κόπος, toil, 35 times, the hardship of the road absorbed into his going. σκηνωμα, tent-work, 77 times, pairs with the wandering σκηνη, tent, 424 times — Exodus's geography. ὁράω, see, 1355 times: the prophet's vision-line: the nations' tents fold only by watching where God has been going all along.</p>"},
+  {"c": 3, "v": 9, "wid": 498044, "id": "G1",
+   "note": "<p><b>τόξον</b>, 'bow' — ἐντείνων ἐντενεῖς τὸ τόξον σου ἐπὶ τὰ σκῆπτρα, λέγει κύριος. διάψαλμα. ποταμῶν ῥαγήσεται γῆ. — bending, you bent your bow upon the scepters, says the Lord. Selah. By rivers the land is split apart. τόξον, bow, is found 78 times in the LXX — the war-instrument of the Psalms' own divine-warrior verses. σκῆπτρον, scepter, 31 times: the target is not an army but an authority. ῥήγνυμι, split, 38 times. διάψαλμα, Selah-interlude, is the hymn-book's stage-glyph kept untranslated — cf. 3:13, where it closes the stanza again: the LXX preserves the pause so the singer and the listener both hear judgment arriving on a beat.</p>"},
+  {"c": 3, "v": 13, "wid": 498104, "id": "G1",
+   "note": "<p><b>σωτηρίαν</b>, 'salvation' — ἐξῆλθες εἰς σωτηρίαν λαοῦ σου, τοῦ σῶσαι τοὺς χριστούς, σου; ἔβαλες εἰς κεφαλὰς ἀνόμων θάνατον, ἐξήγειρας δεσμοὺς ἕως τραχήλου. διάψαλμα. — you went forth for the salvation of your people, to save your anointed ones; you poured death upon the heads of the lawless; you roused their bonds up to the neck. σωτηρία, salvation, is found 151 times in the LXX and here is military: Exodus as a campaign. σῴζω, save, 338 times; χριστός, anointed-one, 51 times — the rare plural 'your anointed ones', kings-and-people at once. θάνατος, death, 350 times; τράχηλος, neck, 76 times — Micah 2:3's neck-word — cf. there the same bent posture, but now from the other side of the verdict.</p>"},
+  {"c": 3, "v": 18, "wid": 498217, "id": "G1",
+   "note": "<p><b>ἀγαλλιάσομαι</b>, 'I will exult' — ἐγὼ δὲ ἐν τῷ κυρίῳ ἀγαλλιάσομαι, χαρήσομαι ἐπὶ τῷ θεῷ τῷ σωτῆρί μου. — but as for me, in the Lord I will exult; I will rejoice in God my savior. ἀγαλλιάω, leap for gladness, is found 73 times in the LXX — the verb Luke and Peter reach for at the annunciation and at trials. χαίρω, rejoice, 76 times, is its calmer twin; the two verbs make joy a bodily event and an attitude in one verse. σωτήρ, savior, 39 times — Habakkuk's last word is a title, not a list. The book that opened with κεκράξομαι — I shall cry — closes with the same future tense, spent on another verb: the complaint has been conjugated into praise.</p>"}
+ ]
+}

@@ -1,0 +1,1316 @@
+[
+{
+"id": "1:1:1",
+"passage": "Gen 1-3",
+"literal": "In the beginning God made the sky and the earth.",
+"greek": "ἐν ἀρχῇ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν"
+},
+{
+"id": "1:1:2",
+"passage": "Gen 1-3",
+"literal": "The earth was invisible and unformed, and darkness was above the abyss, and a spirit of God was being carried above the water.",
+"greek": "ἡ δὲ γῆ ἦν ἀόρατος καὶ ἀκατασκεύαστος καὶ σκότος ἐπάνω τῆς ἀβύσσου καὶ πνεῦμα θεοῦ ἐπεφέρετο ἐπάνω τοῦ ὕδατος"
+},
+{
+"id": "1:1:3",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let light come to be,\" and light came to be.",
+"greek": "καὶ εἶπεν ὁ θεός γενηθήτω φῶς καὶ ἐγένετο φῶς"
+},
+{
+"id": "1:1:4",
+"passage": "Gen 1-3",
+"literal": "And God saw the light, that it was good, and God separated between the light and between the darkness.",
+"greek": "καὶ εἶδεν ὁ θεὸς τὸ φῶς ὅτι καλόν καὶ διεχώρισεν ὁ θεὸς ἀνὰ μέσον τοῦ φωτὸς καὶ ἀνὰ μέσον τοῦ σκότους"
+},
+{
+"id": "1:1:5",
+"passage": "Gen 1-3",
+"literal": "And God called the light Day, and the darkness he called Night. And it was evening, and it was morning: day one.",
+"greek": "καὶ ἐκάλεσεν ὁ θεὸς τὸ φῶς ἡμέραν καὶ τὸ σκότος ἐκάλεσεν νύκτα καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα μία"
+},
+{
+"id": "1:1:6",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let a dome come to be in the midst of the water, and let it separate between water and water.\" And it was so.",
+"greek": "καὶ εἶπεν ὁ θεός γενηθήτω στερέωμα ἐν μέσῳ τοῦ ὕδατος καὶ ἔστω διαχωρίζον ἀνὰ μέσον ὕδατος καὶ ὕδατος καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:7",
+"passage": "Gen 1-3",
+"literal": "And God made the dome, and God separated between the water that was under the dome and between the water that was above the dome.",
+"greek": "καὶ ἐποίησεν ὁ θεὸς τὸ στερέωμα καὶ διεχώρισεν ὁ θεὸς ἀνὰ μέσον τοῦ ὕδατος ὃ ἦν ὑποκάτω τοῦ στερεώματος καὶ ἀνὰ μέσον τοῦ ὕδατος τοῦ ἐπάνω τοῦ στερεώματος"
+},
+{
+"id": "1:1:8",
+"passage": "Gen 1-3",
+"literal": "And God called the dome Sky. And God saw that it was good. And it was evening, and it was morning: a second day.",
+"greek": "καὶ ἐκάλεσεν ὁ θεὸς τὸ στερέωμα οὐρανόν καὶ εἶδεν ὁ θεὸς ὅτι καλόν καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα δευτέρα"
+},
+{
+"id": "1:1:9",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let the water under the sky be gathered into one gathering, and let the dry land appear.\" And it was so. The water under the sky was gathered into its gatherings, and the dry land appeared.",
+"greek": "καὶ εἶπεν ὁ θεός συναχθήτω τὸ ὕδωρ τὸ ὑποκάτω τοῦ οὐρανοῦ εἰς συναγωγὴν μίαν καὶ ὀφθήτω ἡ ξηρά καὶ ἐγένετο οὕτως καὶ συνήχθη τὸ ὕδωρ τὸ ὑποκάτω τοῦ οὐρανοῦ εἰς τὰς συναγωγὰς αὐτῶν καὶ ὤφθη ἡ ξηρά"
+},
+{
+"id": "1:1:10",
+"passage": "Gen 1-3",
+"literal": "And God called the dry land Earth, and the gathered bodies of the waters he called Seas. And God saw that it was good.",
+"greek": "καὶ ἐκάλεσεν ὁ θεὸς τὴν ξηρὰν γῆν καὶ τὰ συστήματα τῶν ὑδάτων ἐκάλεσεν θαλάσσας καὶ εἶδεν ὁ θεὸς ὅτι καλόν"
+},
+{
+"id": "1:1:11",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let the earth sprout pasture grass, sowing seed according to kind and according to likeness, and a fruit-bearing tree that produces fruit whose seed is in it, according to kind, upon the earth.\" And it was so.",
+"greek": "καὶ εἶπεν ὁ θεός βλαστησάτω ἡ γῆ βοτάνην χόρτου σπεῖρον σπέρμα κατὰ γένος καὶ καθ᾿ ὁμοιότητα καὶ ξύλον κάρπιμον ποιοῦν καρπόν οὗ τὸ σπέρμα αὐτοῦ ἐν αὐτῷ κατὰ γένος ἐπὶ τῆς γῆς καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:12",
+"passage": "Gen 1-3",
+"literal": "And the earth brought out pasture grass, sowing seed according to kind and according to likeness, and a fruit-bearing tree that produces fruit whose seed is in it, according to kind, upon the earth. And God saw that it was good.",
+"greek": "καὶ ἐξήνεγκεν ἡ γῆ βοτάνην χόρτου σπεῖρον σπέρμα κατὰ γένος καὶ καθ᾿ ὁμοιότητα καὶ ξύλον κάρπιμον ποιοῦν καρπόν οὗ τὸ σπέρμα αὐτοῦ ἐν αὐτῷ κατὰ γένος ἐπὶ τῆς γῆς καὶ εἶδεν ὁ θεὸς ὅτι καλόν"
+},
+{
+"id": "1:1:13",
+"passage": "Gen 1-3",
+"literal": "And it was evening, and it was morning: a third day.",
+"greek": "καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα τρίτη"
+},
+{
+"id": "1:1:14",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let lights come to be in the dome of the sky to give light upon the earth, to separate between the day and between the night, and let them be for signs and for seasons and for days and for years.",
+"greek": "καὶ εἶπεν ὁ θεός γενηθήτωσαν φωστῆρες ἐν τῷ στερεώματι τοῦ οὐρανοῦ εἰς φαῦσιν τῆς γῆς τοῦ διαχωρίζειν ἀνὰ μέσον τῆς ἡμέρας καὶ ἀνὰ μέσον τῆς νυκτὸς καὶ ἔστωσαν εἰς σημεῖα καὶ εἰς καιροὺς καὶ εἰς ἡμέρας καὶ εἰς ἐνιαυτοὺς"
+},
+{
+"id": "1:1:15",
+"passage": "Gen 1-3",
+"literal": "And let them be for giving light in the dome of the sky, so as to shine upon the earth.\" And it was so.",
+"greek": "καὶ ἔστωσαν εἰς φαῦσιν ἐν τῷ στερεώματι τοῦ οὐρανοῦ ὥστε φαίνειν ἐπὶ τῆς γῆς καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:16",
+"passage": "Gen 1-3",
+"literal": "And God made the two great lights, the great light for ruling the day and the lesser light for ruling the night, and the stars.",
+"greek": "καὶ ἐποίησεν ὁ θεὸς τοὺς δύο φωστῆρας τοὺς μεγάλους τὸν φωστῆρα τὸν μέγαν εἰς ἀρχὰς τῆς ἡμέρας καὶ τὸν φωστῆρα τὸν ἐλάσσω εἰς ἀρχὰς τῆς νυκτός καὶ τοὺς ἀστέρας"
+},
+{
+"id": "1:1:17",
+"passage": "Gen 1-3",
+"literal": "And God set them in the dome of the sky so as to shine upon the earth,",
+"greek": "καὶ ἔθετο αὐτοὺς ὁ θεὸς ἐν τῷ στερεώματι τοῦ οὐρανοῦ ὥστε φαίνειν ἐπὶ τῆς γῆς"
+},
+{
+"id": "1:1:18",
+"passage": "Gen 1-3",
+"literal": "and to rule the day and the night, and to separate between the light and between the darkness. And God saw that it was good.",
+"greek": "καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς καὶ διαχωρίζειν ἀνὰ μέσον τοῦ φωτὸς καὶ ἀνὰ μέσον τοῦ σκότους καὶ εἶδεν ὁ θεὸς ὅτι καλόν"
+},
+{
+"id": "1:1:19",
+"passage": "Gen 1-3",
+"literal": "And it was evening, and it was morning: a fourth day.",
+"greek": "καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα τετάρτη"
+},
+{
+"id": "1:1:20",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let the waters bring out creeping creatures of living lives, and birds flying above the earth across the dome of the sky.\" And it was so.",
+"greek": "καὶ εἶπεν ὁ θεός ἐξαγαγέτω τὰ ὕδατα ἑρπετὰ ψυχῶν ζωσῶν καὶ πετεινὰ πετόμενα ἐπὶ τῆς γῆς κατὰ τὸ στερέωμα τοῦ οὐρανοῦ καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:21",
+"passage": "Gen 1-3",
+"literal": "And God made the great sea creatures and every life of living creeping things, which the waters brought out according to their kinds, and every winged bird according to kind. And God saw that they were good.",
+"greek": "καὶ ἐποίησεν ὁ θεὸς τὰ κήτη τὰ μεγάλα καὶ πᾶσαν ψυχὴν ζῴων ἑρπετῶν ἃ ἐξήγαγεν τὰ ὕδατα κατὰ γένη αὐτῶν καὶ πᾶν πετεινὸν πτερωτὸν κατὰ γένος καὶ εἶδεν ὁ θεὸς ὅτι καλά"
+},
+{
+"id": "1:1:22",
+"passage": "Gen 1-3",
+"literal": "And God blessed them and said, \"Increase and multiply, and fill the waters in the seas, and let the birds multiply on the earth.\"",
+"greek": "καὶ ηὐλόγησεν αὐτὰ ὁ θεὸς λέγων αὐξάνεσθε καὶ πληθύνεσθε καὶ πληρώσατε τὰ ὕδατα ἐν ταῖς θαλάσσαις καὶ τὰ πετεινὰ πληθυνέσθωσαν ἐπὶ τῆς γῆς"
+},
+{
+"id": "1:1:23",
+"passage": "Gen 1-3",
+"literal": "And it was evening, and it was morning: a fifth day.",
+"greek": "καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα πέμπτη"
+},
+{
+"id": "1:1:24",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let the earth bring out a living life according to kind: four-footed animals and creeping things and beasts of the earth according to kind.\" And it was so.",
+"greek": "καὶ εἶπεν ὁ θεός ἐξαγαγέτω ἡ γῆ ψυχὴν ζῶσαν κατὰ γένος τετράποδα καὶ ἑρπετὰ καὶ θηρία τῆς γῆς κατὰ γένος καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:25",
+"passage": "Gen 1-3",
+"literal": "And God made the beasts of the earth according to kind, and the cattle according to kind, and all the creeping things of the earth according to their kind. And God saw that they were good.",
+"greek": "καὶ ἐποίησεν ὁ θεὸς τὰ θηρία τῆς γῆς κατὰ γένος καὶ τὰ κτήνη κατὰ γένος καὶ πάντα τὰ ἑρπετὰ τῆς γῆς κατὰ γένος αὐτῶν καὶ εἶδεν ὁ θεὸς ὅτι καλά"
+},
+{
+"id": "1:1:26",
+"passage": "Gen 1-3",
+"literal": "And God said, \"Let us make a human according to our image and according to likeness, and let them rule the fish of the sea and the birds of the sky and the cattle and all the earth and all the creeping things that creep upon the earth.\"",
+"greek": "καὶ εἶπεν ὁ θεός ποιήσωμεν ἄνθρωπον κατ᾿ εἰκόνα ἡμετέραν καὶ καθ᾿ ὁμοίωσιν καὶ ἀρχέτωσαν τῶν ἰχθύων τῆς θαλάσσης καὶ τῶν πετεινῶν τοῦ οὐρανοῦ καὶ τῶν κτηνῶν καὶ πάσης τῆς γῆς καὶ πάντων τῶν ἑρπετῶν τῶν ἑρπόντων ἐπὶ τῆς γῆς"
+},
+{
+"id": "1:1:27",
+"passage": "Gen 1-3",
+"literal": "And God made the human. According to the image of God he made him. Male and female he made them.",
+"greek": "καὶ ἐποίησεν ὁ θεὸς τὸν ἄνθρωπον κατ᾿ εἰκόνα θεοῦ ἐποίησεν αὐτόν ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς"
+},
+{
+"id": "1:1:28",
+"passage": "Gen 1-3",
+"literal": "And God blessed them and said, \"Increase and multiply, and fill the earth and subdue it, and rule the fish of the sea and the birds of the sky and all the cattle and all the earth and all the creeping things that creep upon the earth.\"",
+"greek": "καὶ ηὐλόγησεν αὐτοὺς ὁ θεὸς λέγων αὐξάνεσθε καὶ πληθύνεσθε καὶ πληρώσατε τὴν γῆν καὶ κατακυριεύσατε αὐτῆς καὶ ἄρχετε τῶν ἰχθύων τῆς θαλάσσης καὶ τῶν πετεινῶν τοῦ οὐρανοῦ καὶ πάντων τῶν κτηνῶν καὶ πάσης τῆς γῆς καὶ πάντων τῶν ἑρπετῶν τῶν ἑρπόντων ἐπὶ τῆς γῆς"
+},
+{
+"id": "1:1:29",
+"passage": "Gen 1-3",
+"literal": "And God said, \"See, I have given you every sowing grass that sows seed, which is above all the earth, and every tree that has in itself the fruit of seed for sowing. It shall be food for you,",
+"greek": "καὶ εἶπεν ὁ θεός ἰδοὺ δέδωκα ὑμῖν πᾶν χόρτον σπόριμον σπεῖρον σπέρμα ὅ ἐστιν ἐπάνω πάσης τῆς γῆς καὶ πᾶν ξύλον ὃ ἔχει ἐν ἑαυτῷ καρπὸν σπέρματος σπορίμου ὑμῖν ἔσται εἰς βρῶσιν"
+},
+{
+"id": "1:1:30",
+"passage": "Gen 1-3",
+"literal": "and for all the beasts of the earth and all the birds of the sky and every creeping thing that creeps upon the earth, whatever has in itself a life of life: every green grass for food.\" And it was so.",
+"greek": "καὶ πᾶσι τοῖς θηρίοις τῆς γῆς καὶ πᾶσι τοῖς πετεινοῖς τοῦ οὐρανοῦ καὶ παντὶ ἑρπετῷ τῷ ἕρποντι ἐπὶ τῆς γῆς ὃ ἔχει ἐν ἑαυτῷ ψυχὴν ζωῆς πάντα χόρτον χλωρὸν εἰς βρῶσιν καὶ ἐγένετο οὕτως"
+},
+{
+"id": "1:1:31",
+"passage": "Gen 1-3",
+"literal": "And God saw all the things that he had made, and see, they were exceedingly good. And it was evening, and it was morning: the sixth day.",
+"greek": "καὶ εἶδεν ὁ θεὸς τὰ πάντα ὅσα ἐποίησεν καὶ ἰδοὺ καλὰ λίαν καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί ἡμέρα ἕκτη"
+},
+{
+"id": "1:2:1",
+"passage": "Gen 1-3",
+"literal": "And the sky and the earth were completed, and all their world.",
+"greek": "καὶ συνετελέσθησαν ὁ οὐρανὸς καὶ ἡ γῆ καὶ πᾶς ὁ κόσμος αὐτῶν"
+},
+{
+"id": "1:2:2",
+"passage": "Gen 1-3",
+"literal": "And on the sixth day God finished his works that he had made, and he rested on the seventh day from all his works that he had made.",
+"greek": "καὶ συνετέλεσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ τὰ ἔργα αὐτοῦ ἃ ἐποίησεν καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ ὧν ἐποίησεν"
+},
+{
+"id": "1:2:3",
+"passage": "Gen 1-3",
+"literal": "And God blessed the seventh day and set it apart, because on it he rested from all his works that God had begun to make.",
+"greek": "καὶ ηὐλόγησεν ὁ θεὸς τὴν ἡμέραν τὴν ἑβδόμην καὶ ἡγίασεν αὐτήν ὅτι ἐν αὐτῇ κατέπαυσεν ἀπὸ πάντων τῶν ἔργων αὐτοῦ ὧν ἤρξατο ὁ θεὸς ποιῆσαι"
+},
+{
+"id": "1:2:4",
+"passage": "Gen 1-3",
+"literal": "This is the book of the origin of sky and earth, when it came to be, on the day that God made the sky and the earth,",
+"greek": "αὕτη ἡ βίβλος γενέσεως οὐρανοῦ καὶ γῆς ὅτε ἐγένετο ᾗ ἡμέρᾳ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν"
+},
+{
+"id": "1:2:5",
+"passage": "Gen 1-3",
+"literal": "and every green thing of the field before it came to be upon the earth, and all grass of the field before it sprang up. For God had not rained upon the earth, and there was no human to work the earth.",
+"greek": "καὶ πᾶν χλωρὸν ἀγροῦ πρὸ τοῦ γενέσθαι ἐπὶ τῆς γῆς καὶ πάντα χόρτον ἀγροῦ πρὸ τοῦ ἀνατεῖλαι οὐ γὰρ ἔβρεξεν ὁ θεὸς ἐπὶ τὴν γῆν καὶ ἄνθρωπος οὐκ ἦν ἐργάζεσθαι τὴν γῆν"
+},
+{
+"id": "1:2:6",
+"passage": "Gen 1-3",
+"literal": "A spring was rising from the earth and watering the whole face of the earth.",
+"greek": "πηγὴ δὲ ἀνέβαινεν ἐκ τῆς γῆς καὶ ἐπότιζεν πᾶν τὸ πρόσωπον τῆς γῆς"
+},
+{
+"id": "1:2:7",
+"passage": "Gen 1-3",
+"literal": "And God formed the man, dust from the earth, and breathed into his face a breath of life, and the man became a living life.",
+"greek": "καὶ ἔπλασεν ὁ θεὸς τὸν ἄνθρωπον χοῦν ἀπὸ τῆς γῆς καὶ ἐνεφύσησεν εἰς τὸ πρόσωπον αὐτοῦ πνοὴν ζωῆς καὶ ἐγένετο ὁ ἄνθρωπος εἰς ψυχὴν ζῶσαν"
+},
+{
+"id": "1:2:8",
+"passage": "Gen 1-3",
+"literal": "And the Lord God planted a garden in Eden, toward the east, and there he placed the man whom he had formed.",
+"greek": "καὶ ἐφύτευσεν κύριος ὁ θεὸς παράδεισον ἐν Εδεμ κατὰ ἀνατολὰς καὶ ἔθετο ἐκεῖ τὸν ἄνθρωπον ὃν ἔπλασεν"
+},
+{
+"id": "1:2:9",
+"passage": "Gen 1-3",
+"literal": "And God caused to spring up further from the earth every tree that was beautiful to see and good for food, and the tree of life in the middle of the garden, and the tree of knowing what can be known of good and evil.",
+"greek": "καὶ ἐξανέτειλεν ὁ θεὸς ἔτι ἐκ τῆς γῆς πᾶν ξύλον ὡραῖον εἰς ὅρασιν καὶ καλὸν εἰς βρῶσιν καὶ τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τῷ παραδείσῳ καὶ τὸ ξύλον τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ"
+},
+{
+"id": "1:2:10",
+"passage": "Gen 1-3",
+"literal": "A river goes out of Eden to water the garden. From there it is divided into four sources.",
+"greek": "ποταμὸς δὲ ἐκπορεύεται ἐξ Εδεμ ποτίζειν τὸν παράδεισον ἐκεῖθεν ἀφορίζεται εἰς τέσσαρας ἀρχάς"
+},
+{
+"id": "1:2:11",
+"passage": "Gen 1-3",
+"literal": "The name of the one is Phishon. It is the one that encircles the whole land of Heuilat, where the gold is.",
+"greek": "ὄνομα τῷ ἑνὶ Φισων οὗτος ὁ κυκλῶν πᾶσαν τὴν γῆν Ευιλατ ἐκεῖ οὗ ἐστιν τὸ χρυσίον"
+},
+{
+"id": "1:2:12",
+"passage": "Gen 1-3",
+"literal": "The gold of that land is good, and the carbuncle and the green stone are there.",
+"greek": "τὸ δὲ χρυσίον τῆς γῆς ἐκείνης καλόν καὶ ἐκεῖ ἐστιν ὁ ἄνθραξ καὶ ὁ λίθος ὁ πράσινος"
+},
+{
+"id": "1:2:13",
+"passage": "Gen 1-3",
+"literal": "The name of the second river is Geon. It is the one that encircles the whole land of Ethiopia.",
+"greek": "καὶ ὄνομα τῷ ποταμῷ τῷ δευτέρῳ Γηων οὗτος ὁ κυκλῶν πᾶσαν τὴν γῆν Αἰθιοπίας"
+},
+{
+"id": "1:2:14",
+"passage": "Gen 1-3",
+"literal": "The third river is the Tigris. It is the one that goes opposite the Assyrians. The fourth river is the Euphrates.",
+"greek": "καὶ ὁ ποταμὸς ὁ τρίτος Τίγρις οὗτος ὁ πορευόμενος κατέναντι Ἀσσυρίων ὁ δὲ ποταμὸς ὁ τέταρτος οὗτος Εὐφράτης"
+},
+{
+"id": "1:2:15",
+"passage": "Gen 1-3",
+"literal": "And the Lord God took the man whom he had formed and placed him in the garden, to work it and keep it.",
+"greek": "καὶ ἔλαβεν κύριος ὁ θεὸς τὸν ἄνθρωπον ὃν ἔπλασεν καὶ ἔθετο αὐτὸν ἐν τῷ παραδείσῳ ἐργάζεσθαι αὐτὸν καὶ φυλάσσειν"
+},
+{
+"id": "1:2:16",
+"passage": "Gen 1-3",
+"literal": "And the Lord God commanded Adam and said, \"From every tree in the garden you may eat for food,",
+"greek": "καὶ ἐνετείλατο κύριος ὁ θεὸς τῷ Αδαμ λέγων ἀπὸ παντὸς ξύλου τοῦ ἐν τῷ παραδείσῳ βρώσει φάγῃ"
+},
+{
+"id": "1:2:17",
+"passage": "Gen 1-3",
+"literal": "but from the tree of knowing good and evil you shall not eat from it. On the day you eat from it, you shall die by death.\"",
+"greek": "ἀπὸ δὲ τοῦ ξύλου τοῦ γινώσκειν καλὸν καὶ πονηρόν οὐ φάγεσθε ἀπ᾿ αὐτοῦ ᾗ δ᾿ ἂν ἡμέρᾳ φάγητε ἀπ᾿ αὐτοῦ θανάτῳ ἀποθανεῖσθε"
+},
+{
+"id": "1:2:18",
+"passage": "Gen 1-3",
+"literal": "And the Lord God said, \"It is not good that the man is alone. Let us make for him a helper corresponding to him.\"",
+"greek": "καὶ εἶπεν κύριος ὁ θεός οὐ καλὸν εἶναι τὸν ἄνθρωπον μόνον ποιήσωμεν αὐτῷ βοηθὸν κατ᾿ αὐτόν"
+},
+{
+"id": "1:2:19",
+"passage": "Gen 1-3",
+"literal": "And God formed yet further from the earth all the beasts of the field and all the birds of the sky, and he brought them to Adam to see what he would call them. And whatever Adam called it, a living life, that was its name.",
+"greek": "καὶ ἔπλασεν ὁ θεὸς ἔτι ἐκ τῆς γῆς πάντα τὰ θηρία τοῦ ἀγροῦ καὶ πάντα τὰ πετεινὰ τοῦ οὐρανοῦ καὶ ἤγαγεν αὐτὰ πρὸς τὸν Αδαμ ἰδεῖν τί καλέσει αὐτά καὶ πᾶν ὃ ἐὰν ἐκάλεσεν αὐτὸ Αδαμ ψυχὴν ζῶσαν τοῦτο ὄνομα αὐτοῦ"
+},
+{
+"id": "1:2:20",
+"passage": "Gen 1-3",
+"literal": "And Adam gave names to all the cattle and to all the birds of the sky and to all the beasts of the field. But for Adam a helper like him was not found.",
+"greek": "καὶ ἐκάλεσεν Αδαμ ὀνόματα πᾶσιν τοῖς κτήνεσιν καὶ πᾶσι τοῖς πετεινοῖς τοῦ οὐρανοῦ καὶ πᾶσι τοῖς θηρίοις τοῦ ἀγροῦ τῷ δὲ Αδαμ οὐχ εὑρέθη βοηθὸς ὅμοιος αὐτῷ"
+},
+{
+"id": "1:2:21",
+"passage": "Gen 1-3",
+"literal": "And God brought a trance upon Adam, and he slept. And he took one of his ribs and filled up flesh in its place.",
+"greek": "καὶ ἐπέβαλεν ὁ θεὸς ἔκστασιν ἐπὶ τὸν Αδαμ καὶ ὕπνωσεν καὶ ἔλαβεν μίαν τῶν πλευρῶν αὐτοῦ καὶ ἀνεπλήρωσεν σάρκα ἀντ᾿ αὐτῆς"
+},
+{
+"id": "1:2:22",
+"passage": "Gen 1-3",
+"literal": "And the Lord God built the rib that he had taken from Adam into a woman, and he brought her to Adam.",
+"greek": "καὶ ᾠκοδόμησεν κύριος ὁ θεὸς τὴν πλευράν ἣν ἔλαβεν ἀπὸ τοῦ Αδαμ εἰς γυναῖκα καὶ ἤγαγεν αὐτὴν πρὸς τὸν Αδαμ"
+},
+{
+"id": "1:2:23",
+"passage": "Gen 1-3",
+"literal": "And Adam said, \"This now is bone from my bones and flesh from my flesh. She shall be called Woman, because she was taken from her man.\"",
+"greek": "καὶ εἶπεν Αδαμ τοῦτο νῦν ὀστοῦν ἐκ τῶν ὀστέων μου καὶ σὰρξ ἐκ τῆς σαρκός μου αὕτη κληθήσεται γυνή ὅτι ἐκ τοῦ ἀνδρὸς αὐτῆς ἐλήμφθη αὕτη"
+},
+{
+"id": "1:2:24",
+"passage": "Gen 1-3",
+"literal": "For this reason a man shall leave his father and his mother and shall cling to his wife, and the two shall become one flesh.",
+"greek": "ἕνεκεν τούτου καταλείψει ἄνθρωπος τὸν πατέρα αὐτοῦ καὶ τὴν μητέρα αὐτοῦ καὶ προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν"
+},
+{
+"id": "1:2:25",
+"passage": "Gen 1-3",
+"literal": "And the two were naked, both Adam and his wife, and they were not ashamed.",
+"greek": "καὶ ἦσαν οἱ δύο γυμνοί ὅ τε Αδαμ καὶ ἡ γυνὴ αὐτοῦ καὶ οὐκ ᾐσχύνοντο"
+},
+{
+"id": "1:3:1",
+"passage": "Gen 1-3",
+"literal": "The snake was the most prudent of all the beasts on the earth that the Lord God had made. And the snake said to the woman, \"Why is it that God said, 'You shall not eat from any tree in the garden'?\"",
+"greek": "ὁ δὲ ὄφις ἦν φρονιμώτατος πάντων τῶν θηρίων τῶν ἐπὶ τῆς γῆς ὧν ἐποίησεν κύριος ὁ θεός καὶ εἶπεν ὁ ὄφις τῇ γυναικί τί ὅτι εἶπεν ὁ θεός οὐ μὴ φάγητε ἀπὸ παντὸς ξύλου τοῦ ἐν τῷ παραδείσῳ"
+},
+{
+"id": "1:3:2",
+"passage": "Gen 1-3",
+"literal": "And the woman said to the snake, \"We may eat from the fruit of the tree of the garden,",
+"greek": "καὶ εἶπεν ἡ γυνὴ τῷ ὄφει ἀπὸ καρποῦ ξύλου τοῦ παραδείσου φαγόμεθα"
+},
+{
+"id": "1:3:3",
+"passage": "Gen 1-3",
+"literal": "but from the fruit of the tree that is in the middle of the garden, God said, 'You shall not eat from it, nor shall you touch it, so that you may not die.'\"",
+"greek": "ἀπὸ δὲ καρποῦ τοῦ ξύλου ὅ ἐστιν ἐν μέσῳ τοῦ παραδείσου εἶπεν ὁ θεός οὐ φάγεσθε ἀπ᾿ αὐτοῦ οὐδὲ μὴ ἅψησθε αὐτοῦ ἵνα μὴ ἀποθάνητε"
+},
+{
+"id": "1:3:4",
+"passage": "Gen 1-3",
+"literal": "And the snake said to the woman, \"You shall not die by death.",
+"greek": "καὶ εἶπεν ὁ ὄφις τῇ γυναικί οὐ θανάτῳ ἀποθανεῖσθε"
+},
+{
+"id": "1:3:5",
+"passage": "Gen 1-3",
+"literal": "For God knew that on the day you eat from it, your eyes will be opened, and you will be as gods, knowing good and evil.\"",
+"greek": "ᾔδει γὰρ ὁ θεὸς ὅτι ἐν ᾗ ἂν ἡμέρᾳ φάγητε ἀπ᾿ αὐτοῦ διανοιχθήσονται ὑμῶν οἱ ὀφθαλμοί καὶ ἔσεσθε ὡς θεοὶ γινώσκοντες καλὸν καὶ πονηρόν"
+},
+{
+"id": "1:3:6",
+"passage": "Gen 1-3",
+"literal": "And the woman saw that the tree was good for food, and that it was pleasing for the eyes to see, and that it was beautiful to contemplate. And she took of its fruit and ate, and she gave some also to her husband with her, and they ate.",
+"greek": "καὶ εἶδεν ἡ γυνὴ ὅτι καλὸν τὸ ξύλον εἰς βρῶσιν καὶ ὅτι ἀρεστὸν τοῖς ὀφθαλμοῖς ἰδεῖν καὶ ὡραῖόν ἐστιν τοῦ κατανοῆσαι καὶ λαβοῦσα τοῦ καρποῦ αὐτοῦ ἔφαγεν καὶ ἔδωκεν καὶ τῷ ἀνδρὶ αὐτῆς μετ᾿ αὐτῆς καὶ ἔφαγον"
+},
+{
+"id": "1:3:7",
+"passage": "Gen 1-3",
+"literal": "And the eyes of the two were opened, and they knew that they were naked. And they sewed fig leaves together and made loincloths for themselves.",
+"greek": "καὶ διηνοίχθησαν οἱ ὀφθαλμοὶ τῶν δύο καὶ ἔγνωσαν ὅτι γυμνοὶ ἦσαν καὶ ἔρραψαν φύλλα συκῆς καὶ ἐποίησαν ἑαυτοῖς περιζώματα"
+},
+{
+"id": "1:3:8",
+"passage": "Gen 1-3",
+"literal": "And they heard the voice of the Lord God walking in the garden in the afternoon, and both Adam and his wife hid themselves from the face of the Lord God in the midst of the tree of the garden.",
+"greek": "καὶ ἤκουσαν τὴν φωνὴν κυρίου τοῦ θεοῦ περιπατοῦντος ἐν τῷ παραδείσῳ τὸ δειλινόν καὶ ἐκρύβησαν ὅ τε Αδαμ καὶ ἡ γυνὴ αὐτοῦ ἀπὸ προσώπου κυρίου τοῦ θεοῦ ἐν μέσῳ τοῦ ξύλου τοῦ παραδείσου"
+},
+{
+"id": "1:3:9",
+"passage": "Gen 1-3",
+"literal": "And the Lord God called Adam and said to him, \"Adam, where are you?\"",
+"greek": "καὶ ἐκάλεσεν κύριος ὁ θεὸς τὸν Αδαμ καὶ εἶπεν αὐτῷ Αδαμ ποῦ εἶ"
+},
+{
+"id": "1:3:10",
+"passage": "Gen 1-3",
+"literal": "And he said to him, \"I heard your voice as you were walking in the garden, and I was afraid, because I am naked, and I hid.\"",
+"greek": "καὶ εἶπεν αὐτῷ τὴν φωνήν σου ἤκουσα περιπατοῦντος ἐν τῷ παραδείσῳ καὶ ἐφοβήθην ὅτι γυμνός εἰμι καὶ ἐκρύβην"
+},
+{
+"id": "1:3:11",
+"passage": "Gen 1-3",
+"literal": "And he said to him, \"Who told you that you are naked? Have you eaten from the tree of which I commanded you, this one alone, not to eat from it?\"",
+"greek": "καὶ εἶπεν αὐτῷ τίς ἀνήγγειλέν σοι ὅτι γυμνὸς εἶ μὴ ἀπὸ τοῦ ξύλου οὗ ἐνετειλάμην σοι τούτου μόνου μὴ φαγεῖν ἀπ᾿ αὐτοῦ ἔφαγες"
+},
+{
+"id": "1:3:12",
+"passage": "Gen 1-3",
+"literal": "And Adam said, \"The woman whom you gave to be with me, she gave me from the tree, and I ate.\"",
+"greek": "καὶ εἶπεν ὁ Αδαμ ἡ γυνή ἣν ἔδωκας μετ᾿ ἐμοῦ αὕτη μοι ἔδωκεν ἀπὸ τοῦ ξύλου καὶ ἔφαγον"
+},
+{
+"id": "1:3:13",
+"passage": "Gen 1-3",
+"literal": "And the Lord God said to the woman, \"What is this that you have done?\" And the woman said, \"The snake deceived me, and I ate.\"",
+"greek": "καὶ εἶπεν κύριος ὁ θεὸς τῇ γυναικί τί τοῦτο ἐποίησας καὶ εἶπεν ἡ γυνή ὁ ὄφις ἠπάτησέν με καὶ ἔφαγον"
+},
+{
+"id": "1:3:14",
+"passage": "Gen 1-3",
+"literal": "And the Lord God said to the snake, \"Because you have done this, you are cursed beyond all the cattle and beyond all the beasts of the earth. On your chest and your belly you shall go, and you shall eat earth all the days of your life.",
+"greek": "καὶ εἶπεν κύριος ὁ θεὸς τῷ ὄφει ὅτι ἐποίησας τοῦτο ἐπικατάρατος σὺ ἀπὸ πάντων τῶν κτηνῶν καὶ ἀπὸ πάντων τῶν θηρίων τῆς γῆς ἐπὶ τῷ στήθει σου καὶ τῇ κοιλίᾳ πορεύσῃ καὶ γῆν φάγῃ πάσας τὰς ἡμέρας τῆς ζωῆς σου"
+},
+{
+"id": "1:3:15",
+"passage": "Gen 1-3",
+"literal": "And I will put enmity between you and the woman, and between your seed and her seed. He will watch for your head, and you will watch for his heel.\"",
+"greek": "καὶ ἔχθραν θήσω ἀνὰ μέσον σου καὶ ἀνὰ μέσον τῆς γυναικὸς καὶ ἀνὰ μέσον τοῦ σπέρματός σου καὶ ἀνὰ μέσον τοῦ σπέρματος αὐτῆς αὐτός σου τηρήσει κεφαλήν καὶ σὺ τηρήσεις αὐτοῦ πτέρναν"
+},
+{
+"id": "1:3:16",
+"passage": "Gen 1-3",
+"literal": "And to the woman he said, \"I will greatly multiply your pains and your groaning. In pains you shall bear children, and your turning shall be toward your husband, and he shall rule you.\"",
+"greek": "καὶ τῇ γυναικὶ εἶπεν πληθύνων πληθυνῶ τὰς λύπας σου καὶ τὸν στεναγμόν σου ἐν λύπαις τέξῃ τέκνα καὶ πρὸς τὸν ἄνδρα σου ἡ ἀποστροφή σου καὶ αὐτός σου κυριεύσει"
+},
+{
+"id": "1:3:17",
+"passage": "Gen 1-3",
+"literal": "And to Adam he said, \"Because you listened to the voice of your wife and ate from the tree of which I commanded you, this one alone, not to eat from it, the earth is cursed in your works. In pains you shall eat it all the days of your life.",
+"greek": "τῷ δὲ Αδαμ εἶπεν ὅτι ἤκουσας τῆς φωνῆς τῆς γυναικός σου καὶ ἔφαγες ἀπὸ τοῦ ξύλου οὗ ἐνετειλάμην σοι τούτου μόνου μὴ φαγεῖν ἀπ᾿ αὐτοῦ ἐπικατάρατος ἡ γῆ ἐν τοῖς ἔργοις σου ἐν λύπαις φάγῃ αὐτὴν πάσας τὰς ἡμέρας τῆς ζωῆς σου"
+},
+{
+"id": "1:3:18",
+"passage": "Gen 1-3",
+"literal": "Thorns and thistles it shall cause to spring up for you, and you shall eat the grass of the field.",
+"greek": "ἀκάνθας καὶ τριβόλους ἀνατελεῖ σοι καὶ φάγῃ τὸν χόρτον τοῦ ἀγροῦ"
+},
+{
+"id": "1:3:19",
+"passage": "Gen 1-3",
+"literal": "By the sweat of your face you shall eat your bread, until you return to the earth from which you were taken. For you are earth, and to earth you shall go.\"",
+"greek": "ἐν ἱδρῶτι τοῦ προσώπου σου φάγῃ τὸν ἄρτον σου ἕως τοῦ ἀποστρέψαι σε εἰς τὴν γῆν ἐξ ἧς ἐλήμφθης ὅτι γῆ εἶ καὶ εἰς γῆν ἀπελεύσῃ"
+},
+{
+"id": "1:3:20",
+"passage": "Gen 1-3",
+"literal": "And Adam called the name of his wife Life, because she is the mother of all the living.",
+"greek": "καὶ ἐκάλεσεν Αδαμ τὸ ὄνομα τῆς γυναικὸς αὐτοῦ Ζωή ὅτι αὕτη μήτηρ πάντων τῶν ζώντων"
+},
+{
+"id": "1:3:21",
+"passage": "Gen 1-3",
+"literal": "And the Lord God made skin tunics for Adam and his wife, and he clothed them.",
+"greek": "καὶ ἐποίησεν κύριος ὁ θεὸς τῷ Αδαμ καὶ τῇ γυναικὶ αὐτοῦ χιτῶνας δερματίνους καὶ ἐνέδυσεν αὐτούς"
+},
+{
+"id": "1:3:22",
+"passage": "Gen 1-3",
+"literal": "And God said, \"See, Adam has become like one of us, in knowing good and evil. And now, so that he may not stretch out his hand and take from the tree of life and eat and live forever—\"",
+"greek": "καὶ εἶπεν ὁ θεός ἰδοὺ Αδαμ γέγονεν ὡς εἷς ἐξ ἡμῶν τοῦ γινώσκειν καλὸν καὶ πονηρόν καὶ νῦν μήποτε ἐκτείνῃ τὴν χεῖρα καὶ λάβῃ τοῦ ξύλου τῆς ζωῆς καὶ φάγῃ καὶ ζήσεται εἰς τὸν αἰῶνα"
+},
+{
+"id": "1:3:23",
+"passage": "Gen 1-3",
+"literal": "And the Lord God sent him out of the garden of delight, to work the earth from which he was taken.",
+"greek": "καὶ ἐξαπέστειλεν αὐτὸν κύριος ὁ θεὸς ἐκ τοῦ παραδείσου τῆς τρυφῆς ἐργάζεσθαι τὴν γῆν ἐξ ἧς ἐλήμφθη"
+},
+{
+"id": "1:3:24",
+"passage": "Gen 1-3",
+"literal": "And he drove Adam out and settled him opposite the garden of delight, and he stationed the cherubim and the flaming sword that turns, to guard the way of the tree of life.",
+"greek": "καὶ ἐξέβαλεν τὸν Αδαμ καὶ κατῴκισεν αὐτὸν ἀπέναντι τοῦ παραδείσου τῆς τρυφῆς καὶ ἔταξεν τὰ χερουβιμ καὶ τὴν φλογίνην ῥομφαίαν τὴν στρεφομένην φυλάσσειν τὴν ὁδὸν τοῦ ξύλου τῆς ζωῆς"
+},
+{
+"id": "2:20:1",
+"passage": "Exod 20",
+"literal": "And the Lord spoke all these words, saying,",
+"greek": "καὶ ἐλάλησεν κύριος πάντας τοὺς λόγους τούτους λέγων"
+},
+{
+"id": "2:20:2",
+"passage": "Exod 20",
+"literal": "\"I am the Lord your God, who brought you out of the land of Egypt, out of the house of slavery.",
+"greek": "ἐγώ εἰμι κύριος ὁ θεός σου ὅστις ἐξήγαγόν σε ἐκ γῆς Αἰγύπτου ἐξ οἴκου δουλείας"
+},
+{
+"id": "2:20:3",
+"passage": "Exod 20",
+"literal": "You shall have no other gods besides me.",
+"greek": "οὐκ ἔσονταί σοι θεοὶ ἕτεροι πλὴν ἐμοῦ"
+},
+{
+"id": "2:20:4",
+"passage": "Exod 20",
+"literal": "You shall not make for yourself an idol, or any likeness of anything that is in the sky above, or on the earth below, or in the waters under the earth.",
+"greek": "οὐ ποιήσεις σεαυτῷ εἴδωλον οὐδὲ παντὸς ὁμοίωμα ὅσα ἐν τῷ οὐρανῷ ἄνω καὶ ὅσα ἐν τῇ γῇ κάτω καὶ ὅσα ἐν τοῖς ὕδασιν ὑποκάτω τῆς γῆς"
+},
+{
+"id": "2:20:5",
+"passage": "Exod 20",
+"literal": "You shall not bow to them or serve them. For I am the Lord your God, a jealous God, repaying the sins of fathers upon children to the third and fourth generation of those who hate me,",
+"greek": "οὐ προσκυνήσεις αὐτοῖς οὐδὲ μὴ λατρεύσῃς αὐτοῖς ἐγὼ γάρ εἰμι κύριος ὁ θεός σου θεὸς ζηλωτὴς ἀποδιδοὺς ἁμαρτίας πατέρων ἐπὶ τέκνα ἕως τρίτης καὶ τετάρτης γενεᾶς τοῖς μισοῦσίν με"
+},
+{
+"id": "2:20:6",
+"passage": "Exod 20",
+"literal": "and doing mercy to thousands, to those who love me and keep my commandments.",
+"greek": "καὶ ποιῶν ἔλεος εἰς χιλιάδας τοῖς ἀγαπῶσίν με καὶ τοῖς φυλάσσουσιν τὰ προστάγματά μου"
+},
+{
+"id": "2:20:7",
+"passage": "Exod 20",
+"literal": "You shall not take the name of the Lord your God for an empty thing. For the Lord will not acquit the one who takes his name for an empty thing.",
+"greek": "οὐ λήμψῃ τὸ ὄνομα κυρίου τοῦ θεοῦ σου ἐπὶ ματαίῳ οὐ γὰρ μὴ καθαρίσῃ κύριος τὸν λαμβάνοντα τὸ ὄνομα αὐτοῦ ἐπὶ ματαίῳ"
+},
+{
+"id": "2:20:8",
+"passage": "Exod 20",
+"literal": "Remember the day of the sabbaths, to keep it holy.",
+"greek": "μνήσθητι τὴν ἡμέραν τῶν σαββάτων ἁγιάζειν αὐτήν"
+},
+{
+"id": "2:20:9",
+"passage": "Exod 20",
+"literal": "Six days you shall labor and do all your work.",
+"greek": "ἓξ ἡμέρας ἐργᾷ καὶ ποιήσεις πάντα τὰ ἔργα σου"
+},
+{
+"id": "2:20:10",
+"passage": "Exod 20",
+"literal": "But the seventh day is sabbaths to the Lord your God. You shall do no work on it, you and your son and your daughter, your male slave and your female slave, your ox and your draft animal and every animal of yours, and the proselyte who lives among you.",
+"greek": "τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ σάββατα κυρίῳ τῷ θεῷ σου οὐ ποιήσεις ἐν αὐτῇ πᾶν ἔργον σὺ καὶ ὁ υἱός σου καὶ ἡ θυγάτηρ σου ὁ παῖς σου καὶ ἡ παιδίσκη σου ὁ βοῦς σου καὶ τὸ ὑποζύγιόν σου καὶ πᾶν κτῆνός σου καὶ ὁ προσήλυτος ὁ παροικῶν ἐν σοί"
+},
+{
+"id": "2:20:11",
+"passage": "Exod 20",
+"literal": "For in six days the Lord made the sky and the earth and the sea and all that is in them, and he rested on the seventh day. For this reason the Lord blessed the seventh day and made it holy.",
+"greek": "ἐν γὰρ ἓξ ἡμέραις ἐποίησεν κύριος τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς καὶ κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ διὰ τοῦτο εὐλόγησεν κύριος τὴν ἡμέραν τὴν ἑβδόμην καὶ ἡγίασεν αὐτήν"
+},
+{
+"id": "2:20:12",
+"passage": "Exod 20",
+"literal": "Honor your father and your mother, so that it may go well with you, and so that you may live long on the good land that the Lord your God is giving you.",
+"greek": "τίμα τὸν πατέρα σου καὶ τὴν μητέρα ἵνα εὖ σοι γένηται καὶ ἵνα μακροχρόνιος γένῃ ἐπὶ τῆς γῆς τῆς ἀγαθῆς ἧς κύριος ὁ θεός σου δίδωσίν σοι"
+},
+{
+"id": "2:20:13",
+"passage": "Exod 20",
+"literal": "You shall not commit adultery.",
+"greek": "οὐ μοιχεύσεις"
+},
+{
+"id": "2:20:14",
+"passage": "Exod 20",
+"literal": "You shall not steal.",
+"greek": "οὐ κλέψεις"
+},
+{
+"id": "2:20:15",
+"passage": "Exod 20",
+"literal": "You shall not murder.",
+"greek": "οὐ φονεύσεις"
+},
+{
+"id": "2:20:16",
+"passage": "Exod 20",
+"literal": "You shall not bear false witness against your neighbor, a false testimony.",
+"greek": "οὐ ψευδομαρτυρήσεις κατὰ τοῦ πλησίον σου μαρτυρίαν ψευδῆ"
+},
+{
+"id": "2:20:17",
+"passage": "Exod 20",
+"literal": "You shall not desire your neighbor's wife. You shall not desire your neighbor's house, or his field, or his male slave, or his female slave, or his ox, or his draft animal, or any animal of his, or anything that is your neighbor's.\"",
+"greek": "οὐκ ἐπιθυμήσεις τὴν γυναῖκα τοῦ πλησίον σου οὐκ ἐπιθυμήσεις τὴν οἰκίαν τοῦ πλησίον σου οὔτε τὸν ἀγρὸν αὐτοῦ οὔτε τὸν παῖδα αὐτοῦ οὔτε τὴν παιδίσκην αὐτοῦ οὔτε τοῦ βοὸς αὐτοῦ οὔτε τοῦ ὑποζυγίου αὐτοῦ οὔτε παντὸς κτήνους αὐτοῦ οὔτε ὅσα τῷ πλησίον σού ἐστιν"
+},
+{
+"id": "19:1:1",
+"passage": "Ps 1 and 22",
+"literal": "Happy is the man who did not walk in the counsel of the impious, and did not stand in the way of sinners, and did not sit on the seat of pestilent men.",
+"greek": "μακάριος ἀνήρ ὃς οὐκ ἐπορεύθη ἐν βουλῇ ἀσεβῶν καὶ ἐν ὁδῷ ἁμαρτωλῶν οὐκ ἔστη καὶ ἐπὶ καθέδραν λοιμῶν οὐκ ἐκάθισεν"
+},
+{
+"id": "19:1:2",
+"passage": "Ps 1 and 22",
+"literal": "But his will is in the law of the Lord, and on his law he will meditate day and night.",
+"greek": "ἀλλ᾿ ἢ ἐν τῷ νόμῳ κυρίου τὸ θέλημα αὐτοῦ καὶ ἐν τῷ νόμῳ αὐτοῦ μελετήσει ἡμέρας καὶ νυκτός"
+},
+{
+"id": "19:1:3",
+"passage": "Ps 1 and 22",
+"literal": "And he will be like the tree that is planted beside the outflows of the waters, which will give its fruit in its season, and its leaf will not drop off, and in everything, whatever he may do, he will be made to prosper.",
+"greek": "καὶ ἔσται ὡς τὸ ξύλον τὸ πεφυτευμένον παρὰ τὰς διεξόδους τῶν ὑδάτων ὃ τὸν καρπὸν αὐτοῦ δώσει ἐν καιρῷ αὐτοῦ καὶ τὸ φύλλον αὐτοῦ οὐκ ἀπορρυήσεται καὶ πάντα ὅσα ἂν ποιῇ κατευοδωθήσεται"
+},
+{
+"id": "19:1:4",
+"passage": "Ps 1 and 22",
+"literal": "Not so the impious, not so, but like the chaff which the wind flings from the face of the earth.",
+"greek": "οὐχ οὕτως οἱ ἀσεβεῖς οὐχ οὕτως ἀλλ᾿ ἢ ὡς ὁ χνοῦς ὃν ἐκριπτεῖ ὁ ἄνεμος ἀπὸ προσώπου τῆς γῆς"
+},
+{
+"id": "19:1:5",
+"passage": "Ps 1 and 22",
+"literal": "Because of this the impious will not stand up in judgment, nor sinners in the counsel of the righteous.",
+"greek": "διὰ τοῦτο οὐκ ἀναστήσονται ἀσεβεῖς ἐν κρίσει οὐδὲ ἁμαρτωλοὶ ἐν βουλῇ δικαίων"
+},
+{
+"id": "19:1:6",
+"passage": "Ps 1 and 22",
+"literal": "For the Lord knows the way of the righteous, and the way of the impious will perish.",
+"greek": "ὅτι γινώσκει κύριος ὁδὸν δικαίων καὶ ὁδὸς ἀσεβῶν ἀπολεῖται"
+},
+{
+"id": "19:22:1",
+"passage": "Ps 1 and 22",
+"literal": "A psalm for David. The Lord shepherds me, and nothing will leave me in want.",
+"greek": "ψαλμὸς τῷ Δαυιδ κύριος ποιμαίνει με καὶ οὐδέν με ὑστερήσει"
+},
+{
+"id": "19:22:2",
+"passage": "Ps 1 and 22",
+"literal": "Into a place of verdure, there he camped me. By water of rest he nourished me.",
+"greek": "εἰς τόπον χλόης ἐκεῖ με κατεσκήνωσεν ἐπὶ ὕδατος ἀναπαύσεως ἐξέθρεψέν με"
+},
+{
+"id": "19:22:3",
+"passage": "Ps 1 and 22",
+"literal": "He turned my life back. He guided me on paths of justice, for the sake of his name.",
+"greek": "τὴν ψυχήν μου ἐπέστρεψεν ὡδήγησέν με ἐπὶ τρίβους δικαιοσύνης ἕνεκεν τοῦ ὀνόματος αὐτοῦ"
+},
+{
+"id": "19:22:4",
+"passage": "Ps 1 and 22",
+"literal": "For even if I walk in the midst of the shadow of death, I will not fear evils, because you are with me. Your rod and your staff, they comforted me.",
+"greek": "ἐὰν γὰρ καὶ πορευθῶ ἐν μέσῳ σκιᾶς θανάτου οὐ φοβηθήσομαι κακά ὅτι σὺ μετ᾿ ἐμοῦ εἶ ἡ ῥάβδος σου καὶ ἡ βακτηρία σου αὐταί με παρεκάλεσαν"
+},
+{
+"id": "19:22:5",
+"passage": "Ps 1 and 22",
+"literal": "You prepared a table before me, opposite those who afflict me. You made my head rich with oil, and your cup, making me drunk, how superior it is.",
+"greek": "ἡτοίμασας ἐνώπιόν μου τράπεζαν ἐξ ἐναντίας τῶν θλιβόντων με ἐλίπανας ἐν ἐλαίῳ τὴν κεφαλήν μου καὶ τὸ ποτήριόν σου μεθύσκον ὡς κράτιστον"
+},
+{
+"id": "19:22:6",
+"passage": "Ps 1 and 22",
+"literal": "And your mercy will pursue me all the days of my living, and my dwelling in the house of the Lord is for length of days.",
+"greek": "καὶ τὸ ἔλεός σου καταδιώξεταί με πάσας τὰς ἡμέρας τῆς ζωῆς μου καὶ τὸ κατοικεῖν με ἐν οἴκῳ κυρίου εἰς μακρότητα ἡμερῶν"
+},
+{
+"id": "20:3:1",
+"passage": "Prov 3",
+"literal": "Son, do not forget my lawful things, and let your heart keep my words.",
+"greek": "υἱέ ἐμῶν νομίμων μὴ ἐπιλανθάνου τὰ δὲ ῥήματά μου τηρείτω σὴ καρδία"
+},
+{
+"id": "20:3:2",
+"passage": "Prov 3",
+"literal": "For length of life, and years of living, and peace they will add to you.",
+"greek": "μῆκος γὰρ βίου καὶ ἔτη ζωῆς καὶ εἰρήνην προσθήσουσίν σοι"
+},
+{
+"id": "20:3:3",
+"passage": "Prov 3",
+"literal": "Let alms and acts of faithfulness not fail you. Fasten them about your neck, and you will find grace.",
+"greek": "ἐλεημοσύναι καὶ πίστεις μὴ ἐκλιπέτωσάν σε ἄφαψαι δὲ αὐτὰς ἐπὶ σῷ τραχήλῳ καὶ εὑρήσεις χάριν"
+},
+{
+"id": "20:3:4",
+"passage": "Prov 3",
+"literal": "And take thought for fine things before the Lord and humans.",
+"greek": "καὶ προνοοῦ καλὰ ἐνώπιον κυρίου καὶ ἀνθρώπων"
+},
+{
+"id": "20:3:5",
+"passage": "Prov 3",
+"literal": "Be trusting with your whole heart upon God, and do not lift yourself up upon your own wisdom.",
+"greek": "ἴσθι πεποιθὼς ἐν ὅλῃ καρδίᾳ ἐπὶ θεῷ ἐπὶ δὲ σῇ σοφίᾳ μὴ ἐπαίρου"
+},
+{
+"id": "20:3:6",
+"passage": "Prov 3",
+"literal": "In all your ways make her known, so that she may cut your ways straight, and your foot shall not stumble.",
+"greek": "ἐν πάσαις ὁδοῖς σου γνώριζε αὐτήν ἵνα ὀρθοτομῇ τὰς ὁδούς σου ὁ δὲ πούς σου οὐ μὴ προσκόπτῃ"
+},
+{
+"id": "20:3:7",
+"passage": "Prov 3",
+"literal": "Do not be prudent by yourself. Fear God, and turn aside from every bad thing.",
+"greek": "μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ φοβοῦ δὲ τὸν θεὸν καὶ ἔκκλινε ἀπὸ παντὸς κακοῦ"
+},
+{
+"id": "20:3:8",
+"passage": "Prov 3",
+"literal": "Then there will be healing for your body, and care for your bones.",
+"greek": "τότε ἴασις ἔσται τῷ σώματί σου καὶ ἐπιμέλεια τοῖς ὀστέοις σου"
+},
+{
+"id": "20:3:9",
+"passage": "Prov 3",
+"literal": "Honor the Lord from your just toils, and offer him the first of your fruits of justice,",
+"greek": "τίμα τὸν κύριον ἀπὸ σῶν δικαίων πόνων καὶ ἀπάρχου αὐτῷ ἀπὸ σῶν καρπῶν δικαιοσύνης"
+},
+{
+"id": "20:3:10",
+"passage": "Prov 3",
+"literal": "so that your chambers may be filled with a fullness of grain, and your wine vats may gush with wine.",
+"greek": "ἵνα πίμπληται τὰ ταμίειά σου πλησμονῆς σίτου οἴνῳ δὲ αἱ ληνοί σου ἐκβλύζωσιν"
+},
+{
+"id": "20:3:11",
+"passage": "Prov 3",
+"literal": "Son, do not make light of the discipline of the Lord, nor grow slack when you are convicted by him.",
+"greek": "υἱέ μὴ ὀλιγώρει παιδείας κυρίου μηδὲ ἐκλύου ὑπ᾿ αὐτοῦ ἐλεγχόμενος"
+},
+{
+"id": "20:3:12",
+"passage": "Prov 3",
+"literal": "For whom the Lord loves, he disciplines, and he whips every son whom he receives.",
+"greek": "ὃν γὰρ ἀγαπᾷ κύριος παιδεύει μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται"
+},
+{
+"id": "23:52:13",
+"passage": "Isa 52:13-53:12",
+"literal": "Look, my servant will understand, and he will be raised high and glorified very much.",
+"greek": "ἰδοὺ συνήσει ὁ παῖς μου καὶ ὑψωθήσεται καὶ δοξασθήσεται σφόδρα"
+},
+{
+"id": "23:52:14",
+"passage": "Isa 52:13-53:12",
+"literal": "In the manner many will stand out over you, thus your aspect will be held in no esteem from humans, and your glory from the humans.",
+"greek": "ὃν τρόπον ἐκστήσονται ἐπὶ σὲ πολλοί οὕτως ἀδοξήσει ἀπὸ ἀνθρώπων τὸ εἶδός σου καὶ ἡ δόξα σου ἀπὸ τῶν ἀνθρώπων"
+},
+{
+"id": "23:52:15",
+"passage": "Isa 52:13-53:12",
+"literal": "Thus many nations will wonder at him, and kings will confine their mouth, because those to whom it was not announced about him will see, and those who have not heard will understand.",
+"greek": "οὕτως θαυμάσονται ἔθνη πολλὰ ἐπ᾿ αὐτῷ καὶ συνέξουσιν βασιλεῖς τὸ στόμα αὐτῶν ὅτι οἷς οὐκ ἀνηγγέλη περὶ αὐτοῦ ὄψονται καὶ οἳ οὐκ ἀκηκόασιν συνήσουσιν"
+},
+{
+"id": "23:53:1",
+"passage": "Isa 52:13-53:12",
+"literal": "O Lord, who believed our report, and the arm of the Lord, to whom was it uncovered?",
+"greek": "κύριε τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν καὶ ὁ βραχίων κυρίου τίνι ἀπεκαλύφθη"
+},
+{
+"id": "23:53:2",
+"passage": "Isa 52:13-53:12",
+"literal": "We announced before him as a little child, as a root in a thirsting earth. There is no aspect to him, nor glory. And we saw him, and he had no aspect nor beauty.",
+"greek": "ἀνηγγείλαμεν ἐναντίον αὐτοῦ ὡς παιδίον ὡς ῥίζα ἐν γῇ διψώσῃ οὐκ ἔστιν εἶδος αὐτῷ οὐδὲ δόξα καὶ εἴδομεν αὐτόν καὶ οὐκ εἶχεν εἶδος οὐδὲ κάλλος"
+},
+{
+"id": "23:53:3",
+"passage": "Isa 52:13-53:12",
+"literal": "But his aspect was dishonored, leaving off beside all humans, a human in a stroke and knowing how to carry a malady, because his face was turned away. He was dishonored and was not reckoned.",
+"greek": "ἀλλὰ τὸ εἶδος αὐτοῦ ἄτιμον ἐκλεῖπον παρὰ πάντας ἀνθρώπους ἄνθρωπος ἐν πληγῇ ὢν καὶ εἰδὼς φέρειν μαλακίαν ὅτι ἀπέστραπται τὸ πρόσωπον αὐτοῦ ἠτιμάσθη καὶ οὐκ ἐλογίσθη"
+},
+{
+"id": "23:53:4",
+"passage": "Isa 52:13-53:12",
+"literal": "This one carries our sins and is in pain about us, and we reckoned him to be in pain and in a stroke and in bad treatment.",
+"greek": "οὗτος τὰς ἁμαρτίας ἡμῶν φέρει καὶ περὶ ἡμῶν ὀδυνᾶται καὶ ἡμεῖς ἐλογισάμεθα αὐτὸν εἶναι ἐν πόνῳ καὶ ἐν πληγῇ καὶ ἐν κακώσει"
+},
+{
+"id": "23:53:5",
+"passage": "Isa 52:13-53:12",
+"literal": "But he was wounded because of our lawlessnesses, and he has been softened because of our sins. The discipline of our peace is upon him. By his bruise we were healed.",
+"greek": "αὐτὸς δὲ ἐτραυματίσθη διὰ τὰς ἀνομίας ἡμῶν καὶ μεμαλάκισται διὰ τὰς ἁμαρτίας ἡμῶν παιδεία εἰρήνης ἡμῶν ἐπ᾿ αὐτόν τῷ μώλωπι αὐτοῦ ἡμεῖς ἰάθημεν"
+},
+{
+"id": "23:53:6",
+"passage": "Isa 52:13-53:12",
+"literal": "We all were led astray as sheep. A human was led astray in his way. And the Lord handed him over to our sins.",
+"greek": "πάντες ὡς πρόβατα ἐπλανήθημεν ἄνθρωπος τῇ ὁδῷ αὐτοῦ ἐπλανήθη καὶ κύριος παρέδωκεν αὐτὸν ταῖς ἁμαρτίαις ἡμῶν"
+},
+{
+"id": "23:53:7",
+"passage": "Isa 52:13-53:12",
+"literal": "And he, because of having been done harm, does not open his mouth. As a sheep he was led to slaughter, and as a lamb before the one shearing him he is voiceless. Thus he does not open his mouth.",
+"greek": "καὶ αὐτὸς διὰ τὸ κεκακῶσθαι οὐκ ἀνοίγει τὸ στόμα ὡς πρόβατον ἐπὶ σφαγὴν ἤχθη καὶ ὡς ἀμνὸς ἐναντίον τοῦ κείροντος αὐτὸν ἄφωνος οὕτως οὐκ ἀνοίγει τὸ στόμα αὐτοῦ"
+},
+{
+"id": "23:53:8",
+"passage": "Isa 52:13-53:12",
+"literal": "In the humiliation his judgment was lifted. His generation, who will narrate it? Because his living is lifted from the earth. From the lawlessnesses of my people he was led to death.",
+"greek": "ἐν τῇ ταπεινώσει ἡ κρίσις αὐτοῦ ἤρθη τὴν γενεὰν αὐτοῦ τίς διηγήσεται ὅτι αἴρεται ἀπὸ τῆς γῆς ἡ ζωὴ αὐτοῦ ἀπὸ τῶν ἀνομιῶν τοῦ λαοῦ μου ἤχθη εἰς θάνατον"
+},
+{
+"id": "23:53:9",
+"passage": "Isa 52:13-53:12",
+"literal": "And I will give the wicked instead of his burial, and the rich instead of his death, because he did not do lawlessness, nor was treachery found in his mouth.",
+"greek": "καὶ δώσω τοὺς πονηροὺς ἀντὶ τῆς ταφῆς αὐτοῦ καὶ τοὺς πλουσίους ἀντὶ τοῦ θανάτου αὐτοῦ ὅτι ἀνομίαν οὐκ ἐποίησεν οὐδὲ εὑρέθη δόλος ἐν τῷ στόματι αὐτοῦ"
+},
+{
+"id": "23:53:10",
+"passage": "Isa 52:13-53:12",
+"literal": "And the Lord wants to cleanse him of the stroke. If you give concerning a sin, your life will see a long-lived seed. And the Lord wants to take away",
+"greek": "καὶ κύριος βούλεται καθαρίσαι αὐτὸν τῆς πληγῆς ἐὰν δῶτε περὶ ἁμαρτίας ἡ ψυχὴ ὑμῶν ὄψεται σπέρμα μακρόβιον καὶ βούλεται κύριος ἀφελεῖν"
+},
+{
+"id": "23:53:11",
+"passage": "Isa 52:13-53:12",
+"literal": "from the pain of his life, to show him light and to form by understanding, to make righteous a righteous one serving as a slave well for many, and their sins he himself will bring up.",
+"greek": "ἀπὸ τοῦ πόνου τῆς ψυχῆς αὐτοῦ δεῖξαι αὐτῷ φῶς καὶ πλάσαι τῇ συνέσει δικαιῶσαι δίκαιον εὖ δουλεύοντα πολλοῖς καὶ τὰς ἁμαρτίας αὐτῶν αὐτὸς ἀνοίσει"
+},
+{
+"id": "23:53:12",
+"passage": "Isa 52:13-53:12",
+"literal": "Therefore he himself will inherit many, and he will divide the spoils of the strong ones, because his life was handed over to death, and he was reckoned among the lawless, and he himself brought up the sins of many, and because of their sins he was handed over.",
+"greek": "διὰ τοῦτο αὐτὸς κληρονομήσει πολλοὺς καὶ τῶν ἰσχυρῶν μεριεῖ σκῦλα ἀνθ᾿ ὧν παρεδόθη εἰς θάνατον ἡ ψυχὴ αὐτοῦ καὶ ἐν τοῖς ἀνόμοις ἐλογίσθη καὶ αὐτὸς ἁμαρτίας πολλῶν ἀνήνεγκεν καὶ διὰ τὰς ἁμαρτίας αὐτῶν παρεδόθη"
+},
+{
+"id": "89:3:1",
+"passage": "Wis (Wisdom) 3",
+"literal": "But the lives of the just are in the hand of God, and torment will not touch them.",
+"greek": "δικαίων δὲ ψυχαὶ ἐν χειρὶ θεοῦ καὶ οὐ μὴ ἅψηται αὐτῶν βάσανος"
+},
+{
+"id": "89:3:2",
+"passage": "Wis (Wisdom) 3",
+"literal": "In the eyes of fools they seemed to have died, and their departure was counted a harming.",
+"greek": "ἔδοξαν ἐν ὀφθαλμοῖς ἀφρόνων τεθνάναι καὶ ἐλογίσθη κάκωσις ἡ ἔξοδος αὐτῶν"
+},
+{
+"id": "89:3:3",
+"passage": "Wis (Wisdom) 3",
+"literal": "And their going from us, a fracture, but they are in peace.",
+"greek": "καὶ ἡ ἀφ᾿ ἡμῶν πορεία σύντριμμα οἱ δέ εἰσιν ἐν εἰρήνῃ"
+},
+{
+"id": "89:3:4",
+"passage": "Wis (Wisdom) 3",
+"literal": "For even if in the sight of humans they are punished, their hope is full of deathlessness.",
+"greek": "καὶ γὰρ ἐν ὄψει ἀνθρώπων ἐὰν κολασθῶσιν ἡ ἐλπὶς αὐτῶν ἀθανασίας πλήρης"
+},
+{
+"id": "89:3:5",
+"passage": "Wis (Wisdom) 3",
+"literal": "And having been disciplined a little, they will receive great kindness, because God tested them and found them worthy of himself.",
+"greek": "καὶ ὀλίγα παιδευθέντες μεγάλα εὐεργετηθήσονται ὅτι ὁ θεὸς ἐπείρασεν αὐτοὺς καὶ εὗρεν αὐτοὺς ἀξίους ἑαυτοῦ"
+},
+{
+"id": "89:3:6",
+"passage": "Wis (Wisdom) 3",
+"literal": "As gold in a furnace he proved them, and as a whole burnt offering of a sacrifice he received them.",
+"greek": "ὡς χρυσὸν ἐν χωνευτηρίῳ ἐδοκίμασεν αὐτοὺς καὶ ὡς ὁλοκάρπωμα θυσίας προσεδέξατο αὐτούς"
+},
+{
+"id": "89:3:7",
+"passage": "Wis (Wisdom) 3",
+"literal": "And in the season of their visitation they will shine out, and like sparks in the straw they will run through.",
+"greek": "καὶ ἐν καιρῷ ἐπισκοπῆς αὐτῶν ἀναλάμψουσιν καὶ ὡς σπινθῆρες ἐν καλάμῃ διαδραμοῦνται"
+},
+{
+"id": "89:3:8",
+"passage": "Wis (Wisdom) 3",
+"literal": "They will judge nations and hold peoples, and the Lord will reign over them for the ages.",
+"greek": "κρινοῦσιν ἔθνη καὶ κρατήσουσιν λαῶν καὶ βασιλεύσει αὐτῶν κύριος εἰς τοὺς αἰῶνας"
+},
+{
+"id": "89:3:9",
+"passage": "Wis (Wisdom) 3",
+"literal": "Those who trust him will understand truth, and the faithful will remain with him in love, because grace and mercy belong to his chosen ones.",
+"greek": "οἱ πεποιθότες ἐπ᾿ αὐτῷ συνήσουσιν ἀλήθειαν καὶ οἱ πιστοὶ ἐν ἀγάπῃ προσμενοῦσιν αὐτῷ ὅτι χάρις καὶ ἔλεος τοῖς ἐκλεκτοῖς αὐτοῦ"
+},
+{
+"id": "89:3:10",
+"passage": "Wis (Wisdom) 3",
+"literal": "But the impious will have a punishment according to how they reasoned, those who neglected the just one and stood away from the Lord.",
+"greek": "οἱ δὲ ἀσεβεῖς καθὰ ἐλογίσαντο ἕξουσιν ἐπιτιμίαν οἱ ἀμελήσαντες τοῦ δικαίου καὶ τοῦ κυρίου ἀποστάντες"
+},
+{
+"id": "89:3:11",
+"passage": "Wis (Wisdom) 3",
+"literal": "For miserable is the one who sets wisdom and discipline at nothing, and empty is their hope, and their weariness without profit, and their works useless.",
+"greek": "σοφίαν γὰρ καὶ παιδείαν ὁ ἐξουθενῶν ταλαίπωρος καὶ κενὴ ἡ ἐλπὶς αὐτῶν καὶ οἱ κόποι ἀνόνητοι καὶ ἄχρηστα τὰ ἔργα αὐτῶν"
+},
+{
+"id": "89:3:12",
+"passage": "Wis (Wisdom) 3",
+"literal": "Their wives are foolish, and their children evil. Accursed is their origin.",
+"greek": "αἱ γυναῖκες αὐτῶν ἄφρονες καὶ πονηρὰ τὰ τέκνα αὐτῶν ἐπικατάρατος ἡ γένεσις αὐτῶν"
+},
+{
+"id": "89:3:13",
+"passage": "Wis (Wisdom) 3",
+"literal": "Because happy is the barren woman who is undefiled, who did not know a bed in transgression. She will have fruit in the visitation of lives.",
+"greek": "ὅτι μακαρία στεῖρα ἡ ἀμίαντος ἥτις οὐκ ἔγνω κοίτην ἐν παραπτώματι ἕξει καρπὸν ἐν ἐπισκοπῇ ψυχῶν"
+},
+{
+"id": "89:3:14",
+"passage": "Wis (Wisdom) 3",
+"literal": "And the eunuch who has not worked an act of lawlessness with his hand, nor thought evil things against the Lord, for the chosen grace of faithfulness will be given him, and a lot in the shrine of the Lord more to his heart.",
+"greek": "καὶ εὐνοῦχος ὁ μὴ ἐργασάμενος ἐν χειρὶ ἀνόμημα μηδὲ ἐνθυμηθεὶς κατὰ τοῦ κυρίου πονηρά δοθήσεται γὰρ αὐτῷ τῆς πίστεως χάρις ἐκλεκτὴ καὶ κλῆρος ἐν ναῷ κυρίου θυμηρέστερος"
+},
+{
+"id": "89:3:15",
+"passage": "Wis (Wisdom) 3",
+"literal": "For the fruit of good toils is of good report, and the root of prudence does not fail.",
+"greek": "ἀγαθῶν γὰρ πόνων καρπὸς εὐκλεής καὶ ἀδιάπτωτος ἡ ῥίζα τῆς φρονήσεως"
+},
+{
+"id": "89:3:16",
+"passage": "Wis (Wisdom) 3",
+"literal": "But children of adulterers will be without completion, and seed from a lawless bed will vanish.",
+"greek": "τέκνα δὲ μοιχῶν ἀτέλεστα ἔσται καὶ ἐκ παρανόμου κοίτης σπέρμα ἀφανισθήσεται"
+},
+{
+"id": "89:3:17",
+"passage": "Wis (Wisdom) 3",
+"literal": "For even if they become long in life, they will be counted as nothing, and their old age will be without honor at the last.",
+"greek": "ἐάν τε γὰρ μακρόβιοι γένωνται εἰς οὐθὲν λογισθήσονται καὶ ἄτιμον ἐπ᾿ ἐσχάτων τὸ γῆρας αὐτῶν"
+},
+{
+"id": "89:3:18",
+"passage": "Wis (Wisdom) 3",
+"literal": "And if they come to an end quickly, they will have no hope, nor a consolation on the day of a deciding.",
+"greek": "ἐάν τε ὀξέως τελευτήσωσιν οὐχ ἕξουσιν ἐλπίδα οὐδὲ ἐν ἡμέρᾳ διαγνώσεως παραμύθιον"
+},
+{
+"id": "89:3:19",
+"passage": "Wis (Wisdom) 3",
+"literal": "For harsh are the ends of an unjust generation.",
+"greek": "γενεᾶς γὰρ ἀδίκου χαλεπὰ τὰ τέλη"
+},
+{
+"id": "82:7:1",
+"passage": "2 Macc 7",
+"literal": "It happened also that seven brothers were taken with their mother and compelled by the king to touch the unlawful swine flesh, while they were tortured with scourges and sinew-cords.",
+"greek": "συνέβη δὲ καὶ ἑπτὰ ἀδελφοὺς μετὰ τῆς μητρὸς συλλημφθέντας ἀναγκάζεσθαι ὑπὸ τοῦ βασιλέως ἀπὸ τῶν ἀθεμίτων ὑείων κρεῶν ἐφάπτεσθαι μάστιξιν καὶ νευραῖς αἰκιζομένους"
+},
+{
+"id": "82:7:2",
+"passage": "2 Macc 7",
+"literal": "One of them, becoming their spokesman, said, \"What do you mean to ask and to learn from us? For we are ready to die rather than transgress the laws of the fathers.\"",
+"greek": "εἷς δὲ αὐτῶν γενόμενος προήγορος οὕτως ἔφη τί μέλλεις ἐρωτᾶν καὶ μανθάνειν ἡμῶν ἕτοιμοι γὰρ ἀποθνῄσκειν ἐσμὲν ἢ παραβαίνειν τοὺς πατρίους νόμους"
+},
+{
+"id": "82:7:3",
+"passage": "2 Macc 7",
+"literal": "The king became furious and commanded pans and cauldrons to be heated through.",
+"greek": "ἔκθυμος δὲ γενόμενος ὁ βασιλεὺς προσέταξεν τήγανα καὶ λέβητας ἐκπυροῦν"
+},
+{
+"id": "82:7:4",
+"passage": "2 Macc 7",
+"literal": "When they were heated through at once, he commanded them to cut out the tongue of the one who had become their spokesman, and, having scalped him in the Scythian manner, to cut off his extremities, while the rest of the brothers and the mother looked on.",
+"greek": "τῶν δὲ παραχρῆμα ἐκπυρωθέντων τὸν γενόμενον αὐτῶν προήγορον προσέταξεν γλωσσοτομεῖν καὶ περισκυθίσαντας ἀκρωτηριάζειν τῶν λοιπῶν ἀδελφῶν καὶ τῆς μητρὸς συνορώντων"
+},
+{
+"id": "82:7:5",
+"passage": "2 Macc 7",
+"literal": "When he had become useless in every part, he commanded them to bring him, still breathing, to the fire and to fry him. As the vapor of the pan spread for a long while, they, with their mother, encouraged one another to die nobly, saying,",
+"greek": "ἄχρηστον δὲ αὐτὸν τοῖς ὅλοις γενόμενον ἐκέλευσεν τῇ πυρᾷ προσάγειν ἔμπνουν καὶ τηγανίζειν τῆς δὲ ἀτμίδος ἐφ᾿ ἱκανὸν διαδιδούσης τοῦ τηγάνου ἀλλήλους παρεκάλουν σὺν τῇ μητρὶ γενναίως τελευτᾶν λέγοντες οὕτως"
+},
+{
+"id": "82:7:6",
+"passage": "2 Macc 7",
+"literal": "\"The Lord God looks on, and in truth he is comforted over us, as Moses made clear through the song that witnesses to the face, saying, 'And over his slaves he will be comforted.'\"",
+"greek": "ὁ κύριος ὁ θεὸς ἐφορᾷ καὶ ταῖς ἀληθείαις ἐφ᾿ ἡμῖν παρακαλεῖται καθάπερ διὰ τῆς κατὰ πρόσωπον ἀντιμαρτυρούσης ᾠδῆς διεσάφησεν Μωυσῆς λέγων καὶ ἐπὶ τοῖς δούλοις αὐτοῦ παρακληθήσεται"
+},
+{
+"id": "82:7:7",
+"passage": "2 Macc 7",
+"literal": "When the first had departed in this manner, they led the second to the mockery. Tearing off the skin of his head with the hair, they asked whether he would eat, before his body was punished limb by limb.",
+"greek": "μεταλλάξαντος δὲ τοῦ πρώτου τὸν τρόπον τοῦτον τὸν δεύτερον ἦγον ἐπὶ τὸν ἐμπαιγμὸν καὶ τὸ τῆς κεφαλῆς δέρμα σὺν ταῖς θριξὶν περισύραντες ἐπηρώτων εἰ φάγεσαι πρὸ τοῦ τιμωρηθῆναι τὸ σῶμα κατὰ μέλος"
+},
+{
+"id": "82:7:8",
+"passage": "2 Macc 7",
+"literal": "He answered in the language of the fathers and said, \"No.\" So this one also received the next torment, as the first had.",
+"greek": "ὁ δὲ ἀποκριθεὶς τῇ πατρίῳ φωνῇ προσεῖπεν οὐχί διόπερ καὶ οὗτος τὴν ἑξῆς ἔλαβεν βάσανον ὡς ὁ πρῶτος"
+},
+{
+"id": "82:7:9",
+"passage": "2 Macc 7",
+"literal": "At his last breath he said, \"You, destroyer, release us from this present life. But the king of the world will raise us up, when we have died for his laws, into an eternal revival of life.\"",
+"greek": "ἐν ἐσχάτῃ δὲ πνοῇ γενόμενος εἶπεν σὺ μέν ἀλάστωρ ἐκ τοῦ παρόντος ἡμᾶς ζῆν ἀπολύεις ὁ δὲ τοῦ κόσμου βασιλεὺς ἀποθανόντας ἡμᾶς ὑπὲρ τῶν αὐτοῦ νόμων εἰς αἰώνιον ἀναβίωσιν ζωῆς ἡμᾶς ἀναστήσει"
+},
+{
+"id": "82:7:10",
+"passage": "2 Macc 7",
+"literal": "After him the third was mocked. When his tongue was demanded, he put it forward at once, and he stretched out his hands with courage,",
+"greek": "μετὰ δὲ τοῦτον ὁ τρίτος ἐνεπαίζετο καὶ τὴν γλῶσσαν αἰτηθεὶς ταχέως προέβαλεν καὶ τὰς χεῖρας εὐθαρσῶς προέτεινεν"
+},
+{
+"id": "82:7:11",
+"passage": "2 Macc 7",
+"literal": "and he said nobly, \"From the sky I possess these, and because of his laws I disregard these, and from him I hope to receive these back again.\"",
+"greek": "καὶ γενναίως εἶπεν ἐξ οὐρανοῦ ταῦτα κέκτημαι καὶ διὰ τοὺς αὐτοῦ νόμους ὑπερορῶ ταῦτα καὶ παρ᾿ αὐτοῦ ταῦτα πάλιν ἐλπίζω κομίσασθαι"
+},
+{
+"id": "82:7:12",
+"passage": "2 Macc 7",
+"literal": "So the king himself, and those with him, were struck with awe at the spirit of the young man, since he set the pains at nothing.",
+"greek": "ὥστε αὐτὸν τὸν βασιλέα καὶ τοὺς σὺν αὐτῷ ἐκπλήσσεσθαι τὴν τοῦ νεανίσκου ψυχήν ὡς ἐν οὐδενὶ τὰς ἀλγηδόνας ἐτίθετο"
+},
+{
+"id": "82:7:13",
+"passage": "2 Macc 7",
+"literal": "When this one also had departed, they tormented the fourth in the same way, torturing him.",
+"greek": "καὶ τούτου δὲ μεταλλάξαντος τὸν τέταρτον ὡσαύτως ἐβασάνιζον αἰκιζόμενοι"
+},
+{
+"id": "82:7:14",
+"passage": "2 Macc 7",
+"literal": "When he was near to dying, he said, \"It is a chosen thing, when we depart at the hands of men, to look for the hopes that are from God, that we will be raised again by him. For for you there will be no resurrection into life.\"",
+"greek": "καὶ γενόμενος πρὸς τὸ τελευτᾶν οὕτως ἔφη αἱρετὸν μεταλλάσσοντας ὑπ᾿ ἀνθρώπων τὰς ὑπὸ τοῦ θεοῦ προσδοκᾶν ἐλπίδας πάλιν ἀναστήσεσθαι ὑπ᾿ αὐτοῦ σοὶ μὲν γὰρ ἀνάστασις εἰς ζωὴν οὐκ ἔσται"
+},
+{
+"id": "82:7:15",
+"passage": "2 Macc 7",
+"literal": "Next they brought forward the fifth and tortured him.",
+"greek": "ἐχομένως δὲ τὸν πέμπτον προσάγοντες ᾐκίζοντο"
+},
+{
+"id": "82:7:16",
+"passage": "2 Macc 7",
+"literal": "He looked toward him and said, \"You have authority among men, and, being perishable, you do what you wish. Do not suppose that our race has been abandoned by God.",
+"greek": "ὁ δὲ πρὸς αὐτὸν ἰδὼν εἶπεν ἐξουσίαν ἐν ἀνθρώποις ἔχων φθαρτὸς ὢν ὃ θέλεις ποιεῖς μὴ δόκει δὲ τὸ γένος ἡμῶν ὑπὸ τοῦ θεοῦ καταλελεῖφθαι"
+},
+{
+"id": "82:7:17",
+"passage": "2 Macc 7",
+"literal": "But you, hold firm, and see his magnificent might, how he will torment you and your seed.\"",
+"greek": "σὺ δὲ καρτέρει καὶ θεώρει τὸ μεγαλεῖον αὐτοῦ κράτος ὡς σὲ καὶ τὸ σπέρμα σου βασανιεῖ"
+},
+{
+"id": "82:7:18",
+"passage": "2 Macc 7",
+"literal": "After him they led the sixth, and when he was about to die he said, \"Do not be misled in vain. For we suffer these things through ourselves, having sinned against our own God. What has come about is worthy of wonder.",
+"greek": "μετὰ δὲ τοῦτον ἦγον τὸν ἕκτον καὶ μέλλων ἀποθνῄσκειν ἔφη μὴ πλανῶ μάτην ἡμεῖς γὰρ δι᾿ ἑαυτοὺς ταῦτα πάσχομεν ἁμαρτόντες εἰς τὸν ἑαυτῶν θεόν ἄξια θαυμασμοῦ γέγονεν"
+},
+{
+"id": "82:7:19",
+"passage": "2 Macc 7",
+"literal": "But you, do not think you will be guiltless, since you have tried to fight against God.\"",
+"greek": "σὺ δὲ μὴ νομίσῃς ἀθῷος ἔσεσθαι θεομαχεῖν ἐπιχειρήσας"
+},
+{
+"id": "82:7:20",
+"passage": "2 Macc 7",
+"literal": "The mother was exceedingly wonderful, and worthy of a good memory. She saw seven sons destroyed within the time of one day, and she bore it with good courage, because of her hopes in the Lord.",
+"greek": "ὑπεραγόντως δὲ ἡ μήτηρ θαυμαστὴ καὶ μνήμης ἀγαθῆς ἀξία ἥτις ἀπολλυμένους υἱοὺς ἑπτὰ συνορῶσα μιᾶς ὑπὸ καιρὸν ἡμέρας εὐψύχως ἔφερεν διὰ τὰς ἐπὶ κύριον ἐλπίδας"
+},
+{
+"id": "82:7:21",
+"passage": "2 Macc 7",
+"literal": "She encouraged each of them in the language of the fathers, filled with a noble spirit, and, stirring her female reasoning with a male passion, she said to them,",
+"greek": "ἕκαστον δὲ αὐτῶν παρεκάλει τῇ πατρίῳ φωνῇ γενναίῳ πεπληρωμένη φρονήματι καὶ τὸν θῆλυν λογισμὸν ἄρσενι θυμῷ διεγείρασα λέγουσα πρὸς αὐτούς"
+},
+{
+"id": "82:7:22",
+"passage": "2 Macc 7",
+"literal": "\"I do not know how you appeared in my womb, nor was it I who granted you the spirit and the life, and I did not arrange the framing of each of you.",
+"greek": "οὐκ οἶδ᾿ ὅπως εἰς τὴν ἐμὴν ἐφάνητε κοιλίαν οὐδὲ ἐγὼ τὸ πνεῦμα καὶ τὴν ζωὴν ὑμῖν ἐχαρισάμην καὶ τὴν ἑκάστου στοιχείωσιν οὐκ ἐγὼ διερρύθμισα"
+},
+{
+"id": "82:7:23",
+"passage": "2 Macc 7",
+"literal": "Therefore the creator of the world, who formed the beginning of man and found out the beginning of all things, gives the spirit and the life back to you again with mercy, as you now disregard yourselves because of his laws.\"",
+"greek": "τοιγαροῦν ὁ τοῦ κόσμου κτίστης ὁ πλάσας ἀνθρώπου γένεσιν καὶ πάντων ἐξευρὼν γένεσιν καὶ τὸ πνεῦμα καὶ τὴν ζωὴν ὑμῖν πάλιν ἀποδίδωσιν μετ᾿ ἐλέους ὡς νῦν ὑπερορᾶτε ἑαυτοὺς διὰ τοὺς αὐτοῦ νόμους"
+},
+{
+"id": "82:7:24",
+"passage": "2 Macc 7",
+"literal": "Antiochus, supposing that he was despised, and viewing with suspicion the voice that reproached him, while the younger one still remained, made the appeal not only by words, but also pledged with oaths that he would at once make him rich and counted happy if he changed from the ways of the fathers, and that he would hold him as a friend and entrust affairs to him.",
+"greek": "ὁ δὲ Ἀντίοχος οἰόμενος καταφρονεῖσθαι καὶ τὴν ὀνειδίζουσαν ὑφορώμενος φωνὴν ἔτι τοῦ νεωτέρου περιόντος οὐ μόνον διὰ λόγων ἐποιεῖτο τὴν παράκλησιν ἀλλὰ καὶ δι᾿ ὅρκων ἐπίστου ἅμα πλουτιεῖν καὶ μακαριστὸν ποιήσειν μεταθέμενον ἀπὸ τῶν πατρίων καὶ φίλον ἕξειν καὶ χρείας ἐμπιστεύσειν"
+},
+{
+"id": "82:7:25",
+"passage": "2 Macc 7",
+"literal": "When the young man paid no heed at all, the king called the mother and urged her to become a counselor of the lad for his deliverance.",
+"greek": "τοῦ δὲ νεανίου μηδαμῶς προσέχοντος προσκαλεσάμενος ὁ βασιλεὺς τὴν μητέρα παρῄνει γενέσθαι τοῦ μειρακίου σύμβουλον ἐπὶ σωτηρίᾳ"
+},
+{
+"id": "82:7:26",
+"passage": "2 Macc 7",
+"literal": "After he had urged her at length, she undertook to persuade her son.",
+"greek": "πολλὰ δὲ αὐτοῦ παραινέσαντος ἐπεδέξατο πείσειν τὸν υἱόν"
+},
+{
+"id": "82:7:27",
+"passage": "2 Macc 7",
+"literal": "She bent down to him, and, mocking the cruel tyrant, she spoke thus in the language of the fathers: \"Son, have mercy on me, who carried you in the womb for nine months, and nursed you for three years, and reared you, and brought you on to this age, and sustained you.",
+"greek": "προσκύψασα δὲ αὐτῷ χλευάσασα τὸν ὠμὸν τύραννον οὕτως ἔφησεν τῇ πατρίῳ φωνῇ υἱέ ἐλέησόν με τὴν ἐν γαστρὶ περιενέγκασάν σε μῆνας ἐννέα καὶ θηλάσασάν σε ἔτη τρία καὶ ἐκθρέψασάν σε καὶ ἀγαγοῦσαν εἰς τὴν ἡλικίαν ταύτην καὶ τροφοφορήσασαν"
+},
+{
+"id": "82:7:28",
+"passage": "2 Macc 7",
+"literal": "I ask you, child, to look up to the sky and the earth and everything in them, and, once you have seen them, to know that God did not make them out of things that were, and that the race of men comes about in the same way.",
+"greek": "ἀξιῶ σε τέκνον ἀναβλέψαντα εἰς τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὰ ἐν αὐτοῖς πάντα ἰδόντα γνῶναι ὅτι οὐκ ἐξ ὄντων ἐποίησεν αὐτὰ ὁ θεός καὶ τὸ τῶν ἀνθρώπων γένος οὕτω γίνεται"
+},
+{
+"id": "82:7:29",
+"passage": "2 Macc 7",
+"literal": "Do not fear this public slayer, but, proving worthy of the brothers, accept death, so that in the mercy I may receive you back with your brothers.\"",
+"greek": "μὴ φοβηθῇς τὸν δήμιον τοῦτον ἀλλὰ τῶν ἀδελφῶν ἄξιος γενόμενος ἐπίδεξαι τὸν θάνατον ἵνα ἐν τῷ ἐλέει σὺν τοῖς ἀδελφοῖς σου κομίσωμαί σε"
+},
+{
+"id": "82:7:30",
+"passage": "2 Macc 7",
+"literal": "While she was still finishing, the young man said, \"Whom are you waiting for? I do not obey the command of the king. I obey the command of the law given to our fathers through Moses.",
+"greek": "ἔτι δὲ ταύτης καταληγούσης ὁ νεανίας εἶπεν τίνα μένετε οὐχ ὑπακούω τοῦ προστάγματος τοῦ βασιλέως τοῦ δὲ προστάγματος ἀκούω τοῦ νόμου τοῦ δοθέντος τοῖς πατράσιν ἡμῶν διὰ Μωυσέως"
+},
+{
+"id": "82:7:31",
+"passage": "2 Macc 7",
+"literal": "But you, who have become an inventor of every evil against the Hebrews, will certainly not escape the hands of God.",
+"greek": "σὺ δὲ πάσης κακίας εὑρετὴς γενόμενος εἰς τοὺς Εβραίους οὐ μὴ διαφύγῃς τὰς χεῖρας τοῦ θεοῦ"
+},
+{
+"id": "82:7:32",
+"passage": "2 Macc 7",
+"literal": "For we suffer because of our own sins.",
+"greek": "ἡμεῖς γὰρ διὰ τὰς ἑαυτῶν ἁμαρτίας πάσχομεν"
+},
+{
+"id": "82:7:33",
+"passage": "2 Macc 7",
+"literal": "If, for the sake of rebuke and discipline, our living Lord was angry for a short time, he will also be reconciled again to his own slaves.",
+"greek": "εἰ δὲ χάριν ἐπιπλήξεως καὶ παιδείας ὁ ζῶν κύριος ἡμῶν βραχέως ἐπώργισται καὶ πάλιν καταλλαγήσεται τοῖς ἑαυτοῦ δούλοις"
+},
+{
+"id": "82:7:34",
+"passage": "2 Macc 7",
+"literal": "But you, O unholy one, and most defiled of all men, do not be lifted up in vain, snorting upon unclear hopes, while you raise a hand against the servants of the sky.",
+"greek": "σὺ δέ ὦ ἀνόσιε καὶ πάντων ἀνθρώπων μιαρώτατε μὴ μάτην μετεωρίζου φρυαττόμενος ἀδήλοις ἐλπίσιν ἐπὶ τοὺς οὐρανίους παῖδας ἐπαιρόμενος χεῖρα"
+},
+{
+"id": "82:7:35",
+"passage": "2 Macc 7",
+"literal": "For you have not yet escaped the judgment of God, the Almighty, the overseer.",
+"greek": "οὔπω γὰρ τὴν τοῦ παντοκράτορος ἐπόπτου θεοῦ κρίσιν ἐκπέφευγας"
+},
+{
+"id": "82:7:36",
+"passage": "2 Macc 7",
+"literal": "For our brothers now, having endured a brief pain, have fallen under the covenant of God into ever-flowing life. But you, by the judgment of God, will carry off the just penalties of arrogance.",
+"greek": "οἱ μὲν γὰρ νῦν ἡμέτεροι ἀδελφοὶ βραχὺν ὑπενέγκαντες πόνον ἀενάου ζωῆς ὑπὸ διαθήκην θεοῦ πεπτώκασιν σὺ δὲ τῇ τοῦ θεοῦ κρίσει δίκαια τὰ πρόστιμα τῆς ὑπερηφανίας ἀποίσῃ"
+},
+{
+"id": "82:7:37",
+"passage": "2 Macc 7",
+"literal": "But I, as the brothers did, give over both body and soul for the laws of the fathers, calling on God to become quickly merciful to the nation, and that you, with tests and with scourges, may confess that he alone is God,",
+"greek": "ἐγὼ δέ καθάπερ οἱ ἀδελφοί καὶ σῶμα καὶ ψυχὴν προδίδωμι περὶ τῶν πατρίων νόμων ἐπικαλούμενος τὸν θεὸν ἵλεως ταχὺ τῷ ἔθνει γενέσθαι καὶ σὲ μετὰ ἐτασμῶν καὶ μαστίγων ἐξομολογήσασθαι διότι μόνος αὐτὸς θεός ἐστιν"
+},
+{
+"id": "82:7:38",
+"passage": "2 Macc 7",
+"literal": "and that in me and in my brothers he may stay the anger of the Almighty, the anger justly brought upon our whole race.\"",
+"greek": "ἐν ἐμοὶ δὲ καὶ τοῖς ἀδελφοῖς μου στῆσαι τὴν τοῦ παντοκράτορος ὀργὴν τὴν ἐπὶ τὸ σύμπαν ἡμῶν γένος δικαίως ἐπηγμένην"
+},
+{
+"id": "82:7:39",
+"passage": "2 Macc 7",
+"literal": "The king became furious, and he met this one in a worse way than the others, bearing it bitterly because of the scorn.",
+"greek": "ἔκθυμος δὲ γενόμενος ὁ βασιλεὺς τούτῳ παρὰ τοὺς ἄλλους χειρίστως ἀπήντησεν πικρῶς φέρων ἐπὶ τῷ μυκτηρισμῷ"
+},
+{
+"id": "82:7:40",
+"passage": "2 Macc 7",
+"literal": "So this one also departed clean, trusting wholly in the Lord.",
+"greek": "καὶ οὗτος οὖν καθαρὸς μετήλλαξεν παντελῶς ἐπὶ τῷ κυρίῳ πεποιθώς"
+},
+{
+"id": "82:7:41",
+"passage": "2 Macc 7",
+"literal": "Last, after the sons, the mother died.",
+"greek": "ἐσχάτη δὲ τῶν υἱῶν ἡ μήτηρ ἐτελεύτησεν"
+},
+{
+"id": "82:7:42",
+"passage": "2 Macc 7",
+"literal": "Let the matters of the eatings of the sacrifices and of the surpassing tortures be made plain to this extent.",
+"greek": "τὰ μὲν οὖν περὶ τοὺς σπλαγχνισμοὺς καὶ τὰς ὑπερβαλλούσας αἰκίας ἐπὶ τοσοῦτον δεδηλώσθω"
+},
+{
+"id": "88:1:1",
+"passage": "Tob 1",
+"literal": "The book of the words of Tobit, of Tobiel, of Ananiel, of Adouel, of Gabael, of the seed of Asiel, of the tribe of Naphtali.",
+"greek": "βίβλος λόγων Τωβιτ τοῦ Τωβιηλ τοῦ Ανανιηλ τοῦ Αδουηλ τοῦ Γαβαηλ ἐκ τοῦ σπέρματος Ασιηλ ἐκ τῆς φυλῆς Νεφθαλιμ"
+},
+{
+"id": "88:1:2",
+"passage": "Tob 1",
+"literal": "He was taken captive in the days of Enemessaros, the king of the Assyrians, from Thisbe, which is on the right of Kydios of Naphtali, in Galilee, above Asher.",
+"greek": "ὃς ᾐχμαλωτεύθη ἐν ἡμέραις Ενεμεσσαρου τοῦ βασιλέως Ἀσσυρίων ἐκ Θισβης ἥ ἐστιν ἐκ δεξιῶν Κυδιως τῆς Νεφθαλιμ ἐν τῇ Γαλιλαίᾳ ὑπεράνω Ασηρ"
+},
+{
+"id": "88:1:3",
+"passage": "Tob 1",
+"literal": "I, Tobit, walked in ways of truth and of righteousness all the days of my life, and I did many alms for my brothers and for the nation, those who walked with me into the country of the Assyrians, into Nineveh.",
+"greek": "ἐγὼ Τωβιτ ὁδοῖς ἀληθείας ἐπορευόμην καὶ δικαιοσύνης πάσας τὰς ἡμέρας τῆς ζωῆς μου καὶ ἐλεημοσύνας πολλὰς ἐποίησα τοῖς ἀδελφοῖς μου καὶ τῷ ἔθνει τοῖς συμπορευθεῖσιν μετ᾿ ἐμοῦ εἰς χώραν Ἀσσυρίων εἰς Νινευη"
+},
+{
+"id": "88:1:4",
+"passage": "Tob 1",
+"literal": "And when I was in my country, in the land of Israel, and I was younger, the whole tribe of Naphtali, of my father, revolted from the house of Jerusalem, the one chosen out of all the tribes of Israel for all the tribes to sacrifice. And the temple of the dwelling of the most high was hallowed, and it was built for all the generations of the age.",
+"greek": "καὶ ὅτε ἤμην ἐν τῇ χώρᾳ μου ἐν τῇ γῇ Ισραηλ νεωτέρου μου ὄντος πᾶσα φυλὴ τοῦ Νεφθαλιμ τοῦ πατρός μου ἀπέστη ἀπὸ τοῦ οἴκου Ιεροσολύμων τῆς ἐκλεγείσης ἀπὸ πασῶν τῶν φυλῶν Ισραηλ εἰς τὸ θυσιάζειν πάσας τὰς φυλάς καὶ ἡγιάσθη ὁ ναὸς τῆς κατασκηνώσεως τοῦ ὑψίστου καὶ ᾠκοδομήθη εἰς πάσας τὰς γενεὰς τοῦ αἰῶνος"
+},
+{
+"id": "88:1:5",
+"passage": "Tob 1",
+"literal": "And all the tribes that revolted together sacrificed to Baal the heifer, and the house of Naphtali of my father.",
+"greek": "καὶ πᾶσαι αἱ φυλαὶ αἱ συναποστᾶσαι ἔθυον τῇ Βααλ τῇ δαμάλει καὶ ὁ οἶκος Νεφθαλιμ τοῦ πατρός μου"
+},
+{
+"id": "88:1:6",
+"passage": "Tob 1",
+"literal": "And I alone went often to Jerusalem at the feasts, as it is written for all Israel in an eternal ordinance, having the firstfruits and the tithes of the produce and the first shearings.",
+"greek": "κἀγὼ μόνος ἐπορευόμην πλεονάκις εἰς Ιεροσόλυμα ἐν ταῖς ἑορταῖς καθὼς γέγραπται παντὶ τῷ Ισραηλ ἐν προστάγματι αἰωνίῳ τὰς ἀπαρχὰς καὶ τὰς δεκάτας τῶν γενημάτων καὶ τὰς πρωτοκουρίας ἔχων"
+},
+{
+"id": "88:1:7",
+"passage": "Tob 1",
+"literal": "And I gave them to the priests, the sons of Aaron, at the altar. The tithe of all the produce I gave to the sons of Levi, who minister in Jerusalem. And the second tithe I sold, and I went and spent it in Jerusalem each year.",
+"greek": "καὶ ἐδίδουν αὐτὰς τοῖς ἱερεῦσιν τοῖς υἱοῖς Ααρων πρὸς τὸ θυσιαστήριον πάντων τῶν γενημάτων τὴν δεκάτην ἐδίδουν τοῖς υἱοῖς Λευι τοῖς θεραπεύουσιν ἐν Ιερουσαλημ καὶ τὴν δευτέραν δεκάτην ἀπεπρατιζόμην καὶ ἐπορευόμην καὶ ἐδαπάνων αὐτὰ ἐν Ιεροσολύμοις καθ᾿ ἕκαστον ἐνιαυτόν"
+},
+{
+"id": "88:1:8",
+"passage": "Tob 1",
+"literal": "And the third I gave to those to whom it is due, as Deborah, the mother of my father, commanded me, because I was left an orphan by my father.",
+"greek": "καὶ τὴν τρίτην ἐδίδουν οἷς καθήκει καθὼς ἐνετείλατο Δεββωρα ἡ μήτηρ τοῦ πατρός μου διότι ὀρφανὸς κατελείφθην ὑπὸ τοῦ πατρός μου"
+},
+{
+"id": "88:1:9",
+"passage": "Tob 1",
+"literal": "And when I became a man, I took Annan, a wife from the seed of our paternal line, and I fathered Tobiah from her.",
+"greek": "καὶ ὅτε ἐγενόμην ἀνήρ ἔλαβον Ανναν γυναῖκα ἐκ τοῦ σπέρματος τῆς πατριᾶς ἡμῶν καὶ ἐγέννησα ἐξ αὐτῆς Τωβιαν"
+},
+{
+"id": "88:1:10",
+"passage": "Tob 1",
+"literal": "And when I was taken captive to Nineveh, all my brothers and those of my kind ate of the breads of the nations.",
+"greek": "καὶ ὅτε ᾐχμαλωτίσθην εἰς Νινευη πάντες οἱ ἀδελφοί μου καὶ οἱ ἐκ τοῦ γένους μου ἤσθιον ἐκ τῶν ἄρτων τῶν ἐθνῶν"
+},
+{
+"id": "88:1:11",
+"passage": "Tob 1",
+"literal": "But I kept my soul from eating,",
+"greek": "ἐγὼ δὲ συνετήρησα τὴν ψυχήν μου μὴ φαγεῖν"
+},
+{
+"id": "88:1:12",
+"passage": "Tob 1",
+"literal": "because I remembered God with my whole soul.",
+"greek": "καθότι ἐμεμνήμην τοῦ θεοῦ ἐν ὅλῃ τῇ ψυχῇ μου"
+},
+{
+"id": "88:1:13",
+"passage": "Tob 1",
+"literal": "And the most high gave me grace and form before Enemessaros, and I was his purveyor.",
+"greek": "καὶ ἔδωκεν ὁ ὕψιστος χάριν καὶ μορφὴν ἐνώπιον Ενεμεσσαρου καὶ ἤμην αὐτοῦ ἀγοραστής"
+},
+{
+"id": "88:1:14",
+"passage": "Tob 1",
+"literal": "And I went into Media, and I deposited with Gabaelos, the brother of Gabrei, in Ragois of Media, ten talents of silver.",
+"greek": "καὶ ἐπορευόμην εἰς τὴν Μηδίαν καὶ παρεθέμην Γαβαήλῳ τῷ ἀδελφῷ Γαβρια ἐν Ραγοις τῆς Μηδίας ἀργυρίου τάλαντα δέκα"
+},
+{
+"id": "88:1:15",
+"passage": "Tob 1",
+"literal": "And when Enemessaros died, Sennacherib his son reigned in his place, and his ways became unstable, and I was no longer able to go into Media.",
+"greek": "καὶ ὅτε ἀπέθανεν Ενεμεσσαρος ἐβασίλευσεν Σενναχηριμ ὁ υἱὸς αὐτοῦ ἀντ᾿ αὐτοῦ καὶ αἱ ὁδοὶ αὐτοῦ ἠκαταστάτησαν καὶ οὐκέτι ἠδυνάσθην πορευθῆναι εἰς τὴν Μηδίαν"
+},
+{
+"id": "88:1:16",
+"passage": "Tob 1",
+"literal": "And in the days of Enemessaros I did many alms for my brothers.",
+"greek": "καὶ ἐν ταῖς ἡμέραις Ενεμεσσαρου ἐλεημοσύνας πολλὰς ἐποίουν τοῖς ἀδελφοῖς μου"
+},
+{
+"id": "88:1:17",
+"passage": "Tob 1",
+"literal": "I gave my breads to the hungry and my garments to the naked, and if I saw anyone of my kind dead and thrown behind the wall of Nineveh, I buried him.",
+"greek": "τοὺς ἄρτους μου ἐδίδουν τοῖς πεινῶσιν καὶ τὰ ἱμάτιά μου τοῖς γυμνοῖς καὶ εἴ τινα ἐκ τοῦ γένους μου ἐθεώρουν τεθνηκότα καὶ ἐρριμμένον ὀπίσω τοῦ τείχους Νινευη ἔθαπτον αὐτόν"
+},
+{
+"id": "88:1:18",
+"passage": "Tob 1",
+"literal": "And if Sennacherib the king killed anyone, when he came fleeing from Judea, I buried them, stealing. For he killed many in his temper, and the bodies were sought by the king and were not found.",
+"greek": "καὶ εἴ τινα ἀπέκτεινεν Σενναχηριμ ὁ βασιλεύς ὅτε ἦλθεν φεύγων ἐκ τῆς Ιουδαίας ἔθαψα αὐτοὺς κλέπτων πολλοὺς γὰρ ἀπέκτεινεν ἐν τῷ θυμῷ αὐτοῦ καὶ ἐζητήθη ὑπὸ τοῦ βασιλέως τὰ σώματα καὶ οὐχ εὑρέθη"
+},
+{
+"id": "88:1:19",
+"passage": "Tob 1",
+"literal": "And one of those in Nineveh went and showed the king about me, that I bury them, and I hid. And knowing that I was sought to die, I was afraid and withdrew.",
+"greek": "πορευθεὶς δὲ εἷς τῶν ἐν Νινευη ὑπέδειξε τῷ βασιλεῖ περὶ ἐμοῦ ὅτι θάπτω αὐτούς καὶ ἐκρύβην ἐπιγνοὺς δὲ ὅτι ζητοῦμαι ἀποθανεῖν φοβηθεὶς ἀνεχώρησα"
+},
+{
+"id": "88:1:20",
+"passage": "Tob 1",
+"literal": "And all my belongings were snatched away, and nothing was left to me except Annas my wife and Tobiah my son.",
+"greek": "καὶ διηρπάγη πάντα τὰ ὑπάρχοντά μου καὶ οὐ κατελείφθη μοι οὐδὲν πλὴν Αννας τῆς γυναικός μου καὶ Τωβιου τοῦ υἱοῦ μου"
+},
+{
+"id": "88:1:21",
+"passage": "Tob 1",
+"literal": "And fifty days did not pass until his two sons killed him, and they fled into the mountains of Ararat, and Sacherdonos his son reigned in his place. And he set Achiacharos, Anael, son of my brother, over all the reckoning of his kingdom and over all the administration.",
+"greek": "καὶ οὐ διῆλθον ἡμέραι πεντήκοντα ἕως οὗ ἀπέκτειναν αὐτὸν οἱ δύο υἱοὶ αὐτοῦ καὶ ἔφυγον εἰς τὰ ὄρη Αραρατ καὶ ἐβασίλευσεν Σαχερδονος ὁ υἱὸς αὐτοῦ ἀντ᾿ αὐτοῦ καὶ ἔταξεν Αχιαχαρον τὸν Αναηλ υἱὸν τοῦ ἀδελφοῦ μου ἐπὶ πᾶσαν τὴν ἐκλογιστίαν τῆς βασιλείας αὐτοῦ καὶ ἐπὶ πᾶσαν τὴν διοίκησιν"
+},
+{
+"id": "88:1:22",
+"passage": "Tob 1",
+"literal": "And Achiacharos asked on my behalf, and I came into Nineveh. And Achiacharos was the cupbearer, and over the ring, and administrator, and accountant, and Sacherdonos set him a second time. And he was my nephew.",
+"greek": "καὶ ἠξίωσεν Αχιαχαρος περὶ ἐμοῦ καὶ ἦλθον εἰς Νινευη Αχιαχαρος δὲ ἦν ὁ οἰνοχόος καὶ ἐπὶ τοῦ δακτυλίου καὶ διοικητὴς καὶ ἐκλογιστής καὶ κατέστησεν αὐτὸν ὁ Σαχερδονος ἐκ δευτέρας ἦν δὲ ἐξάδελφός μου"
+}
+]

@@ -1,0 +1,23 @@
+{
+  "book": 20,
+  "notes": [
+    {
+      "c": 11,
+      "v": 1,
+      "id": "U1",
+      "note": "<p><b>Ζυγοὶ δόλιοι βδέλυγμα ἐνώπιον Κυρίου στάθμιον δὲ δίκαιον δεκτὸν αὐτῷ</b> - false balances are an abomination before the Lord; the just <i>στάθμιον</i> (the little weight-stone) he accepts. Ancient weights were not minted units but sets of stone or lead pieces cut and stamped against a local standard: the <i>shekel</i> the merchant weighed against ran about 10-12 g of silver, close to a didrachm - roughly a day or two of a labourer's wage. Standards varied by era and region (Aeginetic vs Attic-Euboean weights differed substantially), so the crooked practice was easy: shave or hollow a stone a little, and every sale in the shop skims a few grams of silver from the customer.</p><p>Why the scale matters: the proverb needs no number, because the whole market ran on weights the buyer could not check. The honest <b>στάθμιον</b> is counted as acceptable worship - the text weighs the merchant's stone in the same scales in which he weighed his grain.</p>"
+    },
+    {
+      "c": 17,
+      "v": 6,
+      "id": "U2",
+      "note": "<p><b>Τοῦ πιστοῦ ὅλος ὁ κόσμος τῶν χρημάτων τοῦ δὲ ἀπίστου οὐδὲ ὀβολός</b> - to the faithful the whole world of riches; to the unbelieving not even an <i>ὀβολός</i> (obol). The <i>obol</i> was the smallest coin of ordinary reckoning, a sixth of a drachma; since a drachma stood for a day labourer's wage, an obol is roughly an hour or two of work. In silver weight it is only a fraction of a gram to about a gram, depending on the standard in use.</p><p>Why the scale matters: the sentence (an addition of the Greek version to the Hebrew) measures trustworthiness down to the smallest circulating coin. The faithful man is credited with everything; the faithless man cannot scrape together one obol's worth - wealth measured not in masses but in the least unit that could change hands in a market.</p>"
+    },
+    {
+      "c": 20,
+      "v": 10,
+      "id": "U3",
+      "note": "<p><b>Στάθμιον μέγα καὶ μικρὸν καὶ μέτρα δισσά ἀκάθαρτα ἐνώπιον Κυρίου</b> - a big weight-stone and a small one, and double measures, abominable before the Lord. The cheat is a merchant's two sets of equipment: heavy <i>στάθμια</i> (against the shekel standard of about 10-12 g per unit) when buying from a farmer, light ones when selling to him; and two dry-measure sets on the ephah scale (an <i>ephah</i>-measure ran roughly 19-25 L, the choenix quart about 1-1.1 L), one generous, one shaved. The same trick is repeated in 20:23 (<b>Βδέλυγμα Κυρίῳ δισσὸν στάθμιον</b>) and 11:1.</p><p>Why the scale matters: the proverb quantifies a fraud that leaves no ledger, only a margin - a few grams of silver here, a cupful of grain there, multiplied across every transaction of the year. The Lord's abomination is stated in the exact vocabulary of the shop counter.</p>"
+    }
+  ]
+}

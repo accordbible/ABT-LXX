@@ -1,0 +1,26 @@
+{
+ "book": 19,
+ "notes": [
+  {
+   "c": 10,
+   "v": 1,
+   "id": "F1",
+   "stream": "main",
+   "note": "<p>Greek Psalm 9 combines Hebrew Psalms 9 and 10 (the two halves of one alphabetic psalm). From this point to Greek Psalm 112 the Greek numbering runs one behind the Hebrew: Greek 10 = Heb 11 … Greek 112 = Heb 113.</p>"
+  },
+  {
+   "c": 113,
+   "v": 1,
+   "id": "F1",
+   "stream": "main",
+   "note": "<p>Here the counts realign by division and merging: Greek 113 combines Hebrew Psalms 114–115 (LXX 113:1–8 = Heb 114; LXX 113:9–26 = Heb 115); Greek 114 and 115 divide Hebrew Psalm 116 between them; Greek 116 and 117 = Hebrew Psalms 117 and 118. From Greek 118 = Heb 119 the one-behind numbering resumes (Greek 118–145 = Heb 119–146).</p>"
+  },
+  {
+   "c": 146,
+   "v": 1,
+   "id": "F1",
+   "stream": "main",
+   "note": "<p>Hebrew Psalm 147 divides here into two Greek psalms: Greek 146 = Heb 147:1–11 and Greek 147 = Heb 147:12–20. Greek 148–150 = Hebrew 148–150.</p>"
+  }
+ ]
+}

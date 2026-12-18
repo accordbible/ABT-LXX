@@ -1,0 +1,59 @@
+{
+ "book": 24,
+ "notes": [
+  {
+   "c": 7,
+   "v": 18,
+   "id": "D1",
+   "note": "<p>MT: the whole family kneads dough “to make cakes for the Queen of Heaven (lemalkhet hashamayim).” LXX: the women knead flour “to make cakes for the army of heaven (te stratia tou ouranou).” Difference: the goddess title of the Hebrew is not recognized in the Greek; the cakes go to the host of heaven, so the object of the offending cult differs.</p>"
+  },
+  {
+   "c": 22,
+   "v": 28,
+   "id": "D1",
+   "note": "<p>MT: “why are he and his seed (hu ve-zar’o) hurled out and cast upon a land that they do not know?” LXX: “Iechonias is dishonored as a useless vessel, for he was tossed away and cast out into a land he does not know.” Difference: the Greek omits “and his seed,” limiting the banishment to Jeconiah himself in a verse context about none of his offspring sitting on the throne.</p>"
+  },
+  {
+   "c": 25,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “behold, I will send and take all the families of the north… and unto Nebuchadnezzar king of Babylon, my servant (avdi), whom I will bring against this land.” LXX: “behold, I am sending and I will take up the tribe(?) from the north and bring them against this land and its inhabitants.” Difference: the naming of Nebuchadnezzar as the instrument, with the divine title “my servant,” is entirely absent from the Greek verse.</p>"
+  },
+  {
+   "c": 25,
+   "v": 13,
+   "id": "D1",
+   "note": "<p>MT: “I will bring on that land all that is written in this scroll that Jeremiah prophesied against all the nations (al kol ha-goyim).” LXX: “I will bring on that land all my words… all that is written in this book.” Difference: the Greek omits the clause locating the scroll’s content as prophecy against the nations.</p>"
+  },
+  {
+   "c": 26,
+   "v": 15,
+   "id": "D1",
+   "note": "<p>MT: “why is your mighty one (abbirekha) swept away? He does not stand, for YHWH thrusts him down.” LXX: “why did Apis, the chosen calf, flee? He did not remain, for the Lord paralyzed(?) him.” Difference: the Greek names the Egyptian bull-god Apis explicitly where MT says only “your mighty one,” presenting the fallen fighter as a worshipped animal.</p>"
+  },
+  {
+   "c": 29,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT 47:1 superscription: the word of YHWH that came to Jeremiah the prophet about the Philistines, “before Pharaoh struck Gaza.” LXX 29:1 heading: only “against the Philistines (Epi tous allophylous).” Difference: the historical dateline — Pharaoh’s blow against Gaza — is not represented in the Greek heading.</p>"
+  },
+  {
+   "c": 34,
+   "v": 5,
+   "id": "D1",
+   "note": "<p>MT: “I have made the earth, the man and the beast (ha-adam ve-ha-behema) that are on the face of the earth, by my great strength and outstretched arm.” LXX: “I made the earth by my great strength and my high outstretched arm.” Difference: “the man and the beast” is missing; the Greek claim of creation covers only the land, not its living inhabitants.</p>"
+  },
+  {
+   "c": 34,
+   "v": 22,
+   "id": "D1",
+   "note": "<p>MT: the temple vessels “will be brought into Babylon, and there they will remain until the day I visit them… then I will bring them up and return them to this place.” LXX 34:22: only “they will be brought into Babylon, says the Lord.” Difference: the promise of a day of visitation, restoration and return is wholly absent from the Greek chapter.</p>"
+  },
+  {
+   "c": 41,
+   "v": 10,
+   "id": "D1",
+   "note": "<p>MT: all “who entered into the covenant, to let go each his manservant and each his maidservant — free, that they should serve him no more; and they listened and let them go.” LXX: “all the magnates and all the people who entered the covenant, to send away each his manservant and each his maidservant.” Difference: the Greek omits the release proclaimed as freedom and the closing report that the covenanters obeyed and released them.</p>"
+  }
+ ]
+}

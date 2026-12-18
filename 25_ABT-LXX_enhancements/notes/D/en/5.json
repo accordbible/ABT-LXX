@@ -1,0 +1,83 @@
+{
+ "book": 5,
+ "notes": [
+  {
+   "c": 1,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: the land to be taken includes “the land of the Canaanites and <b>Lebanon</b>, as far as the great river, the Euphrates.” LXX: “the land of the Canaanites and <b>Anti-Lebanon</b> (Ἀντιλίβανον) as far as the great river, the Euphrates.” The Greek names Anti-Lebanon where the Hebrew has Lebanon.</p>"
+  },
+  {
+   "c": 1,
+   "v": 35,
+   "id": "D1",
+   "note": "<p>MT: <i>“Surely not one of these men, this <b>evil generation</b>, shall see the good land”</i> — the particle אִם is understood in its oath-negative sense. LXX: <b>“εἰ ὄψεταί τις τῶν ἀνδρῶν τούτων τὴν ἀγαθὴν ταύτην γῆν”</b> — “if anyone of these men shall see this good land”: the Greek takes אִם as a literal conditional <i>if</i> and also omits “this evil generation”, reversing or blunting the threat against the exodus adults. In Num 14:23 the same formula is negated correctly there (“ἦ μὴν οὐκ ὄψονται”).</p>"
+  },
+  {
+   "c": 4,
+   "v": 29,
+   "id": "D1",
+   "note": "<p>MT: “you shall seek the LORD your God and find him, if you seek him with all your heart and with all your soul.” LXX adds to the condition “…with all your heart and with all your soul <b>in your affliction</b> (ἐν τῇ θλίψει σου)” — the Greek ties the search for God to the coming distress of exile (cf. v. 30).</p>"
+  },
+  {
+   "c": 9,
+   "v": 26,
+   "id": "D1",
+   "note": "<p>MT: the people were redeemed “by your <b>greatness</b>… brought out of Egypt with a <b>strong hand</b>.” LXX repeats “in your great might” and adds “with your strong hand and your <b>high arm</b> (ἐν τῷ βραχίονί σου τῷ ὑψηλῷ).” The Greek expands the redemption formula beyond the Hebrew wording.</p>"
+  },
+  {
+   "c": 12,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT enumerates the offerings brought to the sanctuary: burnt offerings, sacrifices, <b>your tithes</b>, the tribute of your hand, vows, freewill offerings, firstborn. LXX: burnt offerings, sacrifices, firstfruits, vows, freewill offerings, firstborn — the <b>tithes</b> (מַעְשְׂרֹתֵיכֶם) are absent from the Greek list.</p>"
+  },
+  {
+   "c": 13,
+   "v": 16,
+   "id": "D1",
+   "note": "<p>MT: “strike the inhabitants of that city with the sword; devote it and everything in it, and <b>its cattle</b>, to the sword.” LXX: “slay them with the edge of the sword and devote it with a curse and everything in it” — the Greek omits the destruction of the city’s <b>livestock</b>.</p>"
+  },
+  {
+   "c": 20,
+   "v": 14,
+   "id": "D1",
+   "note": "<p>MT: the spared spoil of a distant city is “the <b>women, the children (ṭap)</b> and the cattle, and all that is in the city”. LXX: <b>“πλὴν τῶν γυναικῶν καὶ τῆς ἀποσκευῆς καὶ πάντα τὰ κτήνη”</b> — “except the women, the <i>baggage/movable property</i> and all the cattle.” The Greek reads טַף as ἀποσκευή, treating the little ones as household goods rather than persons.</p>"
+  },
+  {
+   "c": 21,
+   "v": 17,
+   "id": "D1",
+   "note": "<p>MT: the firstborn son of the hated wife receives a double portion, “for he is the <b>beginning of his strength</b> (רֵאשִׁית אֹנוֹ)”. LXX: “he is the <b>beginning of his children</b> (ἀρχὴ τέκνων αὐτοῦ).” The Greek reads אֹנוֹ with the sense of offspring/virility expressed in terms of children, weakening the Hebrew idiom about paternal vigor.</p>"
+  },
+  {
+   "c": 23,
+   "v": 3,
+   "id": "D1",
+   "note": "<p>MT: “No <b>mamzer</b> (child of an illegitimate union) shall enter the assembly of the LORD — even to the <b>tenth generation</b>, none of his shall enter.” LXX: “No one born <b>of prostitution</b> (ἐκ πόρνης) shall enter the assembly of the Lord,” without the tenth-generation clause — both rendering and content differ.</p>"
+  },
+  {
+   "c": 28,
+   "v": 20,
+   "id": "D1",
+   "note": "<p>MT: “The LORD will send on you the <b>curse</b>, <b>confusion</b> and <b>rebuke</b> in everything your hand undertakes.” LXX: “<b>poverty</b>, <b>famine</b> and <b>destruction</b> (τὴν ἔνδειαν καὶ τὴν ἐκλιμίαν καὶ τὴν ἀνάλωσιν).” The three punishments are named differently, as if from a different Hebrew Vorlage.</p>"
+  },
+  {
+   "c": 31,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: “And Moses <b>went</b> (וַיֵּלֶךְ), and spoke these words to all Israel.” LXX: <b>“καὶ συνετέλεσεν Μωυσῆς λαλῶν πάντας τοὺς λόγους τούτους”</b> — “and Moses <i>finished</i> [or: ceased] speaking all these words.” The famous Greek divergence from Deut 31:1: the translator apparently read a form of שׁילם/משילים (“completed”) in place of הלך (“went”).</p>"
+  },
+  {
+   "c": 32,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: the Most High, allotting the nations, fixed their boundaries “according to the <b>number of the sons of Israel</b>.” LXX: “according to the <b>number of the angels of God</b> (κατὰ ἀριθμὸν ἀγγέλων θεοῦ)” — the famous Greek reading, echoing the “sons of God” wording attested in the Dead Sea Scrolls.</p>"
+  },
+  {
+   "c": 32,
+   "v": 43,
+   "id": "D1",
+   "note": "<p>MT: “Rejoice, O nations, with his people; he avenges the blood of his servants… and will atone for his land.” LXX adds two extra lines: “<i>Rejoice, O heavens, with him; and let all the <b>sons of God</b> worship him</i>” and “let all the <b>angels of God</b> strengthen him” — the famous Song of Moses expansion reflected in the New Testament.</p>"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "book": 14,
+ "notes": [
+  {
+   "c": 13,
+   "v": 19,
+   "id": "V1",
+   "note": "<p><i>MT</i>: Abijah captures “אֶת בֵּית־אֵל וְאֶת בְּנֹותֶיהָ, וְאֶת יְשָׁנָה וְאֶת בְּנֹותֶיהָ, וְאֵת <b>עֶפְרַיִן</b> וּבְנֹתֶיהָ” — “Bethel and its daughter-towns, Jeshanah and its daughter-towns, and <b>Ephrain</b> with its villages.” <b>LXX</b>: “τὴν Βαιθηλ καὶ τὰς κώμας αὐτῆς, καὶ τὴν Ισανα καὶ τὰς κώμας αὐτῆς, καὶ τὴν <b>Εφρων</b> καὶ τὰς κώμας αὐτῆς” — “Bethel, Jeshanah and <b>Ephron</b>, each with its villages.” The third captured town is transmitted under different names.</p><p>The Hebrew reads “Ephrain,” a form that elsewhere in the Bible appears only as a poetic name of Bethlehem (Ephrathah, Micah 5:2-Genesis 35:16) and that fits no securely identified site; the Greek tradition reads <i>Ephron</i>, the name the Bible attaches to the Machpelah district of Genesis 23. Since 2 Chronicles 13:19 is the only report of towns taken from Jeroboam in this border-war (the three names belong together in the same Ephraimite frontier zone), the variant is a genuine toponym problem: every identification of the third town depends on which form is read, and the two witnesses point in different directions.</p>"
+  },
+  {
+   "c": 22,
+   "v": 2,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “בֶּן אַרְבָּעִים וּשְׁתַּיִם שָׁנָה אֲחַזְיָהוּ בְמָלְכוֹ” — “<b>forty and two years old</b> was Ahaziah when he began to reign; one year he reigned in Jerusalem.” <b>LXX</b>: “Ὢν <b>εἴκοσι</b> ἐτῶν Οχοζιας ἐβασίλευσεν” — “<b>twenty years old</b> was Ahaziah when he began to reign.”</p><p>The Kings parallel fixes the figure at twenty-two (4 Kgdms 8:26: “Υἱὸς εἴκοσι καὶ δύο ἐτῶν Οχοζιας,” matching MT “בֶּן עֶשְׂרִים וּשְׁתַּיִם”), since his father Jehoram died at forty (4 Kgdms 8:17): a forty-two-year-old Ahaziah would be older than his father when he took the throne. The Greek tradition of Chronicles reads εἴκοσι (twenty) against the MT's chronologically impossible forty-two. The variant is a classic case of a divergent numeral in the Greek textual tradition — whether a corrected Vorlage or a scribal repair — and the age of Ahaziah is what determines how the Athaliah coup and the royal genealogy of this chapter are reconstructed.</p>"
+  },
+  {
+   "c": 25,
+   "v": 19,
+   "id": "V1",
+   "note": "<p><i>MT</i>: Jehu's taunt to Amaziah: “הִנֵּה הִכִּיתָ <b>אֶת־אֱדֹם</b> וּנְשָׂאֲךָ לִבְּךָ” — “Behold, you have struck down <b>Edom</b>, and your heart has lifted you up.” <b>LXX</b>: “ἰδοὺ ἐπάταξας <b>τὴν Ιδουμαίαν</b>, καὶ ἐπαίρει σε ἡ καρδία ἡ βαρεῖα” — “Behold, you have struck <b>the Idumaean</b>, and your heavy heart lifts you up.”</p><p>The Hebrew reads the masculine place-name אֱדֹם (Edom) in both texts of this incident — here and in the Kings parallel (MT 4 Kgdms 14:10 “הַכֵּה הִכִּיתָ אֶת־אֱדֹם”) — but the Greek tradition reads the feminine form <b>Ἰδουμαίαν</b> in both books as well (4 Kgdms 14:10: “Τύπτων ἐπάταξας τὴν Ιδουμαίαν”). So within the Greek transmission “the Idumaean” — the Idumaean land (feminine), the nation, or conceivably an individual — stands where the Hebrew has Edom. The variant decides what Amaziah's boasted victory was over, and it shows the Greek tradition consistently reading a different inflected form of the same name.</p>"
+  },
+  {
+   "c": 28,
+   "v": 3,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “וְהוּא הִקְטִיר בְּגֵיא בֶּן־הִנֹּם וַ<b>יַּבְעֵר אֶת־בָּנָיו בָּאֵשׁ</b>” — Ahaz “burned incense in the Valley of Ben-Hinnom, and <b>burned his sons with fire</b>.” <b>LXX</b>: “καὶ ἔθυεν ἐν Γαιβενενομ, καὶ <b>διῆγεν τὰ τέκνα αὐτοῦ διὰ πυρὸς</b> κατὰ τὰ βδελύγματα τῶν ἐθνῶν” — he offered sacrifice in Ge-Ben-Hennom, and <b>led his children through fire</b> according to the abominations of the nations.</p><p>The verb is the crux: the Greek reads διῆγεν (“to lead through”), the very verb the Greek Kings tradition uses for the same reign (4 Kgdms 16:3: “τὸν υἱὸν αὐτοῦ <b>διῆγεν ἐν πυρί</b>,” where MT has הֶעֱבִיר בָּאֵשׁ, “passed his son through fire”), while the Hebrew Chronicle alone charges Ahaz with <b>burning</b> (וַיַּבְעֵר) his sons. The Greek Chronicle thus follows the Kings' phrasing of the rite — a child-presentation “through fire” instead of a burning — and even reads the plural “his children (τέκνα)” where the Kings tradition, Hebrew and Greek alike, has the singular “his son.” The most damning accusation against Ahaz is worded differently in the two textual traditions of his own reign, and the difference decides whether he is presented as a human-sacrificer or as one who only adopted the fire-ritual of the nations.</p>"
+  },
+  {
+   "c": 34,
+   "v": 6,
+   "id": "V1",
+   "note": "<p><i>MT</i>: Josiah's purge reached “… בְּעָרֵי מְנַשֶּׁה וְאֶפְרַיִם וְשִׁמְעֹון וְעַד נַפְתָּלִי <b>בְּחָרְבֹתֵיהֶם</b> סָבִיב” — “in the cities of Manasseh, Ephraim, Simeon, even unto Naphtali, <b>in their ruins</b> round about.” <b>LXX</b>: “ἐν πόλεσιν Εφραιμ καὶ Μανασση καὶ Συμεων καὶ Νεφθαλι, καὶ <b>τοῖς τόποις αὐτῶν</b> κύκλῳ” — “… and in <b>their places</b> round about.”</p><p>The Hebrew word חָרְבוֹת is itself a crux of disputed sense (usually “ruins”), and the Greek tradition read a Vorlage whose word meant simply “places”: in the LXX there is neither ruin nor destruction in the phrase. The variant decides how the geographic reach of Josiah's reform is pictured — a sweep through sites already lying in ruins, or through the ordinary inhabited districts round about — and it is relevant to judging whether the account describes a post-collapse landscape or a still-functioning northern countryside. The Greek keeps the plain sense of a territory-wide campaign.</p>"
+  },
+  {
+   "c": 36,
+   "v": 9,
+   "id": "V1",
+   "note": "<p><i>MT</i>: “בֶּן <b>שְׁמֹונֶה</b> שָׁנִים יְהֹויָכִין בְּמָלְכוֹ וּשְׁלֹשָׁה חֳדָשִׁים וַעֲשֶׂרֶת יָמִים מָלַךְ בִּירוּשָׁלִָ֑ם” — “Jehoiachin was <b>eight years old</b> when he became king; he reigned three months and ten days in Jerusalem.” <b>LXX</b>: “Υἱὸς <b>ὀκτωκαίδεκα</b> ἐτῶν Ιεχονιας ἐν τῷ βασιλεύειν αὐτὸν, καὶ τρίμηνον καὶ δέκα ἡμέρας ἐβασίλευσεν ἐν Ιερουσαλημ” — “<b>eighteen years old</b> was Jehoiachin when he began to reign; he reigned three months and ten days in Jerusalem.”</p><p>Here the Greek Chronicles agrees with the Kings account — 4 Kgdms 24:8 reads ὀκτωκαίδεκα (eighteen) in both the Greek and the MT — against the MT Chronicle's eight, which is impossible, since Kings already gives eighteen for the same accession. The Greek tradition thereby harmonizes the two books (or follows a Vorlage in which they already agreed). Note the further wrinkle in the name-form: at this passage the Greek Chronicles writes Ἰεχονίας, where the Greek Kings writes Ἰωακίμ through the very same verses — so within the Greek transmission the two books disagree over the young king's name even as they agree on his age.</p>"
+  }
+ ]
+}

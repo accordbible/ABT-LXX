@@ -1,0 +1,53 @@
+{
+  "book": 7,
+  "notes": [
+    {
+      "c": 2,
+      "v": 11,
+      "id": "P1",
+      "note": "<p>Origen’s <i>Homilies on Judges</i> (nine homilies, Caesarea, ca. 238–248, surviving only in Rufinus’s Latin translation) open with this cycle. Hom. in Jud. 1 takes in the verse just above — ἐδούλευσεν ὁ λαὸς τῷ κυρίῳ πάσας τὰς ἡμέρας Ἰησοῦ — the people served the Lord all the days of <i>Jesus</i>, and of the elders: the days of the figure of Christ. Hom. in Jud. 2 takes up what follows it: ἀνέστη γενεὰ ἑτέρα after them, who did not know the Lord — the new Israel that knows not its Lord serves ἐλάτρευσαν τοῖς Βααλιμ and, in Origen’s reading, hands itself over “into the hands of plunderers”. The recurring pattern of the book — sin, servitude, crying out, saviour, relapse — he reads as the repeated history of the soul; the judges who arise against the Βααλιμ are the types of Christ and of the church’s teachers.</p>"
+    },
+    {
+      "c": 6,
+      "v": 37,
+      "id": "P1",
+      "note": "<p>Origen, <i>Hom. in Jud. 8</i> (on Judg 6:3 and 33–40), gives the fleece its classic patristic reading. He first cites “one of our predecessors in his little books”, who read πόκον τοῦ ἐρίου as the people of Israel and the dry ground as the nations: the first sign — dew only on the fleece, and πᾶσαν τὴν γῆν ξηρασία — means Israel alone, in the midst of a dry world, received the word of God. Origen then adds his own layer: Gideon’s placing of the fleece on the threshing floor prefigures Christ separating his peoples (Mt 3:12), and he quotes, of the Word’s descent, the Psalm read in the tradition as “he shall come down like rain upon the fleece” (Ps 71:6 LXX / 72:6). He also connects the request itself with Gideon’s testing of the angel and with Joshua’s testing the commander of the host (Hom. in Jos. 6); scholars have noted that the unnamed predecessor’s Israel-versus-nations reading may reflect an older Jewish tradition.</p>"
+    },
+    {
+      "c": 6,
+      "v": 38,
+      "id": "P1",
+      "note": "<p>In <i>Hom. in Jud. 8</i> the result of the sign becomes a figure of preaching: Gideon squeezes the dew out of the fleece, ἐξεπίασεν τὸν πόκον καὶ ἔσταξεν δρόσος, with 'a basin full of water' — πλήρης λεκάνη ὕδατος — and Origen reads the wringing as the preacher wringing the water of scripture out of Judges, Kings, Isaiah or Jeremiah to wash the feet of his hearers’ souls, as Jesus washed the disciples’ feet.</p>"
+    },
+    {
+      "c": 6,
+      "v": 39,
+      "id": "P1",
+      "note": "<p>The reverse sign asked for in this verse carries the church’s part of the allegory in Origen’s <i>Hom. in Jud. 8</i>: fleece dry, ground soaked — now the church is watered with the dew of Moses, of the prophets, of the Gospel and of the apostles, while Israel is left dry; Origen fits this to Hos 3:4 (long without king, prince, and sacrifice). The two signs together frame the whole dispensation for him: first the people held the moisture of the divine word in a dry world, then the nations drank while the people did not.</p>"
+    },
+    {
+      "c": 7,
+      "v": 6,
+      "id": "P1",
+      "note": "<p>Origen, <i>Hom. in Jud. 9</i> (which continues Gideon through the battle), keeps with the text’s number: τριακόσιοι ἄνδρες, the men who lapped with hand to mouth, are the elect, their number bearing the sign of the Trinity — three hundred as the number of the triune God — and the manner of drinking separates the eager few from the many who knelt to drink. The band that then goes down with trumpets and torches fights the church’s own war against the Midianite powers: not by might, but by the cry that carries the Lord’s battle.</p>"
+    },
+    {
+      "c": 14,
+      "v": 9,
+      "id": "P1",
+      "note": "<p>Augustine reads Samson as a type of Christ, and this discovery of honey is one of his figures: in <i>Contra Faustum</i> 12.32 the lion that had come against the Nazirite and fell under his bare hands prefigures Christ overcoming the strong one — its note is the Lord’s own word, “be of good cheer, I have overcome the world” — and the sweetness taken out of the lion, here eaten on the way and given to father and mother without their knowing that it came ἀπὸ τοῦ στόματος τοῦ λέοντος, is the sweetness the believer finds in the slain enemy and shares. Augustine’s larger Samson-typology runs through <i>Contra Faustum</i> 12 and <i>De civitate Dei</i> 17.19.</p>"
+    },
+    {
+      "c": 16,
+      "v": 3,
+      "id": "P1",
+      "note": "<p>Augustine (<i>Contra Faustum</i> 22) reads the night escape as the figure of Christ: Samson lays hold of the doors of the gate with its two posts and takes them up — ἔθηκεν ἐπ᾿ ὤμων αὐτοῦ — and ἀνέβη ἐπὶ τὴν κορυφὴν τοῦ ὄρους: Christ carries the wood of the cross on his shoulders and rises with it. Gregory the Great, and after him Caesarius of Arles, make the scene explicitly a type of the resurrection and ascent: Gaza figures hell itself, whose gates Christ breaks and carries off, and the setting of the gates on the mountain top figures the Ascension.</p>"
+    },
+    {
+      "c": 16,
+      "v": 30,
+      "id": "P1",
+      "note": "<p>Augustine, <i>De civitate Dei</i> 17.19, is the classic patristic reading of Samson’s death. The arms stretched out between the two pillars of Dagon’s house, with the cry ἀποθανέτω ψυχή μου μετὰ ἀλλοφύλων, form the shape of the cross; and the count of the destroyed — πλείους ἢ οὓς ἐθανάτωσεν ἐν τῇ ζωῇ αὐτοῦ — is the very logic of the Passion: one death casts down more of the devil’s captives than a lifetime of teaching could. Augustine also defends Samson from the charge of self-murder: he did not destroy himself in a fit of despair but on the impulse of the Holy Spirit, since Scripture — Hebrews 11:32 included — numbers him among the faithful; and the taking up of Samson’s body by his kinsmen for burial in the verse that follows he reads as the figure of Christ’s burial.</p>"
+    }
+  ]
+}

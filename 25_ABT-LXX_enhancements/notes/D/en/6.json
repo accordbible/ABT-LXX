@@ -1,0 +1,149 @@
+{
+ "book": 6,
+ "notes": [
+  {
+   "c": 2,
+   "v": 14,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the spies answer Rahab, “Our life for yours; when the <b>LORD gives us the land</b>, we will deal kindly and truly with you.” <b>LXX</b>: puts the promise in Rahab’s mouth — <b>“ὡς ἂν παραδῷ κύριος ὑμῖν τὴν πόλιν ποιήσετε εἰς ἐμὲ ἔλεος καὶ ἀλήθειαν”</b> — “when the Lord gives <b>you</b> the <b>city</b>, you shall show mercy and truth to <b>me</b>.” Giver, gift and beneficiary are all retargeted.</p>"
+  },
+  {
+   "c": 2,
+   "v": 20,
+   "id": "D1",
+   "note": "<p><i>MT</i>: oath lapses on one condition — “if you tell this matter of ours, we shall be innocent of your oath.” <b>LXX</b>: adds a second escape clause, <b>“ἐὰν δέ τις ἡμᾶς ἀδικήσῃ ἢ καὶ ἀποκαλύψῃ τοὺς λόγους ἡμῶν”</b> — “if <b>anyone</b> does us wrong or even reveals these words of ours, we shall be innocent of this oath of yours” — so the pledge lapses from either side.</p>"
+  },
+  {
+   "c": 5,
+   "v": 1,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the Jordan drying up terrifies <b>“all the kings of the Canaanite who are by the sea.”</b> <b>LXX</b>: <b>“οἱ βασιλεῖς τῆς Φοινίκης οἱ παρὰ τὴν θάλασσαν”</b> — “the kings of <i>Phoenicia</i> by the sea,” and it adds that not even <b>φρόνησις</b> (“sense”) remained in them. The Greek gives the coast-dwellers a different ethnic name — probably reading a different Hebrew Vorlage.</p>"
+  },
+  {
+   "c": 5,
+   "v": 6,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “<b>forty years</b> Israel walked in the wilderness,” and the disobedient Exodus generation died out. <b>LXX</b>: <b>“τεσσαράκοντα καὶ δύο ἔτη ἀνέστραπται Ισραηλ ἐν τῇ ἐρήμῳ”</b> — “<b>forty-two years</b> Israel turned about in the wilderness,” and the uncircumcised were “most of the fighters who came out of Egypt, who disobeyed God’s commandments.” The term and the explanation of the uncircumcision both differ.</p>"
+  },
+  {
+   "c": 6,
+   "v": 9,
+   "id": "D1",
+   "note": "<p><i>MT</i>: an armed man goes <b>before the trumpet-blowing priests</b>, while “the rear guard (מְאַסֵּף)” walks <b>after</b> the ark, a distinct body. <b>LXX</b>: <b>“οἱ δὲ μάχιμοι ἔμπροσθεν … οἱ δὲ ἱερεῖς οἱ οὐραγοῦντες ὀπίσω τῆς κιβωτοῦ”</b> — the fighting men go first, and it is <b>the priests themselves</b> who “bring up the rear” behind the ark: the procession is rearranged.</p>"
+  },
+  {
+   "c": 6,
+   "v": 26,
+   "id": "D1",
+   "note": "<p><i>MT</i>: ends with the bare curse on Jericho — “at the cost of his firstborn he shall found the city, at the cost of his youngest set up its gates.” <b>LXX</b>: appends the fulfilment — <b>“καὶ οὕτως ἐποίησεν Οζαν ὁ ἐκ Βαιθηλ ἐν τῷ Αβιρων τῷ πρωτοτόκῳ”</b> — “so did Hiel the Bethelite, in Abiron his firstborn,” which adds the historical execution of the curse.</p>"
+  },
+  {
+   "c": 7,
+   "v": 2,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Joshua sends men <b>from Jericho</b> to “Ai, which is near <b>Beth-aven</b>, east of Bethel,” to “go up and spy out the land.” <b>LXX</b>: <b>“ἀπέστειλεν Ἰησοῦς ἄνδρας εἰς Γαι ἥ ἐστιν κατὰ Βαιθηλ λέγων κατασκέψασθε τὴν Γαι”</b> — he sends men “to Gai, which is near <b>Bethel</b>,” simply to “scout Gai”: the departure point, the neighbouring town and the object scouted all differ.</p>"
+  },
+  {
+   "c": 7,
+   "v": 25,
+   "id": "D1",
+   "note": "<p><i>MT</i>: after Achan is taken, the people stone <b>him</b>, “<b>and they burned them with fire and stoned them with stones</b>” — his household and property share the fate. <b>LXX</b>: <b>“καὶ ἐλιθοβόλησαν αὐτὸν λίθοις πᾶς Ισραηλ”</b> — “all Israel stoned him with stones” — and ends there: one stoning of Achan, with no burning of his goods or family.</p>"
+  },
+  {
+   "c": 8,
+   "v": 8,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “When you capture the city <b>you shall set the city on fire</b>; you shall do so according to the word of the LORD; see, I have commanded you.” <b>LXX</b>: only <b>“κατὰ τὸ ῥῆμα τοῦτο ποιήσετε ἰδοὺ ἐντέταλμαι ὑμῖν”</b> — “according to this word you shall do; behold, I have charged you.” The standing command to burn Ai is missing from the Greek, which states it only after the fact.</p>"
+  },
+  {
+   "c": 8,
+   "v": 20,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the men of Ai, seeing the smoke, “have no hands to flee”; the verse goes on to say that the <b>people who had fled toward the wilderness turned back against the pursuers</b>. <b>LXX</b>: <b>“καὶ οὐκέτι εἶχον ποῦ φύγωσιν ὧδε ἢ ὧδε”</b> — “they no longer had where to flee, hither or thither” — and stops: the countering move of the fleeing Israelites is left unstated.</p>"
+  },
+  {
+   "c": 9,
+   "v": 1,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the alarmed kings include six peoples — Hittite, Amorite, Canaanite, Perizzite, Hivite, Jebusite. <b>LXX</b>: <b>“οἱ Χετταῖοι καὶ οἱ Χαναναῖοι … οἱ Αμορραῖοι καὶ οἱ Γεργεσαῖοι καὶ οἱ Ιεβουσαῖοι”</b> — the list runs to seven with the <b>Girgashites</b>, and adds kings “toward <b>Antilibanon</b>.” The Greek carries an expanded nation-list absent from the Hebrew.</p>"
+  },
+  {
+   "c": 10,
+   "v": 13,
+   "id": "D1",
+   "note": "<p><i>MT</i>: cites scripture for the miracle — “<b>Is it not written in the Book of Jashar?</b> The sun stood in the midst of heaven and did not hasten to go down for about a whole day.” <b>LXX</b>: <b>“καὶ ἔστη ὁ ἥλιος καὶ ἡ σελήνη ἐν στάσει”</b> — but refers to no Book of Jashar: the Greek drops the citation of the lost poem the Hebrew quotes.</p>"
+  },
+  {
+   "c": 10,
+   "v": 37,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Hebron falls “as he had done to <b>Eglon</b> and to all its people, devotees to destruction.” <b>LXX</b>: <b>“ἃν τρόπον ἐποίησαν τὴν Οδολλαμ ἐξωλέθρευσαν αὐτὴν”</b> — “as they had dealt with <b>Adullam</b>, so they destroyed it.” The precedent the Greek sets alongside Hebron is a different city from the Hebrew’s Eglon.</p>"
+  },
+  {
+   "c": 11,
+   "v": 2,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Jabin’s league covers <b>the north, the mountain, the Arabah south of Chinneroth, the lowland and Naphoth-dor by the sea</b>. <b>LXX</b>: <b>“τοὺς βασιλεῖς τοὺς κατὰ Σιδῶνα τὴν μεγάλην εἰς τὴν ὀρεινὴν καὶ εἰς τὴν Ραβα ἀπέναντι Κενερωθ”</b> — “the kings at <b>Sidon the Great</b> … and Raba opposite Keneroth”: the “north” is replaced by Sidon, and the Arabah by Raba.</p>"
+  },
+  {
+   "c": 15,
+   "v": 59,
+   "id": "D1",
+   "note": "<p><i>MT</i>: closes the town list with Maarath, Beth-anoth and Eltekon — “six cities and their villages.” <b>LXX</b>: after that list inserts a second, longer group — <b>“Θεκω καὶ Εφραθα αὕτη ἐστὶν Βαιθλεεμ καὶ Φαγωρ … Θεθηρ καὶ Μανοχω πόλεις ἕνδεκα καὶ αἱ κῶμαι αὐτῶν”</b> — including Tekoa and <b>Ephrathah, “this is Bethlehem”</b>: eleven Judean towns the Hebrew does not list here.</p>"
+  },
+  {
+   "c": 16,
+   "v": 3,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Joseph’s border goes down <b>to the Japhletite, to Beth-horon the lower, and to Gezer</b>, and its exits reach the sea. <b>LXX</b>: <b>“ἐπὶ τὰ ὅρια Απταλιμ ἕως τῶν ὁρίων Βαιθωρων τὴν κάτω καὶ ἔσται ἡ διέξοδος αὐτῶν ἐπὶ τὴν θάλασσαν”</b> — Aptalim, Beth-horon the lower and the sea, but <b>Gezer is omitted</b> from the border run.</p>"
+  },
+  {
+   "c": 16,
+   "v": 10,
+   "id": "D1",
+   "note": "<p><i>MT</i>: ends, “the Canaanite dwelling in Gezer <b>became taskworkers</b> — to this day.” <b>LXX</b>: continues far beyond MT — <b>“ἕως ἀνέβη Φαραω βασιλεὺς Αἰγύπτου καὶ ἔλαβεν αὐτὴν … ἔδωκεν αὐτὴν Φαραω ἐν φερνῇ τῇ θυγατρὶ αὐτοῦ”</b> — Pharaoh later took and burned Gezer, speared its Canaanites, and <b>gave the city as dowry to his daughter</b> (cf. 1 Kgs 9:16).</p>"
+  },
+  {
+   "c": 17,
+   "v": 7,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Manasseh’s boundary runs “from <b>Asher to Michmethah</b>, which is before <b>Shechem</b> … to the inhabitants of <b>En-tappuah</b>.” <b>LXX</b>: routes it through other points — <b>“ὅρια υἱῶν Μανασση Δηλαναθ ἥ ἐστιν κατὰ πρόσωπον υἱῶν Αναθ … ἐπὶ Ιαμιν καὶ Ιασσιβ ἐπὶ πηγὴν Θαφθωθ”</b> — Dela-nath, Iamine, Iassibi and the spring of Thaphthoth.</p>"
+  },
+  {
+   "c": 19,
+   "v": 47,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the Danites marched up, <b>took Leshem</b> by the sword, settled it and “called Leshem <b>Dan</b>.” <b>LXX</b>: instead reports <b>“οὐκ ἐξέθλιψαν οἱ υἱοὶ Δαν τὸν Αμορραῖον τὸν θλίβοντα αὐτοὺς ἐν τῷ ὄρει”</b> — Dan “did not thrust out the Amorite who pressed them in the mountain, and the Amorites would not let them come down into the valley”: oppression material rather than conquest.</p>"
+  },
+  {
+   "c": 19,
+   "v": 48,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the verse is one line — “this is the inheritance of the tribe of Dan …: these cities with their villages.” <b>LXX</b>: continues with a battle episode absent from the Hebrew — <b>“ἐπολεμήσαν τὴν Λαχις … ἐκάλεσεν τὸ ὄνομα αὐτῆς Λασενδακ … τὴν Ἀστάρτην καὶ Ασταρωθ”</b> — Lachis taken and renamed Lasendak, Amorites remaining in Elom and Salamin, and Ephraim’s “heavy hand” reducing them to tribute.</p>"
+  },
+  {
+   "c": 21,
+   "v": 42,
+   "id": "D1",
+   "note": "<p><i>MT</i>: repeats only that every Levitical city had its surrounding common land. <b>LXX</b>: appends a passage found elsewhere in the Hebrew — <b>“ἔδωκαν αὐτῷ τὴν πόλιν ἣν ᾐτήσατο τὴν Θαμνασαραχ … ἔλαβεν Ἰησοῦς τὰς μαχαίρας τὰς πετρίνας ἐν αἷς περιέτεμεν τοὺς υἱοὺς Ισραηλ … καὶ ἔθηκεν αὐτὰς ἐν Θαμνασαραχ”</b> — Joshua’s Timnath-serah grant (cf. MT 19:50) and the stony knives of the wilderness circumcisions deposited there (cf. MT 24:30).</p>"
+  },
+  {
+   "c": 24,
+   "v": 15,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Joshua’s challenge ends, “choose this day whom you will serve …; but as for me and my house, <b>we will serve the LORD</b>.” <b>LXX</b>: adds a motivator — <b>“ἐγὼ δὲ καὶ ἡ οἰκία μου λατρεύσομεν κυρίῳ ὅτι ἅγιός ἐστιν”</b> — “I and my house will serve the Lord, <b>for he is holy</b>.” The confessing clause closes the Greek speech with a reason the Hebrew does not give.</p>"
+  },
+  {
+   "c": 24,
+   "v": 27,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the memorial stone of Shechem “shall be a witness against you, <b>lest you deny your God</b>.” <b>LXX</b>: <b>“ἔσται οὗτος ἐν ὑμῖν εἰς μαρτύριον ἐπ᾿ ἐσχάτων τῶν ἡμερῶν ἡνίκα ἐὰν ψεύσησθε κυρίῳ τῷ θεῷ μου”</b> — a witness “<b>unto the last of the days</b>, when you deal falsely with the Lord my God”: the Greek adds an end-time horizon to the warning.</p>"
+  },
+  {
+   "c": 24,
+   "v": 33,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the Hebrew book ends with Eleazar’s burial at Gibeah of Phinehas. <b>LXX</b>: continues — <b>“Φινεες ἱεράτευσεν ἀντὶ Ελεαζαρ τοῦ πατρὸς αὐτοῦ … ἐσέβοντα οἱ υἱοὶ Ισραηλ τὴν Ἀστάρτην … καὶ ἐκυρίευσεν αὐτῶν ἔτη δέκα ὀκτώ”</b> — Phinehas’ priesthood, Israel’s apostasy to Ashtaroth, and <b>eighteen years under Eglom king of Moab</b> (cf. Judg 3:12-14), bridging on to Judges.</p>"
+  }
+ ]
+}

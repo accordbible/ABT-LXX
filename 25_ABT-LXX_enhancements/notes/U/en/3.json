@@ -1,0 +1,23 @@
+{
+  "book": 3,
+  "notes": [
+    {
+      "c": 5,
+      "v": 15,
+      "id": "U1",
+      "note": "<p><b>κριὸν ἄμωμον ἐκ τῶν προβάτων τιμῆς ἀργυρίου σίκλων τῷ σίκλῳ τῶν ἁγίων</b> - a flawless ram is offered at the price of silver in shekels, by the shekel of the holy things. The <i>shekel</i> here is a weight standard of about 10-12 g of silver; the phrase adds no number, but it fixes the currency of valuation: restitution for trespass on holy property is priced in sanctuary-standard silver, the standard that 27:25 pegs when it states the didrachm runs twenty obols (<b>εἴκοσι ὀβολοὶ ἔσται τὸ δίδραχμον</b>, 27:25). With the drachma as a day labourer's wage and the didrachm at two drachmas, the shekel sits near one to two day-wages.</p><p>Why the scale matters: Leviticus prices guilt the way courts price goods. The guilty bring not a random animal but a ram worth its shekel-valuation, so the debt to God is settled at market rate in temple-verified silver.</p>"
+    },
+    {
+      "c": 27,
+      "v": 3,
+      "id": "U2",
+      "note": "<p><b>ἔσται αὐτοῦ ἡ τιμὴ πεντήκοντα δίδραχμα ἀργυρίου τῷ σταθμῷ τῷ ἁγίῳ</b> - a man vowed for release, aged twenty to sixty, is valued at 50 didrachms on the holy scale; a woman of the same age at 30 didrachms (27:4); from sixty, 15 and 10 didrachms (27:7). The <i>didrachm</i> is two drachmas, roughly 8.5-9 g of silver, and the drachma is a day labourer's standard wage: the working-age valuations run roughly 100 down to 20 day-wages - between a month and about four months of income per line.</p><p>Why the scale matters: a rash vow to consecrate a person could not be treated as selling them; the text substitutes a fixed redemption tariff keyed to age and earning years - a valuation table, not a price on human worth.</p>"
+    },
+    {
+      "c": 27,
+      "v": 16,
+      "id": "U3",
+      "note": "<p><b>ἔσται ἡ τιμὴ κατὰ τὸν σπόρον αὐτοῦ κόρου κριθῶν πεντήκοντα δίδραχμα ἀργυρίου</b> - a dedicated field is priced by what it takes to sow it: fifty didrachms of silver per <i>kor</i> (the Greek <b>κόρου κριθῶν</b>, a dry measure of about ten ephahs, some 200-260 L) of barley seed.</p><p>Why the scale matters: land is valued not by acreage but by seed-capacity - 50 didrachms is roughly 100 day-wages, three to four months of a labourer's income for each kor of annual sowing, adjusted down as the Jubilee (27:17-18) shortens the seasons the buyer would still get. The field is priced as an annuity of harvests.</p>"
+    }
+  ]
+}

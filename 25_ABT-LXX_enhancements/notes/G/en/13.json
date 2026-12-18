@@ -1,0 +1,1601 @@
+{
+  "book": 13,
+  "notes": [
+    {
+      "c": 1,
+      "v": 5,
+      "wid": 251805,
+      "id": "G1",
+      "note": "<p><b>Μαγωγ</b> (Magog) is Japheth's northern land, later the realm of Gog in Ezekiel; <b>Μαδαι</b> (Madai) is Media, the great north-Iranian kingdom; <b>Θιρας</b> (Tiras) is traditionally linked to Aegean peoples. The verse prints the nations-table of Genesis 10 as raw transliterations, keeping the Hebrew consonants of each name.</p>"
+    },
+    {
+      "c": 1,
+      "v": 6,
+      "wid": 251816,
+      "id": "G1",
+      "note": "<p>Three clan-names transliterated from Hebrew: <b>Ασχαναζ</b> (Ashkenaz, in antiquity linked to the Scythians), <b>Ριφαθ</b> (Riphath), and <b>Θοργαμα</b> (Togarmah, the Til-garimmu region famed for horses). They are the sons of Gomer inside Japheth's line, and the LXX leaves the Greek reader to hear Hebrew names untranslated.</p>"
+    },
+    {
+      "c": 1,
+      "v": 7,
+      "wid": 251827,
+      "id": "G1",
+      "note": "<p><b>Κίτιοι</b> (Kittim) names Cyprus and its city of Kition; <b>Ῥόδιοι</b> (Rhodians) renders Hebrew Rodanim as a famous island-people of Rhodes. Where the Hebrew has bare name-lists, the LXX prints maritime gentilics that a Greek reader would recognize at once as Mediterranean islands in the line of Javan.</p>"
+    },
+    {
+      "c": 1,
+      "v": 8,
+      "wid": 251836,
+      "id": "G1",
+      "note": "<p><b>Φουδ</b> (Put) is the third son of Cham, traditionally the Libyans of North Africa. <b>Μεστραιμ</b> keeps the dual ending of Hebrew Miṣrayim, the 'Two Egypts' of Upper and Lower Egypt; the Greek transliteration preserves that dual shape rather than printing the ordinary Greek word for Egypt.</p>"
+    },
+    {
+      "c": 1,
+      "v": 9,
+      "wid": 251846,
+      "id": "G1",
+      "note": "<p><b>Σαβαθα</b> (Sabtah), <b>Σεβεκαθα</b> (Sabteca) and <b>Ουδαδαν</b> (corresponding to Hebrew Dedan) are sons in Cham's line through Chous, the Cushite south. Three transliterated clan-names close the Cush block; <b>Ουδαδαν</b> appears here alone among this verse's names in the LXX shape.</p>"
+    },
+    {
+      "c": 1,
+      "v": 10,
+      "wid": 251867,
+      "id": "G1",
+      "note": "<p><b>κυνηγός</b>, 'hunter': Nimrod is described as a <i>giant hunter upon the earth</i>, where the Hebrew says 'a mighty hunter before the LORD'. The Greek drops the religious note and gives the legendary epithet of a hero, so Chous' founder sounds like a figure of pagan tale. The hunting-Nimrod label appears also in the Genesis parallel (3 occurrences, n=3).</p>"
+    },
+    {
+      "c": 1,
+      "v": 29,
+      "wid": 251901,
+      "id": "G1",
+      "note": "<p><b>Ναβδεηλ</b> and <b>Μαβσαν</b> (Mibsam) are Ishmael's sons. This verse alone in the LXX doubles the same son under two spellings: it opens with <i>Ναβαιωθ</i> and again reads <b>Ναβδεηλ</b> where the Hebrew has Nebaioth once; the doubled name is a distinctive detail of this text. Both words are printed with Hebrew consonants kept intact.</p>"
+    },
+    {
+      "c": 1,
+      "v": 30,
+      "wid": 251905,
+      "id": "G1",
+      "note": "<p><b>Μασση</b> (Massa) and <b>Χοδδαδ</b> (Hadad) are Ishmaelites; <b>Μασμα</b> repeats Mibsam from the previous verse. Note <b>Ιδουμα</b>: the Greek prints the familiar word for Edom where the Hebrew reads Dumah, interpreting the one name through the other — a small piece of LXX name-interpretation inside a transliterated list.</p>"
+    },
+    {
+      "c": 1,
+      "v": 31,
+      "wid": 251909,
+      "id": "G1",
+      "note": "<p><b>Ιεττουρ</b> (Jetur), <b>Ναφες</b> (Naphish) and <b>Κεδμα</b> (Kedemah) close the sons of Ishmael; Jetur's clan later gives its name to the Itureans of the anti-Lebanon. The Hebrew correspondence of each is preserved letter by letter in the transliteration, and the verse itself states 'these are the sons of Ishmael'.</p>"
+    },
+    {
+      "c": 1,
+      "v": 32,
+      "wid": 251927,
+      "id": "G1",
+      "note": "<p>The concubine Ketura's sons: <b>Ζεμβραν</b> (Zimran), <b>Μαδαν</b> (Medan, n=2, also in the Genesis list) and <b>Σωε</b>, the LXX form of Genesis' Σουε (Shuah). The printed <b>Σοβακ</b> (here only) answers to Genesis' Jishbak, making the two books' spellings of the same brothers noticeably different.</p>"
+    },
+    {
+      "c": 1,
+      "v": 33,
+      "wid": 251946,
+      "id": "G1",
+      "note": "<p><b>Αβιδα</b> and <b>Ελδαα</b> transcribe two sons of Madian, Abraham's sons by Ketura (each occurring only here in this book's shape); the Genesis parallel of the same list prints the last of these names slightly differently. The frame 'πάντες οὗτοι υἱοὶ Χεττουρας' ties the pair to the concubine's line, kept as untranslated names.</p>"
+    },
+    {
+      "c": 1,
+      "v": 35,
+      "wid": 251970,
+      "id": "G1",
+      "note": "<p><b>Ιεουλ</b> (Jeush) joins Ραγουηλ, <b>Ιεγλομ</b> (Jaalam) and Κορε among the sons of Esau printed here (n=2); the odd-looking <b>Ιεγλομ</b> is LXX's own spelling of the name that Genesis gives in another form. Esau's Horite-Edomite genealogy is again carried in pure transliteration.</p>"
+    },
+    {
+      "c": 1,
+      "v": 36,
+      "wid": 251979,
+      "id": "G1",
+      "note": "<p><b>Ωμαρ</b> (Omar) and <b>Γοωθαμ</b> are sons of Eliphaz (n=3 and once respectively, the latter only here); Θαιμαν (Teman) and Σωφαρ stand beside them, and the phrase 'τῆς Θαμνα Αμαληκ' marks Amalek as born of the concubine Timna. The printed forms keep Hebrew sounds, including the name behind Amalek's non-Edomite background.</p>"
+    },
+    {
+      "c": 1,
+      "v": 37,
+      "wid": 251994,
+      "id": "G1",
+      "note": "<p><b>Ναχεθ</b> (Nahath) heads this list, with <b>Σομε</b> and <b>Μοζε</b> beside Ζαρε — the four sons of Raguel (Reuel) of Esau's family, matching Genesis' Nahath, Zerah, Shammah and Mizzah in changed Greek dress. All four are pure transliterations; Μοζε occurs only here in the LXX (n=1).</p>"
+    },
+    {
+      "c": 1,
+      "v": 38,
+      "wid": 252004,
+      "id": "G1",
+      "note": "<p><b>Ωσαρ</b> (n=2) and <b>Δαισων</b> (Dishan) are named last among υἱοὶ Σηιρ, the sons of Seir the Horite, whose clans ruled Edom before Israel's kings. <b>Ωσαρ</b> answers to Hebrew Ezer; <b>Δαισων</b> recurs below as the father of Ως, so the printed pair carries Edom's pre-Israelite dynasties.</p>"
+    },
+    {
+      "c": 1,
+      "v": 39,
+      "wid": 252015,
+      "id": "G1",
+      "note": "<p><b>Ναμνα</b> closes the sons of Lotan in Seir's Horite line, beside Χορρι, Αιμαν and Αιλαθ; the last two print the brothers and the sister-name of the family. <b>Ναμνα</b> is found only here (n=1), a clan-name whose Hebrew correspondent is otherwise unattested; keep to what the printed list itself supplies.</p>"
+    },
+    {
+      "c": 1,
+      "v": 40,
+      "wid": 252019,
+      "id": "G1",
+      "note": "<p><b>Γωλαμ</b>, <b>Μαναχαθ</b>, <b>Γαιβηλ</b>, <b>Σωβ</b> and <b>Ωναμ</b> are the sons of Σωβαλ in the Horite genealogy of Seir. <b>Γαιβηλ</b> corresponds to Hebrew Ebal, the mountain-name, appearing here as a man's clan-name; each of the five is a transliteration, and three occur only once (n=1) in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 41,
+      "wid": 252040,
+      "id": "G1",
+      "note": "<p><b>Εμερων</b>, <b>Εσεβαν</b> and <b>Ιεθραν</b> are sons of Δησων (Dishan), named with Χαρραν (Cheran); Hebrew Hemdan, Eshban, Ithran in Greek dress. <b>Ιεθραν</b> is the recurring one (n=2), while the first two are printed here only. The list carries Seir's chiefs down to the generation before the Edomite monarchy.</p>"
+    },
+    {
+      "c": 1,
+      "v": 42,
+      "wid": 252053,
+      "id": "G1",
+      "note": "<p><b>Ζουκαν</b> and <b>Ιωκαν</b> are sons of Ωσαρ (Ezer), and <b>Ως</b> (Uz) is a son of Δαισων; Hebrew Zaavan, Jaakan, and 'Uz and Aran' transliterated. <b>Ως</b> keeps the name of the east-Edomite land of Uz where the story of Job is set.</p>"
+    },
+    {
+      "c": 1,
+      "v": 43,
+      "wid": 252069,
+      "id": "G1",
+      "note": "<p><b>Δενναβα</b> is the city of Bela king of Edom — Hebrew Ḏinhabah, printed in Greek shape (n=3, also in the Genesis king-list). Edom's monarchy before Saul is given with capital cities; the Greek keeps the Hebrew town-name sound, so the reader hears a foreign toponym rather than a translated word.</p>"
+    },
+    {
+      "c": 1,
+      "v": 44,
+      "wid": 252081,
+      "id": "G1",
+      "note": "<p><b>Βοσορρα</b> is the city of Jobab king of Edom — Hebrew Boẓrah, the later capital of Idumea, whose ruins still stand in Edom. Printed here (n=3) also in the Genesis parallel; the Greek sound-form makes the well-known name a little less recognizable, so this verse is its LXX home.</p>"
+    },
+    {
+      "c": 1,
+      "v": 47,
+      "wid": 252126,
+      "id": "G1",
+      "note": "<p><b>Μασεκκα</b> is the city of Samlah king of Edom — Hebrew Masrekah (n=2, again in the Genesis list). In this sequence each Edomite king's death and successor is reported with his native city; the Greek transliteration keeps a place-name unattested in ordinary Greek, so it stays a sound rather than a word.</p>"
+    },
+    {
+      "c": 1,
+      "v": 48,
+      "wid": 252136,
+      "id": "G1",
+      "note": "<p><b>Ροωβωθ</b> is the city of Saul king of Edom, explained by the verse's own phrase 'ἡ παρὰ ποταμόν' — Rehoboth-on-the-river (Hebrew Reḥoboth-Hannahaʰ). The LXX adds that gloss of location in Greek while keeping the name itself as a borrowed toponym (n=3, also in the Genesis parallel).</p>"
+    },
+    {
+      "c": 1,
+      "v": 51,
+      "wid": 252176,
+      "id": "G1",
+      "note": "<p><b>Θαμανα</b> (Teman) and <b>Ιεθετ</b> (Jetheth) are Edomite chieftains in the list that follows the death of Hadad; <b>Θαμανα</b> is the region-name of the Edomite south, a name Genesis and the prophets also print. Both are transliterated; <b>Ιεθετ</b> occurs here only (n=1).</p>"
+    },
+    {
+      "c": 1,
+      "v": 52,
+      "wid": 252184,
+      "id": "G1",
+      "note": "<p><b>Ηλας</b> and <b>Φινων</b> continue the chieftains of Edom, together with <b>Ελιβαμας</b>, the one name given with the familiar Edomite ending (Hebrew Oholibamah, cf. Genesis). Greek prints pure transliterations; each of the three recurs in the Genesis parallel, and <b>Φινων</b> is the shorter LXX form of the Phinehas-like name.</p>"
+    },
+    {
+      "c": 1,
+      "v": 53,
+      "wid": 252192,
+      "id": "G1",
+      "note": "<p><b>Μαβσαρ</b> is the last Edomite chieftain before Μεγεδιηλ, a name found only here (n=1); its Hebrew shape (Mibzar) is kept intact in the transliteration. The chapter ends with 'ἡγεμὼν', a Greek political title for the chiefs who ruled Edom after its kings rather than in succession to them.</p>"
+    },
+    {
+      "c": 1,
+      "v": 54,
+      "wid": 252194,
+      "id": "G1",
+      "note": "<p><b>Μεγεδιηλ</b> and <b>Ηραμ</b> (Iram) close the chieftains of Edom. <b>Μεγεδιηλ</b> keeps the Hebrew compound shape (magdiʼel) intact in Greek letters; <b>Ηραμ</b> is the short east-Edomite clan-name, also met in the Genesis parallel. Both occur only once in this book's shape (n=1).</p>"
+    },
+    {
+      "c": 2,
+      "v": 3,
+      "wid": 252229,
+      "id": "G1",
+      "note": "<p><b>Σαυας</b> — the Canaanite father of Judah's wife, identified by the printed <b>Χαναανῖτις</b>. The note of foreign birth matters, because the verse reports that her firstborn Er was 'πονηρὸς ἐναντίον κυρίου' and was slain; the LXX underlines this through a full patronymic before Judah's genealogy opens.</p>"
+    },
+    {
+      "c": 2,
+      "v": 5,
+      "wid": 252262,
+      "id": "G1",
+      "note": "<p><b>Αρσων</b> is the son of Phares whom the Hebrew reads as Aram/Er-ram, printed in a Greek shape of its own (n=3, also in the Genesis list of Jacob's sons). His brother Ιεμουηλ (Hamul) completes Pharez's line, from which the Davidic genealogy descends.</p>"
+    },
+    {
+      "c": 2,
+      "v": 6,
+      "wid": 252274,
+      "id": "G1",
+      "note": "<p><b>Χαλχαλ</b> (Calcol) and <b>Δαρα</b> are sons of Zara listed with the famous sages Aithan and Αιμαν. <b>Δαρα</b> prints once (n=1) the name the parallel tradition of the kings gives as Darda; the LXX's shortened spelling is a small but real difference inside a list of proverbially wise men.</p>"
+    },
+    {
+      "c": 2,
+      "v": 7,
+      "wid": 252284,
+      "id": "G1",
+      "note": "<p><b>ἐμποδοστάτης</b> — 'obstructor': Achar, the Achan of the Joshua story, is tagged with this unique Greek compound (n=1), which explains the wordplay Achan/'troubler'. It derives from a phrase meaning 'to stand in someone's way', rendering Hebrew's naming-pun with a Greek agent-noun, so the sinner's name itself carries the charge.</p>"
+    },
+    {
+      "c": 2,
+      "v": 9,
+      "wid": 252302,
+      "id": "G1",
+      "note": "<p><b>Ιραμεηλ</b> (Jerahmeel) is the firstborn of Ezerion, printed in the LXX's regular transliteration (here only in this spelling, n=1), with Rham and Chaleeb his brothers. From Jerahmeel's three wives descends a whole network of southern clans that occupies the second half of this chapter.</p>"
+    },
+    {
+      "c": 2,
+      "v": 11,
+      "wid": 252329,
+      "id": "G1",
+      "note": "<p><b>Σαλμών</b> (Salmon) — the father of Boos (Boaz) and head of the Bethlehem line that produces Jesse and David; the Hebrew prints the same name with other vowels (n=2). In the pedigree 'Ναασσων → Σαλμὼν → Βοος' the woman Ruth stands, whose book explains this man's entry into Judah.</p>"
+    },
+    {
+      "c": 2,
+      "v": 14,
+      "wid": 252361,
+      "id": "G1",
+      "note": "<p><b>Ραδδαι</b> is the fifth son of Jesse (n=1), named in the sequence of the seven, of which David is the youngest. Printed only here; the LXX's transliteration keeps the Hebrew sound of a minor brother whose name never enters the story but fixes the number of the household.</p>"
+    },
+    {
+      "c": 2,
+      "v": 17,
+      "wid": 252389,
+      "id": "G1",
+      "note": "<p><b>Αμεσσα</b> (Amasa, n=3) — son of Abigail and of Ιοθορ ὁ Ισμαηλίτης, hence cousin of Joab; later Absalom's commander over Israel, whose murder by Joab is reported in the same book. The LXX keeps the Hebrew name's sound and lets the printed father's ethnicity explain the divided loyalties.</p>"
+    },
+    {
+      "c": 2,
+      "v": 18,
+      "wid": 252413,
+      "id": "G1",
+      "note": "<p><b>Σωβαβ</b>, <b>Γαζουβα</b> (Azubah, Caleb's wife) and <b>Ιεριωθ</b> belong to the family of Caleb; <b>Ιωασαρ</b> and <b>Σωβαβ</b> head her sons. The printed <b>Ιωασαρ</b> (n=1) gives the LXX's own form of a name the Hebrew reads as Jesher, a one-time spelling inside a compact family note.</p>"
+    },
+    {
+      "c": 2,
+      "v": 19,
+      "wid": 252424,
+      "id": "G1",
+      "note": "<p><b>Εφραθ</b> (n=1) — Caleb's wife after the death of Gazuba, mother of Ωρ; the same name marks the Bethlehem district (Mic 5:1) and the road-station of Gn 35 ('Εφραθα'). Here she appears in pure transliteration, and the verse quietly brings the Ephrathite birthplace of Bethlehem into David's ancestry.</p>"
+    },
+    {
+      "c": 2,
+      "v": 21,
+      "wid": 252464,
+      "id": "G1",
+      "note": "<p><b>Σεγουβ</b> (Segub, n=3) is born to Ezerion at sixty to the daughter of Machir father of Galaad, so the Hebron-Caleb family gains a footing inside Gilead that Manasseh's genealogy also recognizes. The printed name follows the Hebrew, and the age detail is the verse's own narrative flourish.</p>"
+    },
+    {
+      "c": 2,
+      "v": 23,
+      "wid": 252490,
+      "id": "G1",
+      "note": "<p><b>Καναθ</b> (Kenath, n=1) — the town of Iair's sixty villages that Geshur and Aram took; a city east of Jordan, later Hauranite. The printed name is a transliteration of a toponym otherwise ordinary in the land-treaties of Numbers 32; its capture here explains how Gileadite settlements passed out of Israelite hands.</p>"
+    },
+    {
+      "c": 2,
+      "v": 24,
+      "wid": 252521,
+      "id": "G1",
+      "note": "<p><b>Ασχωδ</b> (Ashchood, n=1) is the posthumous son of Ezerion by Αβια, 'πατέρα Θεκωε' — father of the Tekoite line. Tekoa is the town of Amos and of Joab's wise woman; the LXX keeps the printed name close to the Hebrew consonants and makes the verse's odd circumstance (birth after the father's death) its only mention.</p>"
+    },
+    {
+      "c": 2,
+      "v": 25,
+      "wid": 252536,
+      "id": "G1",
+      "note": "<p><b>Αραν</b> closes the sons of Jerahmeel in the printed list (n=1), with Ραμ the firstborn and Βαανα. Transliteration of a Hebrew clan-name found only here; the verse adds 'ἀδελφὸς αὐτοῦ' of Ασομ, tying the four brothers to the Jerahmeelite genealogy of the southern Judah.</p>"
+    },
+    {
+      "c": 2,
+      "v": 26,
+      "wid": 252550,
+      "id": "G1",
+      "note": "<p><b>Αταρα</b> (Atarah, n=1) — the other wife of Jerahmeel and mother of Οζομ; the Hebrew name carries the ordinary word for 'crown', and the LXX keeps its sound. The verse is the only notice of her, a small marriage-note inside the Jerahmeelite genealogy printed in transliteration.</p>"
+    },
+    {
+      "c": 2,
+      "v": 27,
+      "wid": 252561,
+      "id": "G1",
+      "note": "<p><b>Μαας</b> and <b>Ακορ</b> head the sons of Ραμ, firstborn of Jerahmeel, with Ιαμιν; <b>Ακορ</b> (n=1) gives the LXX's spelling of a name the Hebrew reads as Eker. The clan-list is carried entirely by transliterations, and these three brothers' families fill the following verses.</p>"
+    },
+    {
+      "c": 2,
+      "v": 28,
+      "wid": 252572,
+      "id": "G1",
+      "note": "<p><b>Ιαδαε</b> (Jada) and <b>Αβισουρ</b> are sons of Οζομ of the Jerahmeelites (n=2 each); from the second comes the branch whose genealogy runs to Chapter 2's end. The printed names follow the Hebrew sounds; the verse's formula 'ἦσαν υἱοὶ' marks the regular genealogical joints of the chapter.</p>"
+    },
+    {
+      "c": 2,
+      "v": 29,
+      "wid": 252584,
+      "id": "G1",
+      "note": "<p><b>Αβιχαιλ</b> (Abihail, n=3) — wife of Αβισουρ, mother of <b>Αχαβαρ</b> and <b>Μωλιδ</b> (both n=1). Abihail is a recurring woman's name in the LXX (also of a Levite's wife); here it marks a Jerahmeelite clan-mother whose two sons are printed only in this verse.</p>"
+    },
+    {
+      "c": 2,
+      "v": 30,
+      "wid": 252595,
+      "id": "G1",
+      "note": "<p><b>Σαλαδ</b> and <b>Αφφαιμ</b> are the sons of Nadab of Jerahmeel's line (n=2 each); the verse adds the striking notice that <b>Σαλαδ</b> died 'οὐκ ἔχων τέκνα'. Such childless men are marked out in Chronicles' genealogies because their lines pass through daughters or foster-sons rather than male heirs.</p>"
+    },
+    {
+      "c": 2,
+      "v": 31,
+      "wid": 252607,
+      "id": "G1",
+      "note": "<p><b>Ισεμιηλ</b> (n=2) and <b>Αχλαι</b> (n=1) continue the line: the first is a fuller printed form of a name the Hebrew reads as Ishi, the second a woman's name at the end of the clan-line of Σωσαν. The verse shows the genealogy shrinking through a house without male issue.</p>"
+    },
+    {
+      "c": 2,
+      "v": 32,
+      "wid": 252619,
+      "id": "G1",
+      "note": "<p><b>Αχισαμαι</b> is a son of Jada (n=1), named with Ιεθερ, of whom the verse says he died 'οὐκ ἔχων τέκνα'. The printed form corresponds to a name the Hebrew reads as Ahishahar; the Greek consonants differ, and the man is known to the reader only from this notice of childlessness.</p>"
+    },
+    {
+      "c": 2,
+      "v": 33,
+      "wid": 252631,
+      "id": "G1",
+      "note": "<p><b>Φαλεθ</b> (n=2) heads the sons of Ιοναθαν, with Οζαζα, closing the Jerahmeelite genealogy with 'οὗτοι ἦσαν υἱοὶ Ιερεμεηλ'. The printed transliteration keeps the Hebrew sound of Peleth (cf. the rebels of Num 16); only this verse and one more use the name in the LXX's shape.</p>"
+    },
+    {
+      "c": 2,
+      "v": 45,
+      "wid": 252779,
+      "id": "G1",
+      "note": "<p><b>Βαιθσουρ</b> — the compound toponym Beth-Zur, printed for a clan-father in Caleb's line (n=3). The name means 'House of Rock' in Hebrew, and the town it marks was a fortress on Judah's ridge-road between Hebron and Bethlehem, fought over in later wars. The verse links Maon's line to the famous stronghold.</p>"
+    },
+    {
+      "c": 2,
+      "v": 46,
+      "wid": 252790,
+      "id": "G1",
+      "note": "<p><b>Μωσά</b> — a son of Caleb by παλληνκ ἡ παλλακὴ Γαιφα, printed here (n=2), beside Αρραν and Γεζουε. The concubine-line of Caleb is given with the same care as his legitimate sons, and <b>Μωσά</b> occurs only in these second-tier lists of the chapter.</p>"
+    },
+    {
+      "c": 2,
+      "v": 51,
+      "wid": 252855,
+      "id": "G1",
+      "note": "<p><b>Αριμ</b> is father of Βαιθγεδωρ in line of Hur, Caleb's son (n=2). Note the printed <b>Σαλωμων</b> 'πατὴρ Βαιθλαεμ': the same man appeared at 2:11 as <b>Σαλμὼν</b>; the LXX spells the ancestor of Bethlehem with Solomon-like letters here. <b>Αριμ</b> corresponds to Hebrew Hareph.</p>"
+    },
+    {
+      "c": 3,
+      "v": 1,
+      "wid": 252929,
+      "id": "G1",
+      "note": "<p><b>Αχινααμ</b> (Ahinoam, n=3) — the Jezreelite, mother of Amnon David's firstborn (also 1 Sam 25; 2 Sam 3). Not to be confused with Saul's wife of the same name; the LXX prints both identically, and this verse is the genealogical record that fixes Amnon's mother inside David's Hebron family.</p>"
+    },
+    {
+      "c": 3,
+      "v": 2,
+      "wid": 252945,
+      "id": "G1",
+      "note": "<p><b>Θολμαι</b> (Talmai, n=2) — king of Gessour, father of Maacha, Absalom's mother; the same name is borne by an Anakite of Hebron in Numbers. The Geshurite marriage gave Absalom his mother's refugee-city, where he fled after killing Amnon, so this verse carries a story in a name.</p>"
+    },
+    {
+      "c": 3,
+      "v": 3,
+      "wid": 252957,
+      "id": "G1",
+      "note": "<p><b>Αβιταλ</b> (Abital, n=2, also 2 Sam 3) — David's wife and mother of Σαφατια, the fifth Hebron-born son; the Hebrew name appears transliterated. Nothing more is told of her; the verse exists to give each Hebron son a mother's name in the six-fold list.</p>"
+    },
+    {
+      "c": 3,
+      "v": 4,
+      "wid": 252976,
+      "id": "G1",
+      "note": "<p><b>ἑξάμηνος</b> — 'of six months': David's seven years' reign over Hebron is given as 'ἑπτὰ ἔτη καὶ ἑξάμηνον', with the Greek adjective doing the Hebrew 'and six months'. It is an adjective of time-duration used in exactly this regnal idiom when royal reigns mix years and months (n=2).</p>"
+    },
+    {
+      "c": 3,
+      "v": 15,
+      "wid": 253087,
+      "id": "G1",
+      "note": "<p><b>Σεδεκια</b> — the third son of Josiah, the last king of Judah (as vassal of Babylon); he is listed before Σαλουμ, whom the Hebrew calls Shallum (Jehoahaz). The LXX keeps the printed order of Josiah's four sons, and <b>Σεδεκια</b> (n=2) carries the throne-name imposed on Mattaniah.</p>"
+    },
+    {
+      "c": 3,
+      "v": 19,
+      "wid": 253130,
+      "id": "G1",
+      "note": "<p><b>Σαλωμιθ</b> (Shelomith, n=3) — 'ἀδελφὴ αὐτῶν', the sister of the sons of Zerubbabel in the post-exilic Davidic family. The name (from Hebrew's 'peace'-root) belongs to notable women elsewhere; here it marks a woman at the exact joining-point of the genealogy after the exile.</p>"
+    },
+    {
+      "c": 4,
+      "v": 12,
+      "wid": 253405,
+      "id": "G1",
+      "note": "<p><b>Κενεζι</b> — printed as a family label, 'ἀδελφοῦ Εσελων τοῦ Κενεζι' (n=3), where the Hebrew reads 'the men of Recah'. The LXX ties these minor clans to the house of Kenaz, Caleb's brother, instead; a small interpretive difference in a list of obscure Judean fathers.</p>"
+    },
+    {
+      "c": 4,
+      "v": 14,
+      "wid": 253423,
+      "id": "G1",
+      "note": "<p><b>Γοφερα</b> answers to Hebrew Ge-Ḥarashim, the 'Valley of Craftsmen', which the verse itself explains with 'ὅτι τέκτονες ἦσαν' (n=2). The Greek treats the place-name as a man's name, while the clause makes the wordplay plain: a settlement of artisans in the tribal lists of Judah.</p>"
+    },
+    {
+      "c": 4,
+      "v": 17,
+      "wid": 253464,
+      "id": "G1",
+      "note": "<p><b>Αφερ</b> — one of the sons of Esri named with Ιεθερ, Μωραδ and Ιαλων (n=2, also in the Genesis tribe-list of Asher's family). The printed transliteration keeps the Hebrew sound; this occurrence belongs to the network of Caleb-Ezri clans recorded in Chapter 4's middle section.</p>"
+    },
+    {
+      "c": 4,
+      "v": 19,
+      "wid": 253533,
+      "id": "G1",
+      "note": "<p><b>Μαχαθι</b> — printed as the closing clan-label 'Εσθεμωη Μαχαθι' (n=2), where the Hebrew reads 'the sons of the Maachathite', from the Aramaean-speaking region of Maacah. The LXX turns the ethnic into a name on its own, and the verse thus ends a list of Judah's border-clans with a foreign label.</p>"
+    },
+    {
+      "c": 4,
+      "v": 23,
+      "wid": 253595,
+      "id": "G1",
+      "note": "<p><b>Γαδηρα</b> (n=2) — a town of the potter-settlements, from Hebrew's word for 'walls/enclosure', where the kermal-dwellers of v. 23 'ἐνίσχυσαν καὶ κατῴκησαν ἐκεῖ'. It stands with Ναταϊμ among the craft-settlements that worked 'μετὰ τοῦ βασιλέως ἐν τῇ βασιλείᾳ' — royal workshops recorded inside a genealogy.</p>"
+    },
+    {
+      "c": 4,
+      "v": 24,
+      "wid": 253609,
+      "id": "G1",
+      "note": "<p><b>Ναμουηλ</b> (Nemuel, n=3) — firstborn of Symeon, printed in the fuller LXX form of the name that the census of Numbers gives as Jemuel. The verse starts the tribe-list of Simeon, the small southern tribe whose towns (below, 4:28) are all recorded as villages within Judah's territory.</p>"
+    },
+    {
+      "c": 4,
+      "v": 28,
+      "wid": 253669,
+      "id": "G1",
+      "note": "<p><b>Μωλαδα</b> (Moladah, n=2) — a Simeonite town of the Negeb (also Joshua's allotment-lists), named here as one of the villages where the tribe 'κατῴκησεν'. The printed transliteration gives the Hebrew sound of a desert-edge settlement; nothing more is said, and the name carries the verse.</p>"
+    },
+    {
+      "c": 4,
+      "v": 37,
+      "wid": 253767,
+      "id": "G1",
+      "note": "<p><b>Αλλων</b> (Allon) — grandfather in the Simeonite genealogy of Ζουζα (n=3, also as a place-name in Jacob's story). The Hebrew correspondent (given) is the ordinary word for 'terebinth/great tree'; the LXX keeps it as a man's name in its Greek-lettered shape, in a string of otherwise unattested fathers.</p>"
+    },
+    {
+      "c": 5,
+      "v": 16,
+      "wid": 254168,
+      "id": "G1",
+      "note": "<p><b>Σαρων</b> — the fertile coastal plain between Caesarea and Joppa, famous as the 'flower of the plain' (Cant 2:1), printed with the article as a region-name (n=3). Here it marks the far western grazing-reaches claimed by the Reubenites and Gadites, a surprising reach of pasture east to the Mediterranean.</p>"
+    },
+    {
+      "c": 5,
+      "v": 26,
+      "wid": 254402,
+      "id": "G1",
+      "note": "<p><b>Χαλαχ</b> (Halah, n=3) is one of the Assyrian cities listed at the end of the exile-line. The same verse prints <b>ἐπήγειρεν</b>, 'stirred up': God 'stirred the spirit' of the Assyrian kings to carry Israel away — the LXX's agency-language for God moving pagan rulers (the same language the LXX uses of God moving pagan rulers elsewhere in the LXX).</p>"
+    },
+    {
+      "c": 6,
+      "v": 4,
+      "wid": 254595,
+      "id": "G1",
+      "note": "<p><b>Ομουσι</b> (Uzziel, n=2) — son of Merari, printed in the Levi-line of the high-priestly genealogy (also in Exodus' list of Levi's sons). The opening of the great Chapter 6 runs from Levi through his three sons in careful transliteration, and the name is fixed by this one occurrence inside the Merari-branch.</p>"
+    },
+    {
+      "c": 6,
+      "v": 6,
+      "wid": 254620,
+      "id": "G1",
+      "note": "<p><b>Ἀδδί</b> — a Levite in the line running from Ααρων down to the exile (printed n=3); the name recurs in the Hebrew genealogical lists with the characteristic double consonants kept in Greek letters. The verse is a pure chain of αὐτοῦ-son formulas, and this word is one of its links.</p>"
+    },
+    {
+      "c": 6,
+      "v": 39,
+      "wid": 255002,
+      "id": "G1",
+      "note": "<p><b>Κααθι</b> (Kohathite, n=2) — printed with the article as a clan-label: 'τῇ πατριᾷ τοῦ Κααθι'. The Kohathites had the first lot of the priestly cities, and the verse explains the formula 'ὅτι αὐτοῖς ἐγένετο ὁ κλῆρος'; the printed gentilic names the clan whose cities the passage is listing.</p>"
+    },
+    {
+      "c": 6,
+      "v": 44,
+      "wid": 255084,
+      "id": "G1",
+      "note": "<p><b>Ασαν</b> (Ashan, n=2) — a priestly town named in the repeated formula 'τὴν Ασαν καὶ τὰ περισπόρια αὐτῆς'. The recurring noun <i>περισπόρια</i> (its 'surrounding seed-lands') is the LXX's own coinage for the Hebrew 'pasture-lands' of each granted city — a Septuagintalism that never leaves these allotment-lists.</p>"
+    },
+    {
+      "c": 6,
+      "v": 54,
+      "wid": 255295,
+      "id": "G1",
+      "note": "<p><b>Γεθρεμμων</b> (Gether-hymn?, printed only here, n=2) — a priestly city of the Benjamin-line allotment, given 'καὶ τὰ περισπόρια αὐτῆς' like its neighbors. The Hebrew correspondents of the city-names in these lists are often obscure; the LXX keeps the foreign sound and the formula carries the content.</p>"
+    },
+    {
+      "c": 6,
+      "v": 55,
+      "wid": 255314,
+      "id": "G1",
+      "note": "<p><b>Ιεβλααμ</b> (Jibleam, n=3) — given 'ἀπὸ τοῦ ἡμίσους φυλῆς Μανασση' to the rest of the Kohathites. In the tribe-boundaries Judg 1 names it as a city of Manasseh whose Canaanites were not driven out; here it simply appears in the repeated formula 'καὶ τὰ περισπόρια αὐτῆς'.</p>"
+    },
+    {
+      "c": 6,
+      "v": 57,
+      "wid": 255355,
+      "id": "G1",
+      "note": "<p><b>Κεδες</b> (Kedesh, n=3) — the Issacharian priestly city marked out from the more famous Kedesh of Naphtali, the city of refuge. The Hebrew correspondent is the ordinary word for 'holy place/sanctuary', and the LXX prints it as a pure toponym in the recurrent 'καὶ τὰ περισπόρια αὐτῆς' formula.</p>"
+    },
+    {
+      "c": 6,
+      "v": 60,
+      "wid": 255407,
+      "id": "G1",
+      "note": "<p><b>Ροωβ</b> (n=3) — a Benjaminite priestly city printed in the allotment formula 'τὴν Ροωβ καὶ τὰ περισπόρια αὐτῆς'. The Hebrew correspondent is a small toponym otherwise unrecorded; in these chapter-lists the Greek carries the sound and the formula does the meaning.</p>"
+    },
+    {
+      "c": 6,
+      "v": 63,
+      "wid": 255485,
+      "id": "G1",
+      "note": "<p><b>Ιασα</b> (n=2) — a Reubenite town 'κατὰ δυσμᾶς τοῦ Ιορδάνου', a wilderness settlement beside Βοσορ, granted with 'τὰ περισπόρια αὐτῆς'. The printed transliteration is the LXX's own form of an east-Jordan toponym; the clause 'ἐν τῇ ἐρήμῳ' places the little town in the steppe-country.</p>"
+    },
+    {
+      "c": 6,
+      "v": 65,
+      "wid": 255517,
+      "id": "G1",
+      "note": "<p><b>Μααναιμ</b> (n=2) corresponds to Hebrew Maḥanaim, the 'two camps' of the Jacob story, printed in short form; it is Gad's portion 'τὴν Ραμωθ Γαλααδ καὶ ... τὴν Μααναιμ'. The same town sheltered David during Absalom's revolt; the LXX keeps the Hebrew double-camp name in its Greek letters.</p>"
+    },
+    {
+      "c": 7,
+      "v": 1,
+      "wid": 255546,
+      "id": "G1",
+      "note": "<p><b>Σεμερων</b> (n=2) — the last of Issachar's four sons (Θωλα, Φουα, Ιασουβ), printed where the Hebrew reads Shimron; his clan gave its name to a city in the Zebulon-border lists (Josh 19:15). The printed form differs from the Genesis parallel's spelling of the same brother.</p>"
+    },
+    {
+      "c": 7,
+      "v": 11,
+      "wid": 255749,
+      "id": "G1",
+      "note": "<p><b>ἑπτακαίδεκα</b> — 'seventeen': the LXX forms numbers 11–19 by gluing the digit and the decadal word, 'ἑπτακαίδεκα χιλιάδες', which classical Greek did not do. For a Hebrew 'sev-en + teen + thousand', the unclassical compound is the Septuagintal number-language (n=3, in the census-total of the tribe of Issachar).</p>"
+    },
+    {
+      "c": 7,
+      "v": 14,
+      "wid": 255787,
+      "id": "G1",
+      "note": "<p><b>Σύρα</b> — printed as the ethnic label of Manasseh's concubine, 'ἡ παλλακὴ αὐτοῦ ἡ Σύρα': the Aramean woman who bore Machir, father of Galaad (n=3). That the eponymous ancestor of Gilead is half-Syrian is fixed by exactly this word, printed like a name beside παλληνκ.</p>"
+    },
+    {
+      "c": 7,
+      "v": 15,
+      "wid": 255800,
+      "id": "G1",
+      "note": "<p><b>Μαμφιν</b> (n=2) — the mate of Ἀμφίν in the verse 'Μαχιρ ἔλαβεν γυναῖκα τῷ Αμφιν καὶ Μαμφιν'. The Hebrew reads a paired clan-name (Ḥup'im and Shup'im); the Greek splits and personalizes the pair into two names, so a dual clan-label becomes two men with wives taken for them.</p>"
+    },
+    {
+      "c": 7,
+      "v": 24,
+      "wid": 255971,
+      "id": "G1",
+      "note": "<p><b>Οζαν</b> and <b>Σεηρα</b> (Hebrew Uzzen-Sheerah, given) — the Hebrew compound is the woman Sheerah, who built both Beth-horons; the Greek splits it as 'υἱοὶ Οζαν, Σεηρα'. A rare case of a female city-builder in these chapters, blurred by the printed word-order; the Hebrew correspondent (given) shows the true shape.</p>"
+    },
+    {
+      "c": 7,
+      "v": 29,
+      "wid": 256044,
+      "id": "G1",
+      "note": "<p><b>Θααναχ</b> (Taanach, n=2) — one of the Manasseh-border towns (with Βαιθσααν, Βαλαδ=Maggeddo, and Δωρ) in the Megiddo plain, the field of the battle-song of Judges 5. The printed transliteration keeps the Canaanite sound of a city famous in Israel's early wars, listed as one of the Joseph-towns.</p>"
+    },
+    {
+      "c": 7,
+      "v": 30,
+      "wid": 256075,
+      "id": "G1",
+      "note": "<p><b>Ιεμνα</b> (Jimna, n=3) — the firstborn of Asher, named in the same shape as the Genesis tribe-list's fourth entry; with Ισουα, Ισουι, Βεριγα and the sister Σορε he opens the tribe-list of Asher. The printed form keeps the Hebrew consonants; Ασηρ's genealogy continues in these names.</p>"
+    },
+    {
+      "c": 7,
+      "v": 31,
+      "wid": 256091,
+      "id": "G1",
+      "note": "<p><b>Μελχιηλ</b> (Malkiel, n=3) — son of Βεριγα and father of Βερζαιθ in the Asher-list. The Hebrew correspondent means 'my king is God', a compact theological name; the LXX carries it in full transliteration and the following note 'οὗτος πατὴρ Βερζαιθ' marks the man whose daughter-line continues.</p>"
+    },
+    {
+      "c": 7,
+      "v": 35,
+      "wid": 256137,
+      "id": "G1",
+      "note": "<p><b>Σελλης</b> (n=2) — one of the brothers of Βανηελαμ in the Asher genealogy, with Σωφα, Ιμανα, Αμαλ. The printed name corresponds to Hebrew Shillem; the LXX's ending (-ης) is its own Greek-shaped form of the transliteration, found only in this verse of the census.</p>"
+    },
+    {
+      "c": 7,
+      "v": 38,
+      "wid": 256168,
+      "id": "G1",
+      "note": "<p><b>Αρα</b> (n=2) — the last named son of Ιεθερ in the Benjamin-line list, with Ιφινα and Φασφα. The Hebrew correspondents (given: ʾărāʾ) are kept in a one-syllable transliteration. These minor Benjamite clan-names close a genealogy that Chapter 8 restarts from Βενιαμιν's firstborn.</p>"
+    },
+    {
+      "c": 7,
+      "v": 39,
+      "wid": 256172,
+      "id": "G1",
+      "note": "<p><b>Ορεχ</b> and <b>Ανιηλ</b> (n=2 each) continue the sons of Ωλα, with Ρασια, at the end of Asher's census. Two transliterated clan-names otherwise unknown; <b>Ανιηλ</b>'s ending keeps the Hebrew name-of-God element ('-el') intact inside a Greek-lettered form.</p>"
+    },
+    {
+      "c": 8,
+      "v": 1,
+      "wid": 256208,
+      "id": "G1",
+      "note": "<p><b>Ασβηλ</b> is the second son of Benjamin (n=2), where the Hebrew reads Aḥiram; the Greek consonants show the LXX's own handling of the name that Genesis prints otherwise. With Βαλε (Bela) firstborn and Ἀάρα third, the verse restarts Benjamin's genealogy after the Asher-material of Chapter 7.</p>"
+    },
+    {
+      "c": 8,
+      "v": 31,
+      "wid": 256506,
+      "id": "G1",
+      "note": "<p><b>Ζαχουρ</b> (n=2) — 'καὶ Γεδουρ καὶ ἀδελφὸς αὐτοῦ καὶ Ζαχουρ καὶ Μακαλωθ': a Benjamite clan-name in the list that runs into Saul's family (Chapter 8's end). The printed transliteration keeps the Hebrew 'memory'-root sound; the LXX carries these minor fathers as pure names.</p>"
+    },
+    {
+      "c": 9,
+      "v": 5,
+      "wid": 256746,
+      "id": "G1",
+      "note": "<p><b>Σηλωνι</b> (n=3) — printed as a clan-label 'ἐκ τῶν Σηλωνι': the Shilonites, from the old sanctuary-town Shiloh (where the tent of meeting stood in Judges and 1 Samuel). In the post-exilic return-list of Jerousalem, Ασαια is its 'πρωτότοκος'; the gentilic preserves the memory of the fallen shrine.</p>"
+    },
+    {
+      "c": 9,
+      "v": 7,
+      "wid": 256769,
+      "id": "G1",
+      "note": "<p><b>Σαλω</b> (n=2) — 'Σαλω υἱὸς Μοσολλαμ υἱοῦ Ωδουια υἱοῦ Σαναα': the printed short form of Hebrew Sallu, head of a Benjamite family among the lay-returnees of Jerusalem (Chapter 9's census). The Greek keeps the consonant-sound; the three-generation formula fixes the family for the registry.</p>"
+    },
+    {
+      "c": 9,
+      "v": 27,
+      "wid": 257129,
+      "id": "G1",
+      "note": "<p><b>κλείς</b>, 'key' — printed in the plural genitive 'ἐπὶ τῶν κλειδῶν' (n=3): the Levite gatekeepers hold the temple keys and 'τὸ πρωὶ πρωὶ ἀνοίγειν τὰς θύρας'. The doubled πρωὶ marks the dawn-duty; the humble metal key here is the instrument of Israel's holiest custody, before it becomes a figure of delegated authority.</p>"
+    },
+    {
+      "c": 11,
+      "v": 16,
+      "wid": 258106,
+      "id": "G1",
+      "note": "<p><b>περιοχῇ</b> — the packet lemma belongs to the family of <i>περιοχή</i>; the verse prints the noun: 'Δαυιδ τότε ἐν τῇ περιοχῇ', David in the enclosure/stronghold while the Philistine garrison held Bethlehem (n=2). The LXX's <i>περιοχή</i> renders the Hebrew 'stronghold/rock' of the Adullam period as a fenced camp.</p>"
+    },
+    {
+      "c": 11,
+      "v": 23,
+      "wid": 258300,
+      "id": "G1",
+      "note": "<p><b>ἀντίον</b> — a loom-beam: the giant Egyptian's spear is 'ὡς ἀντίον ὑφαινόντων' (n=3), the LXX reaching for a technical textile word for the Hebrew 'weaver's beam'. Banaia's feat is to wrench this weaver-beam-sized spear from the Egyptian's hand and kill him with it — the verse's only image, and a rare word.</p>"
+    },
+    {
+      "c": 11,
+      "v": 26,
+      "wid": 258364,
+      "id": "G1",
+      "note": "<p><b>Ελεαναν</b> (Elhanan, n=3) — 'υἱὸς Δωδω ἐκ Βαιθλαεμ', second in the list of David's mighty men after Ἀσαηλ. The same printed name recurs in Chapter 20 striking down Lahmi the Goliath-kin; here he is simply the Bethlehemite hero who follows the general in honor.</p>"
+    },
+    {
+      "c": 11,
+      "v": 33,
+      "wid": 258412,
+      "id": "G1",
+      "note": "<p><b>Αζμωθ</b> (n=2) — 'Αζμωθ ὁ Βεερμι', the LXX's shortened printed form of a name the Hebrew reads as Azmaveth the Baharumite, among David's thirty. The village of Bahurim on the Jerusalem-Jericho road had given David men; the printed name is a compression of the fuller Hebrew one.</p>"
+    },
+    {
+      "c": 11,
+      "v": 35,
+      "wid": 258434,
+      "id": "G1",
+      "note": "<p><b>Ουρ</b> (n=3) — 'Ελφαλ υἱὸς Ουρ': the father of Eliphal among David's thirty, a one-syllable Hebrew name kept in Greek letters. Not the Ur of the Chaldaeans of Genesis, but a Benjamite or Judean father whose son enters the hero-list; both occurrences of the name are in genealogic contexts.</p>"
+    },
+    {
+      "c": 11,
+      "v": 40,
+      "wid": 258467,
+      "id": "G1",
+      "note": "<p><b>Γαρηβ</b> (n=3) — 'Ιρα ὁ Ιεθηρι Γαρηβ ὁ Ιεθηρι': the second of two Ithrite heroes, with the gentilic repeated in the verse's own text. The Ithrites were a clan of Kiriath-jearim's region; <b>Γαρηβ</b>'s name occurs also as a hill near Jerousalem in the prophets of the same Hebrew tradition.</p>"
+    },
+    {
+      "c": 11,
+      "v": 41,
+      "wid": 258472,
+      "id": "G1",
+      "note": "<p><b>Χεττι</b> (n=2) — the ethnic label 'Ουριας ὁ Χεττι', Uriah the Hittite, in David's thirty. One small foreign-born soldier among Israel's heroes, whose loyalty while David wronged him is told in Samuel's middle chapters; the printed gentilic marks him as the only non-Israelite name-bearing of David's inner circle.</p>"
+    },
+    {
+      "c": 11,
+      "v": 44,
+      "wid": 258496,
+      "id": "G1",
+      "note": "<p><b>Σαμμα</b> (Shamma, n=2) — 'Οζια ὁ Ασταρωθι Σαμμα καὶ Ιιηλ υἱοὶ Χωθαν τοῦ Αραρι'. The Hebrew correspondents (given) are שָׁמָא/שָׁמַע — the LXX prints a form of Shama, one of two sons of Hotham the Aroerite (from the Moab-border town), among David's thirty.</p>"
+    },
+    {
+      "c": 12,
+      "v": 2,
+      "wid": 258565,
+      "id": "G1",
+      "note": "<p><b>σφενδονῆται</b> (n=3) — 'slingers': Benjamites 'τόξῳ ἐκ δεξιῶν καὶ ἐξ ἀριστερῶν καὶ σφενδονήται ἐν λίθοις', ambidextrous bowmen and stone-slingers who came to David from Saul's own tribe. Judges 20's left-handed Benjamite slingers stand behind the detail; the compound is the LXX's regular word for them.</p>"
+    },
+    {
+      "c": 12,
+      "v": 5,
+      "wid": 258611,
+      "id": "G1",
+      "note": "<p><b>Ιεζιηλ</b> (n=2) — a commander in the Gadite company that crossed the Jordan to David in his stronghold-days, listed with Ιερμιας, Ιωαναν and Ιωζαβαδ ὁ Γαδαραθι. These easterners 'ἐξ ὑπερτέρας' — men of valour who left Saul's cause; <b>Ιεζιηλ</b> appears here only in the printed lists.</p>"
+    },
+    {
+      "c": 14,
+      "v": 14,
+      "wid": 259817,
+      "id": "G1",
+      "note": "<p><b>ἀποστρέφου</b> (n=3) — 'turn around, circle': God says to David 'ἀποστρέφου ἀπ᾿ αὐτῶν', and the flanking loop 'παρέσῃ αὐτοῖς πλησίον τῶν ἀπίων' — approach facing the balsam-signal. Note: the packet lemma <i>ἀποστερέω</i> is a mislabel; the printed form belongs to <i>ἀποστρέφω</i>, whose aorist imperative it is ('to defraud' does not fit), the verb of the ambush.</p>"
+    },
+    {
+      "c": 14,
+      "v": 16,
+      "wid": 259873,
+      "id": "G1",
+      "note": "<p><b>Γάζαρα</b> (n=3) — the LXX's printed form of Hebrew Gezer: the Philistine line broke 'ἀπὸ Γαβαων ἕως Γάζαρα'. The sound-form suggests Philistine Gaza to a Greek ear, but the valley here is Gezer's; David obeys the command of v. 14 and strikes the camp from Gibeon down through the lowland to old Gezer.</p>"
+    },
+    {
+      "c": 18,
+      "v": 17,
+      "wid": 262067,
+      "id": "G1",
+      "note": "<p><b>χερεθθι</b> and <b>φελεθθι</b> — the Cherethites and Pelethites (each n=3), David's foreign bodyguard, printed as paired transliterations; Banaia over them is 'ἐπὶ τοῦ χερεθθι καὶ τοῦ φελεθθι'. Their names keep Philistine-sea sounds (the first echoed by 'Cretans'); the verse adds that David's own sons were ' διάδοχοι τοῦ βασιλέως'.</p>"
+    },
+    {
+      "c": 19,
+      "v": 7,
+      "wid": 262275,
+      "id": "G1",
+      "note": "<p><b>Μαιδαβα</b> (Medeba, n=2) — the east-Jordan plateau town where the hired force and the Ammonites 'παρενέβαλον κατέναντι', having spent thirty-two thousand silver pieces on Aram chariots. Also a Moabite town of the desert-edge lists; here it is simply the field where David's counter-campaign begins.</p>"
+    },
+    {
+      "c": 20,
+      "v": 2,
+      "wid": 262620,
+      "id": "G1",
+      "note": "<p><b>Μολχολ</b> (n=2; given Hebrew מִלְכֹּם) — the crown of the Ammonite royal god whose name the Hebrew consonants mlkm spell; the same letters also read 'their king'. David wears it: a talent-weight crown of gold with a precious stone set on his head, so the god's emblem ends on the king of Israel.</p>"
+    },
+    {
+      "c": 20,
+      "v": 6,
+      "wid": 262758,
+      "id": "G1",
+      "note": "<p><b>ἀπόγονος</b> (n=3) — 'offspring, descendant': the twenty-four-fingered giant of Geth 'ἦν ἀπόγονος γιγάντων'. A Greek word of lineage — one 'sprung from' giants; the LXX uses it where the Hebrew says he was 'begotten to Raphah', preserving the race-idea of the Rephaim-descended champions in Greek family-vocabulary.</p>"
+    },
+    {
+      "c": 21,
+      "v": 3,
+      "wid": 262847,
+      "id": "G1",
+      "note": "<p><b>ἑκατονταπλασίων</b> (n=2) — 'hundredfold': Joab's protest is a prayer, 'προσθείῃ κύριος ἐπὶ τὸν λαὸν αὐτοῦ ὡς αὐτοὶ ἑκατονταπλασίως'. The word is an invariable neuter plural of an adjectival hundred-multiple — the very shape of Moses' blessing-formula in Deut 1:11; Joab argues the census with a Scripture-shaped wish.</p>"
+    },
+    {
+      "c": 22,
+      "v": 3,
+      "wid": 263601,
+      "id": "G1",
+      "note": "<p><b>στροφεῖς</b> (n=2) — door-bolts/clamps: David stores 'σίδηρον πολὺν εἰς τοὺς ἥλους τῶν θυρωμάτων καὶ τῶν πυλῶν καὶ τοὺς στροφεῖς'. The word is the LXX's technical term from the tabernacle-vocabulary of Exodus (the silver furniture-frames), reapplied to temple hardware — one small example of tent-vocabulary migrating into the temple.</p>"
+    },
+    {
+      "c": 23,
+      "v": 13,
+      "wid": 264220,
+      "id": "G1",
+      "note": "<p><b>ἐπεύχεσθαι</b> (n=2) — 'to bless/praise': Aaron was set apart 'τοῦ θυμιᾶν ἐναντίον τοῦ κυρίου, λειτουργεῖν καὶ ἐπεύχεσθαι ἐπὶ τῷ ὀνόματι αὐτοῦ'. The verb renders the Hebrew 'to bless in his name' in the formula that Numbers 6 fixes for the priestly blessing; the LXX's word belongs to the priestly vocabulary of benediction.</p>"
+    },
+    {
+      "c": 24,
+      "v": 16,
+      "wid": 264784,
+      "id": "G1",
+      "note": "<p><b>ἐννεακαιδέκατος</b> — 'nineteenth': the compound joins nine and ten in one word where Greek idiom normally separates (n=2), in the list of the twenty-four priestly courses: 'τῷ Φεταια ὁ ἐννεακαιδέκατος'. The same Septuagintal numeral-style that gave 'ἑπτακαίδεκα' now runs David's temple rota of courses.</p>"
+    },
+    {
+      "c": 25,
+      "v": 3,
+      "wid": 265048,
+      "id": "G1",
+      "note": "<p><b>Σουρι</b> (n=2) — one of the six sons of Ιδιθων in the 25-chapter lists of temple musicians, who served 'ἐν κινύρᾳ ἀνακρουόμενοι ἐξομολόγησιν καὶ αἴνεσιν τῷ κυρίῳ'. The printed form corresponds to Hebrew Ṣeri; the LXX keeps the sound and the harp-terminology of the musical guilds.</p>"
+    },
+    {
+      "c": 26,
+      "v": 20,
+      "wid": 265758,
+      "id": "G1",
+      "note": "<p><b>τῶν καθηγιασμένων</b>, the participle of the packet lemma καθαγιάζω (n=3) — printed as a participle: Levite treasurers are set 'ἐπὶ τῶν θησαυρῶν οἴκου κυρίου καὶ ἐπὶ τῶν θησαυρῶν τῶν καθηγιασμένων'. The intensive compound is the LXX's regular verb for treasures already dedicated — gifts (like war-booty) made holy to the Lord and no longer merely valuable.</p>"
+    },
+    {
+      "c": 26,
+      "v": 27,
+      "wid": 265864,
+      "id": "G1",
+      "note": "<p><b>καθυστερῆσαι</b>, the infinitive of the packet lemma καθυστερέω (n=2) of aim: Samuel's war-spoils were dedicated 'τὸ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου τοῦ θεοῦ', 'so that the building should not fall short'. Where Hebrew says he 'strengthened' the house, the LXX reaches for a shortfall-idiom: the verb of lack, turned into a funding-clause.</p>"
+    },
+    {
+      "c": 27,
+      "v": 9,
+      "wid": 266215,
+      "id": "G1",
+      "note": "<p><b>Θεκωίτης</b> (n=2) — the gentilic of Tekoa, the Judean hill-town of the shepherd-prophet Amos and of Joab's wise woman; here it labels Οδουιας, David's commander of the sixth month with his twenty-four thousand. One small ethnic adjective inside the annual rota of the kingdom's army.</p>"
+    },
+    {
+      "c": 27,
+      "v": 17,
+      "wid": 266377,
+      "id": "G1",
+      "note": "<p><b>Καμουηλ</b> (n=3) — the printed form of Hebrew Kemuel: 'Ἀσαβιας ὁ τοῦ Καμουηλ' rules the affairs of Levi, while Σαδωκ stands over the line of Aaron. The same name belongs to Abraham's Aramean kinsman in Genesis' lists; here it simply labels the prince of the Levites in David's administration.</p>"
+    },
+    {
+      "c": 27,
+      "v": 26,
+      "wid": 266546,
+      "id": "G1",
+      "note": "<p><b>Εσδρι</b> (n=3) — the printed form of Hebrew Ezri: 'Ἐσδρι ὁ τοῦ Χολουβ' is set over the tillers of the ground in David's twelve-district administration. A farm-officer among the royal stewards, known only from this entry; the printed transliteration keeps a name whose Hebrew means roughly 'my help'.</p>"
+    },
+    {
+      "c": 28,
+      "v": 1,
+      "wid": 266723,
+      "id": "G1",
+      "note": "<p><b>ἑκατοντάς</b> (n=3) — printed in the genitive 'ἄρχοντας τῶν χιλιάδων καὶ τῶν ἑκατοντάδων': David assembles the officers for the temple-founding address. The LXX prefers this articular noun of a 'company of a hundred' over the classical centurion-title of military idiom; Israel's own army-ranks carry a civic Greek label.</p>"
+    },
+    {
+      "c": 29,
+      "v": 17,
+      "wid": 267713,
+      "id": "G1",
+      "note": "<p><b>ἁπλότητι</b> (n=2) — 'ἐν ἁπλότητι καρδίας': David's prayer, 'you test hearts and love righteousness; in singleness of heart I have willed all this'. The noun means the undivided, unmixed intent — the LXX's devotion-word for the wholeness of giving (its other home is this same temple-collection language and the Proverbs of the 'simple' person).</p>"
+    },
+    {
+      "c": 5,
+      "v": 1,
+      "wid": 253944,
+      "id": "G1",
+      "note": "<p><b>ἐγενεαλογήθη</b> — γενεαλογέω, passive aorist, 'was enrolled in a genealogy' — a hapax verb: 'the sons of Reuben the firstborn of Israel — for he was the firstborn; but when he went up upon the couch of his father, where MT says he defiled it (חִלֵּל), the Greek reads that he gave his blessing to Joseph his son — he was not enrolled (οὐκ ἐγενεαλογήθη) for the firstbornship.' 'Genealogy' is this book's organizing science, and here is the verb: names entered, a name struck. Reuben's sin exists in the register as an absence.</p>"
+    },
+    {
+      "c": 11,
+      "v": 3,
+      "wid": 257840,
+      "id": "G1",
+      "note": "<p><b>διαθήκην</b> — διαθήκη, 'covenant': the Hebron accession — 'all the elders of Israel came to the king into Hebron, and king David made a covenant (διέθετο αὐτοῖς ὁ βασιλεὺς Δαυιδ διαθήκην) with them in Hebron before the LORD; and they anointed David king over Israel, according to the word of the LORD by the hand of Samuel.' The chronicler adds what Samuel's narrative lacked: the covenant is dated to a promise — 'according to the word of the LORD through Samuel' (MT likewise, עַל־פִּי יְהוָה בְּיַד־שְׁמוּאֵל). Kingship, covenant, and prophecy converge in one sentence of anointing.</p>"
+    },
+    {
+      "c": 12,
+      "v": 25,
+      "wid": 258986,
+      "id": "G1",
+      "note": "<p><b>δορατοφόροι</b> — δορυφόρος, 'spear-bearer,' a hapax compound (δόρυ, 'spear,' + φέρω, 'carry'): 'the sons of Judah, shield-bearers (θυρεοφόροι) and spear-bearers (δορατοφόροι), six thousand eight hundred, able for array of battle.' The compound names Judah's heavy infantry by their equipment class — paired immediately with the shield-word in one line of muster. A Greek military compound coined for the list: the chronicler's Greek has absorbed the barracks' naming system, tribe by tribe, down to what each man carries.</p>"
+    },
+    {
+      "c": 12,
+      "v": 34,
+      "wid": 259130,
+      "id": "G1",
+      "note": "<p><b>ἑτεροκλινῶς</b> — ἑτεροκλινῶς, 'with divided beds, half-heartedly' — a hapax adverb, from ἑτεροκλινείς, 'men who lie in different beds' (heteros + klinē): 'from Zebulon, going out to array of battle with all weapons of war, fifty thousand, to help David — not half-heartedly (οὐχ ἑτεροκλινῶς).' The word of divided loyalty — men sharing neither a couch nor an allegiance — is made into the measure of the Zebulonites' wholeness: they came undivided. A dining-room word, deployed by the chronicler to grade the loyalty of an army.</p>"
+    },
+    {
+      "c": 13,
+      "v": 3,
+      "wid": 259332,
+      "id": "G1",
+      "note": "<p><b>κιβωτὸν</b> — κιβωτός, 'ark, chest': David's proposal to the assemblies — 'let us bring back the ark of our God to ourselves (μετενέγκωμεν τὴν κιβωτὸν τοῦ θεοῦ ἡμῶν), for we did not seek it in the days of Saul.' The ark enters this book as the un-sought thing, and seeking becomes the theology: ζητῆσαι, 'to seek,' is David's piety verb through all the Chronicles. κιβωτός prints 216 times in the LXX — 34 of them in this book, the highest count anywhere: the chest of God is the center of gravity around which a whole history is reorganized.</p>"
+    },
+    {
+      "c": 13,
+      "v": 5,
+      "wid": 259363,
+      "id": "G1",
+      "note": "<p><b>ἐξεκκλησίασεν</b> — ἐκκλῃσιάζω, intensive aorist 'he convoked, called out an assembly': 'David convoked the whole of Israel (ἐξεκκλησίασεν Δαυιδ τὸν πάντα Ισραηλ), from the borders of Egypt to the entrance of Hamath, to bring in the ark of God from the city of Jarim.' MT says הִקְהִיל, 'assembled'; the Greek verb is the stem of the NT's ἐκκλησία, and its scope-phrase — Egypt to Hamath — is the extent of Solomon's ideal realm. The ark-return is planned as a national convocation: not a procession but a parliament of the whole land gathering one chest.</p>"
+    },
+    {
+      "c": 15,
+      "v": 29,
+      "wid": 260442,
+      "id": "G1",
+      "note": "<p><b>ὀρχούμενον</b> — ὀρχέομαι, present participle 'dancing,' the classical dance-verb: 'Michal the daughter of Saul looked from the window and saw king David dancing and playing (ὀρχούμενον καὶ παίζοντα), and she despised him in her soul.' The verb prints seven times in the LXX, four of them in this book's twin of 2 Samuel 6 — the chronicler retains the palace-woman's glimpse of the king in motion. The NT's only use of the root is Herodias' daughter before the tetrarch (Matt 14:6), dancing toward a head on a dish: the same word that crowns David, at its other appearance, buys a murder.</p>"
+    },
+    {
+      "c": 16,
+      "v": 3,
+      "wid": 260505,
+      "id": "G1",
+      "note": "<p><b>ἀρτοκοπικὸν</b> — ἀρτοκοπικός, 'of a loaf's size, bread-ration' — a hapax adjective (ἄρτος, 'bread,' + κόπτω, 'strike, break'): David's feast — 'he divided to every man of Israel, from man even to woman, to each man a loaf (ἄρτον ἕνα ἀρτοκοπικὸν) and a raisin-cake (τὸ ἀμορίτην).' MT reads לֶחֶם אֶשְׁפָּר, 'a loaf of portion,' withraisin cakes; the Greek coins a bread-adjective for the ration and garbles the measure into the mysterious ἀμορίτην. A national feast measured in loaves — distribution told through a quantity-word found nowhere else.</p>"
+    },
+    {
+      "c": 16,
+      "v": 6,
+      "wid": 260572,
+      "id": "G1",
+      "note": "<p><b>διαθήκης</b> — διαθήκη, 'covenant,' genitive: the ark-liturgy — 'Benaiah also and Ozihel the priests were with trumpets continually before the ark of the covenant of God (ἐναντίον τῆς κιβωτοῦ τῆς διαθήκης τοῦ θεοῦ).' The covenant-name of the ark governs the whole liturgical assignment of the chapter: musicians, porters, trumpeters, and gatekeepers are all rostered 'before the ark of the covenant.' MT's בְּרִית is the same genitive; the arrangement with God is the ark's second name, and the priests' location is named by it.</p>"
+    },
+    {
+      "c": 16,
+      "v": 37,
+      "wid": 260969,
+      "id": "G1",
+      "note": "<p><b>κιβωτοῦ</b> — κιβωτός, 'ark,' genitive: Asaph posted — 'so he left there, before the ark of the covenant of the LORD (ἔναντι τῆς κιβωτοῦ διαθήκης κυρίου), Asaph and his brothers, to minister before the ark continually, day by day, each day's task on its day.' λειτουργεῖν, 'to minister,' is the verb of the state's service and the temple's — the same verb the NT takes up for priestly service (Lu 1:23 of Zechariah; Heb 10:11 of the priests). A family of musicians is appointed as the ark's standing staff, paid in presence: before the chest, daily.</p>"
+    },
+    {
+      "c": 17,
+      "v": 14,
+      "wid": 261445,
+      "id": "G1",
+      "note": "<p><b>θρόνος</b> — θρόνος, 'throne': Nathan's covenant oracle — 'I will establish him in my house and in his kingdom forever, and his throne shall be made upright (ὁ θρόνος αὐτοῦ ἔσται ἀνωρθωμένος) forever, even forever.' MT says the throne shall be נָכוֹן, 'fixed, established'; the Greek reaches for ἀνορθόω, 'to set straight, raise upright' — restoration built into the promise, as if the throne had already leaned. The word the NT keeps for 'raising up what fell' (the bent woman is 'made straight', Lu 13:13 ἀνωρθώθη) stands in the Davidic grant itself.</p>"
+    },
+    {
+      "c": 20,
+      "v": 3,
+      "wid": 262660,
+      "id": "G1",
+      "note": "<p><b>διέπρισεν</b> — διαπρίζω aorist, 'he sawed through, cut in two' — a hapax verb: of the Ammonites — 'he brought out the people who were in it, and cut them (διέπρισεν) with saws (πρίοσιν) and with iron threshing-instruments, and so David did to all the cities of the sons of Ammon; and David and all the people returned to Jerusalem.' The parallel, 2 Kingdoms 12:31, is famously ambiguous (בַּמֶּגֵרָה, 'brick-kiln or saw'), but here the Greek leaves no doubt: saws, named twice, in the verb and its instrument. Chronicles' Greek keeps the war-crime explicit.</p>"
+    },
+    {
+      "c": 21,
+      "v": 15,
+      "wid": 263132,
+      "id": "G1",
+      "note": "<p><b>μετεμελήθη</b> — μεταμέλομαι, passive aorist, 'he repented, changed his mind, came to care differently': 'the LORD saw, and repented (μετεμελήθη) him of the evil, and said to the angel that destroyed, It is enough; withhold your hand.' The verb of God's own relenting — the same word over the flood-age (Gen 6:6-7) and the golden calf (Exod 32:14) — ten LXX uses from Genesis to Zechariah. MT says וַיִּנָּחֶם, 'he was comforted,' from the root of Noah's name. The plague's story pivots twice: once on a God who can change course, once on a king who says, I have sinned.</p>"
+    },
+    {
+      "c": 22,
+      "v": 19,
+      "wid": 264002,
+      "id": "G1",
+      "note": "<p><b>κιβωτὸν</b> — κιβωτός, 'ark': David's charge before the assembly — 'now set your hearts and your souls to seek the LORD your God; and rise and build the sanctuary of the Lord God, to bring in the ark of the covenant of the LORD (τοῦ εἰσενέγκαι τὴν κιβωτὸν διαθήκης κυρίου) and the holy vessels of God into the house that is built to the name of the LORD.' The temple's purpose is stated as a containership: it exists to hold the ark and the vessels. A whole sanctuary is constructed — in the speech's grammar — for the sake of one chest's arrival.</p>"
+    },
+    {
+      "c": 28,
+      "v": 2,
+      "wid": 266780,
+      "id": "G1",
+      "note": "<p><b>ἐπιτήδεια</b> — ἐπιτήδειος, plural noun 'the things needful, the implements, provisions' (from ἐπιτήδειος, 'fit for the purpose') — a hapax: David before the assembly — 'it was upon my heart to build a house of rest for the ark of the covenant of the LORD, and a standing for the feet of our Lord; and I made ready the provisions (ἡτοίμασα τὰ εἰς τὴν κατασκήνωσιν ἐπιτήδεια) for the encampment.' One word names the whole prepared stock — timber, stone, gold, workmen — that David's chapters collect for Solomon. Preparation is the king's legacy: he builds nothing, and provides everything.</p>"
+    },
+    {
+      "c": 28,
+      "v": 5,
+      "wid": 266878,
+      "id": "G1",
+      "note": "<p><b>θρόνου</b> — θρόνος, genitive: David's election speech — 'and of all my sons — for the LORD has given me many sons — he has chosen Solomon my son to sit on the throne of the kingdom of the LORD (καθίσαι αὐτὸν ἐπὶ θρόνου βασιλείας κυρίου), even over Israel.' The throne is named the LORD's: not the throne of Judah nor of David, but 'of the kingdom of the LORD' (MT כִּסֵּא מַמְלְכֹת יְהוָה). Election, not primogeniture, fills the seat — of many sons, one. The priestly book's highest throne-claim: Israel's kingship sits on furniture that belongs to God.</p>"
+    },
+    {
+      "c": 28,
+      "v": 18,
+      "wid": 267198,
+      "id": "G1",
+      "note": "<p><b>κιβωτοῦ</b> — κιβωτός, 'ark,' genitive: the divine 'pattern' shown to David — 'and the model of the chariot of the cherubim, spreading with their wings and overshadowing (καὶ σκιαζόντων) over the ark of the covenant of the LORD.' The cherubim 'shadow' the chest — σκιάζειν, to throw shade, is the verb of protective canopies: wings as cover, the ark beneath as what is guarded. The NT's annunciation keeps the image family: 'the power of the Most High will overshadow you' (Lu 1:35, ἐπισκιάζειν). Architecture here copies heaven — a golden machine of shade over a wooden box.</p>"
+    },
+    {
+      "c": 29,
+      "v": 23,
+      "wid": 267889,
+      "id": "G1",
+      "note": "<p><b>θρόνου</b> — θρόνος, genitive: the transfer complete — 'and Solomon sat upon the throne of David his father (ἐκάθισεν Σαλωμων ἐπὶ θρόνου Δαυιδ τοῦ πατρὸς αὐτοῦ), and he was prospered (εὐδοκήθη); and all Israel obeyed him.' The verb εὐδοκήθη, 'he was approved, found well-pleasing,' is the NT's word of the Father over the Son — 'in you I am well pleased' (εὐδόκησα, Matt 3:17) — standing here, oddly, over an accession. Whole Israel's obedience is the sign given with the approving word; the chronicler ends a reign of preparation in one verse of consent.</p>"
+    },
+    {
+      "c": 21,
+      "v": 1,
+      "wid": 262798,
+      "id": "G1",
+      "note": "<p><b>ἐπέσεισεν</b>, \"he instigated, shook into action\" (ἐπισείω, literally \"to shake upon\" — of one person setting another trembling to work, usually to another's ruin): \" καὶ ἐπέσεισεν τὸν Δαυιδ τοῦ ἀριθμῆσαι τὸν Ισραηλ\" renders Hebrew incitement (the MT here reads the satan stood up against Israel and stirred David to number them). Found n=4 in LXX 1–39: the same verb in the census story of 2 Sam 24:1, in 1 Sam 26:19 (of those who drove David out of Yahweh's land), and Jdg 1:14 — always a hostile prodding. The verse before it is the famous crux: \" καὶ ἔστη διάβολος ἐν τῷ Ισραηλ\", where Hebrew has the satan (השטן), the accuser who prosecutes in the heavenly court of Job 1-2 and Zech 3:1; the Greek replaces the Hebrew title with the common noun <b>διάβολος</b>, \"accuser, slanderer\", exactly the range the LXX gives the word in Job, and the usage the New Testament takes up when διάβολος hardens into a proper name (Matt 4:1, Rev 12:9). Here, between Hebrew satan and Greek accuser, the adversary enters Scripture's story under a Greek name for the first time running David through a census he does not live to see.</p>"
+    },
+    {
+      "c": 25,
+      "v": 1,
+      "wid": 265002,
+      "id": "G1",
+      "note": "<p><b>ἀποφθεγγομένους</b>, \"those who utter forth, declaim\" (ἀποφθέγγομαι — \"to speak out, break off a pronouncement\"; its noun ἀπόφθεγμα is an oracular or memorable utterance): David, the king and the commanders set apart the Levite musicians \" τοὺς ἀποφθεγγομένους ἐν κινύραις καὶ ἐν νάβλαις καὶ ἐν κυμβάλοις·\", those who \"utter forth with lyres, nevels and cymbals\". Hebrew has the prophesying participle (from נבא, the verb of the nevi'im, \"who prophesied with lyres\"), and the Greek deliberately swaps prophecy-language for the vocabulary of oracle and declamation. Found n=6 in LXX 1–39, and every other occurrence is divination or inspired speech: Ezek 13:9,13:19 (utterances of false prophets that will fail), Zech 10:2 (\" οἱ ἀποφθεγγόμενοι ἐλάλησαν κόπους\", of diviners and teraphim speaking vanity; cf. Zech 10:2), Mic 5:11 and Ps 58:8. On the range of the verb the New Testament keeps it for Acts 2:4, when the disciples \"ἀποφθέγγεσθαι\" the Pentecost languages, and 26:25 for Paul's measured reply to Festus: temple music here is not decoration but speech of God — the court musicians prophesy, and their instruments are the medium of the utterance.</p>"
+    },
+    {
+      "c": 29,
+      "v": 11,
+      "wid": 267559,
+      "id": "G1",
+      "note": "<p><b>νίκη</b>, \"victory, triumph\" (νίκη — the classical word of Nike, winged goddess of victory, and of contest and battlefield triumph; no other biblical book reaches for it): in David's prayer at the great gifts-collection, \" σοί, κύριε, ἡ μεγαλωσύνη καὶ ἡ δύναμις καὶ τὸ καύχημα καὶ ἡ νίκη καὶ ἡ ἰσχύς,\" — fourth in a string of nouns of mastery, and the translator reaches for the most Greek of them all. Found n=2 in LXX 1–39: the other occurrence is sapiential, \" νίκην καὶ τιμὴν\" (Prov 22:9, cf. Prov 22:9). Hebrew behind it is נצח, a noun that spans \"endurance, lastingness\" and \"triumph\" (as in the \"Triumph of Israel\" of 1 Sam 15:29); here the translator reads it in the register of conquest and gives the prayer a word a civic hymn would use. The verse closes with <b>δεσπόζεις</b> (δεσπότης, the household-master term — the Lord given the language of absolute ownership; the New Testament keeps the noun for Luke 2:29, where Simeon addresses the Lord of history as his δέσποτα), and the doxology the church later sings — kingdom, power, glory (Matt 6:13, Rev 1:6) — moves in exactly these categories.</p>"
+    },
+    {
+      "c": 1,
+      "v": 46,
+      "id": "G1",
+      "note": "<p><b>Γεθθαιμ</b>, the city of an Edomite king - \"καὶ ὄνομα τῇ πόλει αὐτοῦ Γεθθαιμ\": Hadad son of Barad had beaten Midian in the plain of Moab, taken the kingship and made this his seat. Found n=4 in LXX 1-39, and the spelling recurs where it matters: at Gen 36:35, in the parallel Edomite list of the same Hadad, and at 2 Sam 4:3, where the men of Beeroth \"ἀπέδρασαν ... εἰς Γεθθαιμ\" and lived there as aliens \"ἕως τῆς ἡμέρας ταύτης\". Where the Hebrew list reads Avith, the Greek prints the form it otherwise keeps for the refugee town Gittaim - either a reading slip or a deliberate repointing of the forgotten royal seat to a place the Samuel story knew; the fourth occurrence stands far off in the Greek appendix to Job (42:17). The genealogy of Esau thus arrives in the canon wearing Edomite royal names that a translator quietly reoriented to geography his audience had heard of. Not all such names stay put: Hadad, like Baal-hanan in the next verse, is one of the last kings of Edom, a land whose throne this chapter quietly records while Israel is being counted by households.</p>",
+      "wid": 252116
+    },
+    {
+      "c": 1,
+      "v": 49,
+      "id": "G1",
+      "note": "<p><b>Βαλαεννων</b>, Baal-hanan son of Achbor - the name is built on the god Baal plus the root \"he was gracious, gave favor\", so \"Baal is gracious\", and it belongs to a king of Edom. \"ἐβασίλευσεν ἀντ᾿ αὐτοῦ Βαλαεννων υἱὸς Αχοβωρ\": a pagan king is handed the same succession formula the story will later give David and Solomon. Found n=4 in LXX 1-39: twice here and at 1:50, and at Gen 36:38-39, where the Greek list carries the same man in the parallel Edomite record. Names with the Baal element survive unembarrassed in these foreign lists - compare the Benjamite genealogy of ch. 8, where the son of Ιωναθαν is Μεριβααλ without any euphemism - while Israelite stories from the exile onward scrupulously avoid giving the god of Ahab so much as a letter of its name. The father-name Αχοβωρ is of the short courtier type the books of Kings keep for officials and scribes. The doubled notice of 1:49-50, the same pair dying and reigning twice, shows the Chronicler working with two traditions of one list he did not reconcile.</p>",
+      "wid": 252147
+    },
+    {
+      "c": 2,
+      "v": 49,
+      "id": "G1",
+      "note": "<p><b>Γαιβαα</b>, \"father of Gibeah\" - the name is the common Hebrew word for hill, and the Greek keeps it as a patronymic: \"καὶ τὸν Σαου πατέρα Μαχαβηνα καὶ πατέρα Γαιβαα\", descent expressed as fatherhood of a place. Found n=1 in LXX 1-39; no other verse in the canon spells the family exactly so. It sits inside the Judah genealogy as an odd Benjaminite hill-town - in the long run, the Gibeah of Saul - memorialized inside the line of Caleb, exactly where the land-fathers of 2:45 (Beth-zur) and of 2:51 (Bethlehem) build little towns into the family tree. The device is not metaphor but land-claim: a man who founded or re-founded a settlement is its father, and the Chronicler expects his reader to read the map through the pedigree. The notice closes with daughter of Caleb Ασχα, genealogy functioning here as the local history of the hill country south of Hebron. Nothing in the verse explains which Gibeah is meant, and the Greek never tells - the name has to be carried with the reader into the books of Samuel and Kings.</p>",
+      "wid": 252836
+    },
+    {
+      "c": 2,
+      "v": 55,
+      "id": "G1",
+      "note": "<p><b>Ιαβες</b>, Jabez - \"πατριαὶ γραμματέων κατοικοῦντες Ιαβες, Θαργαθιιμ, Σαμαθιιμ, Σωκαθιιμ\", families of scribes dwelling at Jabez. Found n=1 in LXX 1-39: a hapax name, but a verse of unusual interest, for it welds three things at once. The scribes - the same γραμματεῖς whom temple of Solomon later keeps on the rolls and whom LXX Jeremiah keeps in royal pay - are here enrolled by families like Levites; their seat is Jabez, the town whose prayer-epic occupies 4:9-10, and the genealogy assumes the reader of ch. 4 will hear the name; and the list ends \"οἱ Κιναῖοι οἱ ἐλθόντες ἐκ Μεσημα πατρὸς οἴκου Ρηχαβ\", the Kenites who came from Hammath, father of the house of Rechab. Kenite scribes: the same people to whom Jeremiah later points for a parable of fidelity in his Rechabite scene, here already installed as clerks of Judah. The Greek transliterates the three unexplained clan names and lets their suffix -ιμ carry the plural, the way it does throughout the mixed-name world of this chapter.</p>",
+      "wid": 252901
+    },
+    {
+      "c": 3,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>Οχοζια</b>, Ahaziah - \"Ιωραμ υἱὸς αὐτοῦ, Οχοζια υἱὸς αὐτοῦ, Ιωας υἱὸς αὐτοῦ\", the third span of the royal line of Judah compressed into breathless appositions. Found n=4 in LXX 1-39: this verse and the three verses of 2 Chr 22 (10, 11), where the coup of Athaliah and the hiding of the child Joash turn on the death of exactly this king. Hebrew Ahazyahu, \"Yah has grasped\", is cut to its last two syllables in Greek, and the short form is how the translator of the historical books habitually carries the name of both kings who bear it - the son of Jehoram here, and the son of Ahab in the northern line. The Chronicler has no interest in either man any story: Ahaziah disappears between a sentence and a sentence, his reign swallowed by his maternal reign. Genealogical compression is the genre of ch. 3, and the Greek mirrors it - no verbs, no narrative, only ὑιὸς αὐτοῦ repeated like a stair. Only the reader who has walked through Kings knows what those names once held.</p>",
+      "wid": 253047
+    },
+    {
+      "c": 3,
+      "v": 12,
+      "id": "G1",
+      "note": "<p><b>Ιωαθαν</b>, Jotham - \"Αμασιας υἱὸς αὐτοῦ, Αζαρια υἱὸς αὐτοῦ, Ιωαθαν υἱὸς αὐτοῦ\", where the Hebrew list has Amaziah, Azariah, Jotham. Found n=5 in LXX 1-39, and four of the five are in Judges: 9:5, 9:7, 9:21, 9:57, all of them the Jotham of Shechem, the parable-teller who fled from Abimelech. The Greek, in other words, prints the royal Jotham of Judah with exactly the letters it gives to the son of Gideon Jotham - one small spelling, and the king who built the upper gate of the temple shares a form with the boy who shouted from Gerizim. The name itself is the fuller Hebrew Jehohathan (\"Yah has given\"), and whether the translator read yotam or a fuller yohanan here is not decidable from the Greek. The list of the Chronicler runs Uzziah under Αζαρια - the name by which his temple-vision generation (2 Chr 26) remembered him. Ch. 3 is thus a compressed mirror of 2 Kings, each name a reign the reader must supply from memory.</p>",
+      "wid": 253059
+    },
+    {
+      "c": 3,
+      "v": 17,
+      "id": "G1",
+      "note": "<p><b>Ιεχονια—ασιρ</b>, Jeconiah-Assir - the compound runs together with the en-dash as one token: \"υἱοὶ Ιεχονια—ασιρ· Σαλαθιηλ υἱὸς αὐτοῦ\". Found n=1 in LXX 1-39: the hyphenated form is unique in the canon, a fusion of two names the Hebrew keeps apart - Jeconiah (Jehoiachin, the king exiled to Babylon) and Assir, \"the prisoner\". The Greek has read the Hebrew as an appositional title of one man: Jeconiah the prisoner, the king who lived thirty years of his exile at the table of the rulers of Babylon. From this fused name the list runs on to Σαλαθιηλ and, two verses later, the line that carries Zerubbabel and the restoration. The weld is commentary of the Greek Bible itself on the exile: the name of the king and the name of his condition have become one word. The genealogy that opened with the sons of Judah now moves through a royal house that ends its story as a hostage - and a grandfather.</p>",
+      "wid": 253102
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>γαβης</b>, a word of pain - \"ἡ μήτηρ ἐκάλεσεν τὸ ὄνομα αὐτοῦ Ιγαβης λέγουσα ἔτεκον ὡς γαβης\", \"his mother called his name Jabez, saying, I bore him in sorrow\". Found n=1 in LXX 1-39: a hapax, and a strange one, for the Greek neither translates the Hebrew word nor explains it; it transliterates the maternal explanation instead, so that even a Greek reader hears the Hebrew sound inside the name. The maternal sentence is the usual name-etymology, the same device that makes Isaac and Samuel from their birth-stories, but attached to pain rather than joy. Jabez himself is ἔνδοξος - honored - above his brothers, the verse insists, before the prayer of the next verse supplies why. A whole narrative is folded into two genealogical verses: a name given in a cry, a son who prays, a God who grants. The word that carries the pain into Greek is allowed to remain opaque - the one piece of untranslated grief inside the tidy land-lists of Judah and Simeon.</p>",
+      "wid": 253340
+    },
+    {
+      "c": 4,
+      "v": 10,
+      "id": "G1",
+      "note": "<p><b>Ιγαβης</b>, Jabez praying - \"ἐπεκαλέσατο Ιγαβης τὸν θεὸν Ισραηλ λέγων ἐὰν εὐλογῶν εὐλογήσῃς με, καὶ πληθύνῃς τὰ ὅριά μου\". Found n=3 in LXX 1-39, all three of them inside this two-verse episode; the man appears nowhere else by this spelling. The prayer is built on Greek idioms of solemn petition: the doubled \"εὐλογῶν εὐλογήσῃς\", blessing with blessing - emphatic repetition the Pentateuch uses of divine blessing - then the enlargement of borders, then \"ποιήσεις γνῶσιν τοῦ μὴ ταπεινῶσαί, με\", so that \"thy hand be with me\" ends in an image of the hand kept from pressing down. And \"ἐπήγαγεν ὁ θεὸς πάντα ὅσα ᾐτήσατο\": God brought upon him - the verb of bringing on what is asked. The name was given in pain at 4:9, and this prayer is its reversal: the reader of the genealogy suddenly finds a man who answered his own name with petition rather than endurance. It is the only prayer-story in the whole of these nine name-chapters - one brief flame in the middle of the registers.</p>",
+      "wid": 253343
+    },
+    {
+      "c": 4,
+      "v": 33,
+      "id": "G1",
+      "note": "<p><b>καταλοχισμὸς</b>, \"fold-roll, company-listing\" - \"αὕτη ἡ κατάσχεσις αὐτῶν καὶ ὁ καταλοχισμὸς αὐτῶν\", \"this was their possession and their καταλοχισμός\". Found n=5 in LXX 1-39, and every one of the occurrences is a Chronicle enrollment: 5:7 and 5:17, the east-Jordan tribes rolls in the days of Jotham and Jeroboam; 9:22, the 212 gatekeepers \"ὁ καταλοχισμὸς αὐτῶν\"; and 2 Chr 31:17, the priestly muster from twenty years and upward. The compound is built on λοχός, the band or company of a camp - the translator has made a word for counting men as soldiers are counted, by files, and he uses it for shepherd encampments and houses of priests alike. Hebrew here has the settlements of Simeon, encircled \"κύκλῳ τῶν πόλεων τούτων ἕως Βααλ\", and the Greek hears in the pastoral villages the same discipline of ordered companies. A word of the muster-ground ends up naming how a tribe of tent-dwellers organized its flocks - the world of the chronicler, in which a sheepfold and a temple watch belong to one vocabulary.</p>",
+      "wid": 253728
+    },
+    {
+      "c": 4,
+      "v": 40,
+      "id": "G1",
+      "note": "<p><b>πλατεῖα</b>, \"broad, open ground\" - \"καὶ ἡ γῆ πλατεῖα ἐναντίον αὐτῶν, καὶ εἰρήνη καὶ ἡσυχία\", so the Simeonites find pasture \"nomads rich and good\" and settle in the land. Found n=6 in LXX 1-39: the same little phrase \"ἡ γῆ πλατεῖα\" is what the spies of Laish promise in Jdg 18:10, and the word turns once in the Psalter, \"πλατεῖα ἡ ἐντολή σου σφόδρα\" (cf. Psalms 118:96), where the commandment is praised for its breadth. The adjective belongs to the vocabulary of streets and open spaces in a Greek town - here flattened by the translator over Hebrew pastureland - so that the grazing country of the tribe country acquires the air of a city square: land measured, open, taken in at a glance. The clause that follows the quiet, \"ὅτι ἐκ τῶν υἱῶν Χαμ τῶν κατοικούντων ἐκεῖ ἔμπροσθεν\", explains why the land was empty for their taking - it had been ground of Hamites. Settling is the verb of the whole passage: finding land, holding it, writing it down - the conquest of Simeon as book-keeping.</p>",
+      "wid": 253818
+    },
+    {
+      "c": 5,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>Ιτουραίων</b>, Ituraeans - \"ἐποίουν πόλεμον μετὰ τῶν Αγαρηνῶν καὶ Ιτουραίων καὶ Ναφισαίων καὶ Ναδαβαίων\", the trans-Jordan tribes at war with four nomad peoples. Found n=1 in LXX 1-39: the only occurrence of the gentilic in the whole Greek canon. The word is built on the place name Ituraea, the rocky district east of Jordan and north of Gilead, and the Chronicler has reached for a real northern population - in the Hebrew here a people of the desert south of Kedar; the Greek gives them the label that Greco-Roman geography knew from the tetrarchy of Ituraea, the land of Philip in Luke 3:1. The tribes fight them and win (5:20), and the plunder of 5:21 is counted in camels two hundred and fifty thousand - the economy of these four names is a raiding economy. It is a small moment where the Chronicler of the Second Temple period lets his readers hear a name of their own day inside an old war story; the same happens with his Τύριοι of temple-building and his Μεραθων of the camel-drivers of ch. 27.</p>",
+      "wid": 254225
+    },
+    {
+      "c": 5,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>Αγαραῖοι</b>, Hagrites - \"ἐδόθησαν εἰς χεῖρας αὐτῶν οἱ Αγαραῖοι καὶ πάντα τὰ σκηνώματα αὐτῶν\", the Hagrites and all their tents given into the hands of Reuben, Gad and Manasseh. Found n=1 in LXX 1-39, but the gentilic is not alone: the preceding verse names the same people again as the Hagarenes (Αγαρηνοί), and the Greek keeps both spellings, the fuller Αγαρηνός here shortened by the article to the Ionic-sounding Αγαραῖοι. The name is built on Hagar, the mother of Ishmael - these are the Ishmaelite tribes as the Bible remembers them, and the Psalter lists them in the coalition that plans to erase Israel (Ps 82), where Greek also keeps the label. What the verse gives them is a theology of defeat: the eastern tribes ἀβόησαν to God in the war, \"ἐπήκουσεν αὐτοῖς, ὅτι ἤλπισαν ἐπ᾿ αὐτόν\" - because they hoped in him. A census chapter pauses for a battle and leaves its lesson: victory is explained by prayer, not by numbers, and the Chronicler counts the camels (5:21) only after he has counted the trust.</p>",
+      "wid": 254240
+    },
+    {
+      "c": 5,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>Βααλερμων</b>, Baal-hermon - \"ἀπὸ Βασαν ἕως Βααλερμων καὶ Σανιρ καὶ ὄρος Αερμων\", the bounds of half-Manasseh in Bashan, from Bashan to Baal-hermon and Senir and Mount Hermon. Found n=1 in LXX 1-39: a hapax compound of the god Baal and the mountain Hermon, spelled here as one word, the shrine-name of the great white mountain in the far north. The Greek of Judges names the same mount without its first syllable (\"ἀπὸ τοῦ ὄρους τοῦ Αερμων\", Jdg 3:3), and the books of Joshua walk the same northern frontier; the Chronicler lets the old god-name stand, the way the Edomite Baal-hanan stood in the Edomite list of ch. 1. Senir is the Amorite name for the ridge of Hermon which the Hebrew of Deuteronomy keeps and Ezekiel uses when Tyre laments its cedars - one mountain, three names, all piled together in this single verse of boundary description. Geography does piety: the half-tribe settles east of Jordan up to the very roof of the land.</p>",
+      "wid": 254309
+    },
+    {
+      "c": 6,
+      "v": 42,
+      "id": "G1",
+      "note": "<p><b>Λοβνα</b>, Libnah - \"ἔδωκαν τὰς πόλεις τῶν φυγαδευτηρίων τὴν Χεβρων καὶ τὴν Λοβνα\", Libnah given among the cities of refuge to Aaronid priests. Found n=1 in LXX 1-39: the Greek Bible spells the town in this single place - the lists of Joshua keep the same city elsewhere under other forms, and the Chronicler here alone prints Λοβνα. The town itself is the Shephelah city whose campaign with Joshua is told at Josh 10, and the Hebrew name means whiteness, the color of the chalk slopes that carry it. The verse is part of the long Levitical list of ch. 6, where the thirteen Aaronide cities are set out with their suburbs - \"τὰ περισπόρια - and the Greek repeats the word after every single name like a bell, the ring of common land measured around a town. Libnah matters here because it is where priests from the line of Aaron actually lived: the geography of the chapter is a map of who could flee where and who kept the altar where.</p>",
+      "wid": 255049
+    },
+    {
+      "c": 6,
+      "v": 47,
+      "id": "G1",
+      "note": "<p><b>τρισκαίδεκα</b>, thirteen - \"ἐκ φυλῆς Ισσαχαρ ἐκ φυλῆς Ασηρ ἐκ φυλῆς Νεφθαλι ἐκ φυλῆς Μανασση ἐν τῇ Βασαν πόλεις τρισκαίδεκα\", thirteen cities of the Gershonite Levites in the far north and Bashan. Found n=5 in LXX 1-39: Num 29:14, 1 Kgs 7:38, 1 Chr 6:45, 6:47, 26:11. The compound is a Greek way of saying numbers by addition - tri-and-ten - the same coinage that gives the LXX its ordinals in the gate and choir lists of later chapters (the ἑπτακαιδέκατος and ἑκκαιδέκατος of chs. 24-25). The number itself closes the Gershonite district: the older line of Levi receives the least glamorous cities, north country and Bashan, while the Aaronids hold the refuge cities of the south. The verse is nothing but arithmetic in prose, but arithmetic in the Bible is always memory - thirteen names stood behind thirteen places, and the count is their memorial.</p>",
+      "wid": 255179
+    },
+    {
+      "c": 6,
+      "v": 58,
+      "id": "G1",
+      "note": "<p><b>Δαβωρ</b> - \"καὶ τὴν Δαβωρ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Αναμ καὶ τὰ περισπόρια αὐτῆς\", Tabor and Anem with their pastures given to the Gershonite Levites from the house of the half-tribe of Manasseh. Found n=1 in LXX 1-39: the only place in the Greek canon that keeps the name in this form. The city is set at the foot of the mountain - in Greek speech here the same letters carry both, and the reader of the Psalter, where the psalmist says \"Ταβωρ καὶ Αερμων shall rejoice in thy name\", will hear the peak behind the town. The mountain rises alone from the Jezreel plain, and Deborah sat under it to judge Israel; a Levitical town in its shadow means song and instruction planted at the edge of the great battlefield plain. Tabor with its suburb closes out the long geography of ch. 6 - the temple city of Jerusalem will need its singers, and here, it says, they were raised.</p>",
+      "wid": 255369
+    },
+    {
+      "c": 7,
+      "v": 6,
+      "id": "G1",
+      "note": "<p><b>βενιαμιν</b>, Benjamin - \"βενιαμιν Βαλε καὶ Βαχιρ καὶ Ιαδιηλ, τρεῖς\", and the whole verse is the genealogy of a tribe reduced to three names. Found n=1 in LXX 1-39: the form is a hapax, and a small oddity - the Greek prints the tribe name here in lowercase letters, as if it were a common noun or a personal name of a man, while the son-lists of 7:10-12 have the same people with the capital-letter form the whole canon uses. The Greek reader of this verse sees no article, no tribe marker, only a name standing where a father should be: Benjamin, the eleventh son born of Rachel, is treated throughout the historical books as head of a clan like Asher or Bela, the family that produced Saul and the families of Ehud. The economy of the notice - three sons, τρεῖς - is itself the point: after the splendor of Judah and Issachar, this chapter walks through Benjamin quickly, in the manner of a catalog that knows it will come back to David, who is of Judah.</p>",
+      "wid": 255643
+    },
+    {
+      "c": 7,
+      "v": 10,
+      "id": "G1",
+      "note": "<p><b>Αωθ</b>, Ahoah - \"υἱοὶ Βαλααν· Ιαους καὶ Βενιαμιν καὶ Αωθ καὶ Χανανα καὶ Ζαιθαν καὶ Ραμεσσαι καὶ Αχισααρ\", the sons of Bela in the fullest list the tribe gets in this chapter. Found n=1 in LXX 1-39: a hapax name, and the one Benjaminite name in the list that readers of the Samuel books carry into battle - the clan of the Ahohite gives David his cousin Joab and, in the roll call of the thirty, Elhanan \"the son of Dodo of the Ahohite\" who kills Goliath of Gath in the Chronicler. The Greek keeps the name as a single short token with an omega, the kind of transliteration the LXX gives for old Canaanite names whose vowels were already uncertain. And the list itself carries a small surprise: a man actually named Βενιαμιν inside Benjamin - the father-name and the son-name run over each other, exactly as they did in 7:6 where the tribe name stands where a father should be. Genealogy here doubles back on itself: the people and the family and the person all come to the same sound.</p>",
+      "wid": 255731
+    },
+    {
+      "c": 8,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>Αβαδων</b>, Abaddon - \"καὶ Αβαδων καὶ Ζεχρι καὶ Αναν\", three Benjamite names of the line of Shaharaim in Moab. Found n=3 in LXX 1-39: 8:23, and 8:30 and 9:36, where the Greek twice calls a man of this house the firstborn son of it in the parallel genealogy of the family of Jeiel of Gibeon. The noun of destruction - the name of the realm of the dead that Job and Proverbs keep as an untranslated Hebrew word - is nowhere else transliterated in these books, and so it is remarkable to meet it as the name of a man. Hebrew abaddon is \"ruin, destruction\" (the same root as the verb \"to perish\"), and the Bible normally leaves the idea to Greek words of loss and death; but Benjamite house-names carry it on human beings: a father named his boy Destruction. The New Testament keeps the Hebrew of this word in Rev 9:11 side by side with Apollyon - the Greek angel of the pit and the Hebrew name he answers to. Here, at the far edge of genealogy, the word of the underworld is a first name.</p>",
+      "wid": 256427
+    },
+    {
+      "c": 8,
+      "v": 34,
+      "id": "G1",
+      "note": "<p><b>Μεριβααλ</b>, Merib-baal - \"υἱοὶ Ιωναθαν Μεριβααλ· καὶ Μεριβααλ ἐγέννησεν τὸν Μιχια\", and this is Saul through his remnant: the line of Jonathan to a man remembered in the books of Samuel as Mephibosheth. Found n=2 in LXX 1-39, both of them this verse, where the Greek prints the name twice, once as son and once as father; ch. 9 gives the same man under the fuller form Μαριβααλ. The name means \"Baal defends\" or \"Baal strives\" - the Baan element is the old divine title, kept intact in a Benjamite name exactly as it is in the Edomite Baal-hanan of ch. 1. The Chronicler has not bowdlerized: where the books of Samuel euphemize the name of the lame heir of Saul, the LXX carries the god-name whole, as it does throughout Benjamite genealogy. Micah, the son named here, reappears with his own sons at 9:40-41; this is the last branch the Chronicler leaves of the house of Saul before turning to David.</p>",
+      "wid": 256555
+    },
+    {
+      "c": 9,
+      "v": 1,
+      "id": "G1",
+      "note": "<p><b>συλλοχισμὸς</b>, \"the muster by companies\" - \"καὶ πᾶς Ισραηλ ὁ συλλοχισμὸς αὐτῶν\", \"all Israel, their συλλοχισμός\". Found n=1 in LXX 1-39: a hapax from the same λοχός-stem as the καταλοχισμός of 4:33, 5:7, 9:22, the Greek word-family this book coins for enrolling men file by file. Hebrew here says all Israel was reckoned by genealogy, the scribes word of the land-registers, and the Greek answers with a word of the muster-ground: the whole nation standing as a roll of companies. And the roll is written - \"καταγεγραμμένοι ἐν βιβλίῳ τῶν βασιλέων Ισραηλ\". The verse is the hinge of the book: nine chapters of names stop here to say that all Israel was counted, and the counting is done after exile, of those who came back \"μετὰ τῶν ἀποικισθέντων εἰς Βαβυλῶνα ἐν ταῖς ἀνομίαις αὐτῶν\" - a rare plain admission of the deportation inside a census chapter. A country rebuilt by its lists: that is what 9:1 announces, and the Greek coin for it is military, not scribal.</p>",
+      "wid": 256673
+    },
+    {
+      "c": 9,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>Κορῖται</b>, Korahites - \"Σαλωμ υἱὸς Κωρη υἱοῦ Αβιασαφ υἱοῦ Κορε\", Shallum son of Kore of the line of Korah, keeping \"τὰς φυλακὰς τῆς σκηνῆς\" and \"τὴν εἴσοδον\" of the camp of the Lord. Found n=2 in LXX 1-39: here and at 12:7, where a band of Benjamite champions ends its list \"οἱ Κορήται\". The word is the Greek gentilic of Korah, the Levite who rose against Moses and went down alive into the pit - and a family that descends from that rebellion keeps the label without shame: the Korahites became singers and doorkeepers, and the Psalter preserves psalms of the sons of Korah by name. The verse adds that the fathers of these men kept the watch \"ἐπὶ τῆς παρεμβολῆς κυρίου\" in the wilderness; the post is inherited, rebellion and all. The same family turns up again when David hands out the gate divisions of ch. 26, and a band of Saul Benjamites of 12:7 is labeled Korahite, the way a surname outlives its man.</p>",
+      "wid": 256972
+    },
+    {
+      "c": 9,
+      "v": 29,
+      "id": "G1",
+      "note": "<p><b>λιβανωτοῦ</b>, \"of the frankincense\" - \"ἐπὶ τῆς σεμιδάλεως, τοῦ οἴνου, τοῦ ἐλαίου, τοῦ λιβανωτοῦ καὶ τῶν ἀρωμάτων\", the stores set over certain Levites for the service of the holy vessels. Found n=1 in LXX 1-39: in the canon of these books the noun of the incense-resin is kept only here, a stock-taking word in a store-list, and the count alone tells what kind of verse this is - provisioning. The word is Greek of the spice trade: frankincense, the white tear of the Arabian tree that traveled north into every temple of the Mediterranean. The list runs flour, wine, oil, frankincense, spices - the liturgical pantry of the house of God. These are the same Levites who bake the showbread week by week at 9:32; they keep the cellar and the spice-cupboard as their charge. Inventory piety: the verse believes the sanctuary is supplied by named officers, and the Greek word chosen for the incense is the Greek word of commerce, not of cult.</p>",
+      "wid": 257179
+    },
+    {
+      "c": 9,
+      "v": 31,
+      "id": "G1",
+      "note": "<p><b>τηγάνου</b>, \"of the pan\" - \"ἐπὶ τὰ ἔργα τῆς θυσίας τοῦ τηγάνου τοῦ μεγάλου ἱερέως\", Mattathias the Korahite holds in trust the work of the offering of the pan of the high priest. Found n=1 in LXX 1-39: a hapax for the utensil, the flat pan on which fine flour with oil was baked, the vessel the priestly laws describe for the grain-offering. The word is utterly domestic - the pan of a Greek kitchen - and the LXX does not blush to use it of the holiest baking the nation performed. Mattathias is the firstborn of Shallum the Korahite (9:19), and the phrase of his trust is \"ἐν τῇ πίστει\", in the faith - a phrase of fidelity set over an inventory. A high priest with a pan of his own means a sanctuary fed daily; the man entrusted with it is a gatekeeper Levite, door-keeper and baker in one. Every holy thing in this chapter lies in the hands of a named man, and this one is named by what he cooks.</p>",
+      "wid": 257218
+    },
+    {
+      "c": 10,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ἀλλόφυλοι</b>, \"men of other tribes\" - \"κατεδίωξαν ἀλλόφυλοι ὀπίσω Σαουλ καὶ ὀπίσω υἱῶν, αὐτοῦ\", the Philistines under a Greek label made of ἄλλος and φύλη. Found n=266 in LXX 1-39: the translators of the historical books reached not for a name of Philistia but for the polite word for an alien race - another-people - and made it a habit. The same compound carries Goliath in 1 Sam 17, the raiders who chase Saul here, and the armies David beats in the lists of 2 Sam 21; nowhere in the prose histories does Greek say Philistine of the men of the coast, and the Chronicler passes the coin on without explanation. What the label does that the name did not: it lets a Greek audience hear \"foreigners\" where Hebrew says a specific enemy from the plain. The verse has its own blunt theology: the three sons of Saul are struck \"ἐν τῷ ὄρει τοῦ Ισραηλ\" with the king (10:1, 10:6), the battle lost before the king falls. A word of race-in-general ends up marking the most specific enemy Israel ever had, in the book that counts men by tribes.</p>",
+      "wid": 257445
+    },
+    {
+      "c": 10,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>ἐκκέντησόν</b>, \"thrust through\" - \"σπάσαι τὴν ῥομφαίαν σου καὶ ἐκκέντησόν με ἐν αὐτῇ\", a king asking his armor-bearer for the mercy of a spear-point. Found n=6 in LXX 1-39: Num 22:29, where Balaam tells his donkey that with a sword \"ἤδη ἂν ἐξεκέντησά σε\"; Josh 16:10; Jdg 9:54, where the armor-bearer of Abimelech does for his master at the very gate of Thebez what this armor-bearer refuses to do for Saul; Isa 14:19 and Jer 44:10 in the Greek numbering, where the pierced lie in graves. The verb is the classical word for a wound made by a point - the kitchen skewer and the spear both - and the LXX uses it only where something opens a body. Here the word carries a theology with it: the fear of mockery by the uncircumcised, \"ἐμπαίξωσίν μοι\", is the fear that finally kills the first king. The armor-bearer will not do it; Saul falls on his own sword, and the armor-bearer dies on his. The book that says three times who Saul was says his death in one borrowed kitchen word.</p>",
+      "wid": 257499
+    },
+    {
+      "c": 10,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>αὐλῶνι</b>, \"in the camp\" - \"πᾶς ἀνὴρ Ισραηλ ὁ ἐν τῷ αὐλῶνι ὅτι ἔφυγεν Ισραηλ\", every man of Israel in the camp saw the flight and the death and \"κατέλιπον τὰς πόλεις αὐτῶν καὶ ἔφυγον\". Found n=6 in LXX 1-39: 1 Sam 17:3, where the two armies stand on opposite hills and \"ὁ αὐλὼν ἀνὰ μέσον αὐτῶν\" is the valley between; 12:16, where the Gadites sweep \"τοὺς κατοικοῦντας αὐλῶνας\"; 27:29, the farm-yards of the royal herd-officials; 2 Chr 20:26, the \"αὐλῶνα τῆς εὐλογίας\"; and once more in Jeremiah in the Greek numbering (31:8). Greek αὐλή is the yard of a farm - the pen where the household beasts stand by the house - and the compound αὐλών keeps it for the ring of tents and cattle that follows an army. The translators use it where Hebrew speaks of the camp of the wilderness and the enclosures - and so the war-camp of Gilboa is described as what it really was, a whole society on the move, with flocks and tents inside the line. When such a thing fled, the villages went with it: hence the emptied cities of this verse.</p>",
+      "wid": 257580
+    },
+    {
+      "c": 11,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>Ιεσεβααλ</b>, Jashob-beal - \"Ιεσεβααλ υἱὸς Αχαμανι πρῶτος τῶν τριάκοντα\", the first of David thirty, who \"ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ ἅπαξ ἐπὶ τριακοσίους τραυματίας ἐν καιρῷ ἑνί\". Found n=1 in LXX 1-39: the name is a hapax, and it keeps the element of Baal whole, \"man of Baal\" or even \"he returns as Baal\" - the old divine title standing in the name of the chief of David warriors. The Samuel parallel of 2 Sam 23:8 reads the same man quite otherwise, as Ιεβοσθε ὁ Χαναναῖος, an entirely different form of the name; Chronicles restores the Baal and the patronymic becomes Αχαμανι, the same name that closes the list of officials at 27:32 (Ιιηλ ὁ τοῦ Αχαμανι). The Chronicler of the great men of David thus writes down a name the Hebrew of Samuel had already altered - the god-name of the enemy of Israel preserved inside the honor-list of the king. The man is \"πρῶτος τῶν τριάκοντα\", the first of the thirty: and his very name is one of the things the two books disagree about.</p>",
+      "wid": 257998
+    },
+    {
+      "c": 11,
+      "v": 32,
+      "id": "G1",
+      "note": "<p><b>Ναχαλιγαας</b> - \"Ουρι ἐκ Ναχαλιγαας\", Uri of the Nahaligaas, one of the thirty, identified by a wadi rather than a town. Found n=1 in LXX 1-39: a hapax compound, the Greek sound of Hebrew the wadis of Gaash, printed here as a single unbroken name - and the next man of the list, Αβιηλ, is marked by his own desert-word (ὁ Γαραβεθθι, the man of the Arabah). The wadi is the dry riverbed of the hill country that runs only in winter rain; the Samuel list of the thirty gives its other owner as a man from the brooks of Gaash (2 Sam 23:30), and so the place-name anchors the same ravine country in both books. The geography of the mighty men runs from the Arabah through wadis to fortified towns; almost nothing in the chapter tells the reader what any of these men did - all the action is in the place-names. Uri of Nahaligaas is history carried by a topographical compound that appears nowhere else.</p>",
+      "wid": 258408
+    },
+    {
+      "c": 12,
+      "v": 16,
+      "id": "G1",
+      "note": "<p><b>κρηπῖδα</b>, \"foundation\" - \"οὗτος πεπληρωκὼς ἐπὶ πᾶσαν κρηπῖδα, αὐτοῦ\", of the Manassite companies who crossed Jordan in the first month and \"ἐξεδίωξαν πάντας τοὺς κατοικοῦντας αὐλῶνας. ἀπὸ ἀνατολῶν ἕως δυσμῶν\". Found n=4 in LXX 1-39: Jos 3:15, where it is the footing that sinks under the feet of priests in the flooded Jordan; Jos 4:18, the same brink as the soles leave the riverbed; and once in Job. Greek κρηπίς is the plinth a builder lays under a wall, the level footing on which the course of stones stands - a word of construction, here laid over a valley of water and reeds, so that the crossing of the Jordan is described with the vocabulary of a building site. In Chronicles the same footing word appears where deserters cross the river in flood season to David, and the land from east to west is swept down to its very base. One borrowed building word carries both the priests of Jericho and the defectors of Manasseh: what stands, stands on a κρηπίς, and even a river valley has one.</p>",
+      "wid": 258746
+    },
+    {
+      "c": 12,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>προσεχώρησαν</b>, \"drew near, went over\" - \"ἀπὸ Μανασση προσεχώρησαν πρὸς Δαυιδ ἐν τῷ ἐλθεῖν τοὺς ἀλλοφύλους\", Manassehite captains joined David when the Philistines came against Saul and he was not helped. Found n=3 in LXX 1-39: 12:20, 12:21, and once more in Jeremiah in the Greek numbering (Jer 21:9), where he who goes out \"προσχωρῆσαι\" to the Chaldeans shall live. Next verse the same verb brings the captains of thousands of Manasseh to David at Ziklag. The verb is the verb of the priests drawing near to serve and of an offering being brought to the altar - προσάγω, to bring close - and the LXX spends it on men changing sides. The verse is exact about the politics: \"ὅτι ἐν βουλῇ ἐγένετο παρὰ τῶν στρατηγῶν τῶν ἀλλοφύλων\" - the Philistine generals, in the war council that is narrated in the Samuel story, would not trust Saul loyalist, and sent him home; and the suspicion built the later army of David. Coming near, the book keeps saying, is how a kingdom changes hands: a verb of the altar applied to deserters who became champions of the next reign.</p>",
+      "wid": 258857
+    },
+    {
+      "c": 12,
+      "v": 30,
+      "id": "G1",
+      "note": "<p><b>ἀπεσκόπει</b>, \"kept watching\" - \"τὸ πλεῖστον, αὐτῶν. ἀπεσκόπει τὴν φυλακὴν οἴκου Σαουλ\", most of the three thousand Benjamites kept watch on the host of the house of Saul. Found n=1 in LXX 1-39: a hapax built on the σκοπέω root, the root of the watchman on the wall and of the mountain look-out, with the preposition that turns sight into detachment - to watch from afar, to hold a gaze at a distance. The tense matters: the imperfect is a state, not an act, the men of Benjamin went on watching, the kinsmen of the king inside the army of the man who would succeed him. The irony is complete and unspoken: Saul, the man from Gibeah of Benjamin, is succeeded by watchers from his own tribe, who wait through the whole list of 12:25-40 for the right moment to be listed as valiant men of David. The Chronicler of defections has one verb for the longest waiting of all - and the verb exists in this form nowhere else.</p>",
+      "wid": 259050
+    },
+    {
+      "c": 12,
+      "v": 41,
+      "id": "G1",
+      "note": "<p><b>ὁμοροῦντες</b>, \"sharing the same border\" - \"καὶ οἱ ὁμοροῦντες αὐτοῖς ἕως Ισσαχαρ καὶ Ζαβουλων καὶ Νεφθαλι ἔφερον αὐτοῖς\", the neighboring tribes bring the feast to Hebron. Found n=3 in LXX 1-39: the only occurrence in the history books; Jeremiah (27:40 in the Greek numbering) uses the verb of the towns that shared the border with Sodom, and Ezek (16:26) of the Egyptians that neighbor you. Greek ὅρος is a boundary, and the compound names what a boundary creates - the region whose edge is your edge. Here it is put to work for logistics: the north tribes bring on camels, donkeys, mules and oxen \"βρώματα ἄλευρα παλάθας σταφίδας οἶνον καὶ ἔλαιον μόσχους καὶ πρόβατα εἰς πλῆθος\" - flour and flat cakes and raisins and wine and oil and calves - \"ὅτι εὐφροσύνη ἐν Ισραηλ\". The little verb turns geography into obligation: what borders you is what feeds you at the feast. A country is being tied together, in this chapter, by roads and gifts as much as by genealogies.</p>",
+      "wid": 259236
+    },
+    {
+      "c": 13,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>Διακοπὴ</b>, \"breach\" - \"ἠθύμησεν Δαυιδ ὅτι διέκοψεν κύριος διακοπὴν ἐν Οζα, καὶ ἐκάλεσεν τὸν τόπον ἐκεῖνον Διακοπὴ Οζα\", David was dismayed because the Lord cut a breaching into Uzzah, and the place was Perez-uzzah. Found n=1 in LXX 1-39: the noun is a coinage of this book, built on the verb διακόπτω, to cut through - the same verb the Samuel books use when God breaks out against Israel (2 Sam 5:20). Hebrew names the place \"breach of Uzza\" with a proper name, and the Greek turns the name back into a sentence and then into a name again: the act, a cutting, and then the memorial of the act, Διακοπὴ Οζα. The verse keeps both feelings of the story: Uzzah touched the ark, and \"ἠθύμησεν Δαυιδ\" - David was cast down, disheartened at the God his piety had meant to serve. The two verses that follow move the ark to the house of a Philistine of Gath. A word of disaster gives this chapter its name of place - and the disaster is a breach made by the Lord himself.</p>",
+      "wid": 259523
+    },
+    {
+      "c": 13,
+      "v": 14,
+      "id": "G1",
+      "note": "<p><b>Αβεδδαραμ</b>, of Obed-edom, in the genitive - \"ἐκάθισεν ἡ κιβωτὸς τοῦ θεοῦ ἐν οἴκῳ Αβεδδαρα τρεῖς μῆνας· καὶ εὐλόγησεν ὁ θεὸς Αβεδδαραμ καὶ πάντα τὰ αὐτοῦ\". Found n=1 in LXX 1-39: the genitive form is a hapax; the nominative Αβεδδαρα stands in the verse before, \"ἐξέκλινεν αὐτὴν εἰς οἶκον Αβεδδαρα τοῦ Γεθθαίου\" (13:13), the Philistine of Gath who receives the ark that struck Uzzah. The form of the name spells its meaning: worshipper-servant of Edom, or the Edomite worshipper, and the Greek keeps the man from Gath under a name that says his trade is serving. Three months of ark in the house of a foreigner, and the blessing falls \"πάντα τὰ αὐτοῦ\" - the whole household, the same way the blessing of ch. 26 counts the descendants of a gatekeeper of the same name (the Levite Αβδεδομ of 15:18, 16:5, 26:4-8). The story the Chronicler tells is about the wrong house and the right heart: the king would not carry it, so the Gittite got the blessing.</p>",
+      "wid": 259581
+    },
+    {
+      "c": 14,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>Βααλφαρασιν</b>, Baal-perazim - \"διὰ τοῦτο ἐκάλεσεν τὸ ὄνομα τοῦ τόπου ἐκείνου Διακοπὴ φαρασιν\", David called the name of the place Breach-of-perasim. Found n=1 in LXX 1-39: the compound name is a hapax, and in this single verse Greek does both things at once - it transliterates the old name (Baal-perazim, \"lord of the breakings\") and then explains it with its own coin, \"Διακοπὴ φαρασιν\", the breaching in the direction of the Philistines. David explains in his own words what he names: \"διέκοψεν ὁ θεὸς τοὺς ἐχθρούς μου ἐν χειρί μου ὡς διακοπὴν ὕδατος\" - God broke my enemies as water breaks. The Samuel parallel translated the name rather than carrying it (2 Sam 5:20, \"ἐπάνω διακοπῶν\"), and here the two verbs of breaking, the compound of the god-name and the coinage of the verb, stand in one verse. The water image did its work; it carried Baal out of the name and left the God of Israel with the verb.</p>",
+      "wid": 259746
+    },
+    {
+      "c": 14,
+      "v": 15,
+      "id": "G1",
+      "note": "<p><b>ἀπίων</b>, the pear-tree, genitive plural - \"τὴν φωνὴν τοῦ συσσεισμοῦ τῶν ἄκρων τῶν ἀπίων\", the sound of the marching in the tops of the pear-trees. Found n=2 in LXX 1-39, both in this chapter (14:14, \"παρέσῃ αὐτοῖς πλησίον τῶν ἀπίων\", and here), so that the whole ambush of the second battle of the valley is staged by one tree-name. Hebrew has the weeping trees, the balsam of the valley whose tops rustle; the Greek reaches not for a desert tree but for ἄπιος, the garden pear, the sweet fruit of Greek orchards - the strangest domestication of a battlefield in the book. \"τότε ἐξελεύσῃ εἰς τὸν πόλεμον, ὅτι ἐξῆλθεν ὁ θεὸς ἔμπροσθέν σου\": the omen is auditory - feet of a host in the branches - and it means the Lord is on the move \"τοῦ πατάξαι τὴν παρεμβολὴν τῶν ἀλλοφύλων\". The same sound-sign sent David up the valley with his men; a pear-tree heard the army of God before the Philistines did.</p>",
+      "wid": 259839
+    },
+    {
+      "c": 15,
+      "v": 16,
+      "id": "G1",
+      "note": "<p><b>ψαλτῳδοὺς</b>, the psalm-singers - \"στήσατε τοὺς ἀδελφοὺς αὐτῶν τοὺς ψαλτῳδοὺς ἐν ὀργάνοις, ᾠδῶν νάβλαις, καὶ κινύραις καὶ κυμβάλοις, τοῦ φωνῆσαι εἰς ὕψος ἐν φωνῇ εὐφροσύνης\". Found n=10 in LXX 1-39, and every occurrence stands inside the books of Chronicles: 6:18, 9:33, 13:8, 15:16, 15:19, 15:27, and the parallel passages of 2 Chr (5:12, 20:21, 29:28, 35:15). The word is Greek of plucking - the root of ψάλλω is to pull, the sound a string makes when a finger plucks it - and by Hellenistic times it could not be said without choir, without the psalm and its singer. The list of instruments runs in the spellings of the LXX: ὄργανα of songs, the νάβλα (the Hebrew nebel transliterated), the κινύρα (the kinnor transliterated), and the κύμβαλα - two Greek names inside the list of four Levite instruments. The song is to rise \"εἰς ὕψος ἐν φωνῇ εὐφροσύνης\", with gladness of voice. The New Testament keeps the plucking verbs of this word - to sing with the heart (Eph 5:19) - long after the temple is gone.</p>",
+      "wid": 260146
+    },
+    {
+      "c": 15,
+      "v": 18,
+      "id": "G1",
+      "note": "<p><b>πυλωροί</b>, the gatekeepers - \"Αβδεδομ καὶ Ιιηλ καὶ Οζιας, οἱ πυλωροί\", the door-men of the procession of the ark. Found n=30 in LXX 1-39, and the roll of its occurrences is a whole chapter of this book: 9:17, 9:21-26, 15:18, 15:23-24, 16:38, 23:5, 26:19, and the Levite staff of ch. 12, and the gate-wardens of 2 Chr. The Greek word is the domestic one: the πυλωρός is the man at the door of a Greek house or the gate of a city - the same word the Gospel keeps for the woman at the door of Mary and for the porter of the parables. The LXX never dignified the temple door with a sacred title: the men who stood between Israel and the altar are door-men, workers of the same trade as the πυλωρός of any rich gateway. Here the word is attached as a simple label at the end of a list of thirteen Levite names, \"οἱ δεύτεροι\" - the seconds, the second line of the procession. A Greek house-word becomes, over thirty occurrences, the name of an office of the house of God.</p>",
+      "wid": 260222
+    },
+    {
+      "c": 15,
+      "v": 28,
+      "id": "G1",
+      "note": "<p><b>σωφερ</b>, the shofar transliterated - \"ἐν σημασίᾳ καὶ ἐν φωνῇ σωφερ καὶ ἐν σάλπιγξιν καὶ ἐν κυμβάλοις\", so the ark goes up in shouting and in the sound of the shofar. Found n=1 in LXX 1-39: a hapax, the only place the Greek Bible lets the Hebrew trumpet-name stand in Greek letters. The clause is doubled on purpose: φωνῇ σωφερ carries the Hebrew instrument whole, and σάλπιγξιν gives the Greek trumpet beside it - two words for the same blast in one breath, as if the verse refused to choose between the languages. The other trumpets of the procession appear as the ordinary σάλπιγξ (15:24), and the Samuel parallel of the same procession says \"μετὰ κραυγῆς καὶ μετὰ φωνῆς σάλπιγγος\" (2 Sam 6:15) without any transliteration at all. The shofar was the ram horn of Sinai and of the assembly: here, with the ark entering the city, the Greek keeps its Hebrew sound in its Hebrew letters - one breath of Sinai in the middle of a Hellenistic sentence.</p>",
+      "wid": 260407
+    },
+    {
+      "c": 16,
+      "v": 1,
+      "id": "G1",
+      "note": "<p><b>ἀπηρείσαντο</b>, \"they set it firmly\" - \"καὶ ἀπηρείσαντο αὐτὴν ἐν μέσῳ τῆς σκηνῆς ἧς ἔπηξεν αὐτῇ Δαυιδ\", the ark was made to rest inside the tent David pitched for it. Found n=5 in LXX 1-39: 1 Kgs 14:28, where the runners bore the ark back and set it in place; Dan 1:2, where Nebuchadnezzar deposed the temple vessels in the house of his idol; Amos 5:19, the man who flees the lion and leans his hand on the wall; and here. The verb in Greek is the verb of leaning - a ladder against a wall, a bundle against a shoulder - a physical act of making a weight rest on something it trusts. The tent David pitched (ἔπηξεν - the same root that drives the tent-peg) is the grammar of chapter 16, and this verb is what the ark gets at the end of its journey: to lean, in the middle of a tent, like something unloaded. The verse closes with the sacrifices \"ὁλοκαυτώματα καὶ σωτηρίου\" - burnt offerings and peace-offerings before God, and only then, at 16:4, are the Levites appointed and the song begins.</p>",
+      "wid": 260459
+    },
+    {
+      "c": 16,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>ἀναφωνοῦντας</b>, \"those who cried aloud\" - \"ἔταξεν κατὰ πρόσωπον τῆς κιβωτοῦ ... εξ τῶν Λευιτῶν λειτουργοῦντας, ἀναφωνοῦντας, καὶ ἐξομολογεῖσθαι καὶ αἰνεῖν\". Found n=5 in LXX 1-39, and four of the five stand inside this book: 15:28, 16:4, 16:5 (Ασαφ ἐν κυμβάλοις ἀναφωνῶν), 16:42, and 2 Chr 5:13, where the great choir of the temple dedication sang \"ἐν τῷ ἀναφωνεῖν φωνῇ μιᾷ\". The verb is built on the prefix ἀνα: to call up, back, aloud - to raise the sound over an instrument, the way a chorus leader lifts a note. It is the technical word of the Levite choirs appointed before the ark: ministers, who cry aloud, and \"ἐξομολογεῖσθαι καὶ αἰνεῖν\" - acknowledge and praise. The Psalm that follows (16:8-36) will do exactly what the verb says. Greek had no sacred choir-word; this one, built from a verb of human voice, becomes the post of the Levite who stands before the ark with a cymbal or a psalm in his hand.</p>",
+      "wid": 260520
+    },
+    {
+      "c": 16,
+      "v": 19,
+      "id": "G1",
+      "note": "<p><b>ἐσμικρύνθησαν</b>, \"they were made few\" - \"ἐν τῷ γενέσθαι αὐτοὺς ὀλιγοστοὺς ἀριθμῷ ὡς ἐσμικρύνθησαν καὶ παρῴκησαν ἐν αὐτῇ\", when you were only a handful in number, so few, and wanderers in it. Found n=5 in LXX 1-39: here, at 17:17 (David praying, ἐσμικρύνθη), Psalms 88:46 (days of a lifetime \"ἐσμίκρυνας\"), Psalms 106:38, and once in Jeremiah. The word is the Greek diminutive adjective σμικρός - the small talk of Homer - with a verb built on it, to make someone small; here it is passive, and God is the one who did the making. The verse is the heart of the psalm that ch. 16 sings in front of the ark: the covenant remembered while the fathers were \"ὀλιγοστοὺς ἀριθμῷ\", of little number, and \"παρῴκησαν\" - resident aliens, the Greek word for people living in a land as foreigners. The verb says what the noun means: few as the Lord chose to make them, and wandering. What follows in the psalm is not their strength but his - the same grammar this chapter asks of Israel.</p>",
+      "wid": 260724
+    },
+    {
+      "c": 18,
+      "v": 14,
+      "id": "G1",
+      "note": "<p><b>κρίμα</b>, \"judgment\" - \"ἐβασίλευσεν Δαυιδ ἐπὶ πάντα Ισραηλ, καὶ ἦν ποιῶν κρίμα καὶ δικαιοσύνην τῷ παντὶ λαῷ αὐτοῦ\". Found n=196 in LXX 1-39: the noun is nearly a technical term of the translators, the ordinary Greek word for what a judge decides, so that the whole legal language of the Hebrew Bible passes under it - the same word the Pentateuch gives to the case-law of Egypt and Sinai (Exod 18:22, Lev 18:4-5). Here it is the summary of the reign of David, in the formula the Hebrew keeps for the ideal king: doing judgment and righteousness for all his people - the badge of the just throne, the sentence Solomon will be asked for in the dream at Gibeon. The Chronicler puts the formula at the end of the war-chapters: conquest, tribute, officials - and then one line of justice. A noun borrowed from the courtroom carries the whole moral test of kingship: a king is what he decides for the humblest of his subjects.</p>",
+      "wid": 262030
+    },
+    {
+      "c": 16,
+      "v": 32,
+      "id": "G1",
+      "note": "<p><b>βομβήσει</b>, \"the sea shall boom\" - \"βομβήσει ἡ θάλασσα σὺν τῷ πληρώματι· καὶ ξύλον ἀγροῦ καὶ πάντα τὰ ἐν αὐτῷ\", let the sea with all its fullness make its noise, and everything in it. Found n=4 in LXX 1-39: here, and twice in the same book of Jeremiah in the Greek numbering - the heart of Moab trembling \"ὥσπερ αὐλοὶ\" (Jer 31:36), and the waves: \"κραυγὴν ἐν θαλάσσῃ, καὶ ἐβόμβησεν τὰ κύματα αὐτῆς\" (Jer 38:36). The noun βόμβος is the buzz of the bee and the drone of the drum in the classical world - a sound of vibration rather than joy - and the Chronicles psalm chooses it where the Psalter sings the same line with a different verb: \"ἀγαλλιάσθω ἡ γῆ, σαλευθήτω ἡ θάλασσα καὶ τὸ πλήρωμα αὐτῆς\" (cf. Psalms 95:11). Exult, shake, boom: the anthem sung before the ark in ch. 16 is the same universe-praise the Greek Psalter sings, but its sea does not glitter - it hums. Wood of the field joins in, \"ξύλον ἀγροῦ καὶ πάντα τὰ ἐν αὐτῷ\", a chorus of trees, and all of it is sound, not speech.</p>",
+      "wid": 260874
+    },
+    {
+      "c": 16,
+      "v": 36,
+      "id": "G1",
+      "note": "<p><b>αμην</b>, transliterated Hebrew, no translation - \"καὶ ἐρεῖ πᾶς ὁ λαός αμην\", and all the people shall say amen, \"καὶ ᾔνεσαν τῷ κυρίῳ\". Found n=3 in LXX 1-39: 16:36, and twice in Nehemiah - the oath-shaking of 5:13 (\"καὶ εἶπεν πᾶσα ἡ ἐκκλησία αμην\") and the assembly of the law-reading of 8:6. The word is the Hebrew particle of standing under - to lean on, to trust - made the word of assent: what is said is firm, may it be so. Greek had no citizen of this word; the translators leave the foreign particle standing whole in the mouths of the congregation, and the congregation here is every man of Israel answering the anthem of the ark with one borrowed syllable. Deuteronomy keeps the word as the liturgy of covenant curses, and the liturgists of the Second Temple kept the response; the New Testament says the same word at the end of the Lord-prayer and at the end of the Apocalypse. Here it is the reply of a people to a list of God-praises - the congregation under the words instead of standing outside them.</p>",
+      "wid": 260959
+    },
+    {
+      "c": 17,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ἐξόπισθεν</b>, \"from behind\" - \"ἔλαβόν σε ἐκ τῆς μάνδρας ἐξόπισθεν τῶν ποιμνίων\", I took you from the fold, from behind the flocks. Found n=5 in LXX 1-39: 1 Kgs 19:21, Elisha walking back from behind Elijah; 2 Kgs 17:21, Jeroboam pushing Israel \"ἐξόπισθεν κυρίου\"; 19:10 in this book, where Joab puts part of the army in the rear of his line; and the psalm that makes the phrase its own: \"ἐξόπισθεν τῶν λοχευομένων ἔλαβεν αὐτὸν, ποιμαίνειν Ιακωβ\" (cf. Psalms 77:71), taken from behind the pens to shepherd the people. The word is the ordinary adverb of a man walking behind - the place of the shepherd, at the tail of the flock, pushing the last sheep before his face. God takes the king from the far end of the column: not the eldest son of a house, but the man whose work is the work no one watches. And the appointment sentence runs \"τοῦ εἶναι εἰς ἡγούμενον ἐπὶ τὸν λαόν μου\", to be leader over my people - the shepherd-word and the nation in one breath. The God who picks shepherds before palaces says it with a preposition of position.</p>",
+      "wid": 261268
+    },
+    {
+      "c": 17,
+      "v": 17,
+      "id": "G1",
+      "note": "<p><b>ἐπεῖδές</b>, \"you gazed on me\" - \"καὶ ἐπεῖδές με ὡς ὅρασις ἀνθρώπου καὶ ὕψωσάς με\", and you looked on me as the vision (or the understanding) of a man, and you lifted me up. Found n=21 in LXX 1-39: the verb is the imperfect of the poets - the long steady look of one who watches a scene - and the Hebrew behind this clause is famously hard, where the Samuel parallel speaks of what is done to the house \"of man\" (2 Sam 7:19), the Greek of Chronicles reads it as what God gave David: the ordinary sight of a human - one man seeing one future. The noun ὅρασις is the word of prophet-visions throughout the Twelve ( Hos, Amos, Zechariah) - here it is not the vision of angels but ὅρασις ἀνθρώπου, a glimpse the size of a mortal mind; David receives as much as he can carry. The prayer of the little man (\"ἐσμικρύνθη\") keeps its scale: who am I, God, that you saw me at all? - and \"ὕψωσάς με\" answers it. The verse is the theology of the whole book in miniature: God looks from heaven at the shepherd of Bethlehem and does not look away.</p>",
+      "wid": 261512
+    },
+    {
+      "c": 18,
+      "v": 6,
+      "id": "G1",
+      "note": "<p><b>φρουρὰν</b>, \"a garrison\" - \"ἔθετο Δαυιδ φρουρὰν ἐν Συρίᾳ τῇ κατὰ Δαμασκόν\", David set a garrison in Syria of Damascus, and the Syrians became \"τῷ Δαυιδ εἰς παῖδας φέροντας δῶρα\" - servants bringing gifts. Found n=4 in LXX 1-39: the same sentence in the parallel of 2 Sam 8:6 and 8:14 (the valley of Salt), so the noun belongs to the garrisons of exactly these two wars, Aramaean and Edomite. Greek φρουρά is the guard-post of a city, the men who hold a gate or a harbor - the army of empire, and it names precisely what the Chronicler says David became: not a raider but a power that left soldiers standing in the towns of others. The word returns in the New Testament for the men keeping watch in the passion night, the standing guard of the state (Matt 27:66). And the refrain that follows is theology, not strategy: \"καὶ ἔσῳζεν κύριος τὸν Δαυιδ ἐν πᾶσιν οἷς ἐπορεύετο\" - the Lord kept him however he went. Garrisons of the king, and the Lord saved - both clauses of empire in one verse.</p>",
+      "wid": 261822
+    },
+    {
+      "c": 19,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>ἀναβολῆς</b>, \"of the lap-fold\" - \"ἀφεῖλεν τῶν μανδυῶν αὐτῶν τὸ ἥμισυ ἕως τῆς ἀναβολῆς\", Hanun took away the half of their cloaks as far as the fold. Found n=3 in LXX 1-39: here, and twice elsewhere - Nehemiah 5:13, \"τὴν ἀναβολήν μου ἐξετίναξα\", I shook out my lap at the great oath; Ezek 5:3 (in the Greek numbering), the few hairs folded \"τῇ ἀναβολῇ σου\". The noun is from ἀναβάλλω, to throw up and back - the fold of the mantle where the robe lies in the lap and carries what a man throws in it. Hebrew is blunter here: the Samuel parallel \"ἀπέκοψεν ... ἕως τῶν ἰσχίων\" (2 Sam 10:4), cut the cloaks up to the hips, and the LXX of Chronicles moves the line of shame up from hips to lap - the same humiliation, made articulate in a Greek word of clothing and a Greek gesture of insult. The shaved ambassadors go down the road half-naked till they grow their beards at Jericho (19:5). A little noun of the lap carries the whole diplomatic scandal of the chapter.</p>",
+      "wid": 262183
+    },
+    {
+      "c": 19,
+      "v": 16,
+      "id": "G1",
+      "note": "<p><b>Σωφαχ</b>, Shophach - \"ἐξήγαγον ... τὸν Σύρον ἐκ τοῦ πέραν τοῦ ποταμοῦ, καὶ Σωφαχ ἀρχιστράτηγος δυνάμεως Αδρααζαρ ἔμπροσθεν αὐτῶν\", the Aramaeans from beyond the river with Hadadezer. Found n=2 in LXX 1-39: 19:16 and 19:18, the commander named and the commander killed. The parallel of the same campaign in 2 Sam 10:18 calls him \"τὸν Σωβακ τὸν ἄρχοντα τῆς δυνάμεως\" - another spelling entirely, and the two books keep both forms as they keep them for Jashobeam and Uri of Nahaligaas. The title here is the Greek word of command: ἀρχιστράτηγος, the chief general - the title the books of Kings give to commanders, the title Joshua hears from the commander of the host of the Lord (Jos 5:14), and the word the Greek keeps for every chief commander. So the Chronicler fights the last battle of this Ammonite war under a second army and a general whose name the reader has met elsewhere: a battle fought after the shaving (19:4) that started it, and ending at 19:18-19 with the second name in the same letters.</p>",
+      "wid": 262484
+    },
+    {
+      "c": 20,
+      "v": 1,
+      "id": "G1",
+      "note": "<p><b>Ραββα</b>, Rabbah - \"ἦλθεν καὶ περιεκάθισεν τὴν Ραββα. καὶ Δαυιδ ἐκάθητο ἐν Ιερουσαλημ\", and Joab came and besieged Rabbah while David sat in Jerusalem. Found n=5 in LXX 1-39: Josh 13:25, where the border of Gad runs opposite Rabbah; Amos 1:14, where fire comes on the walls of Rabbah; and Amos 6:2, the oracle that sends the curious through Hamath-Gilead of the great kingdom; and here. The city is the capital of Ammon, Rabbat-ammon of the trans-Jordan, and the Greek keeps the Semitic name without translation; the Samuel parallel is the only other narrative that names it (2 Sam 11:1, \"διεκάθισαν ἐπὶ Ραββαθ\"). The timing clause is famous: \"ἐν τῇ ἐξόδῳ τῶν βασιλέων\" - at the going-out of the kings, the season of campaigns - where Samuel writes \"ἐξοδίας τῶν βασιλέων\" with a different noun. And between this verse and the crown of 20:2, the whole story of Samuel, Bathsheba, Uriah, Nathan - is gone. The Chronicler leaves the seat of David in Jerusalem and the seat of Joab at the wall, one clause long, and lets the reader who knows the other book feel the silence.</p>",
+      "wid": 262601
+    },
+    {
+      "c": 20,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>Ουσαθι</b>, of Hushah - \"τότε ἐπάταξεν Σοβοχαι ὁ Ουσαθι τὸν Σαφου ἀπὸ τῶν υἱῶν τῶν γιγάντων\", Sibbechai the Hushathite killed Saph of the sons of the giants at Gezer. Found n=1 in LXX 1-39: the gentilic is a hapax here, where the Samuel parallel has the same champion \"Σεβοχα ὁ Αστατωθι\" (2 Sam 21:18) - Αστατωθι for the Hebrew Hushathite, and the two Greek spellings divide one fighter with two patrons. Sibbechai returns in ch. 27 as commander of the eighth month (27:11, \"Σοβοχαι ὁ Ισαθι τῷ Ζαραϊ\") - a man who carries the same gentilic into the monthly army rota. The list of 20:4-8 is the Chronicler compressed: four giants, four champions, David himself at 20:5, each duel a sentence. \"ἐταπείνωσεν αὐτόν\" - he humbled him - the verb for the proud brought down. The wars of the giants are thus filed away in the same book that numbered the Levites; both are memory, and both are kept by names.</p>",
+      "wid": 262701
+    },
+    {
+      "c": 20,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>Ραφα</b>, Rapha - \"οὗτοι ἐγένοντο Ραφα ἐν Γεθ\", these were born to Rapha in Gath; \"πάντες ἦσαν τέσσαρες γίγαντες, καὶ ἔπεσον ἐν χειρὶ Δαυιδ καὶ ἐν χειρὶ παίδων αὐτοῦ\". Found n=5 in LXX 1-39: four in the Samuel chapter of the same war (2 Sam 21:16, 18, 20, 22, \"ἐκγόνοις τοῦ Ραφα\"), and here, so that the father-name of the giant-clan stands only in these lists. The name is the sound of Hebrew Refaim - the shadow-people of the underworld in the older poetry, the long-dead giants - and here it is the family stock of the Anakim who survived at Gath: the man of 2 Sam 21:20 whose fingers and toes were six and six, who mocked Israel and was brought down by Jonathan son of Shimea. The giant of 2 Sam 21:20 carries a spear \"σταθμὸς ... τριακοσίων σίκλων\" - and the Gath of the Chronicler is the city the ark visited in ch. 13. Giants are the last argument of the Philistines, and the Greek keeps their father as a proper name: Rapha of Gath, the ancestor the whole family answers to.</p>",
+      "wid": 262774
+    },
+    {
+      "c": 21,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>ἐματαιώθην</b>, I was brought to nothing (from the same stem as the vanity-word), a strong passive: David does not merely say he erred, he says the whole deed made him void. It stands in his confession <b>ἡμάρτηκα σφόδρα ὅτι ἐποίησα τὸ πρᾶγμα τοῦτο</b> <b>νῦν περίελε δὴ τὴν κακίαν παιδός σου, ὅτι ἐματαιώθην σφόδρα</b>, the plea that iniquity has passed over onto him. The verb belongs to the confessional vocabulary of the Greek books: Saul used the cognate form in his self-accusations before David and Samuel, and in Jeremiah it describes a people who made themselves empty by chasing what cannot profit. Found n=6 in LXX 1-39.</p>",
+      "wid": 262983
+    },
+    {
+      "c": 21,
+      "v": 20,
+      "id": "G1",
+      "note": "<p><b>μεθαχαβιν</b>, hiding, in hiding, a transliterated word that the Greek leaves untranslated inside an otherwise Greek sentence: <b>καὶ εἶδεν τὸν βασιλέα καὶ τέσσαρες υἱοὶ αὐτοῦ μετ᾿ αὐτοῦ μεθαχαβιν· καὶ Ορνα ἦν ἀλοῶν πυρούς</b>. Ornan sees the king, his four sons are with him hiding, and the old man is threshing wheat — a snapshot of a family ducking out of sight while the census angel stands over the threshing floor. The form smacks of Aramaic, where the same root yields the verb to hide, and the Greek simply did not bother to render it, the way transliterated participles elsewhere in these books stand for whole clauses of the source. Hapax in LXX 1-39.</p>",
+      "wid": 263303
+    },
+    {
+      "c": 21,
+      "v": 23,
+      "id": "G1",
+      "note": "<p><b>ἄροτρον</b>, plough (a neuter noun of agricultural Greek, from the same root as the verb to plough), the farm tool that becomes sanctuary timber: Ornan's sons <b>τὸ ἄροτρον καὶ τὰς ἁμάξας εἰς ξύλα καὶ τὸν σῖτον εἰς θυσίαν</b> — they turned to the plough and gave the wagons for wood and the grain for sacrifice. The plough and the ploughshare belong to the prophets of war reversed: in the peace-oracles of Isaiah and Joel the peoples beat their swords into ploughs and their spears into pruning-hooks, and in the war-oracles the direction runs the other way. Found n=4 in LXX 1-39 — three of them in those beating-oracles, which makes Ornan's threshing floor the only place in the Greek books where the word actually does farm work.</p>",
+      "wid": 263387
+    },
+    {
+      "c": 21,
+      "v": 27,
+      "id": "G1",
+      "note": "<p><b>κολεόν</b>, sheath (a masculine noun of the sword-gear family, familiar from Homer where a blade goes into its sheath), the scabbard into which the Angel of destruction puts the sword: <b>εἶπεν κύριος πρὸς τὸν ἄγγελον, καὶ κατέθηκεν τὴν ῥομφαίαν εἰς τὸν κολεόν</b>. The image of a sheathed great-sword also closes the sword-oracle of Ezekiel, where the Lord twice commands the sword to return into its sheath, and in Jeremiah the prophet is told to restore the cup of wine to its sheath — if the reading stands; the noun is rare everywhere and its Jeremiah occurrence is textually shaky. Probably a learned borrowing here to give the vision a Homeric close. Found n=6 in LXX 1-39.</p>",
+      "wid": 263485
+    },
+    {
+      "c": 22,
+      "v": 2,
+      "id": "G1",
+      "note": "<p><b>ξυστοὺς</b>, dressed stones, squared blocks (an accusative of ξυστός, a term of Greek masonry for finely fitted ashlar, related to the verb to plane, to dress smooth), the stone-spec David stockpiles: <b>κατέστησεν λατόμους λατομῆσαι λίθους ξυστοὺς τοῦ οἰκοδομῆσαι οἶκον τῷ θεῷ</b>, alongside the cutters themselves. The word is the equivalent of the gazit-stone of the Hebrew building narratives — the costly hewn ashlar of the Temple mount — which the Greek renders with his own trade-word. Isaiah thunders against builders of houses of such dressed blocks, whose houses shall not stand. Found n=2 in LXX 1-39, so the term is a specialist word kept for exactly this register of high construction.</p>",
+      "wid": 263582
+    },
+    {
+      "c": 22,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>Τύριοι</b>, men of Tyre (the ethnic adjective Τύριος turned into a people-name with the plural article), the cedar-brokers of the coast: David says <b>ὅτι ἐφέροσαν οἱ Σιδώνιοι καὶ οἱ Τύριοι ξύλα κέδρινα εἰς πλῆθος τῷ Δαυιδ</b>, they know that the Tyrians have cedar-timber in abundance. The adjective appears of the Asher tribal border that touches fortified Tyre and of Hiram the craftsman whom the Chronicler calls an ἀνὴρ Τύριος, a man of Tyre; Solomon repeats the same observation about cedar supply when he answers Hiram. Found n=5 in LXX 1-39. The Sidonians of the next verse and the Tyrians here give the Temple supply-chain its twin Phoenician anchors.</p>",
+      "wid": 263623
+    },
+    {
+      "c": 23,
+      "v": 3,
+      "id": "G1",
+      "note": "<p><b>τριακονταετοῦς</b>, thirty years old (a compound adjective, tri- + year, a rare learned formation instead of the ordinary phrase αὐτὸς τριάκοντα ετῶν), the census standard for the Levites: <b>ἠριθμήθησαν οἱ Λευῖται ἀπὸ τριακονταετοῦς καὶ ἐπάνω</b>, from thirty years and upward. The compound recurs in the same chapter in the rolls of the final revision: in the last words of David the reckoning runs from twenty years and upward, and Hezekiah in 2 Chronicles sanctifies the priestly house from a twenty-year-old upward. Hapax in LXX 1-39 — the exact spelling is unique even though the family of forms is a small series.</p>",
+      "wid": 264051
+    },
+    {
+      "c": 23,
+      "v": 4,
+      "id": "G1",
+      "note": "<p><b>ἐργοδιῶκται</b>, task-supervisors (a compound noun, work + the agent noun from the verb to pursue, to press — literally drivers of work, the word the Greek uses for Pharaoh's taskmasters), the officers David appoints: <b>ἐργοδιῶκται ἐπὶ τὰ ἔργα οἴκου κυρίου εἴκοσι τέσσαρες χιλιάδες, καὶ γραμματεῖς καὶ κριταὶ ἑξακισχίλιοι</b> — twenty-four thousand work-drivers over the works of the house, with six thousand scribes and judges beside them. Probably the Greek understood the Levite crews drilled like the gangs of the Exodus, where the word renders the oppression-officials who set the brick quotas. Found n=6 in LXX 1-39, most of them in the Exodus brick-quota chapters.</p>",
+      "wid": 264070
+    },
+    {
+      "c": 24,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>Μιαμιν</b>, the right-hand one (transliteration of a Hebrew name built on the word for right hand — a felicitous name for a priest of one of the honor-lots, since the right hand is the stronger side), the head of the sixth priestly lot: <b>τῷ Μελχια ὁ πέμπτος, τῷ Μιαμιν ὁ ἕκτος</b>. The name reappears as the seal-signature of a covenanting priest in the list of Nehemiah 10, where a priest Νεεμια stands at the document with the same Μιαμιν among the heads. It is likely the short form of a longer theophoric name. Found n=2 in LXX 1-39, both times as a personal name, the lot-list here and the seal-list of the reform.</p>",
+      "wid": 264730
+    },
+    {
+      "c": 24,
+      "v": 10,
+      "id": "G1",
+      "note": "<p><b>Κως</b>, a very short transliterated name (of a Hebrew name perhaps built on the root covenant-bound, or possibly healer, though the Greek gives no clue), the eponym at the head of the seventh lot: <b>τῷ Κως ὁ ἕβδομος, τῷ Αβια ὁ ὄγδοος</b>. The same name stands at 1 Chronicles 4 as the father of Anub and Zobeba, brothers in the little genealogy of Hur the firstborn of Ephrathah — the Chronicler seems to know the family twice, once in Judah and once at the altar-service. Curiously, at Ezra 2 the seal-list of returning priests carries the very similar Ακους, and readers have long suspected the names are kin. Found n=2 in LXX 1-39.</p>",
+      "wid": 264734
+    },
+    {
+      "c": 24,
+      "v": 15,
+      "id": "G1",
+      "note": "<p><b>Χηζιρ</b>, vision or boar depending on which Hebrew root one hears behind the transliteration (the Greek of course is silent), the head of the seventeenth lot: <b>τῷ Χηζιρ ὁ ἑπτακαιδέκατος, τῷ Αφεσση ὁ ὀκτωκαιδέκατος</b>. His neighbor Αφεσση is itself transparent enough, from the word for change — the lot-list is full of little name-sermons of this kind, Visions and Changes standing next to each other on the eighteenth day of the temple rota. Hapax in LXX 1-39: Χηζιρ never recurs anywhere else in the Greek corpus, so this verse is the whole of his posterity in the Bible.</p>",
+      "wid": 264774
+    },
+    {
+      "c": 25,
+      "v": 5,
+      "id": "G1",
+      "note": "<p><b>ἀνακρουομένῳ</b>, the strummer (present participle of the verb for striking up on an instrument, the sound-word of an opening flourish), the office-title of Aman among the king's musicians: τῷ Αιμαν τῷ ἀνακρουομένῳ τῷ βασιλεῖ ἐν λόγοις θεοῦ ὑψῶσαι κέρας, who struck up for the king to lift up the horn with words of God — the participles of this guild do double duty as job descriptions. The same verb is the dance-word of the ark-procession, where David struck up as he leapt before the chest, and it is heard twice in that chapter, once by David and once as his wife watched; elsewhere it strings the great song of the Judges' victories at the watering-places. The one dark use is in Ezekiel's image of Samaria as the drinking-companion of her younger sister, where the men strum over their cups. Found n=6 in LXX 1-39; the participle already leads the Jeduthun roster at 25:3.</p>",
+      "wid": 265108
+    },
+    {
+      "c": 25,
+      "v": 6,
+      "id": "G1",
+      "note": "<p><b>ὑμνῳδοῦντες</b>, singing hymns (a compound verb, the hymn-word for a sung praise-poem, from the same root as the verb to weave), the guild-verb for all these sons of Asaph, Jeduthun and Heman: πάντες οὗτοι μετὰ τοῦ πατρὸς αὐτῶν ὑμνῳδοῦντες ἐν οἴκῳ κυρίου ἐν κυμβάλοις καὶ ἐν νάβλαις καὶ ἐν κινύραις ἐχόμενα τοῦ βασιλέως, all of them with their father, singing under the hand of the king with cymbals, nables and kinyras. The verb never recurs — a one-off coinage for the temple service, where the ordinary Greek said the compound of singing with Psalms or praised with the kithara. Probably the Greek wanted a word for the specific craft of performing the king's hymns rather than any generic praise. Hapax in LXX 1-39.</p>",
+      "wid": 265134
+    },
+    {
+      "c": 26,
+      "v": 8,
+      "id": "G1",
+      "note": "<p><b>δυνατῶς</b>, with power (the adverb of the might-word, used here as a work-ethic adverb), the mark of Obed-Edom's gatekeeper house: αὐτοὶ καὶ οἱ ἀδελφοὶ αὐτῶν καὶ υἱοὶ αὐτῶν ποιοῦντες δυνατῶς ἐν τῇ ἐργασίᾳ, οἱ πάντες, ἑξήκοντα δύο, they and their brothers and their sons doing mightily in the service, all told sixty-two. The same house had held the ark in blessing at Gath in the Samuel narrative, and the Chronicler repays them with the adverb of competence. Curiously the adverb is otherwise unknown in the Greek corpus — every other verse says the might of a person with the adjective δυνατός, and only this single verse makes an adverb of it. Hapax in LXX 1-39.</p>",
+      "wid": 265563
+    },
+    {
+      "c": 26,
+      "v": 18,
+      "id": "G1",
+      "note": "<p><b>διαδεχομένους</b>, detached in relays or taking over in turn (participle of the compound verb to take through, to take on from one to the next), the shift-word of the western gate-rotas: καὶ πρὸς δυσμαῖς, τέσσαρες, καὶ εἰς τὸν τρίβον δύο διαδεχομένους, at the west four, and at the road two in relays. Elsewhere the same verb marks a different handing-over: in the Hezekiah-reform it is the officer who took over the distribution of the dedicated things at the priest-house, and in Esther it is the man whom Ahasuerus took on as second to himself when Mordecai rose in the palace. So the gate-list and the court-narrative share the idea of an official stepping into a rotation. Found n=4 in LXX 1-39, two of them in this single verse.</p>",
+      "wid": 265720
+    },
+    {
+      "c": 26,
+      "v": 29,
+      "id": "G1",
+      "note": "<p><b>γραμματεύειν</b>, to act as a scribe, to clerk (the infinitive of the scribe-verb, the trade of the γραμματεύς of the polis), the external-affairs job of Ishari's house at Cheon: τῆς ἐργασίας τῆς ἔξω ἐπὶ τὸν Ισραηλ τοῦ γραμματεύειν καὶ διακρίνειν, for the business outside, over Israel, to clerk and to decide. The word is the bureaucratic cousin of the scribe-title everywhere else, and it is as rare as it is technical: in the fall of Jerusalem it appears once more for an officer of the palace-muster who was a scribe among the army men of the captor-king. The Chronicler thus invents a temple-registry that has a Greek career to match. Found n=2 in LXX 1-39.</p>",
+      "wid": 265915
+    },
+    {
+      "c": 26,
+      "v": 31,
+      "id": "G1",
+      "note": "<p><b>Γαλααδίτιδος</b>, of Gilead (the Ionic-shaped country-adjective that the Greek builds for highland Transjordan, in the feminine because it modifies the country itself), the clan-land of the Hebronite strongman found at Jazer: καὶ εὑρέθη ἀνὴρ δυνατὸς ἐν αὐτοῖς ἐν Ιαζηρ τῆς Γαλααδίτιδος, in the fortieth year of the reign, in the visitation of the last census era. The Ionic form is the poet's word for the region: the men of Jabesh-Gilead who buried Saul are of this country, Ahab's officers fight at the same highland, and the returning exiles of the restoration-oracles are gathered again out of Egypt into Gilead, while Obadiah sees its houses filled in the day of the Lord. Found n=11 in LXX 1-39, almost always in the gentilic shape in -τις.</p>",
+      "wid": 265977
+    },
+    {
+      "c": 27,
+      "v": 24,
+      "id": "G1",
+      "note": "<p><b>κατεχωρίσθη</b>, was written down, was registered (aorist passive of the compound verb to register in writing), the negative of the census-crime: ἐγένετο ἐν τούτοις ὀργὴ ἐπὶ τὸν Ισραηλ, καὶ οὐ κατεχωρίσθη ὁ ἀριθμὸς ἐν βιβλίῳ λόγων τῶν ἡμερῶν τοῦ βασιλέως Δαυιδ, and the number was NOT written in the book of the words of the days of king David. The verb appears its other time in Esther, where the deed of Mordecai was registered in the book of the days of Ahasuerus — the Persian chronicle that saves his life. So the annals of two courts are written with the same register-verb, but David's rolls are deliberately left blank under wrath. Found n=2 in LXX 1-39.</p>",
+      "wid": 266494
+    },
+    {
+      "c": 27,
+      "v": 30,
+      "id": "G1",
+      "note": "<p><b>Ωβιλ</b>, a bare transliterated name, probably from a Semitic root for mourning or wailing, though the Greek gives no hint. The camel-master of the rota: <b>ἐπὶ δὲ τῶν καμήλων Ωβιλ ὁ Ισμαηλίτης.</b> ἐπὶ δὲ τῶν ὄνων Ιαδιας ὁ ἐκ Μεραθων. The muster of royal herd-overseers is a little ethnography of the pastoral trade: camels to this Ishmaelite, a man of the caravan kin of the south and east, and donkeys to the man from Merathon, while the verse just before hands the nomad ox-herds to Satrais of the Sharon, the rich coastal plain. Hapax in LXX 1-39; the name of Obil never recurs.</p>",
+      "wid": 266623
+    },
+    {
+      "c": 27,
+      "v": 32,
+      "id": "G1",
+      "note": "<p><b>πατράδελφος</b>, fathers-brother (a compound noun, literal Greek for a paternal uncle), the kinship-title of Jonathan against David: καὶ Ιωναθαν ὁ πατράδελφος Δαυιδ σύμβουλος, ἄνθρωπος συνετὸς· καὶ γραμματεὺς αὐτός, a man of sense, and his scribe too. So the king's counsellor is the royal uncle, the old man from the court of Saul's day — a reading the compound makes visible where English says cousin or nephew. The same compound is the tie-word in the Judges story of Jotham against Abimelech, and it recurs twice in the roster of the Thirty, where a kinsman stands to Gideon and to a brother-officer. Found n=4 in LXX 1-39, and only here in the nominative — the other three are genitive possessives.</p>",
+      "wid": 266651
+    },
+    {
+      "c": 27,
+      "v": 25,
+      "id": "G1",
+      "note": "<p><b>θησαυρῶν</b>, of treasuries, of store-houses (from the store-word that gives the Greek his treasure-verb), the two-tier banking system of the crown: ἐπὶ τῶν θησαυρῶν τοῦ βασιλέως Ασμωθ ὁ τοῦ Ωδιηλ, and over the treasuries τῶν ἐν ἀγρῷ καὶ ἐν ταῖς κώμαις καὶ ἐν τοῖς ἐποικίοις καὶ ἐν τοῖς πύργοις — the palace bank at the centre, and granary-houses in fields, villages, daughter-settlements and towers under one Jonathan. The word runs through the whole Bible for the magazine-houses of kings and the treasuries of the temple, and Jeremiah watches the captor-king empty out the treasuries of the house of the Lord. Found n=77 in LXX 1-39.</p>",
+      "wid": 266508
+    },
+    {
+      "c": 28,
+      "v": 9,
+      "id": "G1",
+      "note": "<p><b>ἐτάζει</b>, he examines, he tries (present of the testing-verb of the coin-scale, the word for assaying metal), the heart-searching of the father-charge: πάσας καρδίας ἐτάζει κύριος καὶ πᾶν ἐνθύμημα γιγνώσκει, and the warning that follows makes the testing a court-scene: ἐὰν ζητήσῃς αὐτόν, εὑρεθήσεταί σοι· καὶ ἐὰν καταλείψῃς αὐτόν, καταλείψει σε εἰς τέλος. The verb is the standard word of the searcher-of-hearts oracles in Jeremiah and the Psalms, and Elihu and Eliphaz use its forms in the poetic give-and-take of Job; the Pharaoh-house of Genesis was assayed with the same verb in its dark sense of plague. The Chronicler gives the verb its only narrative-charge place, the father testing his son with the words of the tester of all. Found n=11 in LXX 1-39.</p>",
+      "wid": 266995
+    },
+    {
+      "c": 28,
+      "v": 11,
+      "id": "G1",
+      "note": "<p><b>ζακχω</b>, a bare transliteration of a Hebrew architecture-word of the temple plan, probably the side-room or store-word of the sanctuary, though the Greek gives no gloss, the blueprint-handover of the last speech: τὸ παράδειγμα τοῦ ναοῦ καὶ τῶν οἴκων αὐτοῦ καὶ τῶν ζακχω αὐτοῦ καὶ τῶν ὑπερῴων καὶ τῶν ἀποθηκῶν — the pattern of the temple and its annex buildings, zakhkhu-rooms, upper galleries and storehouses. The word never recurs; the reader of the Greek is simply left standing inside a Hebrew floor-plan, as in the name-lists, with paradise and upper-rooms around the strange form. The plan-instrument is the nice surprise of the verse: David hands over a drawing, a made-to-scale exemplar, and the word is the same one Ptolemaic Egypt used for a survey-copy. Hapax in LXX 1-39.</p>",
+      "wid": 267045
+    },
+    {
+      "c": 28,
+      "v": 13,
+      "id": "G1",
+      "note": "<p><b>λειτουργησίμων</b>, serviceable, for the service (a rare adjective in -σιμος built on the liturgy-word, the stem of temple-offices), the storehouse-adjective of the final catalog: καὶ τῶν ἀποθηκῶν τῶν λειτουργησίμων σκευῶν. τῆς λατρείας οἴκου κυρίου — the storehouses with vessels fit for the liturgy of the house of the Lord. The verse is the jargon-densest sentence of the book: lodgings for priest-courses, the daily-course rooms of the priests and Levites, every work-task of the service, and now this adjective reserved for the sacred utensils. The Greek otherwise says the liturgical with the liturgy-word itself or with the vessel-words of the Tent-narratives; this one-off apt-form belongs to the last-speech register alone, like the course-word in 28:21. Hapax in LXX 1-39.</p>",
+      "wid": 267109
+    },
+    {
+      "c": 28,
+      "v": 21,
+      "id": "G1",
+      "note": "<p><b>πρόθυμος</b>, willing, ready for the work (the ready-at-the-door adjective, literally one set at the doorway of the task, ready-hearted), the personnel-word of the closing charge: καὶ πᾶς πρόθυμος ἐν σοφίᾳ κατὰ πᾶσαν τέχνην, καὶ οἱ ἄρχοντες καὶ πᾶς ὁ λαὸς εἰς πάντας τοὺς λόγους σου — beside the priest-courses there stands every willing and wise man of every craft. Hezekiah later cries to the assembly with the same adjective, the willing-hearted of the burnt-offerings in the reform; Habakkuk gives the adjective its only dark use, the hawk-like plunge of the Chaldean warhorse at its prey. Found n=3 in LXX 1-39 — a readiness-vocabulary word that only temple scenes and that one eagle share.</p>",
+      "wid": 267281
+    },
+    {
+      "c": 29,
+      "v": 1,
+      "id": "G1",
+      "note": "<p><b>οἰκοδομή</b>, building, the work of building (the action-noun from the house-builder compound), the abstraction behind the young prince: Σαλωμων ὁ υἱός μου, εἷς ὃν ᾑρέτικεν ἐν αὐτῷ κύριος, νέος καὶ ἁπαλός, καὶ τὸ ἔργον μέγα, ὅτι οὐκ ἀνθρώπῳ ἡ οἰκοδομή ἀλλ᾿ ἢ κυρίῳ θεῷ. The tender word for the untried king is the already-used one, the same ἁπαλός adjective of 22:5, and the point of this clause is that the great work is not for a man but for the Lord God. Ezekiel has the noun in the vine-parable and twice in the vision-parts of the new temple. Found n=5 in LXX 1-39, and only here does the noun carry the theology that no man is the builder of the temple.</p>",
+      "wid": 267328
+    },
+    {
+      "c": 29,
+      "v": 6,
+      "id": "G1",
+      "note": "<p><b>προστάται</b>, overseers, presidents (agent noun from the stand-before verb, the pro-statheis of Greek civic life — a man set in front of others), the leader-list of the freewill gifting: οἱ προστάται τῶν ἔργων, καὶ οἱ οἰκονόμοι τοῦ βασιλέως — presidents of the works and stewards of the king; the verb that opens the verse, προεθυμήθησαν, they offered themselves before, belongs with the readiness-word of 28:21 and the same door-word stem. The office-name is Solomon's officer-name in the 2 Chronicles narrative, where the chiefs of the presidents of the king muster two hundred and fifty work-drivers among the people, and it recurs in the temple-repair story of Joash, where they carried the payments of the offering-box to the masons. Found n=5 in LXX 1-39, all in the David-Solomon repair-and-build world.</p>",
+      "wid": 267447
+    },
+    {
+      "c": 29,
+      "v": 7,
+      "id": "G1",
+      "note": "<p><b>ὀκτακισχίλια</b>, eight-thousands (the cardinals are built as compound adjectives times-thousand in the biblical style, eight-times rather than eight thousand), the bronze-line of the gifting-catalog: χαλκοῦ τάλαντα μύρια ὀκτακισχίλια, in the catalogue χρυσίου τάλαντα πεντακισχίλια and ἀργυρίου ταλάντων δέκα χιλιάδας. The compound is the desert-book word for the big musters: in the marching-order of Numbers, the camp of the Ephraim division is reckoned a hundred thousand and eight-thousands and a hundred, and the Kohathite and service-aged Levites come out at 8,600. Found n=4 in LXX 1-39 — three in the book of Numbers and one in this giving-verse.</p>",
+      "wid": 267477
+    },
+    {
+      "c": 29,
+      "v": 22,
+      "id": "G1",
+      "note": "<p><b>ἱερωσύνην</b>, priesthood, the office of priest (abstract noun in -synē built on the priest-word, the classical shape for an office), the anointing-pair that closes the enthronement-feast: ἐβασίλευσαν ἐκ δευτέρου τὸν Σαλωμων υἱὸν Δαυιδ, καὶ ἔχρισαν αὐτὸν τῷ κυρίῳ εἰς βασιλέα καὶ Σαδωκ εἰς ἱερωσύνην — Solomon anointed king for the second time, and Zadok into the priesthood, the two chrism-sides of the temple-state made a matched pair. The word is the noun the New Testament keeps for the priesthood in the discussion of the order of Melchizedek in Hebrews; in the Greek corpus it lives in this anointing-clause alone. Hapax in LXX 1-39, a surprising blank, for the abstract belongs to Greek political speech about colleges of priests.</p>",
+      "wid": 267884
+    },
+    {
+      "c": 29,
+      "v": 29,
+      "id": "G1",
+      "note": "<p><b>ὕστεροι</b>, the later, latter (the late-word of time, the adjective of what comes after), the bookend-word of the David-annals colophon: οἱ δὲ λοιποὶ λόγοι τοῦ βασιλέως Δαυιδ οἱ πρότεροι καὶ οἱ ὕστεροι — the earlier and the later affairs of king David, ἐν λόγοις Σαμουηλ τοῦ βλέποντος καὶ ἐπὶ λόγων Ναθαν τοῦ προφήτου καὶ ἐπὶ λόγων Γαδ τοῦ βλέποντος, written in the words of Samuel the seer, the words of Nathan the prophet and the words of Gad the seer. The word is a bookend of annalistic style, the later words set over against the earlier ones of a reign, and the Chronicler closes his king with three prophetic sources, Samuel, Nathan and Gad, whose words the reader must go and seek. Hapax in LXX 1-39.</p>",
+      "wid": 267985
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "book": 23,
+  "notes": [
+    {
+      "c": 1,
+      "v": 11,
+      "id": "P1",
+      "note": "<p>The LXX reads <b>τί μοι πλῆθος τῶν θυσιῶν ὑμῶν; λέγει κύριος· πλήρης εἰμὶ ὁλοκαυτωμάτων κριῶν, καὶ στέαρ ἀρνῶν</b>, with 1:12 adding <b>τίς γὰρ ἐξεζήτησεν ταῦτα ἐκ τῶν χειρῶν ὑμῶν; πατεῖν τὴν αὐλήν μου</b>. Justin seized on these verses as the second-century proof that God never wanted animal blood for its own sake: in Dialogue with Trypho (Dial. 118) he cites Isaiah's scorn for the multitude of sacrifices to argue that the true sacrifice of the new people is the eucharistic thanksgiving and prayer, offered 'in every place', while the temple's victims were a discipline for the hardhearted. The anti-temple use of Isaiah 1 became standard in the apologetic tradition with Irenaeus and Origen after him — the oracles against worthless offerings being read as prophecy that the levitical rite was provisional. Note also the LXX's reading <i>τίς γὰρ ἐξεζήτησεν</i> — 'who sought these things from your hands?' — which Justin quotes to say the offerings were not God's will even in the Old Testament.</p>"
+    },
+    {
+      "c": 2,
+      "v": 3,
+      "id": "P2",
+      "note": "<p><b>καὶ πορεύσονται ἔθνη πολλὰ καὶ ἐροῦσιν δεῦτε καὶ ἀναβῶμεν εἰς τὸ ὄρος κυρίου</b> — the mountain of the Lord made manifest — and <b>ἐκ γὰρ Σιων ἐξελεύσεται νόμος, καὶ λόγος κυρίου ἐξ Ιερουσαλημ</b>, the law going out of Zion, with the following verse's sword-beating, <b>συγκόψουσιν τὰς μαχαίρας αὐτῶν εἰς ἄροτρα</b>. Justin (Dial. 49) builds on this passage one of his standing arguments: the word went forth from Jerusalem after the Christ's coming, so that the law and word of the God of Israel now govern men of every nation, and the nations, having received it, no longer war — the Pax Romana of the Christians' peace, against Trypho's claim that the oracles belong to Israel only. Irenaeus reads the mountain raised above the hills as the Church lifted above all the old systems of worship, from which height the one law goes out to all peoples; both take the 'in the last days' (<i>ἐν ταῖς ἐσχάταις ἡμέραις</i>, 2:2) as already fulfilled in the apostolic preaching.</p>"
+    },
+    {
+      "c": 6,
+      "v": 3,
+      "id": "P3",
+      "note": "<p>The seraphs' cry <b>ἅγιος ἅγιος ἅγιος κύριος σαβαωθ, πλήρης πᾶσα ἡ γῆ τῆς δόξης αὐτοῦ</b> is Isaiah's own vision of the Lord's glory, and the earliest commentators located the Son in it: Origen and, after him, Eusebius (whose commentary on Isaiah expounds ch. 6) read the prophet as seeing the glory of the Word — the 'I saw the Lord' of John 12:41 being fulfilled here. This is the reading behind the Gospel's own remark that Isaiah 'saw his glory' (John 12:41), a fulfilment the apologists pressed against those who took the prophet's vision to be of the Father alone. Ephrem's Syriac commentary on Isaiah, commenting this chapter, dwells on the seraphs repeating 'holy' three times and taking the refrain as praise of the thrice-holiness in which one Lord is glorified; the triple <i>ἅγιος</i> of the LXX text is one of the passages later liturgists pointed to when defending the triple Sanctus.</p>"
+    },
+    {
+      "c": 7,
+      "v": 14,
+      "id": "P4",
+      "note": "<p>The verse is the famous battleground of the versions: <b>διὰ τοῦτο δώσει κύριος αὐτὸς ὑμῖν σημεῖον· ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν, καὶ καλέσεις τὸ ὄνομα αὐτοῦ Εμμανουηλ</b>. Justin, in Dialogue with Trypho (Dial. 84), makes the LXX's <i>παρθένος</i> the fulcrum of his case for the virgin birth: the sign given to the house of David must be something out of the course of nature, and a young woman bearing a child is no sign, so the translators' <i>παρθένος</i> is what the prophecy always meant. Irenaeus (<i>Contra Haereses</i> 3.21.1) argues the same points at greater length and adds the sharper ones: the Septuagint's <i>παρθένος</i> matches the <i>signum</i> logic (a girl who conceives would be no sign), and the Jews who produced the Aquila recension rendered the Hebrew word <i>νεᾶνις</i> precisely to shut out the Christian reading, which to Irenaeus is itself evidence that both sides knew the LXX text was the older. Jerome's commentary on Isaiah, treating this verse, is the honest Latin counterpoint: working from the Hebrew, he reports plainly that <i>almah</i> — the word Aquila rendered <i>νεᾶνις</i> — does not of itself mean virgin, and concedes the lexical ground to his Jewish interlocutors, while insisting that the Septuagint's <i>παρθένος</i> — the version the church reads — supplies the sense the sign demands, a birth beyond the course of nature. The verse is one of the central exhibits in the whole 'Hebrew truth against Septuagint' quarrel of the late fourth century.</p>"
+    },
+    {
+      "c": 9,
+      "v": 3,
+      "id": "P5",
+      "note": "<p>The Septuagint arranges this chapter differently from the Hebrew, and the child-oracles stand at Marvel 23:9:5-6: <b>ὅτι παιδίον ἐγεννήθη ἡμῖν, υἱὸς καὶ ἐδόθη ἡμῖν... καὶ καλεῖται τὸ ὄνομα αὐτοῦ μεγάλης βουλῆς ἄγγελος... μεγάλη ἡ ἀρχὴ αὐτοῦ, καὶ τῆς εἰρήνης αὐτοῦ οὐκ ἔστιν ὅριον</b> (9:5-6). The LXX title that made the deepest imprint on the fathers is <i>ἄγγελος μεγαλης βουλης</i> — 'Angel of Great Counsel' — for it differs from the Hebrew entirely ('Wonderful Counselor'), and the exegetes took the <i>ἄγγελος</i> literally. Eusebius' commentary on Isaiah (and his <i>Proof of the Gospel</i>) expounds the Child born and given as the Word himself, the Angel of Great Counsel who alone has seen and declared the Father, and the prince of peace whose kingdom has no end — the empire figures, for him, the one pacified world under the Christian Roman peace. Cyril of Alexandria's <i>Explanatio in Isaiam</i> reads the titles the same way and adds that <i>ἄγγελος</i> is said of the incarnate Word not as another being from the Father but as the one sent with the Father's whole counsel for the last times. The title passed from the commentary tradition into liturgy as an abiding christological name of Christ the Angel of Great Counsel.</p>"
+    },
+    {
+      "c": 11,
+      "v": 1,
+      "id": "P6",
+      "note": "<p><b>καὶ ἐξελεύσεται ῥάβδος ἐκ τῆς ῥίζης Ιεσσαι, καὶ ἄνθος ἐκ τῆς ῥίζης ἀναβήσεται</b>, with 11:2's descent of the Spirit: <b>καὶ ἀναπαύσεται ἐπ᾿ αὐτὸν πνεῦμα τοῦ θεοῦ, πνεῦμα σοφίας καὶ συνέσεως, πνεῦμα βουλῆς καὶ ἰσχύος, πνεῦμα γνώσεως καὶ εὐσεβείας</b>. Jerome's commentary on Isaiah expounds the rod from Jesse's root of the Christ born of David's line when the royal house was reduced to a root, and reads the LXX's <i>ἄνθος</i> (flower) for the Hebrew of a new life issuing from the same stock. The sevenfold enumeration of the Spirit here — the LXX names the Spirit of wisdom, understanding, counsel, might, knowledge, godliness and (11:3) the fear of the Lord — became the exegetes' standard text for the Spirit's sevenfold operation of grace on the Christ who had no need of it and for the faithful who do; the Latin and Greek catechetical traditions alike drew their 'seven gifts' from this verse of the Septuagint.</p>"
+    },
+    {
+      "c": 11,
+      "v": 6,
+      "id": "P7",
+      "note": "<p><b>καὶ συμβοσκηθήσεται λύκος μετὰ ἀρνός, καὶ πάρδαλις συναναπαύσεται ἐρίφῳ...</b>, with 11:8's infant at the adder's hole, <b>καὶ παιδίον νήπιον ἐπὶ τρώγλην ἀσπίδων</b>. On these verses the two great early readers part company for good, and the disagreement is a landmark of early exegesis. Irenaeus (<i>Contra Haereses</i> 5.32-34) presses the plain sense eschatologically: in the renewed earth of the kingdom the curse is lifted and the wolf and the lamb shall feed together, and he mocks those (among whom he counts certain 'spiritual' readers, above all the Gnostics) who dissolve the promise into allegory and leave the earth renewed by nothing. Eusebius, in his commentary on Isaiah (and in the <i>Proof of the Gospel</i>), takes the opposite branch: the wolf dwelling with the lamb describes the effect of the Word's coming in this age already, the savage natures — nations, and in him the passions of men — pacified by the peace of Christ, so that the oracle is fulfilled wherever the gospel has subdued the fierce. The exchange between these two readings ran on through the centuries to the Reformation.</p>"
+    },
+    {
+      "c": 45,
+      "v": 7,
+      "id": "P8",
+      "note": "<p><b>ἐγὼ ὁ κατασκευάσας φῶς καὶ ποιήσας σκότος, ὁ ποιῶν εἰρήνην καὶ κτίζων κακά· ἐγὼ κύριος ὁ θεὸς ὁ ποιῶν ταῦτα</b>. This is one of the texts on which Tertullian builds his case against Marcion in <i>Adversus Marcionem</i>: the God who says 'I create evil' and 'I make peace' is indivisibly one, light and darkness, good fortune and calamity in one hand, and Marcion's division of the deity into a good God alien from the Creator cannot survive an oracle in which the Lord claims both. The LXX's verb <i>κατασκευάζω</i> for 'forming' light (the Hebrew has 'form') sharpened for the fathers the sense of the ordered making of all things by one hand.</p>"
+    },
+    {
+      "c": 53,
+      "v": 2,
+      "id": "P9",
+      "note": "<p>The LXX wording <b>ἀνηγγείλαμεν ἐναντίον αὐτοῦ, ὡς παιδίον, ὡς ῥίζα ἐν γῇ διψώσῃ· οὐκ ἔστιν εἶδος αὐτῷ οὐδὲ δόξα. καὶ εἴδομεν αὐτόν, καὶ οὐκεἶχεν εἶδος οὐδὲ κάλλος</b> ('we announced his presence like a child, like a root in a thirsty land; no form, no comeliness') is read by Cyril of Alexandria in his <i>Explanatio in Isaiam</i> as the whole theology of the assumption condensed: the servant's lack of form and beauty is not the Word diminished but the borrowed lowliness of our flesh, emptied of visible glory in its earthly manifestation, so that the one through whom all things have beauty appears with none. The LXX's 'we announced his presence' — <i>ἀνηγγείλαμεν ἐναντίον αὐτοῦ</i> — is itself the Septuagint's distinctive paraphrase of the Hebrew, and the commentators take the announcement of the report as the apostolic preaching's own voice, the 'we' of those who announced him as a child. Eusebius' Isaiah commentary treats the same lowliness as the prophetic answer to the expectation of the conquering Messiah.</p>"
+    },
+    {
+      "c": 53,
+      "v": 4,
+      "id": "P10",
+      "note": "<p><b>οὗτος τὰς ἁμαρτίας ἡμῶν φέρει καὶ περὶ ἡμῶν ὀδυνᾶται, καὶ ἡμεῖς ἐλογισάμεθα αὐτὸν εἶναι ἐν πόνῳ καὶ ἐν πληγῇ καὶ ἐν κακώσει</b>, with 53:5's climax <b>τῷ μώλωπι αὐτοῦ ἡμεῖς ἰάθημεν</b>. Justin (First Apology 50) argues to the Roman emperor from this whole servant-song that everything that happened to Christ was foretold before it happened: God announced in advance that this man, not publicly honoured but disfigured, would take the sins of ours on himself and heal us by his wound, and that this had been spoken so long beforehand is proof of the divine foresight, since things predicted could not have been invented after the fact. Cyril of Alexandria reads the carrying of our sins in his Isaiah commentary as the very exchange of the incarnation and passion: what is ours (the sins) became his, and what is his (healing, life) became ours, the substitution being, for Cyril, the reason the innocent one's stripes have power to heal. The LXX verb <i>φέρει</i> — he carries our sins — governed much of the Greek tradition's atonement language.</p>"
+    },
+    {
+      "c": 53,
+      "v": 7,
+      "id": "P11",
+      "note": "<p><b>καὶ αὐτὸς διὰ τὸ κεκακῶσθαι οὐκ ἀνοίγει τὸ στόμα· ὡς πρόβατον ἐπὶ σφαγὴν ἤχθη, καὶ ὡς ἀμνὸς ἐναντίον τοῦ κείροντος αὐτὸν ἄφωνος, οὕτως οὐκ ἀνοίγει τὸ στόμα αὐτοῦ</b>. Justin (First Apology 50) quotes the sheep-led-to-slaughter imagery in full as one of the preannounced details of the Passion; he and the second-century apologists use the silent lamb against the charge that the Christians' Christ was a mere man caught by events, since his very silence had been written centuries beforehand. Eusebius' Isaiah commentary, expounding 53:7-8, links the mute lamb with the <i>παιδίον</i> of 53:2 — the servant's whole manifestation is one long speechlessness, wordless in the hour of judgment — and Cyril of Alexandria points out that the silence was itself voluntary speech: the Son who opened his mouth when he chose to teach closed it when the will of the Father was that he bear. The Acts 8 eunuch's reading of this very passage belongs to the X-note here.</p>"
+    }
+  ]
+}

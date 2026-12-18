@@ -1,0 +1,23 @@
+{
+ "book": 5,
+ "notes": [
+  {
+   "c": 27,
+   "v": 4,
+   "id": "V1",
+   "note": "<p>MT commands that the law-stones be set up “on <b>Ebal</b> (בְּהַר עֵיבָל),” and Rahlfs’ printed Greek text agrees: “ἐν ὄρει Γαιβαλ” (“on Mount Gaibal/Ebal”). But the oldest evidence of Greek Deuteronomy reads <b>Garizim</b> here: Papyrus Giessen 19 (2nd/3rd century CE, the oldest papyrus witness to Greek Deuteronomy) has Garizim, supported by the Vetus Latina (“Garzin” — Codex Lugdunensis) and the Samareitikon; and the Samaritan Pentateuch itself reads “בְּהַר גְּרִזִים” at this very verse.</p><p>Wevers (Göttingen <i>Deuteronomium</i>) judges Γαριζίμ the original Old Greek reading and treats the Ebal text of the Rahlfs tradition as a later correction toward the Hebrew MT. On the Hebrew side a number of scholars (Braulik, Lohfink, Schenker) argue that MT’s Ebal is itself a secondary scribal substitution — of the kind of the תקוני סופרים — from an original Gerizim, so that the law-stones stand on the mountain of blessing rather than of cursing (a site associated here only with the curse lists of 27:13); Ulrich has even proposed Gilgal as the original. The verse thus sits at the centre of the Gerizim–Ebal controversy which separated Samaritans and Jews over the “place that the LORD has chosen” — and the Greek transmission preserves, in a second-century papyrus, a form of the verse that agrees with the Samaritan Hebrew against MT.</p>"
+  },
+  {
+   "c": 32,
+   "v": 8,
+   "id": "V1",
+   "note": "<p>MT: when the Most High apportioned the nations, he fixed their boundaries “according to the number of the <b>sons of Israel</b>” (לְמִסְפַּר בְּנֵי יִשְׂרָאֵל). Rahlfs’ Greek reads “κατὰ ἀριθμὸν ἀγγέλων θεοῦ” (“according to the number of the angels of God”); but the oldest stream of the Greek text read “κατὰ ἀριθμὸν <b>υἱῶν θεοῦ</b>” (“sons of God”) — this is the wording of the Cairo papyrus 848 (Wevers ad loc.) and of an Armenian witness, and Wevers adopted “sons of God” in his Göttingen edition as the original Greek reading.</p><p>The variant is settled decisively from Hebrew: 4QDeut^j (4Q37) from Qumran reads here <b>בני אלהים</b> (“sons of God”) in place of MT’s בני ישראל. The picture, then: the oldest Hebrew and the oldest Greek witnesses agree on “sons of God” — the sons of God/Elyon who govern the world’s nations (cf. Ps 82, and the same idiom at 32:43); a later Greek stream interprets angelically (“angels of God,” the reading Rahlfs prints); the proto-Masoretic Hebrew demythologizes to “sons of Israel.” In other words, a Hebrew variant genuinely attested by the Dead Sea Scrolls explains the Septuagint: the Greek is not innovating but translating the older wording of the Song of Moses.</p>"
+  },
+  {
+   "c": 32,
+   "v": 43,
+   "id": "V1",
+   "note": "<p>Rahlfs’ Greek is far longer than the Hebrew at the Song’s close: “<b>εὐφράνθητε οὐρανοί ἅμα αὐτῷ καὶ προσκυνησάτωσαν αὐτῷ πάντες υἱοὶ θεοῦ</b> … εὐφράνθητε ἔθνη μετὰ τοῦ λαοῦ αὐτοῦ … <b>ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ</b>” — two extra acclamations (heavens + sons of God; nations + angels of God). And where MT has one line only — “הַרְנִינוּ גֹויִם עַמֹּו כִּי דַם עֲבָדָיו יִקֹּום וְנָקָם יָשִׁיב לְצָרָיו וְכִפֶּר אַדְמָתֹו” — with the avenged blood called “the blood of his <b>servants</b>,” the Greek reads <b>“τὸ αἷμα τῶν υἱῶν αὐτοῦ ἐκδικᾶται”</b> — “the blood of his <b>sons</b>” — and closes with “and he will cleanse the land of his people.”</p><p>All of this has a Hebrew ancestor — 4QDeut^q (4Q44; DJD XIV, Ulrich), fragment 5 ii, lines 6–11, which preserves the Song of Moses’ ending: <b>הרנינו שמים עמו</b> (“Rejoice, O heavens, with him”) / <b>והשתחוו לו כל אלהים</b> (“and bow down to him, all gods/divine beings” — the phrase of Ps 97:7) / <b>כי דם בניו יקום</b> (“for he will avenge the blood of his <i>sons</i>”) / ונקם ישיב לצריו / ולמשנאיו ישלם / <b>ויכפר אדמת עמו</b> (“and he will atone for the land of his <i>people</i>,” agreeing with the Greek and the SP against MT’s awkward doublet “his land, his people”). Every element of the Greek’s “extra” lines — the heavens acclamation, the “all gods / sons of God” bowing, the blood of the <i>sons</i>, the cleansing of his people’s land — is thus attested in real Hebrew from Qumran, not created by the translator: the scroll’s “all gods (= divine beings)” even explains how the Greek produced both “sons of God” and “angels of God” (the line quoted in Hebrews 1:6 as “let all the angels of God worship him”). Van der Kooij and others read the shorter MT as a deliberate ancient “de-mythologizing” emendation; the Hebrew scroll, the Old Greek, the SP and the Syriac tradition together show that the fuller Song-ending is genuinely ancient.</p>"
+  }
+ ]
+}

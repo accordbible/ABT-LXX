@@ -1,0 +1,29 @@
+{
+  "book": 15,
+  "notes": [
+    {
+      "c": 2,
+      "v": 69,
+      "id": "U1",
+      "note": "<p><b>χρυσίον καθαρόν μναῖ ἓξ μυριάδες καὶ χίλιαι καὶ ἀργύριον μναῖ πεντακισχίλιαι καὶ κοθωνοι τῶν ἱερέων ἑκατόν</b> - the returnees' founding-donation to the treasury of the work: sixty-one thousand minas of pure gold and five thousand minas of silver, plus a hundred priestly tunics (κοθωνοι, the same garment-gift the Nehemiah parallel adds at book 16, 7:72). A Greek <i>mina</i> is a hundred drachma-weights of metal, roughly 400-500 g, and the drachma is the day labourer's wage: the silver alone runs about five hundred thousand drachmas - well over sixteen hundred labour-years - while the gold, at sixty-one times the count, is worth a multiple of that at metal values. The Hebrew parallel counts the gold in daric-type coins rather than minas; either reading puts the founders' list in tonnes of precious metal.</p><p>Why the scale matters: the Second Temple is founded on a migration's accumulated household wealth, not on royal treasuries - the largest private-metal inventory in these books. When the list is read beside Haggai's later verdict that the new house has little gold by comparison, the numbers explain the disappointment: the starting capital was huge for people, small for monarchies.</p>"
+    },
+    {
+      "c": 7,
+      "v": 22,
+      "id": "U2",
+      "note": "<p><b>ἀργυρίου ταλάντων ἑκατὸν καὶ ἕως πυροῦ κόρων ἑκατὸν καὶ ἕως οἴνου βάδων ἑκατὸν καὶ ἕως ἐλαίου βάδων ἑκατὸν</b> - Artaxerxes' draft on the treasuries beyond the river, each item capped: up to a hundred talents of silver, a hundred kors of wheat, a hundred baths of wine, a hundred baths of oil. A <i>talent</i> is roughly 25-40 kg, so the silver allowance is 2.6-4 tonnes, about six hundred thousand drachmas - two thousand labour-years at the day-wage standard. The <i>kor</i> is ten ephahs, roughly 190-360 L, so the wheat cap is 19-36 m³ - a few to a couple of dozen tonnes of grain; the <i>bath</i> (βάδων, the transliterated measure) is usually placed near 22-40 L, capping wine and oil at 2,200-4,000 L apiece. The one uncapped item is salt: ἅλας οὗ οὐκ ἔστιν γραφή - 'salt, of which there is no written limit'.</p><p>Why the scale matters: the empire funds the temple in kind, up to numbers written into the letter, and the only good without a ceiling is the cheapest input of all for the offerings. The treasury secretary's arithmetic is visible in the text itself: money and provisions, each with a stated maximum.</p>"
+    },
+    {
+      "c": 8,
+      "v": 26,
+      "id": "U3",
+      "note": "<p><b>ἀργυρίου τάλαντα ἑξακόσια καὶ πεντήκοντα καὶ σκεύη ἀργυρᾶ ἑκατὸν καὶ τάλαντα χρυσίου ἑκατὸν</b> - the freight-list Ezra weighs out 'into their hands' (8:25-26) for the road to Jerusalem: six hundred and fifty talents of silver, a hundred silver vessels, a hundred talents of gold, with twenty gold vessels of the bowl type and polished copper pieces on top (8:27). Six hundred fifty <i>talents</i> of silver is some 17-26 tonnes of metal, about 3.9 million drachmas - eleven thousand labour-years and more - entrusted to twelve chosen priests and weighted against the road risk by weight, not by count.</p><p>Why the scale matters: Ezra refuses a royal escort (8:22) because he has told the king that God safeguards those who seek him, and then carries tonnes of silver and gold unguarded across the desert. The convoy's stated weights make the fasting-at-the-river (8:21) a genuine gamble measured in tonnes.</p>"
+    },
+    {
+      "c": 8,
+      "v": 34,
+      "id": "U4",
+      "note": "<p><b>ἐν ἀριθμῷ καὶ ἐν σταθμῷ τὰ πάντα καὶ ἐγράφη πᾶς ὁ σταθμός</b> - everything delivered on arrival 'in number and by weight', and the total weight written down. The <i>staithmos-word</i> (σταθμός) is the standard balance and weight - payment by weighed bullion, not struck coin; the same phrase names the temple officials who weigh and guard silver at book 12, 22:4. Ancient temple treasuries ran on scales: coins were still new and regional, silver travelled in lumps of known mass.</p><p>Why the scale matters: the book's finance is an audit. Every talent has been weighed out (8:26), sealed, carried, re-weighed and recorded in a ledger (ἐγράφη πᾶς ὁ σταθμός) - a chain of custody ending in writing. The verse's short clause is the administrative proof of the weights the journey measured.</p>"
+    }
+  ]
+}

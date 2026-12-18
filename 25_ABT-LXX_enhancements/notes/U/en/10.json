@@ -1,0 +1,35 @@
+{
+  "book": 10,
+  "notes": [
+    {
+      "c": 12,
+      "v": 30,
+      "id": "U1",
+      "note": "<p><b>ὁ σταθμὸς αὐτοῦ τάλαντον χρυσίου</b> - the crown taken from the king of Rabbah of Ammon is recorded by weight: one talent of gold. The <i>talent</i> was the heaviest common weight standard, roughly 25-40 kg depending on era and system. As a talent of silver it equalled about 6,000 drachmas - near twenty years of a labourer's income - and gold traded far above silver in the ancient world (roughly ten times the weight value, sometimes more), so this gold talent is metal worth several times a working man's lifetime earnings. It is a mass a head cannot comfortably bear; it is worn once, as ceremony, and then David carries off the city's remaining spoils <i>πολλὰ σφόδρα</i>.</p><p>Why the scale matters: the text weighs the trophy before it crowns David (ὁ σταθμός, 'its weight'). The tribute of a whole kingdom is compressed onto one man's brow, and the narrative wants the reader to feel that load as a weight, not a name. The parallel in book 13 (20:2) re-weighs the same crown, this time saying its weight was 'found' and adding a precious stone.</p>"
+    },
+    {
+      "c": 14,
+      "v": 26,
+      "id": "U2",
+      "note": "<p><b>διακοσίους σίκλους ἐν τῷ σίκλῳ τῷ βασιλικῷ</b> - Absalom's hair, cut once a year when its weight made him heavy (κατεβαρύνετο ἐπ᾿ αὐτόν), is weighed at two hundred shekels by the royal standard. A <i>shekel</i> is a weight of about 10-12 g of metal, so the year's growth of hair comes to roughly 2.0-2.4 kg, and the king's own shekel may have run somewhat heavier than the common market weight. A modern head grows a few tens of grams of hair in a year; the figure is a stylized marvel of abundance.</p><p>Why the scale matters: Absalom is the man whose self-display was measured in currency-weights - hair treated like bullion by the king's own standard - and who then weighed out his name in stone (18:18, the pillar set up 'for the memorial of my name'). Nothing in his story is small; the hair-price is the narrative saying so.</p>"
+    },
+    {
+      "c": 18,
+      "v": 12,
+      "id": "U3",
+      "note": "<p><b>χιλίους σίκλους ἀργυρίου</b> - an ordinary soldier swears that even at a thousand shekels of silver laid on him he would not put his hand on the king's son. A thousand <i>shekels</i> is some 10-12 kg of silver - on the coin scale roughly 2,000-2,500 drachmas, eight or more years of a day labourer's income - named by a common warrior as a sum that would not buy one act of disobedience to the king's explicit command.</p><p>Why the scale matters: Joab then does exactly what the price refuses, striking Absalom where he hangs (18:14). The verse installs a bounty-scale - a life worth a thousand shekels of protected silver - and shows money losing to a command. The men at the battle, notice, are paid nothing at all; the only figure attached to the field is a price for hands that did not strike.</p>"
+    },
+    {
+      "c": 21,
+      "v": 16,
+      "id": "U4",
+      "note": "<p><b>ὁ σταθμὸς τοῦ δόρατος αὐτοῦ τριακοσίων σίκλων ὁλκὴ χαλκοῦ</b> - the spear of Ιεσβι (Ishbi-benob) of the remnant of the Raphaites: three hundred shekels of bronze by drag-weight. A <i>shekel</i> is about 10-12 g, so the head-and-shaft fitting weighs roughly 3.0-3.6 kg of metal - several times a normal spearhead (well under a kilo) and half the iron head of Goliath's own shaft at 600 shekels (book 9, 17:7). The same chapter names Elhanan's opponent, Γολιαθ τὸν Γεθθαῖον, with a spearshaft like a weaver's beam at 21:19.</p><p>Why the scale matters: book 9 already scaled the Philistine champion in shekel-weights of mail and iron; here the next generation is measured by the same arithmetic. David, now weighed down by age, is nearly killed by a man armed with that 3-plus-kilogram weapon (21:15-17), and the servants have to make Israel swear he will not ride out to battle again. Numbers of shekels tell who this war is still fought against.</p>"
+    },
+    {
+      "c": 24,
+      "v": 24,
+      "id": "U5",
+      "note": "<p><b>ἐν ἀργυρίῳ σίκλων πεντήκοντα</b> - the threshing floor and its oxen bought for fifty shekels of silver. Fifty <i>shekels</i> is roughly 0.5-0.6 kg of silver; on the coin scale about 125-150 drachmas, or some four to five months of a day labourer's income for a working site with its cattle.</p><p>Why the scale matters: Araunah offers floor, oxen and wood free, but David's rule is that an offering that costs the giver nothing is no offering (ἀνοίσω τῷ Κυρίῳ ὁλοκαύτωμα δωρεάν - 'I will not open a burnt offering to the Lord gratis'). The plague ends on purchased ground at a market rate - the site of the future altar priced, paid, and thereby the nation's, not a king's by seizure. The chronicle's parallel (book 13, 21:25) records a different metal for the same purchase, shekels of gold.</p>"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "book": 88,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none — Tobit stands outside the Hebrew canon/MT; its Aramaic and Hebrew Vorlage survives only on Qumran fragments (4QTob a–d in Aramaic, 4QTob e–f in Hebrew, roughly a quarter of the book), and those fragments align more closely with the longer Greek recension than with this edition’s short one. LXX main: the short recension (Hanhart’s GI = codices Vaticanus and Alexandrinus, the edition’s “Tobit BA”): “Βίβλος λόγων Τωβιτ τοῦ Τωβιηλ τοῦ Ανανιηλ τοῦ Αδουηλ τοῦ Γαβαηλ ἐκ τοῦ σπέρματος Ασιηλ ἐκ τῆς φυλῆς Νεφθαλιμ”. The edition’s alternate stream carries the long recension (Codex Sinaiticus-type, GII), whose genealogy runs two names further back: “Βίβλος λόγων Τωβιθ τοῦ Τωβιηλ τοῦ Ανανιηλ τοῦ Αδουηλ τοῦ Γαβαηλ τοῦ Ραφαηλ τοῦ Ραγουηλ ἐκ τοῦ σπέρματος Ασιηλ ἐκ φυλῆς Νεφθαλιμ”. The two Greek forms differ markedly — the long recension runs about a third longer in full wording — most famously in the closing psalm (see the note at 13:8), so verse-level comparison happens between the Greek streams, not against an MT verse.</p>"
+  },
+  {
+   "c": 13,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: none at verse level — the Qumran fragments do not preserve this stretch of the psalm, so the two Greek recensions are the only witnesses. LXX main (short recension, GI) has here the first-person confession: “Ἐγὼ ἐν τῇ γῇ τῆς αἰχμαλωσίας μου ἐξομολογοῦμαι αὐτῷ καὶ δεικνύω τὴν ἰσχὺν καὶ …”. The alternate stream (long recension, Sinaiticus GII) has no counterpart: its psalm numbers nothing between “καὶ ὑψώσατε τὸν βασιλέα τῶν αἰώνων” (its v 7) and “Καὶ πάλιν ἡ σκηνή σου οἰκοδομηθήσεταί σοι μετὰ χαρᾶς” (its v 11). What it gains instead are the closing visions of its vv 16–18 — “αἱ θύραι Ιερουσαλημ σαπφείρῳ καὶ σμαράγδῳ οἰκοδομηθήσονται” — the sapphire-and-emerald gates of Jerusalem (with gold towers) that the short recension reports only far more briefly (“Ἔθνη πολλὰ μακρόθεν ἥξει …”). The short recension’s captive-speaker confession is thus the recension difference itself, not an MT divergence.</p>"
+  }
+ ]
+}

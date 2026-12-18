@@ -1,0 +1,7 @@
+The English was written from the Greek sentence. The short glosses were a hint, and they were set aside whenever they would mis-say that sentence.
+
+`12-Marvel.Bible/06-gloss.csv` is the same kind of gloss as the lexicon row that was actually looked up (`Lexicon_MyBilbe.csv`, last field, by the word’s id). One line of `06-gloss.csv` is that short gloss laid beside one Greek token. The translation did not walk that file and paste its English. A gloss there is often two or three senses at once, or one sense that the sentence does not mean.
+
+Genesis 1:1 is the ordinary case. The glosses read “origin; beginning,” “do; make,” and “sky; heaven.” The verse is “In the beginning God made the sky and the earth.” One sense was chosen because the sentence and the project’s glossary required it, not because the gloss string was copied.
+
+The sharper cases are where the gloss is simply the wrong meaning. The notes record those so the disagreement stays visible: a form glossed “bind” when the sentence is beseeching; “weight” when the sentence is the citadel of Susa; “crag” when the sentence is frost; “skiff” when the sentence is a trough; “lentil” when the word, with the oil, is the flask; “have dominion” when the verb is making a breach strong. In each of those, the English follows the sentence. The gloss is named in the note and is not the translation.

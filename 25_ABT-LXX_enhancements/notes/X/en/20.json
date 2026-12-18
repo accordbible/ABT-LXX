@@ -1,0 +1,71 @@
+{
+ "book": 20,
+ "notes": [
+  {
+   "c": 3,
+   "v": 4,
+   "id": "X1",
+   "note": "<p>Echoed in 2 Cor 8:21, 'we aim at what is honorable, not only in the Lord's sight but also in the sight of man' (προνοοῦμεν γὰρ καλὰ... ἐνώπιον Κυρίου... καὶ ἐνώπιον ἀνθρώπων) — essentially this verse's phrasing; similar wording appears in Rom 12:17 ('taking thought for what is noble').</p>"
+  },
+  {
+   "c": 3,
+   "v": 7,
+   "id": "X1",
+   "note": "<p>Alluded to in Rom 12:16b, 'do not be wise in your own estimation' (μὴ γίνεσθε φρόνιμοι παρ᾽ ἑαυτοῖς), which reproduces the LXX phrase μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ in plural form. Paul pairs it with the humility call of Prov 3:34, quoted in Jas 4:6 and 1 Pet 5:5.</p>"
+  },
+  {
+   "c": 3,
+   "v": 11,
+   "id": "X1",
+   "note": "<p>Quoted in Heb 12:5, which adds 'my son' (Υἱέ μου) and otherwise reproduces the LXX wording exactly: 'do not be slight of the discipline of the Lord' (μὴ ὀλιγώρει παιδείας... μηδὲ ἐκλύου... ἐλεγχόμενος). The quotation opens the epistle's treatment of hardship as fatherly discipline.</p>"
+  },
+  {
+   "c": 3,
+   "v": 12,
+   "id": "X1",
+   "note": "<p>Quoted in Heb 12:6 verbatim from the LXX: 'for whom the Lord loves he disciplines, and scourges every son he receives' (μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται). The NT follows this LXX rendering, which is stronger than the Hebrew statement 'as a father the son in whom he delights'.</p>"
+  },
+  {
+   "c": 3,
+   "v": 34,
+   "id": "X1",
+   "note": "<p>Quoted verbatim in Jas 4:6 and 1 Pet 5:5 — 'God opposes the proud but gives grace to the humble' — with ὁ θεός (God) substituted for the LXX's κύριος. Both writers use this proverb's word against the ὑπερήφανοι (haughty) to call believers to humility.</p>"
+  },
+  {
+   "c": 10,
+   "v": 12,
+   "id": "X1",
+   "note": "<p>Alluded to in 1 Pet 4:8, 'love covers a multitude of sins' (ἀγάπη καλύπτει πλῆθος ἁμαρτιῶν), and similarly in Jas 5:20. Both follow the Hebrew sense that love covers all offenses; this LXX text instead reads that friendship (φιλία) covers all those who do not stir up quarrels.</p>"
+  },
+  {
+   "c": 11,
+   "v": 31,
+   "id": "X1",
+   "note": "<p>Quoted almost verbatim in 1 Pet 4:18: 'if the righteous is scarcely saved, where will the ungodly and sinner appear?' (εἰ ὁ δίκαιος μόλις σῴζεται...). Peter reproduces this LXX rhetorical question, which reshapes the Hebrew statement that the righteous is repaid on earth.</p>"
+  },
+  {
+   "c": 24,
+   "v": 12,
+   "id": "X1",
+   "note": "<p>Echoed in Rom 2:6, where God 'will render to each according to his works' (ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ), stating a principle of judgment this verse also expresses — God knows all things and repays each one; similar wording appears in Rev 2:23.</p>"
+  },
+  {
+   "c": 32,
+   "v": 21,
+   "id": "X1",
+   "note": "<p>Quoted in Rom 12:20: 'if your enemy is hungry, feed him; if he is thirsty, give him drink'. Paul's citation adjusts one word of diction — ψώμιζε ('give food to') — where this LXX text reads τρέφε; the following verse's 'burning coals' clause he reproduces exactly.</p>"
+  },
+  {
+   "c": 32,
+   "v": 22,
+   "id": "X1",
+   "note": "<p>Quoted in Rom 12:20 verbatim from the LXX: 'for by doing so you will heap burning coals on his head' (τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ). Paul cites this proverb as scriptural warrant for kindness shown to an enemy.</p>"
+  },
+  {
+   "c": 33,
+   "v": 11,
+   "id": "X1",
+   "note": "<p>Quoted in 2 Pet 2:22: 'a dog returns to its own vomit' (κύων ἐπιστρέψας ἐπὶ τὴν ἑαυτοῦ ἄκυρον), paired there with the washed sow. Peter applies it to apostates who return to their corruption; a closely matching Greek form of this proverb stands here (ἐπὶ τὸν ἑαυτοῦ ἔμετον).</p>"
+  }
+ ]
+}

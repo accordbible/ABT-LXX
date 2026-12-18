@@ -1,0 +1,65 @@
+{
+  "book": 24,
+  "notes": [
+    {
+      "c": 2,
+      "v": 2,
+      "id": "X1",
+      "note": "<p>Rev 2:4, charging the Ephesian church with abandoning 'the love you had at first' (τὴν ἀγάπην σου τὴν πρώτην), is a widely noted echo of this verse, where the LORD remembers 'the kindness of your youth' and 'the love of your bridal devotion' (ἀγάπης τελειώσεώς σου). The NT echoes the LXX's ἀγάπη wording rather than the Hebrew (MT 2:2).</p>"
+    },
+    {
+      "c": 6,
+      "v": 10,
+      "id": "X1",
+      "note": "<p>Acts 7:51 voices Stephen's charge to his hearers in this language: 'uncircumcised in heart and ears (ἀπερίτμητοι... τοῖς ὠσίν)'. The LXX says here that Israel's ears are 'uncircumcised (ἀπερίτμητα) and cannot hear' — a verbal echo, reinforced by parallel Deuteronomy and Leviticus formulas; the NT retains the LXX's distinctive term.</p>"
+    },
+    {
+      "c": 7,
+      "v": 11,
+      "id": "X1",
+      "note": "<p>Matt 21:13, Mark 11:17 and Luke 19:46 quote this verse in the temple cleansing, joining Isaiah 56:7 with 'you make it a σπήλαιον λῃστῶν (den of robbers)'. The NT follows the LXX wording, where the house called by God's name becomes a robbers' cave; the Hebrew reads 'cave of murderers' (MT 7:11).</p>"
+    },
+    {
+      "c": 9,
+      "v": 23,
+      "id": "X1",
+      "note": "<p>1 Cor 1:31 and 2 Cor 10:17 quote 'the one who boasts, let him boast in the Lord' (ὁ καυχώμενος ἐν κυρίῳ καυχάσθω) from this verse — 'in this, let the one boasting boast to understand and know that I am the LORD'. In this edition the saying spans 9:22-23 (MT 9:23-24); the NT adapts the LXX wording.</p>"
+    },
+    {
+      "c": 17,
+      "v": 10,
+      "id": "X1",
+      "note": "<p>Rev 2:23 names the risen Christ 'the one who searches hearts and minds' (ὁ ἐραυνῶν νεφροὺς καὶ καρδίας), a verbal echo of this judgment formula — 'I the Lord search (ἐτάζων) hearts and test kidneys', akin to Psalm 7:9 LXX. The NT recasts the LORD's self-description as a title of Jesus.</p>"
+    },
+    {
+      "c": 38,
+      "v": 15,
+      "id": "X1",
+      "note": "<p>Matt 2:18 quotes this verse — 'a voice was heard in Ramah, weeping and much mourning, Rachel weeping for her children and refusing to be comforted' — after Herod's slaughter at Bethlehem, introduced as 'what was spoken by Jeremiah'. The NT quotes the LXX with small adaptations. In this edition's arrangement Greek Jer 38:15 corresponds to MT 31:15.</p>"
+    },
+    {
+      "c": 38,
+      "v": 31,
+      "id": "X1",
+      "note": "<p>Heb 8:8 quotes the opening of this promise — 'behold, the days are coming, says the Lord, and I will conclude a new covenant (διαθήκην καινήν) with the house of Israel' — following the Greek closely. The promise also underlies Luke 22:20 and 1 Cor 11:25, 'this cup is the new covenant in my blood'. Here it numbers as Jer 38:31 (MT 31:31).</p>"
+    },
+    {
+      "c": 38,
+      "v": 32,
+      "id": "X1",
+      "note": "<p>Heb 8:9 quotes this verse ('a day when I took them by the hand to lead them out of Egypt... they did not continue in my covenant') introducing the new covenant. The NT follows the LXX reading, where God disregarded the people (ἠμέλησα αὐτῶν); the Hebrew reads 'though I was their lord' (MT 31:32).</p>"
+    },
+    {
+      "c": 38,
+      "v": 33,
+      "id": "X1",
+      "note": "<p>Heb 8:10 quotes this verse almost exactly — 'I will put my laws into their minds and write them on their hearts; I will be their God and they shall be my people' — the NT following the LXX reading on which the covenant is written on hearts (ἐπὶ καρδίας). Heb 10:16 recombines the same lines. The Hebrew is MT 31:33.</p>"
+    },
+    {
+      "c": 38,
+      "v": 34,
+      "id": "X1",
+      "note": "<p>Heb 8:11-12 quotes this verse: 'none shall teach his neighbor, saying, Know the Lord... for I will be merciful toward their iniquities'. Where the Hebrew reads 'I will forgive their iniquity' (MT 31:34), the LXX says 'I will be propitious toward their unrighteousnesses' (ἵλεως ἔσομαι), and the NT follows the LXX rendering. Heb 10:17 cites the same line.</p>"
+    }
+  ]
+}

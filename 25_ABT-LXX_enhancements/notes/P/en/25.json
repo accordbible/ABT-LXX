@@ -1,0 +1,23 @@
+{
+  "book": 25,
+  "notes": [
+    {
+      "c": 1,
+      "v": 2,
+      "id": "P1",
+      "note": "<p>The widow-city weeps here — <b>κλαίουσα ἔκλαυσεν ἐν νυκτί, καὶ τὰ δάκρυα αὐτῆς ἐπὶ τῶν σιαγόνων αὐτῆς</b> — at the head of the first alphabetic dirge. Jerome, in the preface and body of his <i>Commentarius in Lamentationes</i> (Threni), presents the book as the funeral song over Jerusalem, written — so he takes the headings of 1:1 and elsewhere — by Jeremiah after the fall, and his commentary is structured around the alphabetic acrostic the LXX text preserves in its initial letters: each dirge marches through the alphabet, a device he notes as appropriate to a book of ordered grief, grief that measures itself. The LXX's opening question of 1:1, <i>πῶς ἐκάθισεν μόνη ἡ πόλις ἡ πεπληθυμμένη λαῶν</i>, 'how does she sit solitary that was full of people', gave the commentators their formula for the whole book: the fall is uttered in the interrogative, grief asking how it happened.</p>"
+    },
+    {
+      "c": 1,
+      "v": 12,
+      "id": "P2",
+      "note": "<p><b>πρὸς ὑμᾶς πάντες οἱ παραπορευόμενοι ὁδόν, ἐπιστρέψατε καὶ ἴδετε εἰ ἔστιν ἄλγος κατὰ τὸ ἄλγος μου ὃ ἐγενήθη· φθεγξάμενος ἐν ἐμοὶ, ἐταπείνωσέν με κύριος ἐν ἡμέρᾳ ὀργῆς θυμοῦ αὐτοῦ</b>. Origen preached a ten-homily series on Lamentations, preserved in Jerome's Latin translation; in it he treats the city left desolate of her inhabitants as the soul deserted of God, the widow-state being for him the condition of a soul stripped of the word's company, and he works through the book's complaints as the grammar of true repentance — grief measured, owned, and directed back to the Lord himself. Jerome's <i>Commentarius in Lamentationes</i>, commenting this verse of the passers-by called to look, reads the spectacle of the punished city as the standing warning of providence: what the passer-by sees is the wages of neglected amendment.</p>"
+    },
+    {
+      "c": 5,
+      "v": 21,
+      "id": "P3",
+      "note": "<p>The LXX reads <b>ἐπίστρεψον ἡμᾶς, κύριε, πρὸς σέ, καὶ ἐπιστραφησόμεθα· καὶ ἀνακαίνισον ἡμέρας ἡμῶν καθὼς ἔμπροσθεν</b>. Jerome's <i>Commentarius in Lamentationes</i> closes on this plea, and reads in it the double conversion of repentance: the turning belongs to God as gift and to the penitent as response — 'turn us to you and we shall be turned' — which is why the book can end in prayer rather than in despair. The <i>ἀνακαίνισον</i>, the renewal of former days, he takes not as a prayer for a restoration of the old polity but for a renewal of the heart toward the earlier and better state of God's favour — the direction in which Greek and Latin penitential use kept this plea alive after him.</p>"
+    }
+  ]
+}

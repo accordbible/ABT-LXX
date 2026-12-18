@@ -1,0 +1,47 @@
+{
+  "book": 26,
+  "notes": [
+    {
+      "c": 40,
+      "v": 5,
+      "id": "U1",
+      "note": "<p><b>κάλαμος τὸ μέτρον πηχῶν ἓξ ἐν πήχει καὶ παλαιστῆς</b> - a reed-rod as the measure, six cubits, reckoned by the cubit-and-a-palm. This is the temple's own long cubit: a <i>cubit</i> of roughly 44-52 cm stretched by a <i>palastés</i> (palm-width, about 8-9 cm), so roughly 0.52-0.61 m; the surveyor's reed is therefore some 3.1-3.7 m long. The same stretched cubit governs the altar measures in 43:13 (<b>ἐν πήχει τοῦ πήχεος καὶ παλαιστῆς</b>), and 40:3 introduces the man's toolkit - a builder's line (<b>σπαρτίον οἰκοδόμων</b>) and a measuring rod (<b>κάλαμος μέτρου</b>).</p><p>Why the scale matters: the future temple is drawn by a surveyor working with one single calibrated rod, every court, gate and threshold measured with the same six-cubit stick. The stretched cubit says the vision's architecture is not aspirational but buildable - a real site laid out with a real instrument.</p>"
+    },
+    {
+      "c": 45,
+      "v": 2,
+      "id": "U2",
+      "note": "<p><b>πεντακόσιοι ἐπὶ πεντακοσίους τετράγωνον κυκλόθεν καὶ πήχεις πεντήκοντα διάστημα αὐτῷ κυκλόθεν</b> - five hundred by five hundred cubits, square all round, with a fifty-cubit strip around it. At a cubit of roughly 44-52 cm, the square is about 220-260 m on a side - roughly 5-7 hectares (some 12-17 acres) - and the reserved strip is about 22-26 m wide, a buffer band between the sanctuary and everyone else.</p><p>Why the scale matters: the vision gives the holy district the footprint of a good-sized farm estate, and sets an empty ring of land as part of the architecture. Holiness is zoned here in hectares and in cubit-widths of separation, not only in ritual terms.</p>"
+    },
+    {
+      "c": 45,
+      "v": 10,
+      "id": "U3",
+      "note": "<p><b>Ζυγὸς δίκαιος καὶ μέτρον δίκαιον καὶ χοῖνιξ δικαία ἔστω ὑμῖν</b> - let there be for you a just balance, a just measure and a just <i>choenix</i>. The <i>choenix</i> is a dry quart, about 1-1.1 L of grain - by common practice the daily ration of one person; the bigger dry <i>measure</i> of this chapter (the ephah-scale <b>μέτρον</b> of 45:11) ran roughly 19-25 L. An undersized choenix did not cheat a merchant of profit, it took a bit of somebody's day-bread.</p><p>Why the scale matters: the prince's court is told to fix its scales and measures as an act of justice, with the smallest unit named first - the quart that decided whether a poor household got its daily loaf. The law about balance-stones (45:10-11, with the kor and its tenths in 45:13) puts commercial metrology at the centre of the restored polity.</p>"
+    },
+    {
+      "c": 45,
+      "v": 12,
+      "id": "U4",
+      "note": "<p><b>Καὶ τὸ στάθμιον εἴκοσι ὀβολοί οἱ πέντε σίκλοι πέντε καὶ οἱ δέκα σίκλοι δέκα καὶ πεντήκοντα σίκλοι ἡ μνᾶ ἔσται ὑμῖν</b> - the weight-stone shall be twenty <i>obols</i>; five <i>shekels</i> shall be five, and ten shekels ten; and fifty shekels shall be the <i>mina</i>. The <i>obol</i> is the smallest coin of reckoning, about a sixth of a drachma - a couple of hours of a day labourer's wage. So the <i>shekel</i> (about 10-12 g of silver) stands for roughly two day-wages, and the <i>mina</i>, fifty shekels or some 0.5-0.6 kg of silver, is on the order of a hundred day-wages - roughly a third of a year's earnings. The Greek fixes a simpler ladder than the Hebrew text's twenty, twenty-five and fifteen - a mina built of tens and fives.</p><p>Why the scale matters: the vision issues a national standard of weights for the sanctuary's payments and offerings - the same shekel that 45:14's oil and 45:13's grain were to be taxed against. Honest money here is defined downward to the obol.</p>"
+    },
+    {
+      "c": 45,
+      "v": 13,
+      "id": "U5",
+      "note": "<p><b>ἕκτον τοῦ μέτρου ἀπὸ τοῦ γομορ τοῦ πυροῦ καὶ τὸ ἕκτον τοῦ οιφι ἀπὸ τοῦ κόρου τῶν κριθῶν</b> - a sixth part of the measure from the kor-measure of wheat, and a sixth of the ephah from the kor of barley. The <i>kor</i> is the large dry measure, ten ephahs, of roughly 200-260 L - cartload scale; a sixth of it is some 35-45 L of grain, several weeks of meal for a household. (The Hebrew text reads a tenth part; the Greek says a sixth - the versions differ on the levy's rate.)</p><p>Why the scale matters: the offering due from the prince's people is set as an exact fraction of a named unit, not as a vague tribute. The chapter insists the tax be worked out by measure - the kor measured out and the sixth part poured off - so nobody's generosity or stinginess sets the rate.</p>"
+    },
+    {
+      "c": 45,
+      "v": 14,
+      "id": "U6",
+      "note": "<p><b>τὸ πρόσταγμα τοῦ ἐλαίου κοτύλην ἐλαίου ἀπὸ δέκα κοτυλῶν ὅτι αἱ δέκα κοτύλαι εἰσὶν γομορ</b> - for the oil, the rule is a <i>kotylē</i> of oil from ten kotylai, since ten kotylai make up the kor-measure. The <i>kotylē</i> is a table-and-cup measure, about 0.25-0.3 L - roughly a drinking cup of oil per tribute unit. The Greek's equation of ten kotylai with the big kor/homer measure is garbled in this verse (in the Hebrew tradition the bath, a liquid measure of about 20-22 L, is a tenth of the homer); standards varied, so read the kotylē here as the small unit in which the oil tax was literally counted out, cup by cup.</p><p>Why the scale matters: the same tax schedule prices grain in the kor (45:13) but counts oil out in cups. The vision knows that oil was costlier per litre than wheat, and its tithe is collected at the scale at which oil is actually used - a cup from the storeroom, not a jar.</p>"
+    },
+    {
+      "c": 47,
+      "v": 3,
+      "id": "U7",
+      "note": "<p><b>Καὶ μέτρον ἐν τῇ χειρὶ αὐτοῦ καὶ διεμέτρησεν χιλίους ἐν τῷ μέτρῳ καὶ διῆλθεν ἐν τῷ ὕδατι</b> - the man with the measure in his hand measured a thousand in the measure and went through the water - a thousand cubits, the unit he carried from 40:5. A thousand cubits at roughly 44-52 cm each is about 0.44-0.52 km; he walks and measures the stage three times over (47:3-5), and each half-kilometre the river rises - from water that only touches the legs (<b>ἕως τῶν μηρῶν</b> and <b>ἕως ὀσφύος</b> at 47:4) to water that cannot be waded (47:5).</p><p>Why the scale matters: the vision dates the healing of the salt-water world in measured kilometres, not in days or degrees. Every thousand-cubit stretch is walkable - the reader can pace it - and the depth rises only as far as the measuring goes, a world made livable one survey-stretch at a time.</p>"
+    }
+  ]
+}

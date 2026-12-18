@@ -1,0 +1,23 @@
+{
+ "book": 87,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none directly — Sirach was never in the Jewish canon, but roughly two-thirds of its Hebrew original does survive: recovered from the Cairo Genizah (mss A and B, published from 1899), from a small Qumran fragment (2QSir), and from the Masada scroll, which preserves chs 39:27–44:17. LXX main: “Πᾶσα σοφία παρὰ κυρίου καὶ μετ᾿ αὐτοῦ ἐστιν εἰς τὸν αἰῶνα”. Where the Hebrew survives it usually agrees in sense with the Greek, but order and length differ in places — the grandson’s own prologue says he rendered his grandfather’s Hebrew into Greek in Egypt under King Euergetes — and whole sections of the Greek book still have no recovered Hebrew (see the notes at 36:1 and 51:13 for the instructive cases).</p>"
+  },
+  {
+   "c": 36,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: the Hebrew of this petition prayer survives in Cairo Genizah ms B, but the scroll’s arrangement there differs from the Greek: the Hebrew units covering the material of Greek chs 33–36 stand displaced relative to the Greek sequence, and how much of the disorder belongs to the scroll’s condition and how much to the translator’s reordering is a famous open question. LXX main: “Ἐλέησον ἡμᾶς δέσποτα ὁ Θεὸς πάντων καὶ ἐπίβλεψον καὶ ἐπίβαλε τὸν φόβον σου ἐπὶ πάντα τὰ ἔθνη”. The verse-level Hebrew parallel is therefore not word-for-word comparable at this anchor; the meaningful difference is the order of the material between the Hebrew scrolls and the Greek book — the “Prayer of ben Sira” that asks God to cast his fear upon all the nations reaches the reader at a different point in each tradition.</p>"
+  },
+  {
+   "c": 51,
+   "v": 13,
+   "id": "D1",
+   "note": "<p>MT: the first-person autobiographical acrostic of 51:13–30 is one of Sirach’s best-attested Hebrew passages because it circulated on its own: it is preserved in Hebrew in Cairo Genizah ms B and, independently, at the end of the great Qumran Psalms scroll (11QPs-a), as an alphabetical poem in Hebrew. LXX main: “Ἔτι ὢν νεώτερος πρὶν ἢ πλανηθῆναί με ἐζήτησα σοφίαν προφανῶς ἐν προσευχῇ μου” — “while I was still young, before I wandered, I sought wisdom openly in my prayer”. The Hebrew acrostic and the Greek run line for line in content, but the poem’s separate Hebrew circulation shows it travelled in a form the Greek book only later absorbs, so the Greek chapter ordering here has no MT counterpart sequence to compare against — order, not wording, is the difference.</p>"
+  }
+ ]
+}

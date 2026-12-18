@@ -1,0 +1,41 @@
+{
+ "book": 4,
+ "notes": [
+  {
+   "c": 24,
+   "v": 7,
+   "id": "V1",
+   "note": "<p>The Hebrew oracle closes with <b>Agag</b>, the Amalekite king: the Israelite king is to be “higher than <b>Agag</b> his king” (וְיָרֹם מֵאֲגַג מַלְכֹּו). The Greek text transmitted by Rahlfs instead reads: “καὶ ὑψωθήσεται ἢ Γωγ βασιλεία αὐτοῦ καὶ αὐξηθήσεται ἡ βασιλεία αὐτοῦ” — and the exalted royal name is <b>Gog</b>, not Agag.</p><p>Wevers (<i>Notes on the Greek Text of Numbers</i>, ad loc.) discusses whether the translator’s Hebrew read something like מִגּוֹג (“from Gog”) in place of מֵאֲגַג, or whether Agag was assimilated within the Greek tradition to the far better-known eschatological figure — the <b>Gog</b> of Ezekiel 38–39, “of the land of Magog.” The reading ties Balaam’s oracle to the Gog tradition, the route by which “Gog and Magog” finally reaches Revelation 20:8. At the same time MT’s <b>Agag</b> received its own eschatological rereading in Jewish tradition (Agag as the Amalekite ancestor of the nations’ last-day enemy, cf. 24:20), so Agag and Gog represent two ancient interpretive currents meeting at this verse, rather than a mere scribal slip. No Hebrew manuscript preserves a “Gog” spelling, but the Greek witness keeps an ancient alternative text-form of the oracle in circulation.</p>"
+  },
+  {
+   "c": 13,
+   "v": 23,
+   "id": "V1",
+   "note": "<p>In MT the scouts simply arrive and cut fruit: “they came as far as the Valley of Eshkol (עַד נַחַל אֶשְׁכֹּל) and cut from there a branch (זְמֹורָה) with one cluster of grapes” — no one says the place was examined. The Greek adds a whole clause: “καὶ ἤλθοσαν ἕως Φάραγγος βότρυος καὶ κατεσκέψαντο αὐτήν” — “and they came up to the Valley of the Cluster <b>and searched it out</b>”; and the cluster is “ἕνα ἐπ᾿ αὐτοῦ” (“one cluster <i>on it</i>”), which uses up the “on it” the shorter Hebrew leaves dangling.</p><p>4QNum^b (4Q27, the largest Qumran copy of Numbers, DJD XII) supports the longer text: its editor N. Jastram reconstructs the surviving line-length as “ויבאו עד נחל אשכול וירגלו אותה” — “they came to the valley of Eshkol <b>and spied it out</b>” — and restores a “בה” (“on it”) after “one cluster of grapes.” That is exactly what the Greek renders. Jastram himself classifies the plus as a secondary, harmonizing expansion (cf. Deut 1:24 “וירגלו אתה”), while M. Rösel takes the double attestation of the scroll and the Old Greek as prima facie evidence for an older Hebrew text from which the phrase “and they spied it out” was subsequently lost in the MT/SP line. The reconstruction is an editor’s rather than a fully preserved reading, so the case is debated — but the datum stands: the Greek clause here is grounded in a real Hebrew variant, not in free paraphrase.</p>"
+  },
+  {
+   "c": 22,
+   "v": 11,
+   "id": "V1",
+   "note": "<p>Balak’s message in MT is abrupt: “הִנֵּה הָעָם הַיֹּצֵא מִמִּצְרַיִם וַיְכַס אֶת עֵין הָאָרֶץ” — “Behold, the people that has come out of Egypt has covered the eye of the land” — and then “עַתָּה לְכָה קָבָה לִּי אֹתֹו אוּלַי אוּכַל לְהִלָּחֶם בֹּו וְגֵרַשְׁתִּיו” (“now come, curse them for me; perhaps I shall be able to fight against them and drive them out”), with nothing said about why they must be cursed. The Greek reads “ἰδοὺ λαὸς ἐξελήλυθεν ἐξ Αἰγύπτου, καὶ ἰδοὺ κεκάλυφεν τὴν ὄψιν τῆς γῆς, <b>καὶ οὗτος ἐγκάθηται ἐχόμενός μου</b>; καὶ νῦν δεῦρο ἄρασαί μοι αὐτόν, εἰ ἄρα δυνήσομαι πατάξαι αὐτὸν <b>καὶ ἐκβαλῶ αὐτὸν ἀπὸ τῆς γῆς</b>” — it inserts two sentences: “<b>and it sits down facing me</b>” and “<b>and I will drive it out of the land</b>.”</p><p>Both pluses are attested in Hebrew by 4QNum^b (4Q27; Jastram, DJD XII): the scroll, as the editor reconstructs the line, reads mid-verse “…ויכס את עין הארץ והוא יושב] ממולי” (“…and it is sitting opposite me”) and ends “…וגרשתיהו מן הארץ” (“and I will drive them out of the land”). The Greek’s extra sentences therefore reproduce a fuller Hebrew Balaam story that a Qumran manuscript actually carried. The same scroll, the LXX and SP also begin the verse with the simple “a people has come out” (הנה עם יצא), where MT has the harder definite “the people that has come out” (הנה העם היצא) — a reading Jastram explains as a secondary development in the proto-Masoretic line. Jastram and Tov judge the shared pluses late harmonizing accretions; Robker takes the attestation in a pre-Samaritan scroll as proof of the older text. Either way the Old Greek’s wording rests on a Hebrew text-form with genuine manuscript witnesses, not on a translator’s padding.</p>"
+  },
+  {
+   "c": 25,
+   "v": 16,
+   "id": "V1",
+   "note": "<p>MT introduces the closing command with no instruction about whom Moses is to address: “וַיְדַבֵּר יְהוָה אֶל מֹשֶׁה לֵּאמֹר” (“And the LORD spoke to Moses, saying”) — only the next verse reveals that the Israelites are meant. The Greek reads: “καὶ ἐλάλησεν κύριος πρὸς Μωυσῆν λέγων <b>λάλησον τοῖς υἱοῖς Ισραηλ λέγων</b>” — “and the LORD spoke to Moses, saying, <b>speak to the Israelites, saying</b>.”</p><p>4QNum^b (4Q27, frg. 33a) carries the same fuller wording in Hebrew: “…לאמור דבר לבני ישראל לאמור” — “…saying, <b>speak to the children of Israel</b>, saying” — the middle words restored by the editor from the length of the shrunken line. The verse introduces the divine command of vengeance on Midian, so the difference matters: in the longer form the command is explicitly addressed to Israel. Jastram and Tov classify it as a secondary harmonizing plus (the double “saying”-formula לֵּאמֹר could equally have triggered a haplography behind the shorter MT); but the attestation shows that a Hebrew scribal transmission actually carried the “speak to the Israelites” wording — the Old Greek is translating it, not inventing it.</p>"
+  },
+  {
+   "c": 26,
+   "v": 37,
+   "id": "V1",
+   "note": "<p>(Greek numbering; the parallel list-verse in MT is 26:33.) MT introduces the daughters of Zelophehad laconically: “שֵׁם בְּנֹות צְלָפְחָד” — literally “and the <i>name</i> (singular) of the daughters of Zelophehad.” The Greek reads: “καὶ ταῦτα τὰ ὀνόματα τῶν θυγατέρων Σαλπααδ” — “and <b>these are the names</b> of the daughters of Zelophehad.”</p><p>Here Greek and Qumran agree on the Hebrew wording: 4QNum^b (4Q27) reads “ואלה שמות בנות צלופחד” — “and these are the names of the daughters of Zelophehad” (the scroll spells the daughter-name form צלופחד with a samekh and the father’s name חופר with a waw, name-forms the Greek tradition then renders in its own way). Jastram classifies “ואלה שמות” as a secondary harmonizing expansion of MT’s grammatically difficult singular, modelled on the list-formula of 27:1 or Josh 17:3; Rösel weighs the joint attestation of the scroll and the Old Greek as at least prima facie evidence for the older text. This small list-sentence thus shows, in miniature, how the Qumran scroll and the Greek stand together against the proto-Masoretic wording.</p>"
+  },
+  {
+   "c": 36,
+   "v": 1,
+   "id": "V1",
+   "note": "<p>MT: the heirs’ case is brought, “and they spoke before Moses and before the princes, the heads of the fathers’ houses of the Israelites” (לִפְנֵי מֹשֶׁה וְלִפְנֵי הַנְּשִׂאִים רָאשֵׁי אָבֹות לִבְנֵי יִשְׂרָאֵל) — <b>Eleazar the priest is absent</b>. The Greek reads: “καὶ ἐλάλησαν ἔναντι Μωυσῆ καὶ ἔναντι Ελεαζαρ τοῦ ἱερέως” — “and they spoke before Moses <b>and before Eleazar the priest</b> and before the chiefs.”</p><p>4QNum^b (4Q27) preserves the same completion in Hebrew: “וידברו לפני מושה ולפני אל[עזר הכוהן ולפני ה]נשיאים” — “they spoke before Moses, and before El[iezer the priest], and before the princes.” The bracketed letters are restored, but the line length makes the reading secure enough to be counted by Jastram, Tov and Robker among the pluses 4QNum^b shares with the Greek against MT/SP. The legal panel is thereby completed, harmonizing naturally with 27:1–2, where Zelophehad’s daughters bring the first claim before Moses, Eleazar and the princes. Whether one follows Jastram/Tov (a harmonizing plus) or Robker (an older reading preserved by Qumran and the Greek), the point for the reader is the same: the daughters-of-Zelophehad legislation is heard by the same court in the Greek and the Qumran manuscript — a real Hebrew variant behind the Septuagint.</p>"
+  }
+ ]
+}

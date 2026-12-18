@@ -1,0 +1,41 @@
+{
+ "book": 21,
+ "notes": [
+  {
+   "c": 2,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: “and the delights of the sons of men, <i>siddah</i> and <i>siddot</i> (שדה ושדות, a Hebrew word of uncertain meaning).” LXX: “delights of the sons of men: cupbearer (οἰνοχόον) and cupbearers (οἰνοχόας).” The Greek turns the obscure Hebrew into serving personnel — one male and several female wine-waiters — a concrete image with no counterpart in the Hebrew text.</p>"
+  },
+  {
+   "c": 2,
+   "v": 15,
+   "id": "D1",
+   "note": "<p>MT: “Why then was I so excessively wise?” LXX: “Why was I wise at that time? I spoke abundantly in my heart, <b>because the fool speaks from abundance</b> (διότι ἄφρων ἐκ περισσεύματος λαλεῖ).” The Greek adds a motive clause with no counterpart in the Hebrew, recasting Qoheleth’s lament over his own wisdom into a maxim about the fool’s verbosity.</p>"
+  },
+  {
+   "c": 7,
+   "v": 22,
+   "id": "D1",
+   "note": "<p>MT: “Your heart knows many times that you too have cursed others.” LXX: “It will wrong you many times, and will bring down many insults on your heart, <b>so that you too have cursed others</b>” (πονηρεύσεταί σε… κακώσει καρδίαν σου). The Greek reshapes the Hebrew recognition of past cursing into a warning that the heart will plot evil against its owner — a different thought carried by the same words.</p>"
+  },
+  {
+   "c": 7,
+   "v": 23,
+   "id": "D1",
+   "note": "<p>MT: “All this I tested in wisdom; I said, ‘I will be wise’ — <b>and it was far from me</b> (והיא רחוקה ממני).” LXX: “All this I tested in wisdom; I said, ‘I will become wise’” (ἐπείρασα… εἶπα σοφισθήσομαι). The Greek stops the verse there, omitting the admission that wisdom remained beyond Qoheleth’s reach.</p>"
+  },
+  {
+   "c": 8,
+   "v": 10,
+   "id": "D1",
+   "note": "<p>MT: “the wicked came and went from the holy place — <b>and they were forgotten</b> (ישתכחו) in the city where they had done so.” LXX: “<b>they were praised</b> (ἐπῃνέθησαν) in the city because they did so.” The Greek reverses the verdict on the same persons — public praise in place of oblivion; the translator apparently read or construed the Hebrew verb differently.</p>"
+  },
+  {
+   "c": 12,
+   "v": 11,
+   "id": "D1",
+   "note": "<p>MT: “like well-fastened nails are the words of the masters of assemblies (בעלי אסופות), <b>given by one shepherd.</b>” LXX: “…nails planted, which were given from the assemblies (παρὰ τῶν συναγμάτων) by one shepherd, <b>and more than these</b> (καὶ περισσὸν ἐξ αὐτῶν).” The Greek makes the gatherings the source of the words and appends a closing clause with no counterpart in the Hebrew; LXX 12:12 starts afresh with “son, guard…”. Possibly a different Hebrew Vorlage reading.</p>"
+  }
+ ]
+}

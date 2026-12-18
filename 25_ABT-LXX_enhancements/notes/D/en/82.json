@@ -1,0 +1,17 @@
+{
+ "book": 82,
+ "notes": [
+  {
+   "c": 2,
+   "v": 23,
+   "id": "D1",
+   "note": "<p>MT: none — 2 Maccabees was composed in Greek, never Hebrew: by its own account the contents were “Ὑπὸ Ἰάσωνος τοῦ Κυρηναίου δεδηλωμένα διὰ πέντε βιβλίων πειρασόμεθα δι᾿ ἑνὸς συντάγματος ἐπιτεμεῖν” — a one-volume abridgement of Jason of Cyrene’s five Greek books on Judas and his brothers (2:19–26 is the abridger’s own confession), and Jason’s Greek Vorlage is also lost. No Hebrew text exists to compare, and the MT canon has nothing remotely corresponding to this Antiochene-persecution material; the composition fact anchors the book’s textual history — there is no Hebrew Vorlage even in principle, so D-type notes versus MT are impossible for this book.</p>"
+  },
+  {
+   "c": 10,
+   "v": 5,
+   "id": "D2",
+   "note": "<p><i>MT</i>: none — 2 Maccabees is Greek-composed throughout (see the D note at 2:23); but this verse is where the two Greek Maccabees books narrate one event two ways. LXX main: <b>ἐν ᾗ δὲ ἡμέρᾳ ὁ νεὼς ὑπὸ ἀλλοφύλων ἐβεβηλώθη συνέβη κατὰ τὴν αὐτὴν ἡμέραν τὸν καθαρισμὸν γενέσθαι τοῦ ναοῦ τῇ πέμπτῃ καὶ εἰκάδι τοῦ αὐτοῦ μηνός ὅς ἐστιν Χασελευ.</b> (29 tokens), against 1 Maccabees 4:52 (this edition book 81): <b>καὶ ὤρθρισαν τὸ πρωὶ τῇ πέμπτῃ καὶ εἰκάδι τοῦ μηνὸς τοῦ ἐνάτου οὗτος ὁ μὴν Χασελευ τοῦ ὀγδόου καὶ τεσσαρακοστοῦ καὶ ἑκατοστοῦ ἔτους.</b>. The data agree — purification on the 25th of the ninth month, and this edition prints Χασελευ in both books — but the narration opposes: 1 Maccabees writes an administrative record (date first, then the fresh altar, <b>καὶ ἀνήνεγκαν θυσίαν κατὰ τὸν νόμον ἐπὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων τὸ καινόν ὃ ἐποίησαν.</b>, then the rededication with its instrument list, <b>κατὰ τὸν καιρὸν καὶ κατὰ τὴν ἡμέραν ἐν ᾗ ἐβεβήλωσαν αὐτὸ τὰ ἔθνη ἐν ἐκείνῃ ἐνεκαινίσθη ἐν ᾠδαῖς καὶ κιθάραις καὶ κινύραις καὶ κυμβάλοις.</b>), while the abridger of 2 Maccabees builds a chiasm — <b>συνέβη κατὰ τὴν αὐτὴν ἡμέραν</b> — “profaned on the very day … purified on that same day” — and adds the theological frame: <b>καὶ μετ᾿ εὐφροσύνης ἦγον ἡμέρας ὀκτὼ σκηνωμάτων τρόπον</b> — eight days kept after the manner of Tabernacles, in the mountains and caves where, not long before, they had lived like wild beasts.</p><p>Why these Greek forms: 1 Maccabees is at bottom a war memorial in Hebrew-style record prose; 2 Maccabees is a Greek abridger's digest of Jason of Cyrene's five books (his own method statement at 2:19–26, prose), whose technique here is thematic symmetry over archival detail: profanation and purification fall on one day, because the theology of reversal matters more than the ceremony's inventory. Vorlage: none in Hebrew — this is internal Greek cross-text dialogue, the only kind of contrast the book allows by its composition. Reception: both accounts converge on the eight-day festival of Dedication (John 10:22, prose), kept from 25 Kislev; the two narrations were never harmonised and have been read side by side since the Greek corpus was formed. Modern analogy: two papers covering one reopening ceremony — the chronicle (book 81) spends 15 and 24 tokens on inventory and music, the abridger (book 82) spends 29 and 28 tokens on date symmetry and memory of persecution; the divergence is not in facts but in emphasis, and emphasis is exactly what the abridger set out to control.</p>"
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "book": 33,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "wid": 487494,
+   "id": "G1",
+   "note": "<p><b>Μωρασθι</b> (Hebrew מוֹרֶשֶׁת, Moresheth): Micah’s home village in the Judean Shephelah near Gath — hence “Micah the Morashtite.” The name is found once in the LXX, in the heading dated to Jotham, Ahaz and Hezekiah and concerning Samaria and Jerusalem.</p>"
+  },
+  {
+   "c": 1,
+   "v": 6,
+   "wid": 487612,
+   "id": "G1",
+   "note": "<p><b>εἰς χάος</b>, “into chaos,” from <b>χάος</b>, “yawning void” (found twice in the LXX): Samaria’s stones shall be “dashed down into chaos” — a strong Greek cosmological word turned to demolition — its orchard-watch and <i>φυτείαν ἀμπελῶνος</i>, “planting of vineyards,” reduced to rubble, its foundations “revealed.”</p>"
+  },
+  {
+   "c": 1,
+   "v": 10,
+   "wid": 487695,
+   "id": "G1",
+   "note": "<p><b>οἱ ἐν Ακιμ</b>, “those in Akim”: a town-name in the taunt-lament over Judah’s doomed villages; the project’s word-mapping links the Greek line to Hebrew עַפְרָ֔ה, “Aphrah,” from עָפָר “dust.” The name is found once in the LXX.</p>"
+  },
+  {
+   "c": 1,
+   "v": 11,
+   "wid": 487715,
+   "id": "G1",
+   "note": "<p><b>Σεννααν</b>, Hebrew צַֽאֲנָ֔ן, “Zaanan,” a small Judahite town in the wailing-list of the opening chapter: “she who dwells in Σεννααν” is told to sit and <i>κόψασθαι</i>, “lament,” for house and city alike — the name is found once in the LXX, a village mourning by name.</p>"
+  },
+  {
+   "c": 1,
+   "v": 13,
+   "wid": 487739,
+   "id": "G1",
+   "note": "<p><b>ψόφος</b>, “rattle, rumbling noise” (hapax in the LXX): “the <b>ψόφος</b> of chariots and of horsemen (<i>ἱππευόντων</i>),” addressed to Lachis, “beginning of sin for the daughter of Zion” — the westward sound of war frames the oracles; the noun is Greek’s word for noise with no music in it.</p>"
+  },
+  {
+   "c": 1,
+   "v": 16,
+   "wid": 487802,
+   "id": "G1",
+   "note": "<p><b>ἐμπλάτυνον τὴν χηρείαν σου</b>, “widen out your widowhood” — <b>χηρεία</b>, found twice in the LXX — “like the eagle (<i>ὡς ἀετός</i>),” bald as a raptor’s head: “shave and shear (<i>ξύρησαι καὶ κεῖραι</i>) your tender children,” for they are taken captive; grief is imagined spatially, a bald patch made wider.</p>"
+  },
+  {
+   "c": 2,
+   "v": 6,
+   "wid": 487937,
+   "id": "G1",
+   "note": "<p><b>δακρυέτωσαν</b>, from <b>δακρύω</b>, “to shed tears” (found 3 times in the LXX): “do not weep; <i>μὴ κλαίετε δάκρυσιν</i>, ‘let none weep with tears’ over these things, for reproaches will not depart” — the doubled tear-verbs declare mourning already useless where mockery must run its course.</p>"
+  },
+  {
+   "c": 2,
+   "v": 7,
+   "wid": 487949,
+   "id": "G1",
+   "note": "<p><b>πνεῦμα κυρίου</b>: the house of Jacob “provoked to anger (<i>παρώργισεν</i>) the Lord’s spirit — are these his devisings?” <b>πνεῦμα</b> is the LXX’s one word for Hebrew ר֣וּחַ in its whole range, “breath, wind, spirit” (287 occurrences); here that single word carries God’s felt indignation at Israel’s dealings.</p>"
+  },
+  {
+   "c": 2,
+   "v": 8,
+   "wid": 487981,
+   "id": "G1",
+   "note": "<p><b>δορά</b>, “skin, hide” (found twice in the LXX): “his skin they flayed off (<i>ἐξέδειραν</i>), to take away hope — a smashing of war (<i>συντριμμὸν πολέμου</i>)”; the Greek carries an abruptly literal image of flaying, skin taken like spoil, as though the body itself had become the field of plunder.</p>"
+  },
+  {
+   "c": 2,
+   "v": 11,
+   "wid": 488029,
+   "id": "G1",
+   "note": "<p><b>ἐστάλαξέν σοι</b>, from <b>σταλάζω</b>, “to drip, trickle” — of wine oozing from the press (hapax in the LXX): a man is chased by no pursuer, “<i>πνεῦμα</i> stood up a lie” in him, and “drips to you wine and strong drink (<i>μέθυσμα</i>)” — the false teacher’s doctrine is figured as drink dripping steadily into a cup.</p>"
+  },
+  {
+   "c": 3,
+   "v": 6,
+   "wid": 488246,
+   "id": "G1",
+   "note": "<p><b>σκοτία</b>, “darkness” (found 3 times in the LXX): “it shall be night (<i>νὺξ</i>) to you from vision, and <b>σκοτία</b> to you from divination,” the sun setting on the prophets and day growing dark over them — seers who traded in sight have sight withdrawn symmetrically, eye for gift.</p>"
+  },
+  {
+   "c": 3,
+   "v": 8,
+   "wid": 488292,
+   "id": "G1",
+   "note": "<p><b>ἐν πνεύματι κυρίου</b>: Micah stakes his claim — “if I am not filled (<i>ἐμπλήσω</i>) with power in the spirit of the Lord, and of judgment and of might, to declare to Jacob his transgression” — <b>πνεῦμα</b>, standing for Hebrew ר֥וּחַ, names prophetic equipment: not his own strength but the Lord’s energising breath.</p>"
+  },
+  {
+   "c": 4,
+   "v": 3,
+   "wid": 488471,
+   "id": "G1",
+   "note": "<p><b>ἐξελέγξει</b>, from <b>ἐξελέγχω</b>, “to expose, bring to conviction” (found only here in the LXX): God “shall judge between many peoples and <b>ἐξελέγξει</b> mighty nations,” until swords are cut into ploughs and no nation <i>ἀντάρῃ</i>, “rises up,” sword against sword, nor learns war any more — forensic rebuke precedes the peace.</p>"
+  },
+  {
+   "c": 4,
+   "v": 13,
+   "wid": 488729,
+   "id": "G1",
+   "note": "<p><b>κατατήξεις</b>, from <b>κατατήκω</b>, “to melt down” (hapax in the LXX): “arise and thresh (<i>ἀλόα</i>), daughter Zion,” with horns set to iron and hoofs (<i>ὁπλάς</i>) to bronze — “you will melt nations in them and refine (<i>λεπτυνεῖς</i>) many peoples,” consecrating their abundance to the Lord; the image is a metallurgist’s as much as a warrior’s.</p>"
+  },
+  {
+   "c": 5,
+   "v": 4,
+   "wid": 488880,
+   "id": "G1",
+   "note": "<p><b>δήγματα</b>, “bites,” from <b>δῆγμα</b> (hapax in the LXX): when Assyria treads on your land, “seven shepherds and eight <b>δήγματα</b> of men (<i>ὀκτὼ δήγματα ἀνθρώπων</i>) shall be stirred up against him” — an odd Greek numeral-phrase that hears a “bite”-word in the Hebrew figure: men with the bite of rulers.</p>"
+  },
+  {
+   "c": 5,
+   "v": 5,
+   "wid": 488895,
+   "id": "G1",
+   "note": "<p><b>τάφρῳ</b>, from <b>τάφρος</b>, “moat, trench” (hapax in the LXX): “they shall shepherd Assyria with the sword, and the land of Nimrod (<i>Νεβρωδ</i>) within its <b>τάφρῳ</b>” — the invader’s realm pictured as a walled entrenchment — and “he shall be rescued from Assyria when he enters your land, onto your borders.”</p>"
+  },
+  {
+   "c": 6,
+   "v": 2,
+   "wid": 489137,
+   "id": "G1",
+   "note": "<p><b>διελεγχθήσεται</b>, from <b>διελέγχω</b>, “to contend with, debate a matter” (found twice in the LXX): the Lord’s <i>κρίσις</i> summons mountains and ravines, “foundations of the earth,” as witnesses “— and with Israel he will contend”; the verb belongs to formal debate, stronger than arguing, court-room weight behind it.</p>"
+  },
+  {
+   "c": 6,
+   "v": 8,
+   "wid": 489266,
+   "id": "G1",
+   "note": "<p><b>ἀγαπᾶν ἔλεον</b>, “to love mercy”: <b>ἔλεον</b> is the LXX’s standing rendering of Hebrew חֶ֔סֶד — steadfast covenant love (244 occurrences of ἔλεος) — set here with “to do judgment (<i>κρίμα</i>)” and “to be ready (<i>ἕτοιμον</i>) to walk with the Lord your God”: what the Lord <i>ἐκζητεῖ</i>, “seeks out,” from man is three verbs, not sacrifice.</p>"
+  },
+  {
+   "c": 6,
+   "v": 14,
+   "wid": 489360,
+   "id": "G1",
+   "note": "<p><b>ἐκνεύσει</b>, from <b>ἐκνεύω</b>, “to give way, slip away, flee” (rare in the LXX): “you shall eat and not be filled; darkness in your midst and <b>ἐκνεύσει</b> — flight itself — and you shall not be saved”; the verb makes even escape take flight from the doomed city, and whoever survives is handed to the sword.</p>"
+  },
+  {
+   "c": 6,
+   "v": 15,
+   "wid": 489379,
+   "id": "G1",
+   "note": "<p><b>πιέσεις</b>, from <b>πιέζω</b>, “to press, squeeze out” (hapax in the LXX) — the verb of the olive-press: “you shall sow and not reap; you shall <b>πιέσεις</b> the olive and not be anointed with oil; and wine, you shall not drink” — harvest broken at its final step, sweat and enjoyment pulled apart.</p>"
+  },
+  {
+   "c": 6,
+   "v": 16,
+   "wid": 489424,
+   "id": "G1",
+   "note": "<p><b>συρισμόν</b>, from <b>συρισμός</b>, “hissing, whistling scorn” (rare in the LXX): walking in the statutes of Omri and all the works of Ahab’s house, the city is given over “to destruction (<i>ἀφανισμὸν</i>) and its inhabitants to a <b>συρισμόν</b>, with reproaches of peoples” — hissing is the ancient crowd’s gesture of contempt, made with the lips.</p>"
+  },
+  {
+   "c": 7,
+   "v": 1,
+   "wid": 489448,
+   "id": "G1",
+   "note": "<p><b>τὰ πρωτόγονα</b>, “first-ripe produce,” from <b>πρωτόγονος</b>, “first-begotten” (hapax in the LXX): the prophet is like a gleaner of stalks after harvest, like a gleaning after vintage with “no cluster to eat, no <b>πρωτόγονα</b>” — the family-word for firstborn applied to a first grape his hunger never reaches; he sighs <i>οἴμμοι ψυχή</i>, “ah, my soul.”</p>"
+  },
+  {
+   "c": 7,
+   "v": 2,
+   "wid": 489453,
+   "id": "G1",
+   "note": "<p><b>εὐλαβὴς</b>, “godly” — literally the “carefully-wary” one, reverent before God (found twice in the LXX): “the <b>εὐλαβὴς</b> has perished from the land, and the upright among men does not exist,” while all judge unto blood and squeeze (<i>ἐκθλίβουσιν</i>) their neighbours; the word makes piety a vanished species of person.</p>"
+  },
+  {
+   "c": 7,
+   "v": 3,
+   "wid": 489489,
+   "id": "G1",
+   "note": "<p><b>καταθύμιον</b>, “the desire lodged within” (found twice in the LXX), from θυμός, “urge”: the ruler asks bribes and the judge “speaks peaceable words (<i>εἰρηνικοὺς λόγους</i>),” yet <b>καταθύμιον ψυχῆς αὐτοῦ ἐστιν</b>, “it is the desire of his soul” — justice dispensed at the price appetite dictates, desire compounded underneath.</p>"
+  },
+  {
+   "c": 7,
+   "v": 4,
+   "wid": 489504,
+   "id": "G1",
+   "note": "<p><b>ἐπὶ κανόνος</b>, from <b>κανών</b>, “measuring rule — or runnel” (hapax in the LXX): “their good is like a moth after hatching (<i>ἐκτρώγων</i>), like one walking along a <b>κανόνος</b>, in the day of watching (<i>ἡμέρᾳ σκοπιᾶς</i>)” — the simile is left half-lit: what slips from its husk and threads a line is all their wealth becomes.</p>"
+  },
+  {
+   "c": 7,
+   "v": 5,
+   "wid": 489529,
+   "id": "G1",
+   "note": "<p><b>συγκοίτου</b>, from <b>συγκοίτος</b>, “bed-mate” (hapax in the LXX): “trust (<i>καταπιστεύετε</i>) not in friends, hope not in leaders” — “from the <b>συγκοίτου</b> of your bosom (<i>ἀπὸ τῆς συγκοίτου σου</i>) guard your lips”; intimacy itself betrays in this distrustful household, and the rare compound says it plainly, “the one who lies with.”</p>"
+  },
+  {
+   "c": 7,
+   "v": 11,
+   "wid": 489660,
+   "id": "G1",
+   "note": "<p><b>ἐξάλειψίς</b> σου, a noun of double edge — “a smearing of plaster” and “an erasing” — (found twice in the LXX): “the day of your brick-plastering (<i>ἡμέρας ἀλοιφῆς πλίνθου</i>) is your <b>ἐξάλειψίς</b>, and your statutes shall be scraped off (<i>ἀποτρίψεται</i>)”; one vocabulary serves both building and demolition, the wall-paint wiped as easily off.</p>"
+  },
+  {
+   "c": 7,
+   "v": 12,
+   "wid": 489678,
+   "id": "G1",
+   "note": "<p><b>ὁμαλισμὸν</b>, from <b>ὁμαλισμός</b>, “levelling, equalising” (hapax in the LXX): “your cities shall come to <b>ὁμαλισμὸν</b> and to <i>διαμερισμὸν</i>, ‘division,’ of the Assyrians,” strongholds apportioned from Tyre to the river, the day “of water and tumult” — rare abstract nouns for a land levelled flat and portioned out.</p>"
+  },
+  {
+   "c": 7,
+   "v": 16,
+   "wid": 489771,
+   "id": "G1",
+   "note": "<p><b>ἀποκωφωθήσονται</b>, from <b>ἀποκωφόομαι</b>, “to be dulled, deafened” (from κωφός, “deaf”; found 3 times in the LXX): the nations “shall see and be put to shame at all their strength; they shall lay a hand on their mouth, and their ears <b>ἀποκωφωθήσονται</b>” — shame written across the face, mouth sealed, ears numbed.</p>"
+  },
+  {
+   "c": 7,
+   "v": 18,
+   "wid": 489814,
+   "id": "G1",
+   "note": "<p><b>θελητὴς</b>, “one who delights in,” from θέλω (hapax in the LXX): “Who is a God like you, taking away iniquity… you did not hold back (<i>συνέσχεν</i>) your anger for ever, <b>ὅτι θελητὴς ἐλέους ἐστίν</b>, ‘because he delights in mercy’” — the rare adjective makes God’s disposition one Greek word, and its object is <i>ἐλέους</i>, the LXX’s word for חֶ֔סֶד.</p>"
+  },
+  {
+   "c": 7,
+   "v": 20,
+   "wid": 489841,
+   "id": "G1",
+   "note": "<p><b>δώσεις ἀλήθειαν τῷ Ιακωβ ἔλεον τῷ Αβρααμ</b>: the book’s closing verse pairs “truth” and “mercy” as God’s gifts — <b>ἔλεον</b> again for Hebrew חֶ֔סֶד (244 occurrences of ἔλεος in the LXX) — “as you swore to our fathers, according to the former days”; the oath to the patriarchs is the ground the translators leave standing at the end.</p>"
+  },
+  {
+   "c": 3,
+   "v": 5,
+   "wid": 488217,
+   "id": "G1",
+   "note": "<p>“<b>δάκνοντας</b>” — a participle of <i>δάκνω</i>, “to bite” (found 13 times: the fiery serpents that “bit” the people in Numbers 21, the serpents and scorpions of Deuteronomy 8:15). Micah 3:5 names the corrupt prophets “the ones <i>δάκνοντας</i> with their teeth, and proclaiming (<i>κηρύσσοντας</i>) peace upon him” who puts into their mouths what they want — “and if it was not given into their mouth, they raised war against him.” The Greek keeps the Hebrew's figure of the biting mouth as literal anatomy: mouths that take first, and bless only what they have taken.</p>"
+  },
+  {
+   "c": 4,
+   "v": 1,
+   "wid": 488402,
+   "id": "G1",
+   "note": "<p>“<b>ἐμφανὲς</b>”, “manifest, in plain sight” — the adjective appears 4 times in these books, and one of the four is exactly the sentence Micah shares with Isaiah: in Isaiah 2:2 the LXX reads, word for word, “it shall be <i>ἐμφανὲς</i>, the mountain of the Lord, in the last days.” Micah repeats the whole frame — the mountain “ready (<i>ἕτοιμον</i>)” above the peaks, “lifted high (<i>μετεωρισθήσεται</i>) above the hills,” peoples hastening to it. The LXX makes the shared eschatology explicit at one point only: the mountain will be visible, set where no one can miss it.</p>"
+  },
+  {
+   "c": 4,
+   "v": 14,
+   "wid": 488759,
+   "id": "G1",
+   "note": "<p>“<b>συνοχὴν</b>” is from <i>συνοχή</i>, “a squeezing-together” — the word of anguish and constraint (4 uses: Judges 2:3 has pressure on your sides where Hebrew says thorns; Job 30:3's wasted men; Jeremiah at Jerusalem's siege). Micah's verse here builds with it: “now daughter Ephraim shall be walled in (<i>ἐμφραχθήσεται</i>): in an enclosure she has appointed (<i>ἔταξεν</i>) <i>συνοχὴν</i> upon us; with a rod they shall smite the jaw of Israel's tribes.” The noun does double work — constriction and agony — and the clause keeps faith with the Greek's own logic: pressure measured out in a built space, an enclosure set by an enemy.</p>"
+  },
+  {
+   "c": 5,
+   "v": 11,
+   "wid": 489035,
+   "id": "G1",
+   "note": "<p>“<b>φάρμακά</b>” — “your drugs, your charms,” from <i>φάρμακον</i>, the Greek word that is medicine, poison and magic charm all at once (found 4 times: Jezebel's “witchcrafts” in 4 Kingdoms 9:22; the charm-work of Nineveh in Nahum 3:4). Micah 5:11: “and I will tear out (<i>ἐξαρῶ</i>) your <i>φάρμακά</i> from your hands, and those uttering oracles (<i>ἀποφθεγγόμενοι</i>) shall not be in you.” God's hand reaches into the very hand that holds the charm: the drug-word stays on the tongue, but here as sorcery, pulled out root and stem.</p>"
+  },
+  {
+   "c": 1,
+   "v": 2,
+   "wid": 487530,
+   "id": "G1",
+   "note": "<p><b>μαρτύριον</b>, 'testimony' — ἀκούσατε, λαοί, λόγους, καὶ προσεχέτω ἡ γῆ καὶ πάντες οἱ ἐν αὐτῇ, καὶ ἔσται κύριος ἐν ὑμῖν εἰς μαρτύριον, κύριος ἐξ οἴκου ἁγίου αὐτοῦ. — hear, you peoples, words; and let the earth attend and all that are in it; and the Lord shall be among you for a testimony, the Lord from his holy house. μαρτύριον, testimony, is found 256 times in the LXX — the legal word of covenant-witness; προσέχω, to attend, 121 times, makes the earth a listener in court. The plural 'hear, peoples' speaks beyond Israel, and the testimony proceeds out of the temple: creation as jury, the holy house as the place where evidence originates.</p>"
+  },
+  {
+   "c": 1,
+   "v": 4,
+   "wid": 487564,
+   "id": "G1",
+   "note": "<p><b>κηρὸς</b>, 'wax' — καὶ σαλευθήσεται τὰ ὄρη ὑποκάτωθεν αὐτοῦ, καὶ αἱ κοιλάδες τακήσονται, ὡς κηρὸς ἀπὸ προσώπου πυρὸς, καὶ ὡς ὕδωρ καταφερόμενον ἐν καταβάσει. — the mountains shall be shaken beneath him, and the valleys shall melt like wax before the face of fire, and like water pouring down a slope. κηρός, wax, is found 7 times in the LXX — a simile-word whose melting kin is the melt-vocabulary (τήκω) the Psalms use for God's earth before his face. σαλεύω, shake, 76 times, gives the tremor; the two flowing similes, wax and water, say the landscape is only a state of matter before the One who comes down upon it.</p>"
+  },
+  {
+   "c": 1,
+   "v": 7,
+   "wid": 487630,
+   "id": "G1",
+   "note": "<p><b>μισθώματα</b>, 'hired things, wages' — καὶ πάντα τὰ γλυπτὰ αὐτῆς κατακόψουσιν, καὶ πάντα τὰ μισθώματα αὐτῆς ἐμπρήσουσιν ἐν πυρί, καὶ πάντα τὰ εἴδωλα αὐτῆς θήσομαι εἰς ἀφανισμόν — and all her carved things they shall cut to pieces, and all her hired things they shall burn with fire, and all her idols I will set to a disappearance; for from the wages of harlotry she gathered them, and to the wages of harlotry she shall turn again. μίσθωμα, what is bought with hire, is found 13 times in the LXX; γλυπτός, carved image, 53 times; πορνεία, harlotry, 49 times; ἀφανισμός, disappearance, 56 times, is the destination. The syntax reads like a contract reversal: purchased by prostitution, repaid in ashes.</p>"
+  },
+  {
+   "c": 1,
+   "v": 8,
+   "wid": 487670,
+   "id": "G1",
+   "note": "<p><b>σειρήνων</b>, 'of sirens' — ἕνεκεν τούτου κόψεται καὶ θρηνήσει, πορεύσεται ἀνυπόδετος καὶ γυμνή, ποιήσεται κοπετὸν ὡς δρακόντων καὶ πένθος ὡς θυγατέρων σειρήνων· — because of this she shall weep and wail; she shall go barefoot and naked; she shall make a beating-wail like jackals, and mourning like daughters of sirens. σειρήν, the mythical bird-maiden, is found 6 times in the LXX, always inside mourning-similes: the translator reaches into Greek fable where the figure lives by the shore. ἀνυπόδετος, unshod, 5 times, is the rare dress-word of ritual desolation; κοπετός, beating wail, 20 times; δράκων, jackal-creature, 36 times; πένθος, mourning, 54 times. The city grieves in two imagologies — one of animals, one of fable.</p>"
+  },
+  {
+   "c": 1,
+   "v": 9,
+   "wid": 487672,
+   "id": "G1",
+   "note": "<p><b>κατεκράτησεν</b>, 'has taken hold' — ὅτι κατεκράτησεν ἡ πληγὴ, αὐτῆς, διότι ἦλθεν ἕως Ιουδα καὶ ἥψατο ἕως πύλης λαοῦ μου, ἕως Ιερουσαλημ. — her wound has taken hold; for it came as far as Judah and touched even the gate of my people, as far as Jerusalem. κατακρατέω, to seize and hold, is found 29 times in the LXX — the wound is not visiting; it is occupying. ἅπτομαι, to touch, 122 times, and πληγή, wound-stroke, 96 times, give the touch a body; πύλη, gate, 367 times, fixes the address. The repeated ἕως reads the advance like a tide-line: Samaria measured by how far south it has walked without stopping.</p>"
+  },
+  {
+   "c": 1,
+   "v": 14,
+   "wid": 487764,
+   "id": "G1",
+   "note": "<p><b>κληρονομίας</b>, 'of the inheritance' — διὰ τοῦτο δώσεις ἐξαποστελλομένους ἕως κληρονομίας Γεθ, οἴκους ματαίους, εἰς κενὰ ἐγένετο τοῖς βασιλεῦσιν τοῦ Ισραηλ· — for this cause you shall give exiles away as far as the inheritance of Gath; houses of vanity have become nothing to the kings of Israel. κληρονομία, allotted inheritance, is found 208 times in the LXX — the covenant word for land as gift, now handed over past Gath. ἐξαποστέλλω, send into exile, 258 times; μάταιος, vain, 75 times, and κενός, empty, 76 times, are the twin-words of worthlessness here: the LXX re-classifies real estate mid-sentence, from property to illusion, from title-deed to zero.</p>"
+  },
+  {
+   "c": 2,
+   "v": 2,
+   "wid": 487839,
+   "id": "G1",
+   "note": "<p><b>διήρπαζον</b>, 'they plundered' — καὶ ἐπεθύμουν ἀγροὺς, καὶ διήρπαζον ὀρφανοὺς, καὶ οἴκους κατεδυνάστευον, καὶ διήρπαζον ἄνδρα καὶ τὸν οἶκον αὐτοῦ, ἄνδρα καὶ τὴν κληρονομίαν αὐτοῦ. — they coveted fields and plundered the fatherless, crushed houses, and carried off a man and his house, a man and his inheritance. ἐπιθυμέω, to covet, is found 55 times in the LXX; the desire is listed first because theft grows from it in this Greek moral grammar. διαρπάζω, to tear off and carry, 37 times; καταδυναστεύω, to crush by power, 34 times; ὀρφανός, fatherless, 52 times. The doubled formula, 'a man and his house, a man and his inheritance', reads like a registry of what the powerful re-titled.</p>"
+  },
+  {
+   "c": 2,
+   "v": 3,
+   "wid": 487875,
+   "id": "G1",
+   "note": "<p><b>τραχήλους</b>, 'necks' — ἰδοὺ ἐγὼ λογίζομαι ἐπὶ τὴν φυλὴν ταύτην κακά, ἐξ ὧν οὐ μὴ ἄρητε τοὺς τραχήλους ὑμῶν, καὶ οὐ μὴ πορευθῆτε ὀρθοὶ ἐξαίφνης, — behold, I reckon evil upon this tribe, from which you shall never lift your necks, and you shall never again walk straight, in a sudden moment; for it is an evil time. τράχηλος, neck, is found 76 times in the LXX — the yoke-word: the neck that lifted itself for loading cannot straighten now. λογίζομαι, to reckon, 115 times, keeps the judgment as an accounting; ἐξαίφνης, suddenly, is Jeremiah's exile-idiom. The neck-yoke of the plunderers turns on the plunderers themselves, and the Greek leaves them bowed like pack animals by vocation.</p>"
+  },
+  {
+   "c": 2,
+   "v": 4,
+   "wid": 487902,
+   "id": "G1",
+   "note": "<p><b>ἐταλαιπωρήσαμεν</b>, 'we were utterly brought low' — λημφθήσεται ἐφ᾿ ὑμᾶς παραβολή, καὶ θρηνηθήσεται θρῆνος ἐν μέλει λέγων ταλαιπωρίᾳ ἐταλαιπωρήσαμεν· μερὶς λαοῦ μου κατεμετρήθη, ἐν σχοινίῳ, — a comparison-tale shall be taken up against you, and a dirge shall be sung in melody: We were utterly wretched; the portion of my people has been measured out with a cord. παραβολή, comparison-tale, is found 45 times in the LXX; θρῆνος, dirge-song, 32 times, sung ἐν μέλει, in melody; ταλαιπωρία, misery, 29 times, and its verb ταλαιπωρέω, 17 times, give the refrain its doubled sound. The measuring cord is σχοινίον, 28 times — allotment-imagery of Joshua inverted: the land is being re-surveyed, not for inheritance but for confiscation.</p>"
+  },
+  {
+   "c": 2,
+   "v": 5,
+   "wid": 487929,
+   "id": "G1",
+   "note": "<p><b>κλήρῳ</b>, 'in the lot' — διὰ τοῦτο οὐκ ἔσται σοι βάλλων σχοινίον ἐν κλήρῳ, ἐν ἐκκλησίᾳ κυρίου. — for this cause there shall be no one casting a cord in the lot for you, in the assembly of the Lord. κλῆρος, lot, is found 141 times in the LXX, and here the surveyor's cord (σχοινίον, 28 times) is refused: no caster at all — the participle 'βάλλων', one casting. ἐκκλησία, assembly, 100 times, is the covenant word; the loss is not the field but the standing to be counted. The line is the book's shortest curse and its most legal: dispossession as a procedure in which God himself forgoes the casting.</p>"
+  },
+  {
+   "c": 2,
+   "v": 10,
+   "wid": 488018,
+   "id": "G1",
+   "note": "<p><b>ἀνάπαυσις</b>, 'resting-place' — ἀνάστηθι καὶ πορεύου, ὅτι οὐκ ἔστιν σοι αὕτη ἡ ἀνάπαυσις, ἕνεκεν ἀκαθαρσίας. διεφθάρητε φθορᾷ, — arise and go; for this is not your resting-place, because of uncleanness; you have been corrupted unto ruin. ἀνάπαυσις, resting, is found 61 times in the LXX — the resting God gave the land is here revoked as a residency permit. ἀκαθαρσία, uncleanness, 61 times, is both cult and moral term; the destruction word doubled, διαφθείρω, corrupt, 66 times, and φθορά, ruin, 11 times, ends the verse in a decline-curve. The command's irony: told to arise, the landowners must now live the exodus they refused to believe.</p>"
+  },
+  {
+   "c": 2,
+   "v": 12,
+   "wid": 488071,
+   "id": "G1",
+   "note": "<p><b>ἐξαλοῦνται</b>, 'they shall leap out' — συναγόμενος συναχθήσεται Ιακωβ σὺν πᾶσιν· ἐκδεχόμενος ἐκδέξομαι τοὺς καταλοίπους τοῦ Ισραηλ, ... ὡς πρόβατα, ἐν θλίψει, ὡς ποίμνιον ἐν μέσῳ κοίτης αὐτῶν ἐξαλοῦνται ἐξ ἀνθρώπων· — gathered, Jacob shall be gathered with all; expecting, I will expect the remnant of Israel; ... as sheep in distress, as a flock in the middle of their fold, they shall leap out from among men. συνάγω, gather, 361 times, and ἐκδέχομαι, await, 15 times, stack cognates twice — covenant mercy in the figure of a shepherd. πρόβατον, sheep, 295 times; ποίμνιον, flock, 73 times; the rare ἐξάλλομαι, leap forth, 5 times, closes: a rescue described as a leap over the wall of the penning crowd.</p>"
+  },
+  {
+   "c": 2,
+   "v": 13,
+   "wid": 488076,
+   "id": "G1",
+   "note": "<p><b>διακοπῆς</b>, 'of the breach' — διὰ τῆς διακοπῆς πρὸ προσώπου αὐτῶν διέκοψαν, καὶ διῆλθον πύλην καὶ ἐξῆλθον δι᾿, αὐτῆς, καὶ ἐξῆλθεν ὁ βασιλεὺς αὐτῶν πρὸ προσώπου αὐτῶν, ὁ δὲ κύριος ἡγήσεται αὐτῶν. — through the breach before them they broke through, and they passed the gate and went out through it, and their king went out before them, and the Lord shall lead them. διακοπή, a break-through, is found 10 times in the LXX; its verb διακόπτω, to tear open, 20 times — both rare. πύλη, gate, 367 times; ἡγέομαι, to lead, 157 times, is the closing title: shepherd-king after the verbs of siege. The syntax doubles the exit three ways — break, pass, go out — rescue narrated as engineering.</p>"
+  },
+  {
+   "c": 3,
+   "v": 2,
+   "wid": 488130,
+   "id": "G1",
+   "note": "<p><b>ἁρπάζοντες</b>, 'seizing' — οἱ μισοῦντες τὰ καλὰ καὶ ζητοῦντες τὰ πονηρά, ἁρπάζοντες τὰ δέρματα αὐτῶν ἀπ᾿ αὐτῶν καὶ τὰς σάρκας αὐτῶν ἀπὸ τῶν ὀστέων αὐτῶν. — who hate the good and seek the evil, who tear off their skins from them and their flesh from their bones. ἁρπάζω, to seize by force, is found 38 times in the LXX; δέρμα, hide, 78 times, and ὀστέον, bone, 126 times, make the confiscation anatomical — the rulers strip the people as butchers strip an animal. The grammar of hating and seeking keeps the crime a policy, present participles of habit, before it becomes a carving in 3:3 — cf. there the same ὀστέων, now already cleaned.</p>"
+  },
+  {
+   "c": 3,
+   "v": 3,
+   "wid": 488165,
+   "id": "G1",
+   "note": "<p><b>συνέθλασαν</b>, 'they crushed together' — ὃν τρόπον κατέφαγον τὰς σάρκας τοῦ λαοῦ μου, καὶ τὰ δέρματα αὐτῶν ἀπὸ τῶν ὀστέων αὐτῶν ἐξέδειραν, καὶ τὰ ὀστέα αὐτῶν συνέθλασαν, καὶ ἐμέλισαν ὡς σάρκας εἰς λέβητα καὶ ὡς κρέα εἰς χύτραν, — in the way they ate up the flesh of my people and flayed their skin from their bones, and crushed their bones, and cut them up like flesh into a pot, like meat into a stew-pot. συνθλάω, to crush together, is found 6 times in the LXX, a rare word of bones under load; μελίζω, to cut in pieces, 7 times; ἐκδέρω, to flay, 4 times — verbs of a kitchen rather than a court. χύτρα, stew-pot, 6 times, and the kettle finish the inventory; the pot of the poor has become the pot of the people.</p>"
+  },
+  {
+   "c": 3,
+   "v": 7,
+   "wid": 488273,
+   "id": "G1",
+   "note": "<p><b>μάντεις</b>, 'soothsayers' — καὶ καταισχυνθήσονται οἱ ὁρῶντες τὰ ἐνύπνια, καὶ καταγελασθήσονται οἱ μάντεις, καὶ καταλαλήσουσιν κατ᾿ αὐτῶν, πάντες αὐτοί, διότι οὐκ ἔσται ὁ εἰσακούων αὐτῶν. — the seers of dreams shall be ashamed, the soothsayers mocked, all of them speaking against them, because there shall be none who hears them. μάντις, diviner, is found 5 times in the LXX; καταγελάω, to laugh down at, 21 times, makes the mockery public and downward. ἐνύπνιον, dream-vision, 78 times, and εἰσακούω, to hear a call, 236 times, supply the economics: a revelation business collapses the day its market of hearing dries up — cf. 3:6, where night is said to be 'from the vision'.</p>"
+  },
+  {
+   "c": 3,
+   "v": 9,
+   "wid": 488322,
+   "id": "G1",
+   "note": "<p><b>βδελυσσόμενοι</b>, 'who loathe' — ἀκούσατε δὴ ταῦτα, οἱ ἡγούμενοι οἴκου Ιακωβ καὶ οἱ κατάλοιποι οἴκου Ισραηλ, οἱ βδελυσσόμενοι κρίμα καὶ πάντα τὰ ὀρθὰ διαστρέφοντες, — hear this, you chiefs of the house of Jacob and remainders of the house of Israel, who turn your stomachs against judgment and twist all that is straight. βδελύσσω, to recoil with loathing, is found 49 times in the LXX — the vocabulary of idolatry turned onto courts. κρίμα, verdict, 248 times, is the object of loathing; διαστρέφω, to twist aside, 35 times, and ὀρθός, straight, give the verse its geometry: justice is a line, and the leaders are its bend. Cf. the prophet in 3:8 who is girded, by contrast, to declare the same ἀδικία unblurred.</p>"
+  },
+  {
+   "c": 3,
+   "v": 10,
+   "wid": 488330,
+   "id": "G1",
+   "note": "<p><b>οἰκοδομοῦντες</b>, 'who build' — οἱ οἰκοδομοῦντες Σιων ἐν αἵμασιν, καὶ Ιερουσαλημ ἐν ἀδικίαις· — who build Zion with bloods, and Jerusalem with unrighteousnesses. οἰκοδομέω, to build, is found 448 times in the LXX, the verb of temple-building in the books of Chronicles; here Zion's mortar is αἷμα, blood, 396 times, pluralized as if each stone were a separate death. ἀδικία, unrighteousness, 215 times, pluralized likewise. The present participle keeps the scaffolding up while the accusation is read — the same building 'cut down' in 3:12's plough-verse: construction and agriculture exchange instruments.</p>"
+  },
+  {
+   "c": 3,
+   "v": 11,
+   "wid": 488357,
+   "id": "G1",
+   "note": "<p><b>ἐμαντεύοντο</b>, 'they divined' — οἱ ἡγούμενοι αὐτῆς μετὰ δώρων ἔκρινον, καὶ οἱ ἱερεῖς αὐτῆς μετὰ μισθοῦ ἀπεκρίνοντο, καὶ οἱ προφῆται αὐτῆς μετὰ ἀργυρίου ἐμαντεύοντο, καὶ ἐπὶ τὸν κύριον ἐπανεπαύοντο λέγοντες οὐχὶ κύριος ἐν ἡμῖν ἐστιν; — her chiefs judged with gifts, her priests answered with payment, her prophets divined with silver and leaned upon the Lord, saying, Is not the Lord among us? No evil shall come upon us. μαντεύομαι, to divine, is found 12 times in the LXX; the price-list is exact — δῶρον, gift, 170 times; μισθός, hire, 63 times; ἀργύριον, silver, 383 times. The creed quoted last is a false insurance policy; ἐπαναπαύομαι, lean upon, 9 times, is the rare word for the false anchor — three offices, three invoices, one blank check written on God.</p>"
+  },
+  {
+   "c": 3,
+   "v": 12,
+   "wid": 488382,
+   "id": "G1",
+   "note": "<p><b>ἀροτριαθήσεται</b>, 'shall be ploughed' — διὰ τοῦτο δι᾿ ὑμᾶς Σιων ὡς ἀγρὸς ἀροτριαθήσεται, καὶ Ιερουσαλημ ὡς ὀπωροφυλάκιον ἔσται, καὶ τὸ ὄρος τοῦ οἴκου ὡς ἄλσος δρυμοῦ. — therefore for you Zion shall be ploughed as a field, and Jerusalem shall be as a fruit-watch-place, and the mountain of the house as a grove in a thicket. ἀροτριάω, to plough, is found 15 times in the LXX, always rural; the temple-hill is sentenced to agriculture. ὀπωροφυλάκιον, fruit-watch-place, 5 times, is the small tower of orchard-guards downgraded to guard a vineyard. ἄλσος, grove, 43 times, and δρύμος, thicket, 64 times, close the decline — cf. 3:10, where the same Zion was being built in blood: the plough is the demolition that construction earned.</p>"
+  },
+  {
+   "c": 4,
+   "v": 2,
+   "wid": 488452,
+   "id": "G1",
+   "note": "<p><b>τρίβοις</b>, 'in his paths' — καὶ δείξουσιν ἡμῖν τὴν ὁδὸν αὐτοῦ, καὶ πορευσόμεθα ἐν ταῖς τρίβοις, αὐτοῦ. ὅτι ἐκ Σιων ἐξελεύσεται νόμος, καὶ λόγος κυρίου ἐξ Ιερουσαλημ, — and they shall show us his way, and we shall walk in his paths; for out of Zion law shall go forth, and the word of the Lord from Jerusalem. τρίβος, a beaten track, is found 63 times in the LXX — a footpath worn by walking, paired here with the formal ὁδός. νόμος, law, 424 times, and λόγος, word, 1183 times, stand in parallel columns; the verbs are of exodus — ἐξελεύσεται, go forth. Where 3:12 had Zion ploughed like a field, here the same hill is the fountain-head: geography in this book is always a verdict, and this is the reversal of the mountain's sentence.</p>"
+  },
+  {
+   "c": 4,
+   "v": 6,
+   "wid": 488555,
+   "id": "G1",
+   "note": "<p><b>συνάξω</b>, 'I will gather' — ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει κύριος, συνάξω τὴν συντετριμμένην, καὶ τὴν ἐξωσμένην εἰσδέξομαι, καὶ οὓς ἀπωσάμην· — in that day, says the Lord, I will gather the crushed-woman, and I will receive the one thrust out, and those whom I pushed away. συνάγω, to gather, 361 times in the LXX, is the shepherd's gathering-verb; the object is a perfect-participle woman, 'the one crushed to pieces' — συντρίβω, crush, 221 times. ἐξωθέω, to thrust out, 28 times, and its partner ἀπωθέω, push away, 72 times, are the verbs of exile — the gathering is a reversal of both. The LXX grammaticalizes mercy as a re-claiming: God gathers what he himself once pushed.</p>"
+  },
+  {
+   "c": 4,
+   "v": 7,
+   "wid": 488570,
+   "id": "G1",
+   "note": "<p><b>ὑπόλειμμα</b>, 'remnant' — καὶ θήσομαι τὴν συντετριμμένην εἰς ὑπόλειμμα, καὶ τὴν ἀπωσμένην εἰς ἔθνος ἰσχυρόν, καὶ βασιλεύσει κύριος ἐπ᾿ αὐτοὺς ἐν ὄρει Σιων ἀπὸ τοῦ νῦν καὶ ἕως εἰς τὸν αἰῶνα. — and I will set the crushed-woman for a remnant, and the pushed-away for a strong nation, and the Lord shall reign over them on Mount Zion from now and even unto eternity. ὑπόλειμμα, what is left behind, is found 8 times in the LXX — a rare, technical remnant-word, cf. 5:6 where the same word heads the dew-simile. βασιλεύω, reign as king, 390 times. The verse's movement is title transfer — from crushed to remnant, from pushed to nation, from absent shepherd to enthroned king who reigns ἕως εἰς τὸν αἰῶνα.</p>"
+  },
+  {
+   "c": 4,
+   "v": 8,
+   "wid": 488595,
+   "id": "G1",
+   "note": "<p><b>πύργος</b>, 'watchtower' — καὶ σύ, πύργος ποιμνίου αὐχμώδης, θύγατερ Σιων, ἐπὶ σὲ ἥξει, καὶ εἰσελεύσεται ἡ ἀρχὴ ἡ πρώτη, βασιλεία ἐκ Βαβυλῶνος τῇ θυγατρὶ Ιερουσαλημ. — and you, watchtower of the flock, O withered daughter of Zion: to you it shall come, and the first dominion shall enter, the kingdom from Babylon, to the daughter of Jerusalem. πύργος, tower, is found 76 times in the LXX; ποίμνιον, flock, 73 times — the watchtower of the flock, the Migdal-Eder of Genesis 35, named again on the road map of the exile. αὐχμώδης, withered, 5 times, is the rare drought-adjective fixed to this tower only in Micah. The LXX keeps both the shepherd-map and the exile-address: the 'first dominion' returns by the road it left on, out of Babylon.</p>"
+  },
+  {
+   "c": 4,
+   "v": 9,
+   "wid": 488634,
+   "id": "G1",
+   "note": "<p><b>ὠδῖνες</b>, 'pangs' — μὴ βασιλεὺς οὐκ ἦν σοι; ἢ ἡ βουλή σου ἀπώλετο ὅτι κατεκράτησάν σου ὠδῖνες ὡς τικτούσης; — was there no king for you? or has your counsel perished, that pangs seized you as of a woman in travail? ὠδίν, birth-pang, is found 36 times in the LXX; the simile fixes panic as physiology. βουλή, counsel, 170 times, and κατακρατέω, seize fast, 29 times — the same verb of the wound in 1:9: what gripped Samaria grips the royal throat. τίκτω, bring forth, 235 times, waits for 4:10's imperative. The question before this verse, 'why have you known evil?', is answered only by the childbirth the next verse commands — panic becomes a labor-room.</p>"
+  },
+  {
+   "c": 4,
+   "v": 10,
+   "wid": 488639,
+   "id": "G1",
+   "note": "<p><b>ἀνδρίζου</b>, 'play the man' — ὤδινε καὶ ἀνδρίζου καὶ ἔγγιζε, θύγατερ Σιων, ὡς τίκτουσα· διότι νῦν ἐξελεύσῃ ἐκ πόλεως, καὶ κατασκηνώσεις ἐν πεδίῳ, καὶ ἥξεις ἕως Βαβυλῶνος· ἐκεῖθεν ῥύσεταί σε καὶ ἐκεῖθεν λυτρώσεταί σε κύριος ὁ θεός σου ἐκ χειρὸς ἐχθρῶν σου. — be in travail and play the man and draw near, O daughter of Zion, like one giving birth; for now you shall come out of the city and pitch tents in the field, and you shall come as far as Babylon; from there the Lord shall rescue you, from there he shall redeem you from the hand of your enemies. ἀνδρίζομαι, act manly, is found 24 times in the LXX, ordered here to a woman in labor — the translator's odd courage. ῥύομαι, rescue, 182 times, and λυτρόω, redeem at price, 107 times, pair the deliverances. The doubled ἐκεῖθεν marks the strangeness: the rescue comes from the very place of the exile.</p>"
+  },
+  {
+   "c": 4,
+   "v": 12,
+   "wid": 488708,
+   "id": "G1",
+   "note": "<p><b>δράγματα</b>, 'heap-sheaves' — αὐτοὶ δὲ οὐκ ἔγνωσαν τὸν λογισμὸν κυρίου, καὶ οὐ συνῆκαν τὴν βουλὴν, αὐτοῦ, ὅτι συνήγαγεν αὐτοὺς ὡς δράγματα ἅλωνος. — but they did not know the reckoning of the Lord, and they did not understand his counsel, that he gathered them like sheaves on a threshing-floor. δράγμα, a sheaf-gathered-bundle, is found 18 times in the LXX; ἅλων, threshing-floor, 42 times — harvest and threshing vocabulary turned toward siege. λογισμός, reckoning, 113 times, is the noun of the verb used against the robbers in 2:3; συνίημι, understand, 91 times. The nations are the grain and do not know the barn is a threshing-floor — cf. 4:13, where Zion's horn becomes iron and her hooves bronze, the tools of the same floor.</p>"
+  },
+  {
+   "c": 5,
+   "v": 1,
+   "wid": 488778,
+   "id": "G1",
+   "note": "<p><b>ὀλιγοστὸς</b>, 'few' — καὶ σύ Βηθλεεμ οἶκος, τοῦ Εφραθα ὀλιγοστὸς εἶ τοῦ εἶναι ἐν χιλιάσιν Ιουδα ἐκ σοῦ μοι ἐξελεύσεται τοῦ εἶναι εἰς ἄρχοντα ἐν τῷ Ισραηλ. καὶ αἱ ἔξοδοι αὐτοῦ ἀπ᾿ ἀρχῆς ἐξ ἡμερῶν αἰῶνος. — and you, Bethlehem, house of Ephrathah, too few to be among the thousands of Judah: from you there shall come out from me one who is to be ruler in Israel; and his goings-forth are from the beginning, from days of eternity. ὀλιγοστός, small in number, is found 19 times in the LXX — cf. Obadiah 1:2, where Edom is made few for punishment; here smallness is not punishment but hiddenness. χιλιάς, thousand-clan, 318 times, is the census unit of Judah's musters; ἄρχων, ruler, 615 times; ἔξοδος, going-forth, 68 times. The LXX reads those goings-forth as the ruler's own origin ἐξ ἡμερῶν αἰῶνος — a small town harboring an ancient man.</p>"
+  },
+  {
+   "c": 5,
+   "v": 2,
+   "wid": 488812,
+   "id": "G1",
+   "note": "<p><b>τέξεται</b>, 'shall bring forth' — διὰ τοῦτο δώσει αὐτοὺς ἕως καιροῦ τικτούσης τέξεται, καὶ οἱ, ἐπίλοιποι τῶν ἀδελφῶν, αὐτῶν ἐπιστρέψουσιν ἐπὶ τοὺς υἱοὺς Ισραηλ, — for this cause he shall give them up until the time when she who is in travail shall bring forth, and the left-overs of their brethren shall return to the children of Israel. τίκτω, to bring forth, is found 235 times in the LXX; the doubled form links back through 4:10's labor-room to 4:9's ὠδῖνες — Zion's travail now has a date and a child at the end of it. ἐπίλοιπος, left-over, 21 times, is the rare adjective of the remnant; ἐπιστρέφω, return, 508 times. The promise-structure: a birth-word inside exile grammar, and the return of brothers as its proof.</p>"
+  },
+  {
+   "c": 5,
+   "v": 6,
+   "wid": 488929,
+   "id": "G1",
+   "note": "<p><b>δρόσος</b>, 'dew' — καὶ ἔσται τὸ ὑπόλειμμα τοῦ Ιακωβ ἐν τοῖς ἔθνεσιν ἐν· μέσῳ λαῶν πολλῶν ὡς δρόσος παρὰ κυρίου πίπτουσα καὶ ὡς ἄρνες ἐπὶ ἄγρωστιν, — and the remnant of Jacob shall be among the nations, in the midst of many peoples, like dew falling from the Lord, and like lambs upon fresh grass. δρόσος, dew, is found 42 times in the LXX; ὑπόλειμμα, remnant, 8 times, heads the simile as it did at 4:7. ἀρήν, lamb, 36 times; ἄγρωστις, fresh grass, 6 times — mercy described as weather. ὑφίστημι, rise against, 27 times, is the verb refused: none shall withstand them and none withdraw. The promise is exactly that the remnant be weather — no fist can close on it.</p>"
+  },
+  {
+   "c": 6,
+   "v": 3,
+   "wid": 489149,
+   "id": "G1",
+   "note": "<p><b>παρηνώχλησά</b>, 'have I wearied' — λαός μου, τί ἐποίησά σοι, ἢ τί ἐλύπησά σε, ἢ τί παρηνώχλησά, σοι; ἀποκρίθητί μοι. — my people, what have I done to you, or wherein have I grieved you, or wherein have I wearied you? Answer me. παρενοχλέω, the compound behind the form here, is found 13 times in the LXX, a word of importunate troubling; λυπέω, grieve, 54 times. Three questions, three verbs — done, grieved, wearied — and a command to reply. The covenant lawsuit of chapter 6 opens with God under interrogation, cf. 6:2 where the mountains already sit as the jury; the accused asks the witnesses to answer, a defendant who wants a verdict.</p>"
+  },
+  {
+   "c": 6,
+   "v": 4,
+   "wid": 489154,
+   "id": "G1",
+   "note": "<p><b>ἀνήγαγόν</b>, 'I brought up' — διότι ἀνήγαγόν σε ἐκ γῆς Αἰγύπτου, καὶ ἐξ οἴκου δουλείας ἐλυτρωσάμην, σε, καὶ ἐξαπέστειλα πρὸ προσώπου σου τὸν Μωυσῆν καὶ Ααρων καὶ Μαριαμ. — I brought you up out of the land of Egypt, and out of the house of slavery I redeemed you; and I sent before your face Moses, and Aaron, and Miriam. ἀνάγω, to bring up, is found 110 times in the LXX — the exodus-verb whose geography is doctrine: Egypt down, the land up. δουλεία, slavery, 45 times; λυτρόω, redeem at price, 107 times, the kinsman word; ἐξαποστέλλω, send forth, 258 times. The trio named as leaders completes a family: brother, brother, and sister — deliverance delivered from one household.</p>"
+  },
+  {
+   "c": 6,
+   "v": 6,
+   "wid": 489220,
+   "id": "G1",
+   "note": "<p><b>ὁλοκαυτώμασιν</b>, 'in burnt offerings' — ἐν τίνι καταλάβω τὸν κύριον, ἀντιλήμψομαι θεοῦ μου ὑψίστου; εἰ καταλήμψομαι αὐτὸν ἐν ὁλοκαυτώμασιν ἐν μόσχοις ἐνιαυσίοις; — with what shall I hold onto the Lord, lay hold of my God most high? Shall I hold onto him with burnt offerings, with yearly calves? ὁλοκαύτωμα, whole-burnt offering, is found 195 times in the LXX, the levitical word for what is entirely consumed; μόσχος, calf, 230 times; ἐνιαύσιος, yearly, 57 times — a festival's tariff. The verbs of seizure frame the question, and 6:8 changes the economics: ὕψιστος, Most High, 123 times, is grasped not with calves but by walking humbly with God.</p>"
+  },
+  {
+   "c": 6,
+   "v": 7,
+   "wid": 489233,
+   "id": "G1",
+   "note": "<p><b>χειμάρρων</b>, 'of torrents' — εἰ προσδέξεται κύριος ἐν χιλιάσιν κριῶν ἢ ἐν μυριάσιν χειμάρρων πιόνων; εἰ δῶ πρωτότοκά μου ἀσεβείας, καρπὸν κοιλίας μου ὑπὲρ ἁμαρτίας ψυχῆς μου; — will the Lord accept thousands of rams, or ten thousands of torrents of oil? Shall I give my firstborn for my ungodliness, the fruit of my belly for the sin of my soul? χειμάρρους, winter-torrent, is found 93 times in the LXX — the translator reads the Hebrew's rare 'rivers of oil' as seasonal torrents: quantity as catastrophe. κριός, ram, 182 times; μυριάς, ten-thousand, 43 times; πρωτότοκος, firstborn, 132 times. The escalation is arithmetic and then biological: oil becomes torrents, and the torrent is asked for the fruit of a body — the price-list of 6:6 ends in a horror no altar ever set.</p>"
+  },
+  {
+   "c": 6,
+   "v": 10,
+   "wid": 489303,
+   "id": "G1",
+   "note": "<p><b>ὕβρεως</b>, 'of insolence' — μὴ πῦρ καὶ οἶκος ἀνόμου θησαυρίζων θησαυροὺς ἀνόμους, καὶ μετὰ ὕβρεως ἀδικία; — is there not fire, and the house of a lawless man treasuring treasures of lawlessness, and unrighteousness after insolence? ὕβρις, wanton insolence, is found 62 times in the LXX — here the Greek city-vice enters a Hebrew courtroom. ἄνομος, lawless, 102 times, frames the verse twice over, its noun and its adjective: the wicked keep wicked measures. The cryptic line renders the Hebrew's accusations about a scant measure and false scales; cf. 6:11, where the weights and balances themselves are dragged into court. The Greek names the disease by its negation of law.</p>"
+  },
+  {
+   "c": 7,
+   "v": 6,
+   "wid": 489549,
+   "id": "G1",
+   "note": "<p><b>πενθερὰν</b>, 'mother-in-law' — διότι υἱὸς ἀτιμάζει πατέρα, θυγάτηρ ἐπαναστήσεται ἐπὶ τὴν μητέρα αὐτῆς, νύμφη ἐπὶ τὴν πενθερὰν, αὐτῆς, ἐχθροὶ ἀνδρὸς πάντες οἱ ἄνδρες οἱ ἐν τῷ οἴκῳ αὐτοῦ. — for a son dishonors a father, a daughter will rise up against her mother, a bride against her mother-in-law, her; the enemies of a man are all the men of his house. πενθερά, mother-in-law, is found 13 times in the LXX, and νύμφη, bride, 44 times — the household-words of kinship law keeping this collapse domestic. ἀτιμάζω, dishonor, 33 times; ἐπανίστημι, rise up against, 39 times. The last line universalizes the enemy: οἶκος, house, is both roof and bloodline; the same οἴκος was being plundered in 2:2.</p>"
+  },
+  {
+   "c": 7,
+   "v": 7,
+   "wid": 489567,
+   "id": "G1",
+   "note": "<p><b>ὑπομενῶ</b>, 'I will wait' — ἐγὼ δὲ ἐπὶ τὸν κύριον ἐπιβλέψομαι, ὑπομενῶ ἐπὶ τῷ θεῷ τῷ σωτῆρί, μου, εἰσακούσεταί μου, ὁ θεός μου. — but as for me, I will look to the Lord; I will wait for God my savior; my God will hear me. ὑπομένω, to abide under, endure, is found 83 times in the LXX — the patience-verb of the martyrs' chapters. ἐπιβλέπω, look upon, 109 times; σωτήρ, savior, 39 times; εἰσακούω, hear in answer, 236 times. The verse is the book's hinge: after six chapters of lawsuits and taunts the speaker stands still. The prepositions stack — ἐπὶ τὸν κύριον, ἐπὶ τῷ θεῷ — waiting as a posture on someone, not a waiting-out of something.</p>"
+  },
+  {
+   "c": 7,
+   "v": 19,
+   "wid": 489822,
+   "id": "G1",
+   "note": "<p><b>καταδύσει</b>, 'he will submerge' — αὐτὸς ἐπιστρέψει καὶ οἰκτιρήσει ἡμᾶς, καταδύσει τὰς ἀδικίας, ἡμῶν, καὶ ἀπορριφήσονται εἰς τὰ βάθη τῆς θαλάσσης, πάσας τὰς ἁμαρτίας ἡμῶν. — he himself will return and have mercy on us; he will submerge our iniquities, and they shall be hurled away into the depths of the sea — all our sins. καταδύω, to sink down, is found 5 times in the LXX — a rare verb; ἐπιστρέφω, return, 508 times; ἀπορρίπτω, hurl away, 46 times. βάθος, depth, 23 times, and θάλασσα, sea, 432 times, set the scene of the Exodus sea. The verb of that sea — water that swallowed — becomes the verb of pardon: sins are not argued with but drowned, cast into the very depth that once buried an army.</p>"
+  }
+ ]
+}

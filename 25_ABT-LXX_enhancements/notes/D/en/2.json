@@ -1,0 +1,59 @@
+{
+ "book": 2,
+ "notes": [
+  {
+   "c": 1,
+   "v": 11,
+   "id": "D1",
+   "note": "<p><i>MT</i>: taskmasters force Israel to build <b>two</b> supply cities for Pharaoh, Pithom and Raamses. <b>LXX</b>: adds a third — <b>“καὶ Ων ἥ ἐστιν Ἡλίου πόλις”</b> — “and On, which is Heliopolis.” The Greek inserts On into the list and glosses it as the famous Egyptian city of the sun.</p>"
+  },
+  {
+   "c": 4,
+   "v": 19,
+   "id": "D1",
+   "note": "<p><i>MT</i>: at Midian YHWH commands, “Go, return to Egypt, for all the men who sought your life have died,” with no other notice of time. <b>LXX</b>: adds <b>“ἐτελεύτησεν ὁ βασιλεὺς Αἰγύπτου”</b> — “the king of Egypt had died” after those many days — a notice the Hebrew gives only in Ex 2:23.</p>"
+  },
+  {
+   "c": 13,
+   "v": 15,
+   "id": "D1",
+   "note": "<p><i>MT</i>: when Pharaoh hardened against sending Israel out, <b>YHWH</b> killed every firstborn in Egypt. <b>LXX</b>: names no slayer — <b>“ἡνίκα δὲ ἐσκλήρυνεν Φαραω ἐξαποστεῖλαι ἡμᾶς ἀπέκτεινεν πᾶν πρωτότοκον”</b> — so the killing reads as Pharaoh’s own deed.</p>"
+  },
+  {
+   "c": 16,
+   "v": 35,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Israel ate the manna until they came to <b>the border of the land of Canaan</b>. <b>LXX</b>: <b>“εἰς μέρος τῆς Φοινίκης”</b> — “until they came to the region of <i>Phoenicia</i>.” The Greek gives the terminus a different geographical identification from the Hebrew’s Canaan.</p>"
+  },
+  {
+   "c": 19,
+   "v": 18,
+   "id": "D1",
+   "note": "<p><i>MT</i>: after the smoke rises like a furnace, <b>“the whole mountain trembled greatly”</b> (וַיֶּחֱרַד כָּל־הָהָר מְאֹד). <b>LXX</b>: <b>“ἐξέστη πᾶς ὁ λαὸς σφόδρα”</b> — “all the <i>people</i> were utterly astonished.” The subject of the final reaction shifts from the mountain to the people.</p>"
+  },
+  {
+   "c": 20,
+   "v": 17,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “You shall not covet your neighbor’s <i>house</i>; … his wife, servants, ox and donkey, and all that is his.” <b>LXX</b>: covets the <b>wife before the house</b> and inserts an item the Hebrew lacks — <b>“οὔτε τὸν ἀγρὸν αὐτοῦ”</b> (“nor his <i>field</i>”), besides “all cattle of his”.</p>"
+  },
+  {
+   "c": 23,
+   "v": 22,
+   "id": "D1",
+   "note": "<p><i>MT</i>: a single condition — “But if you truly obey his voice … I will hate your enemies.” <b>LXX</b>: first repeats the whole covenant offer of <b>19:5-6</b> — <b>“ἔσεσθέ μοι λαὸς περιούσιος … βασίλειον ἱεράτευμα καὶ ἔθνος ἅγιον”</b> — so the royal-priesthood formula is spoken twice in the Greek text.</p>"
+  },
+  {
+   "c": 24,
+   "v": 3,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the people answer only, “All the words YHWH has spoken we will do (נַעֲשֶׂה).” <b>LXX</b>: <b>“ποιήσομεν καὶ ἀκουσόμεθα”</b> — “we will do <i>and we will obey</i>” — the famous formula of 24:7 (נַעֲשֶׂה וְנִשְׁמָע) already in the first assent.</p>"
+  },
+  {
+   "c": 38,
+   "v": 22,
+   "id": "D1",
+   "note": "<p><i>MT</i>: the altar of burnt offering is made of <b>acacia wood</b>, five by five by three cubits, horns overlaid with bronze. <b>LXX</b>: omits this and instead reports <b>“τὸ θυσιαστήριον τὸ χαλκοῦν ἐκ τῶν πυρείων τῶν χαλκῶν … μετὰ τῆς Κορε συναγωγῆς”</b> — the bronze altar was made from the firepans of the men who clashed with Korah’s assembly.</p>"
+  }
+ ]
+}

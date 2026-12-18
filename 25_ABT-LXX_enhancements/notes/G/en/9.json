@@ -1,0 +1,1818 @@
+{
+  "book": 9,
+  "notes": [
+    {
+      "c": 1,
+      "v": 1,
+      "wid": 174077,
+      "id": "G1",
+      "note": "<p><b>Σιφ</b> — Zuph (Hebrew צוף): Elkanah is ἐξ Αρμαθαιμ Σιφα, of Armathaim belonging to the Zuphites — hence Ramathaim-zophim. His ancestor <b>Θοκε</b> (Hebrew תוחו, Tohu) is likewise left as a bare transliteration. Both names keep the Hebrew lineage standing in the Greek line.</p>"
+    },
+    {
+      "c": 1,
+      "v": 2,
+      "wid": 174106,
+      "id": "G1",
+      "note": "<p><b>Φεννανα</b> — Peninnah (Hebrew פנינה, pearl or coral): Elkanah's fertile second wife, whose years of children made Hannah's barrenness bitter. The transliteration doubles consonants in typical Old Greek fashion; three occurrences in ch. 1.</p>"
+    },
+    {
+      "c": 1,
+      "v": 5,
+      "wid": 174189,
+      "id": "G1",
+      "note": "<p><b>τὴν Ανναν</b> — Hannah (Hebrew חנה, from the root of grace, favor). The Greek prints her name both Ἀννα and Ἀνναν here, an Ἥ/Ἀ orthographic waver typical of the Old Greek's handling of ח; Elkanah loves her above Peninnah.</p>"
+    },
+    {
+      "c": 1,
+      "v": 6,
+      "wid": 174215,
+      "id": "G1",
+      "note": "<p><b>ἀθυμίαν</b> — dejection, broken spirit. Peninnah provoked Hannah κατὰ τὴν ἀθυμίαν τῆς θλίψεως her — the discouragement of her distress; the verb ἠθύμει follows. The rare psychological noun, twice in ch. 1, doubles the Greek's grief-language over the Hebrew.</p>"
+    },
+    {
+      "c": 1,
+      "v": 10,
+      "wid": 174325,
+      "id": "G1",
+      "note": "<p><b>κατώδυνος</b> — κατώδυνος, “bent low with pain” (κατά + ὀδύνη, grief), found 4× in the LXX, three of them in this book: “she was bent-down-with-pain (κατώδυνος ψυχῇ) in her soul, and prayed to the LORD and wept-wept.” The pain-word of Greek tragedy (ὀδύνη is grief's ache), given a downward prefix: a soul pressed down into aching. Hannah at Shiloh is glossed not as sad but as suffering in the specific Greek mode of long pain.</p>"
+    },
+    {
+      "c": 1,
+      "v": 11,
+      "wid": 174339,
+      "id": "G1",
+      "note": "<p><b>Αδωναι κύριε ελωαι σαβαωθ</b> — Hannah's opening invocation keeps a chain of untranslated Hebrew titles: Adonai, the Greek kyrios, Elohai, Sabaoth. In the same verse the promised son is <b>δοτός</b>, one handed over before the LORD until his dying day. The LXX lets the prayer keep its Semitic shape.</p>"
+    },
+    {
+      "c": 1,
+      "v": 15,
+      "wid": 174458,
+      "id": "G1",
+      "note": "<p><b>μέθυσμα</b> — μέθυσμα, “strong drink, drink-that-drunks,” found 8× in the LXX, also in Judges 13 for Samson's mother's vow: Hannah answers Eli: “No, my lord: I am a woman for whom the day is hard: wine and strong drink I have not drunk — I pour out (ἐκχέω) my soul before the LORD.” The oath-phrase pairs wine and μέθυσμα exactly as the Nazirite prohibitions do; Eli's drunkenness-charge is met with vow-language — the only libation she offers is her own soul, poured at the temple threshold.</p>"
+    },
+    {
+      "c": 1,
+      "v": 16,
+      "wid": 174479,
+      "id": "G1",
+      "note": "<p><b>ἀδολεσχίας</b> — ἀδολεσχία, “idle-talk, chatter,” the sitcom-word of Greek comedy, found 5× in the LXX: “do not count your servant for a daughter of Belial; for from the multitude of my chatter (ἐκ πλήθους ἀδολεσχίας μου) I have poured out before the LORD until now.” Hannah claims the title of chatterbox for her praying: what Eli heard as noise she names ἀδολεσχία and re-labels libation — a theology of prayer built on a Greek word for frivolous talk.</p>"
+    },
+    {
+      "c": 1,
+      "v": 24,
+      "wid": 174713,
+      "id": "G1",
+      "note": "<p><b>νεβελ</b> — a skin-bottle, kept as a Hebrew loanword (נבל) inside the Greek phrase νεβελ οἴνου, a full wine-skin for Shiloh. At this verse it corresponds to the Hebrew לתך, a word of uncertain sense; the versions took it as the familiar wine-vessel.</p>"
+    },
+    {
+      "c": 1,
+      "v": 28,
+      "wid": 174801,
+      "id": "G1",
+      "note": "<p><b>κιχρῶ</b> — I lend; with <b>χρῆσιν</b>, a loan: so I also lend him to the LORD; as long as he lives, he shall be a loan to the LORD. Two rare verbs of lending give Hannah's vow the flavor of pious borrowing, repaid — as Eli says at 2:20.</p>"
+    },
+    {
+      "c": 2,
+      "v": 3,
+      "wid": 174865,
+      "id": "G1",
+      "note": "<p><b>μεγαλορρημοσύνη</b> — big talk, haughty speech, a one-off compound noun: let no lofty talk escape your mouth. Hannah's song here coins a resounding Greek abstraction for the Hebrew's boastful pride; a reader would hear the rhetoric-culture of the city in a prayer-poem.</p>"
+    },
+    {
+      "c": 2,
+      "v": 5,
+      "wid": 174888,
+      "id": "G1",
+      "note": "<p><b>ἠλαττώθησαν</b> — were made worse, impoverished. ἀλάσσω, a literary verb for deterioration: those full of bread have been brought low, and the hungry occupy land. Found twice in the LXX, it sharpens the reversals of Hannah's song: full becomes empty, barren becomes sevenfold mother.</p>"
+    },
+    {
+      "c": 2,
+      "v": 7,
+      "wid": 174914,
+      "id": "G1",
+      "note": "<p><b>πτωχίζει</b> — makes poor. A verb built fresh from πτωχός, poor: the LORD makes poor and makes rich, lowers and lifts. The coinage appears twice in the LXX — the second in the Odes' repeat of this very song; the paired reversals were later taken up in the Magnificat's echo of this song.</p>"
+    },
+    {
+      "c": 2,
+      "v": 10,
+      "wid": 175011,
+      "id": "G1",
+      "note": "<p><b>ἐβρόντησεν</b> — βροντάω, “to thunder,” the plain sky-word, found 10× in the LXX: Hannah's song ends, “the LORD has gone up into the heavens and thundered (ἐβρόντησεν); he himself will judge the ends of the earth, and he gives strength to our kings and exalts the horn of his anointed (χριστοῦ).” MT יִרְעֵם; and the thunder is not lost in metaphor — 1 Kgdms 7:10 will have the LORD thunder a mighty shout against the Philistines from Mizpah: Hannah's song and Israel's battle share one sky-verb.</p>"
+    },
+    {
+      "c": 2,
+      "v": 13,
+      "wid": 175080,
+      "id": "G1",
+      "note": "<p><b>ἡψήθη</b> — was boiled, seethed. The rare aorist passive marks the moment: as soon as the meat cooked, before its blood-fat was offered, the priest's boy arrived with the <b>τριόδους</b>, a three-pronged flesh-hook, to plunge in. Culinary Greek turns the sacrilege concrete.</p>"
+    },
+    {
+      "c": 2,
+      "v": 14,
+      "wid": 175101,
+      "id": "G1",
+      "note": "<p><b>χαλκίον</b> — a bronze vessel; the fork went into the great pot, or the χαλκίον, or the <b>κύθραν</b>, the small cup or ladle — all that came up on the three prongs the priest took. Both nouns are rare kitchenware terms, nailing down the theft with domestic precision.</p>"
+    },
+    {
+      "c": 2,
+      "v": 15,
+      "wid": 175155,
+      "id": "G1",
+      "note": "<p><b>ἑφθὸν</b> — boiled (of meat). Eli's sons demand the meat raw, before the fat has even been burned on the altar, refusing the boiled portion. The rare culinary adjective appears here and at 2:27, marking what the sacrifice ritual reserved to the worshipper.</p>"
+    },
+    {
+      "c": 2,
+      "v": 16,
+      "wid": 175191,
+      "id": "G1",
+      "note": "<p><b>κραταιῶς</b> — with force, strongly. The adverb renders the servant's threat: if you do not give now, I will take it by might — before any fat is burned. Found three times in the LXX, it fixes Hophni's profane posture as naked compulsion, not request.</p>"
+    },
+    {
+      "c": 2,
+      "v": 18,
+      "wid": 175216,
+      "id": "G1",
+      "note": "<p><b>βαρ</b> — an untranslated word stands in the Greek text: Samuel ministering as a boy girt with the ephod is called παιδάριον … βαρ — usually understood as Hebrew-Aramaic בַּר, son, boy. A Semitic participle-leftover; the Old Greek's one slip into borrowed raw material here.</p>"
+    },
+    {
+      "c": 2,
+      "v": 19,
+      "wid": 175218,
+      "id": "G1",
+      "note": "<p><b>διπλοΐδα</b> — διπλοΐς, “a double cloak, a two-ply robe,” found 9× in the LXX, six of them in this book: Hannah made Samuel “a little double-cloak (διπλοΐδα μικρὰν) and brought it up to him from time to time in her going up with her husband to sacrifice the sacrifice of the days.” The garment measures her year: each festival, a new cloak for a growing boy. The same word clothes Elijah and the ghost at Endor (28:14), whose Samuel is “wrapped in a διπλοΐδα” — Samuel's first robe and his last are both doubled.</p>"
+    },
+    {
+      "c": 2,
+      "v": 20,
+      "wid": 175255,
+      "id": "G1",
+      "note": "<p><b>ἀποτείσαι</b> — to repay, discharge a debt. Eli blesses Elkanah: may the LORD give seed from this wife in place of the <b>χρέους</b>, the loan, made to him. The LXX has recast Hannah's prayer as borrowing: her son was lent (1:28) and now is repaid. Found twice in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 29,
+      "wid": 175486,
+      "id": "G1",
+      "note": "<p><b>ἀναιδεῖ</b> — ἀναιδής, “shameless” (the alpha-privative of αἰδώς, the Greek sense of shame), found 12× in the LXX: God to Eli — “why have you looked upon my incense-offering and my sacrifice with a shameless eye (ἀναιδεῖ ὀφθαλμῷ), and honored your sons above me, to bless yourselves from the firstfruits of every sacrifice of Israel?” A cardinal Greek ethical vice, shamelessness, named at Shiloh: the failing priest has lost the αἰδώς before the altar that his sons eat without it.</p>"
+    },
+    {
+      "c": 2,
+      "v": 33,
+      "wid": 175582,
+      "id": "G1",
+      "note": "<p><b>καταρρεῖν</b> — to melt down, pour away. The condemned priestly house: no man of yours will I cut off from my altar, to make his eyes fail and his soul melt. The rare compound (found in chs. 1–2) pictures slow wasting; <b>περισσεύων</b>, the surplus of his house, fall by the sword.</p>"
+    },
+    {
+      "c": 2,
+      "v": 36,
+      "wid": 175661,
+      "id": "G1",
+      "note": "<p><b>παράρριψόν με</b> — thrust me to. The compound verb, found only here and at 2:36, casts the ruined survivor onto one of the <b>ἱερατειῶν</b>, the priestly offices or rations (the noun ἱεράτευμα), for a morsel of bread: degradation in a single violent verb.</p>"
+    },
+    {
+      "c": 4,
+      "v": 1,
+      "wid": 176161,
+      "id": "G1",
+      "note": "<p><b>Αβενεζερ</b> — Eben-ezer, Hebrew אבן העזר, stone of help: the campsite where Israel lost the ark. The name reappears as Samuel's help-memorial at 7:12; in ch. 4 it still marks defeat, the LXX's first use of geography as irony.</p>"
+    },
+    {
+      "c": 4,
+      "v": 12,
+      "wid": 176423,
+      "id": "G1",
+      "note": "<p><b>Ιεμιναῖος</b> — an otherwise unexplained ethnic adjective: the battle-courier, clothes torn and earth on his head, where the Hebrew says אִישׁ בְּנִימִין, a Benjaminite. The Greek seems to have read the consonants as a clan name; found three times in ch. 4.</p>"
+    },
+    {
+      "c": 4,
+      "v": 14,
+      "wid": 176495,
+      "id": "G1",
+      "note": "<p><b>βοὴ</b> — βοή, “a shout, a cry,” found 16× in the LXX (also the Psalter's cry to God): when the ark is captured, “Eli heard the sound of the shout — the βοὴ of the city — and said: what is this shout of this voice? and the man hastened in and told Eli.” The noun that elsewhere carries prayer and war-cry arrives here as a city screaming one sound, and the old priest, by now blind, cannot parse it until the runner hastens in — a city's grief and a rout's noise arriving as one word read with the ears, not the eyes.</p>"
+    },
+    {
+      "c": 4,
+      "v": 15,
+      "wid": 176527,
+      "id": "G1",
+      "note": "<p><b>περιεστηκόσιν</b> — those standing round. περιΐστημι encircles Eli with an attentive ring of gatekeepers: the blind old priest must ask what the noise means. The verb, found seven times in the LXX, does its quiet work here and again at the dying Absalom (2 Kgdms 13:31).</p>"
+    },
+    {
+      "c": 4,
+      "v": 18,
+      "wid": 176609,
+      "id": "G1",
+      "note": "<p><b>ὀπισθίως</b> — backwards, a one-off adverb in the LXX: Eli, hearing only of the ark, falls off his seat backward at the gate and dies, heavy and ninety-eight. The plain adverb does the work; the verse ends on another loaded word, βαρός, heavy.</p>"
+    },
+    {
+      "c": 4,
+      "v": 19,
+      "wid": 176662,
+      "id": "G1",
+      "note": "<p><b>ὤκλασεν</b> — bowed over, bent double. ὀκλάζω, a rare verb of physical collapse (found three times in the LXX), lands the news on Phineas' pregnant wife: the pains turned right round upon her, and she bowed in labor and bore a son.</p>"
+    },
+    {
+      "c": 4,
+      "v": 21,
+      "wid": 176704,
+      "id": "G1",
+      "note": "<p><b>Οὐαὶ βαρχαβωθ</b> — the death-cry turned name: the mother christens the boy Woe!, followed by the untranslated Hebrew βαρχαβωθ. Modern Hebrew reads the name אִי־כָבוֹד, no-glory — the Greek text has heard a different word and built a lament of it.</p>"
+    },
+    {
+      "c": 5,
+      "v": 1,
+      "wid": 176742,
+      "id": "G1",
+      "note": "<p><b>Αβεννεζερ</b> — the same Hebrew stone of help as 4:1, here spelled Αβεννεζερ (with -νν-): the Philistines carry the ark from Ebenezer to Ashdod. The variant spelling within two chapters shows the Old Greek's loose, unregularized transliteration.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 176765,
+      "id": "G1",
+      "note": "<p><b>Ἀζώτιοι</b> — the Azotians, people of Azotus, the Greek form of Ashdod (Hebrew אשדוד), chief city of the five Philistine lords. When Dagon falls face-down before the ark, it is the Azotians who raise him — and then feel the heavy hand of the LORD.</p>"
+    },
+    {
+      "c": 5,
+      "v": 3,
+      "wid": 176802,
+      "id": "G2",
+      "note": "<p><b>ἐβασάνισεν</b> — tortured, put to the rack. βασανίζω, the verb of interrogation and torment: the hand of the LORD was heavy on the Azotians and tortured them. A strikingly strong choice — God examines and racks the city as a witness under trial.</p>"
+    },
+    {
+      "c": 5,
+      "v": 4,
+      "wid": 176863,
+      "id": "G1",
+      "note": "<p><b>ῥάχις</b> — the back, spine. The rare anatomical noun (twice in the LXX) is what the Greek leaves of Dagon: head and the palms of both hands cut away onto the <b>ἐμπρόσθια</b>, the front part, where the <b>αμαφεθ</b> — an untranslated Semitic word — stood, but the ῥάχις of Dagon alone was left.</p>"
+    },
+    {
+      "c": 5,
+      "v": 6,
+      "wid": 176917,
+      "id": "G1",
+      "note": "<p><b>σύγχυσις</b> — σύγχυσις, “a pouring-together, confusion,” found 4× in the LXX: the ark in Ashdod — “the hand of the LORD was heavy upon them, and mice sprang up (ἀνεφύησαν μύες) in the midst of their land, and there was a great confusion of death (σύγχυσις θανάτου) in the city.” The Hebrew names עֲפָלִים, tumors; the Greek euphemizes: a stirring-up, a mixed-up destruction nobody anatomizes. The LXX has already added the mice; the plague is voiced as disorder itself, and death only its measure.</p>"
+    },
+    {
+      "c": 5,
+      "v": 8,
+      "wid": 176973,
+      "id": "G1",
+      "note": "<p><b>μετελθέτω</b> — let it come over to us. μετέρχομαι, found three times in this book, all in this council scene: the Gittites vote the ark of the God of Israel to be transferred to them — and so the ark <b>μετῆλθεν</b> into Gath (<b>Γεθθα</b>), and the plague went with it.</p>"
+    },
+    {
+      "c": 5,
+      "v": 10,
+      "wid": 177044,
+      "id": "G1",
+      "note": "<p><b>Ἀσκαλωνῖται</b> — the Ashkelonites. The plague-cart ark moves along the Philistine pentapolis toward Ashkelon (Hebrew אשקלון), the southernmost of the five lordships; its citizens cry out against having the god of Israel sent to them to kill them.</p>"
+    },
+    {
+      "c": 6,
+      "v": 2,
+      "wid": 177150,
+      "id": "G1",
+      "note": "<p><b>μάντεις</b> — μάντις, “diviner, one who reads signs,” the Greek professional of divination, found 5× in the LXX: the Philistines “call the priests and the diviners (μάντεις) and the enchanters (ἐπαοιδοὺς)” and ask what to do with the ark. The word is the title of the Greek omen-reader — the class that watched flights of birds and livers; a Greek listener hears exactly what Israel never names: a bureau of specialists convened about the captured God, whose cows-and-cart test they must design.</p>"
+    },
+    {
+      "c": 6,
+      "v": 4,
+      "wid": 177227,
+      "id": "G1",
+      "note": "<p><b>πταῖσμα</b> — a stumble, misadventure: one plague is upon you and your princes and your people. The word, a derivative of πταίω to stumble, renders the Hebrew's מֻרְפָּאָה, a healing/token plague; the LXX also uses βάσανος for the guilt-offering (τῆς βασάνου) in this same chapter.</p>"
+    },
+    {
+      "c": 6,
+      "v": 7,
+      "wid": 177303,
+      "id": "G1",
+      "note": "<p><b>πρωτοτοκούσας</b> — that have calved first. The rare verb πρωτοτοκέω (three times in the LXX) describes the test-cows: two first-borne milch kows, still without their calves, must draw the cart unaccustomed to the yoke — firstlings made to break their own nature.</p>"
+    },
+    {
+      "c": 6,
+      "v": 8,
+      "wid": 177346,
+      "id": "G1",
+      "note": "<p><b>βερσεχθαν</b> — an untranslated Hebrew word: put the golden objects on the margin beside <b>βερσεχθαν</b>. The Hebrew text reads הָאַרְגָּז, the coffer (the cart's chest); the Greek has taken over a different word whole. Then they send it away and <b>ἀπελάσατε</b> it, drive it off.</p>"
+    },
+    {
+      "c": 6,
+      "v": 18,
+      "wid": 177622,
+      "id": "G1",
+      "note": "<p><b>Φερεζαίου</b> — an obscure toponym in the boundary note about the golden mice, from the fortified city to the village of the Pherezaean. The Hebrew here reads the great stone (הָאֶבֶן הַגְּדוֹלָה); the Greek seems to have taken a different word for a place-name, alongside the <b>Βαιθσαμυσίτου</b>, the Beth-shemeshite.</p>"
+    },
+    {
+      "c": 6,
+      "v": 19,
+      "wid": 177644,
+      "id": "G1",
+      "note": "<p><b>οὐκ ἠσμένισαν</b> — they did not rejoice. ἀσμενίζω, a joyful verb found only here in the LXX: the men of Beth-shemeshes failed to make merry at the ark's sight — and seventy died. Whether irreverence or lack of rejoicing lies under the Hebrew, the Greek makes the sin explicit.</p>"
+    },
+    {
+      "c": 7,
+      "v": 9,
+      "wid": 177940,
+      "id": "G1",
+      "note": "<p><b>γαλαθηνὸν</b> — milk-fed, from γάλα, milk. Samuel's whole-burnt offering is a suckling lamb, still at the teat: no blemished cull but the choicest young animal. The adjective occurs three times in the LXX, once in Samuel; picturesque sacrificial detail.</p>"
+    },
+    {
+      "c": 7,
+      "v": 11,
+      "wid": 178011,
+      "id": "G1",
+      "note": "<p><b>Βαιθχορ</b> — Beth-car (Hebrew בית הכר), the place below which Israel chased the routed Philistines after Mizpah. A hapax toponym in the LXX's Samuel narrative; its exact site is unknown, its function plain: the boundary-marker of a miracle of deliverance.</p>"
+    },
+    {
+      "c": 7,
+      "v": 14,
+      "wid": 178089,
+      "id": "G1",
+      "note": "<p><b>Αζοβ</b> — a variant Greek form of Ashdod (Hebrew אשדוד): the cities taken by the Philistines were restored, from Ashkelon as far as Αζοβ. The usual LXX form is Ἄζωτος/Ἀζώτιοι; this odd Αζοβ shows spellings unregularized even within one book.</p>"
+    },
+    {
+      "c": 8,
+      "v": 11,
+      "wid": 178395,
+      "id": "G1",
+      "note": "<p><b>προτρέχοντας</b> — runners ahead of. The compound, found only here in the LXX, gives Samuel's warning its courtly edge: the king will take your sons for his chariots, horsemen, and <b>προτρέχοντας</b> τῶν ἁρμάτων — the courier-runners before his chariot, a royal institute.</p>"
+    },
+    {
+      "c": 8,
+      "v": 13,
+      "wid": 178432,
+      "id": "G1",
+      "note": "<p><b>μαγείρισσα</b> — a cook (feminine of μάγειρος). The rare word stands in a list of conscripted female trades: perfumers (μυρεψούς), cooks, and bakers (πεσσούσας) — your daughters taken for the royal kitchen. Distinctive everyday Greek for palace economics.</p>"
+    },
+    {
+      "c": 8,
+      "v": 19,
+      "wid": 178538,
+      "id": "G1",
+      "note": "<p><b>ἠβούλετο</b> — was willing (negated). ἀβουλέω, a rare negative compound (twice in the LXX), renders the people's flat refusal: they would not hear Samuel, no king but over us. The verb stresses refusal-of-hearing — exactly the sin the chapter goes on to name.</p>"
+    },
+    {
+      "c": 9,
+      "v": 1,
+      "wid": 178629,
+      "id": "G1",
+      "note": "<p><b>Σαρεδ</b> — Zeror (Hebrew צרור, bundle or pebble), Saul's grandfather in the genealogy that opens his story. The Greek adds an initial Σ to the Hebrew name; it appears twice in ch. 9. The line runs from Zeror through Abiel to the Benjaminite hero.</p>"
+    },
+    {
+      "c": 9,
+      "v": 2,
+      "wid": 178646,
+      "id": "G1",
+      "note": "<p><b>εὐμεγέθης</b> — towering, of fine stature. A rare compound adjective introduces Saul: a goodly man, and no one in Israel more handsome — from his shoulders and upward higher than all the people. The Greek adds the epicizing note of the tall hero where the Hebrew only measures.</p>"
+    },
+    {
+      "c": 9,
+      "v": 4,
+      "wid": 178715,
+      "id": "G1",
+      "note": "<p><b>Εασακεμ</b> — an obscure place-name in Saul's three-stage donkey search (through Ephraim, the land of Selcha, the land of Easakem, and the land of Iakim). The Hebrew text reads different names at these points; the Greek preserves an unidentifiable itinerary station.</p>"
+    },
+    {
+      "c": 9,
+      "v": 20,
+      "wid": 179173,
+      "id": "G1",
+      "note": "<p><b>τριταίων</b> — third-day. As an adjective, found only here in the LXX: do not set your heart on your lost donkeys — they were found on the third day. The rare temporal adjective quietly counts three days of loss toward Samuel's anointing of a king.</p>"
+    },
+    {
+      "c": 9,
+      "v": 23,
+      "wid": 179261,
+      "id": "G1",
+      "note": "<p><b>μάγειρος</b> — a cook, the professional of the sacrificial feast. Samuel calls the temple-kitchen servant to set aside the portion reserved for Saul (with the fem. μαγείρισσα at 8:13). The noun occurs three times in the LXX, all in this banquet scene.</p>"
+    },
+    {
+      "c": 9,
+      "v": 24,
+      "wid": 179281,
+      "id": "G1",
+      "note": "<p><b>κωλέαν</b> — the haunch, thigh-piece. κωλέα is precise Greek anatomy for the leg-bone with flesh: the cook lifts the choice thigh and lays it before Saul — the portion kept for the honored guest. The rare word shows the LXX's anatomical care.</p>"
+    },
+    {
+      "c": 9,
+      "v": 25,
+      "wid": 179327,
+      "id": "G1",
+      "note": "<p><b>διέστρωσαν</b> — spread out (bedding). The compound, a one-off here in the LXX: after the banquet they made Saul a bed on the flat housetop, as the Shunammite later does for Elisha. Hospitality in the vocabulary of strewing couches.</p>"
+    },
+    {
+      "c": 10,
+      "v": 2,
+      "wid": 179485,
+      "id": "G1",
+      "note": "<p><b>ἀποτετίνακται</b> — has shaken off. The compound ἀποτινάσσω, used twice in the LXX, pictures Kish shaking the donkey-matter clean off his mind — and <b>ἐδαψιλεύσατο</b>, a one-off verb here, weeping with anxiety over you. The Greek translates a father's distracted grief in two rare coinages.</p>"
+    },
+    {
+      "c": 10,
+      "v": 3,
+      "wid": 179525,
+      "id": "G1",
+      "note": "<p><b>αἰγίδια</b> — little goats, diminutive of αἴξ. The one-off diminutive makes the three kids carried toward Bethel sound small and harmless in a omen-list of three men: kids, loaves, and a wine-skin. Greek diminutive charm inside a Hebrew narrative.</p>"
+    },
+    {
+      "c": 10,
+      "v": 6,
+      "wid": 179606,
+      "id": "G1",
+      "note": "<p><b>ἐφαλεῖται</b> — will leap upon you. ἐφάλλομαι, a compound of ἅλλομαι leap, found three times in the LXX (10:6, 11, 16): the Spirit of the Lord will rush onto Saul and he will turn into another man. The Greek choice is kinetic — a pouncing spirit, not a quiet filling.</p>"
+    },
+    {
+      "c": 10,
+      "v": 19,
+      "wid": 179904,
+      "id": "G1",
+      "note": "<p><b>σωτὴρ</b> — σωτήρ, “savior”: Samuel names the sin of Saul's election-day: “you have today rejected God, who himself is your savior (σωτὴρ) out of all your evils and your pressures, and you have said: no, but a king you will set over us.” MT מוֹשִׁיעַ; the noun is the judges' title (Judg 3:9, the σωτῆρα whom God raised every time they cried) — so the demand for a king is, in the LXX's own grammar, the replacing of saviors with a sovereign.</p>"
+    },
+    {
+      "c": 10,
+      "v": 21,
+      "wid": 179957,
+      "id": "G1",
+      "note": "<p><b>Ματταρι</b> — the Matrites (Hebrew מטרי): after the tribe of Benjamin is taken by lot, the lot runs through the family of Matri until Saul son of Kish is caught. Twice in ch. 10; the LXX keeps the clan name as a pure transliteration in the liturgy of the lot.</p>"
+    },
+    {
+      "c": 11,
+      "v": 1,
+      "wid": 180140,
+      "id": "G1",
+      "note": "<p><b>Αμμανίτης</b> — the Ammonite, i.e. Nahash (Hebrew נחש, serpent): the besieger of Jabesh-gilead who demands its right eye in treaty for servitude. The ethnic adjective, three times here, marks the Transjordanian enemy whose defeat launches Saul's kingship.</p>"
+    },
+    {
+      "c": 11,
+      "v": 2,
+      "wid": 180161,
+      "id": "G1",
+      "note": "<p><b>ἐξορύξαι</b> — to dig out. ἐξορύσσω is the verb of mining and tearing up soil; Nahash applies it to eyes: on this condition I make a covenant — gouging out every right eye. The compound turns treaty-talk into mine-work violence; twice in the LXX.</p>"
+    },
+    {
+      "c": 11,
+      "v": 8,
+      "wid": 180315,
+      "id": "G1",
+      "note": "<p><b>Αβιεζεκ</b> — the mustering point where Saul counts Israel: 600,000 men of Israel and 70,000 of Judah. Modern Hebrew reads Bezek (בזק) here; the Greek's Αβιεζεκ (Abi-ezek) preserves a fuller, harder-to-explain form of the same name.</p>"
+    },
+    {
+      "c": 12,
+      "v": 3,
+      "wid": 180595,
+      "id": "G1",
+      "note": "<p><b>ἐξίλασμα</b> — a ransom, expiation-money. Samuel's audit: whose hand have I taken a bribe (Hebrew כֹּפֶר, ransom-money) and a pair of sandals from? The rare cultic noun (twice in the LXX) gives the ordinary bribe an atonement-flavored word — guilt-money in the language of sacrifice.</p>"
+    },
+    {
+      "c": 12,
+      "v": 14,
+      "wid": 180882,
+      "id": "G1",
+      "note": "<p><b>ἐρίσητε</b> — ἐρίζω, “to contend at law, dispute,” found 6× in the LXX: Samuel's farewell trial: “if you fear the LORD and serve him and hear his voice, and do not contend (μὴ ἐρίσητε) against the mouth of the LORD, then you and the king who reigns over you will be after the LORD.” To disobey is litigated: arguing with the mouth of the LORD as with an opposing counsel. The whole chapter is a court scene — Samuel demands witnesses (12:3-5), the LORD is plaintiff, and refusal is pleading the wrong side.</p>"
+    },
+    {
+      "c": 12,
+      "v": 21,
+      "wid": 181061,
+      "id": "G1",
+      "note": "<p><b>περανοῦσιν</b> — they accomplish, bring to pass. περαίνω, a solemn doing-word (three times in the LXX, once in this book), is negated of the idols: turn not aside after the nothings, who do nothing and deliver nothing — a court-language verb mocking powerless gods.</p>"
+    },
+    {
+      "c": 12,
+      "v": 22,
+      "wid": 181084,
+      "id": "G1",
+      "note": "<p><b>ἐπιεικέως</b> — graciously, mildly. The adverb of ἐπιεικής, the celebrated Greek virtue-reasonableness: the LORD has been ἐπιεικής in taking you for his people — where the Hebrew says God was pleased (חָפֵץ). A one-off here; the word would later carry weight in NT ethics.</p>"
+    },
+    {
+      "c": 13,
+      "v": 5,
+      "wid": 181280,
+      "id": "G1",
+      "note": "<p><b>Βαιθων</b> — an opaque transliterated place-name: the Philistine horde camps at Michmash opposite Βαιθων. The Hebrew text reads a different designation here, so the Greek preserves a place the versions no longer identify; it recurs in 13:13–14.</p>"
+    },
+    {
+      "c": 13,
+      "v": 6,
+      "wid": 181288,
+      "id": "G1",
+      "note": "<p><b>στενῶς</b> — narrowly, in straits. The adverbial coin from στενός makes the panic physical: Israel saw that things were tight for them to engage, and the people hid in caves, cisterns and rocks. The one-off adverb matches the Hebrew's idiom of being squeezed hard.</p>"
+    },
+    {
+      "c": 13,
+      "v": 12,
+      "wid": 181444,
+      "id": "G1",
+      "note": "<p><b>ἐνεκρατευσάμην</b> — I forced myself. ἐγκρατεύομαι normally means to exercise self-restraint; Saul twists it into compelled haste: he coerced himself into offering before Samuel came. A rare middle verb (13:12 and 13:13) that makes his disobedience sound like discipline.</p>"
+    },
+    {
+      "c": 13,
+      "v": 17,
+      "wid": 181593,
+      "id": "G1",
+      "note": "<p><b>Γοφερα</b> — Ophrah (Hebrew אפרה), town in the hill country toward which one Philistine raiding-band pressed from Michmash. The other bands went toward Beth-horon and toward the land of <b>Σωγαλ</b> (Hebrew שועל, Shual). Three-pronged terror in three toponyms.</p>"
+    },
+    {
+      "c": 13,
+      "v": 18,
+      "wid": 181613,
+      "id": "G1",
+      "note": "<p><b>εἰσκύπτουσαν</b> — looking down into, peering out over. The compound, a one-off in the LXX, describes the raiders' road toward Geba that overlooks <b>Γαι</b> and <b>Σαβιν</b> (Hebrew גֵי/צבעים, the ravine of Zeboim). Watch-place geometry in a single rare verb.</p>"
+    },
+    {
+      "c": 13,
+      "v": 20,
+      "wid": 181645,
+      "id": "G1",
+      "note": "<p><b>χαλκεύειν</b> — to work at the smithy. Under Philistine disarmament every Israelite went down to smith-work — each his plough-share, mattock, axe and sickle. The rare verb from χαλκεύς, coppersmith, converts a monopoly on iron into a single occupational verb.</p>"
+    },
+    {
+      "c": 13,
+      "v": 21,
+      "wid": 181681,
+      "id": "G1",
+      "note": "<p><b>ἀξίνῃ</b> — ἀξίνη, “axe, billhook,” the common tool of Greek farming, found 7× in the LXX: the Philistine tax-verse — “the harvest was ready for reaping, and the tools (τὰ σκεύη) were three sikeloi to the tooth, and for the axe (τῇ ἀξίνῃ) and for the sickle (δρεπάνῳ) the rate was the same.” MT's difficult sharpening-fee passage becomes, in Greek, a market price-sheet: every edge — axe-blade, sickle-tooth — priced alike at three sikeloi, a farm-gear tariff under occupation.</p>"
+    },
+    {
+      "c": 14,
+      "v": 2,
+      "wid": 181779,
+      "id": "G1",
+      "note": "<p><b>Μαγδων</b> — the Greek form of Michmash-region Migron: Saul sits under the pomegranate-tree that is in Μαγδων with six hundred men. The Hebrew text has Migron (מגרון) here; Α magdon is the Greek's variant of the same toponym.</p>"
+    },
+    {
+      "c": 14,
+      "v": 3,
+      "wid": 181792,
+      "id": "G1",
+      "note": "<p><b>Ιωχαβηδ</b> — Jochebed, the name otherwise famous as Moses' mother (Exod 6:20): here it stands in the priestly pedigree of Ahijah son of Ahitub, brother of Jochebed, son of Phineas — the Eli-line still carrying the ephod at Shiloh, unaware Jonathan has slipped away.</p>"
+    },
+    {
+      "c": 14,
+      "v": 4,
+      "wid": 181837,
+      "id": "G1",
+      "note": "<p><b>Βαζες</b> — Bozez (Hebrew בוצץ), one of the two flanking crags of Jonathan's pass, the other <b>Σεννα</b>, Seneh. The glossy names of the twin teeth of rock are kept as pure Hebrew transliterations; interpreters connect Βαζες with shining, Seneh with thorn-bush.</p>"
+    },
+    {
+      "c": 14,
+      "v": 8,
+      "wid": 181931,
+      "id": "G1",
+      "note": "<p><b>κατακυλισθησόμεθα</b> — we shall roll ourselves down. Jonathan proposes slithering down the crag on hands and knees to show himself to the Philistine outpost: deliberately lowly reconnaissance. The compound is rare (14:8 and 14:14), comic humility before a daring raid.</p>"
+    },
+    {
+      "c": 14,
+      "v": 14,
+      "wid": 182104,
+      "id": "G1",
+      "note": "<p><b>κόχλαξιν</b> — pebbles, flint-gravel. The rare noun κόχλαξ (a one-off here in the LXX) completes the first-blow arsenal: with arrows, sling-stones and pebbles of the field twenty men fell. Precise Attic small-stone vocabulary in a guerrilla-scene.</p>"
+    },
+    {
+      "c": 14,
+      "v": 15,
+      "wid": 182133,
+      "id": "G1",
+      "note": "<p><b>ἐθάμβησεν</b> — struck with awe-terror. θαμβέω, a poetic verb of stunned amazement (four times in the LXX; cf. 2 Kgdms 22:5): the whole land was thunderstruck, and the panic was from the LORD. Greek religious awe-language carries the divinely sent confusion.</p>"
+    },
+    {
+      "c": 14,
+      "v": 25,
+      "wid": 182391,
+      "id": "G1",
+      "note": "<p><b>ἠρίστα</b> — was taking breakfast. ἀριστάω is the polite verb for the morning meal; the whole land was breakfasting on honey while Saul's fast-bound army watched. Found only twice in the LXX (14:24, 14:25), ordinary domestic vocabulary in a battlefield scene.</p>"
+    },
+    {
+      "c": 14,
+      "v": 25,
+      "wid": 182393,
+      "id": "G2",
+      "note": "<p><b>ιααρ</b> — an untranslated Hebrew word, from יער, forest: the whole land was breakfasting, and <i>iaar</i> a wooded thicket was a honeycomb across the field. The Greek duplicates the Hebrew's forest-word with its own <b>δρυμὸς</b>, thicket-wood — the Semitic noun left standing beside its Greek gloss.</p>"
+    },
+    {
+      "c": 14,
+      "v": 25,
+      "wid": 182396,
+      "id": "G3",
+      "note": "<p><b>μελισσών</b> — a honey-bee grove, a hapax: the Hebrew forest-word <i>iaar</i> stands beside the Greek <b>δρυμὸς μελισσῶνος</b>, a wooded thicket flowing with honey across the field-head. While Saul's men starve under his oath, the land itself pours out sweetness to Jonathan's foragers (14:27).</p>"
+    },
+    {
+      "c": 14,
+      "v": 33,
+      "wid": 182616,
+      "id": "G1",
+      "note": "<p><b>Γεθθεμ</b> — an opaque locative in Saul's order: roll me a great stone hither in Geththem, after the army sins by eating with the blood. The Hebrew reads the verb גֹּלֶה, roll — the Greek appears to have heard a place where the Hebrew had an action.</p>"
+    },
+    {
+      "c": 14,
+      "v": 41,
+      "wid": 182871,
+      "id": "G1",
+      "note": "<p><b>κληροῦται</b> — is taken by lot. κληρόω marks the sacred-dice process that catches Jonathan: give clear signs, give holiness, and Jonathan and Saul are singled out while the people pass free. The verse is the famous place where the Greek preserves material without counterpart in the Hebrew.</p>"
+    },
+    {
+      "c": 14,
+      "v": 47,
+      "wid": 183072,
+      "id": "G1",
+      "note": "<p><b>Βαιθεωρ</b> — Beth-horon? Or the Hebrew הורמה, Hormah: the toponym stands in the summary of Saul's wars — against Moab, Ammon, Edom, Βαιθεωρ, the king of Zobah and the Philistines, wherever he turned he was victorious. The correspondence with the Hebrew at this item is disputed.</p>"
+    },
+    {
+      "c": 14,
+      "v": 49,
+      "wid": 183107,
+      "id": "G1",
+      "note": "<p><b>Ιεσσιου</b> — Ishvi (Hebrew ישוי, rendered here Ιεσσιου): Saul's second son, named only in genealogies, with <b>Μελχισα</b>, Malchi-shua, and the daughters <b>Μεροβ</b>, Merab, and Michal. The Greek's form for the little-known son wavers from the Hebrew's spelling.</p>"
+    },
+    {
+      "c": 15,
+      "v": 3,
+      "wid": 183232,
+      "id": "G1",
+      "note": "<p><b>Ιεριμ</b> — an untranslated Hebrew word: Now go and strike Amalek and <i>ierim</i> and all that he has — the Hebrew's חֵרֶם, the ban, left in Semitic form before the Greek then renders it as ἀναθεματιεῖς, shall put under the ban. A rare case of the technical herem kept plus translated.</p>"
+    },
+    {
+      "c": 15,
+      "v": 6,
+      "wid": 183322,
+      "id": "G1",
+      "note": "<p><b>Αμαληκίτου</b> — the Amalekite (ethnic adjective). Saul spares the Kenites from the ban because of an old debt: you showed mercy to all Israel when they came up out of Egypt — depart then from among the doomed Amalekites. The adjective makes them individuals inside a corporate doom.</p>"
+    },
+    {
+      "c": 15,
+      "v": 11,
+      "wid": 183424,
+      "id": "G1",
+      "note": "<p><b>παρακέκλημαι</b> — I am bent aside, grieved. The middle of παρακλίνω, found only here in the LXX, renders the Hebrew's נִנְחַמְתִּי, I regret/relent: I am turned back that I made Saul king. Where the Hebrew speaks of divine change of mind, the Greek speaks of being bowed with grief.</p>"
+    },
+    {
+      "c": 15,
+      "v": 12,
+      "wid": 183469,
+      "id": "G1",
+      "note": "<p><b>Κάρμηλον</b> — Carmel, the Judean hill-town (not the northern mountain): Saul goes there and <b>ἀνέστακεν αὐτῷ χεῖρα</b> — set up a hand for himself, i.e. a victory monument (Hebrew יָד, hand-stele). The Greek keeps the raw image of an upright hand-memorial.</p>"
+    },
+    {
+      "c": 15,
+      "v": 21,
+      "wid": 183698,
+      "id": "G1",
+      "note": "<p><b>ἐξολεθρεύματος</b> — of the destruction-spoil. The one-off noun, kin to ἐξολοθρεύω, exterminate, marks the banned herem-property: the people took the first of the doomed flocks to sacrifice before the LORD at Gilgal. The ban dressed up as devotion — Saul's excuse in a single abstract noun.</p>"
+    },
+    {
+      "c": 15,
+      "v": 22,
+      "wid": 183710,
+      "id": "G1",
+      "note": "<p><b>θελητόν</b> — a thing desired, willed. The rare verbal adjective (twice in the LXX) asks: is burnt-offering the LORD's wish? — has obedience as its delight. Same Hebrew verb-idea (חפץ) as 12:22's ἐπιεικέως; the Greek makes obedience the object of divine delight.</p>"
+    },
+    {
+      "c": 15,
+      "v": 22,
+      "wid": 183728,
+      "id": "G2",
+      "note": "<p><b>ἐπακρόασις</b> — attent-hearkening. A one-off compound noun in the LXX: obedience is better than sacrifice, and this listening-better-than-than-fat-of-rams. The Greek coined a technical-sounding noun — attentive hearing — right beside θυσία; Samuel's theology in abstract nouns.</p>"
+    },
+    {
+      "c": 15,
+      "v": 23,
+      "wid": 183734,
+      "id": "G1",
+      "note": "<p><b>οἰώνισμά</b> — bird-divination, a one-off in the LXX from οἰωνός, bird of omen: for sin is οἰώνισμα — rebellion as the soothsaying-watching — and <b>θεραφιν</b>, the untranslated Hebrew household-oracle images (teraphim), bring grief and toil. The Greek names Saul's disobedience with the vocabulary of forbidden augury.</p>"
+    },
+    {
+      "c": 16,
+      "v": 6,
+      "wid": 184153,
+      "id": "G1",
+      "note": "<p><b>εἰσιέναι</b> — to come in, enter. The compound verb, used three times only in this scene (16:6, 16), pictures the sons of Jesse processing one by one past the prophet: Samuel inspects each entrant until he recognizes the one christed before the Lord.</p>"
+    },
+    {
+      "c": 16,
+      "v": 12,
+      "wid": 184293,
+      "id": "G1",
+      "note": "<p><b>πυρράκης</b> — flame-red, ruddy. The rare adjective, used only in this encomium of David (16:12, 16, 17), describes the boy as glowing like fire, with beautiful eyes and good repute; the Hebrew calls him אַדְמֹנִי, ruddy. A Greek audience would hear heroic coloring.</p>"
+    },
+    {
+      "c": 16,
+      "v": 14,
+      "wid": 184356,
+      "id": "G1",
+      "note": "<p><b>ἔπνιγεν</b> — choked, throttled. πνίγω is the verb of strangling; found twice in ch. 16, the evil spirit from the LORD ἐπνιγεν Saul — it choked him. The Greek turns torment into physical asphyxiation, stronger than the Hebrew's terror-idiom.</p>"
+    },
+    {
+      "c": 16,
+      "v": 18,
+      "wid": 184446,
+      "id": "G1",
+      "note": "<p><b>Βηθλεεμίτης</b> — a Bethlehemite (Hebrew בית לחם, house of bread, i.e. of David's town). The court-officer's testimonial lists David's qualities: knows psalmody, a prudent man, a warrior, wise in speech, goodly in form, and the LORD is with him.</p>"
+    },
+    {
+      "c": 16,
+      "v": 23,
+      "wid": 184570,
+      "id": "G1",
+      "note": "<p><b>ἀνέψυχεν</b> — ἀναψύχω, “to cool, refresh, recover breath,” found 6× in the LXX: “when the evil spirit from God was on Saul, David took the lyre and played in his hand, and Saul was refreshed (ἀνέψυχεν Σαουλ), and it was good for him, and the evil spirit departed from him.” The compound is literally *to breathe-again* (ἀνά + ψύχω): music as air for a fevered mind. MT says Saul “was well” (וַיִּיטַב); the Greek gives the improvement a physiology — breath returning to a body that has lost it.</p>"
+    },
+    {
+      "c": 17,
+      "v": 1,
+      "wid": 184607,
+      "id": "G1",
+      "note": "<p><b>Εφερμεμ</b> — the Greek's odd rendering of the Hebrew's אפס דמים, Ephes-dammim, End of Blood, the Philistine camp between Socoh and Azekah. The transliteration has blurred the grim double name into an unrecognizable form.</p>"
+    },
+    {
+      "c": 17,
+      "v": 4,
+      "wid": 184666,
+      "id": "G1",
+      "note": "<p><b>σπιθαμῆς</b> — σπιθαμή, “a span” — the Greek body-measure of a hand spread from thumb to little finger, found 8× in the LXX: “there came out a mighty man from the array of the Philistines, Goliath his name, of Geth; his height four cubits and a span (τεσσάρων πήχεων καὶ σπιθαμῆς).” The Greek unit domesticates the giant into Hellenic body-measures: even his monstrous height is spoken in an everyman's handbreadth — the distance a Greek child learns by measuring its own palm.</p>"
+    },
+    {
+      "c": 17,
+      "v": 5,
+      "wid": 184675,
+      "id": "G1",
+      "note": "<p><b>ἁλυσιδωτόν</b> — made of linked rings, chainmail. The rare compound adjective dresses Goliath in a scale-corserlet of five thousand shekels' weight (later the armor Saul forces on David, 17:38). Military Greek of the hoplite age, transferred to a Philistine champion.</p>"
+    },
+    {
+      "c": 17,
+      "v": 6,
+      "wid": 184691,
+      "id": "G1",
+      "note": "<p><b>κνημῖδες</b> — greaves, bronze shin-guards. The one-off Greek heroic term — Homer's word for Achilles' leg-armor — opens Goliath's full panoply: greaves on the shins and a bronze scimitar-buckler between the shoulders. Greek hoplite equipment in a Philistine portrait.</p>"
+    },
+    {
+      "c": 17,
+      "v": 7,
+      "wid": 184707,
+      "id": "G1",
+      "note": "<p><b>κοντός</b> — of the shaft. Goliath's spear: its shaft like a weaver's beam, its iron head six hundred shekels. The noun κοντός (also twice in ch. 17) is the Greek word for the shaft of a long pike — with <b>μέσακλον</b> (folded here), the one-off term for the weaver's beam itself.</p>"
+    },
+    {
+      "c": 17,
+      "v": 10,
+      "wid": 184811,
+      "id": "G1",
+      "note": "<p><b>μονομαχήσομεν</b> — we shall duel. μονομαχέω, the agonistic compound for one-on-one combat, twice in the LXX: Goliath challenges Israel to send a man, and the two of us will fight it out alone. The Greek imposes the ring-duel of the games on ancient line-of-battle warfare.</p>"
+    },
+    {
+      "c": 17,
+      "v": 40,
+      "wid": 185085,
+      "id": "G1",
+      "note": "<p><b>καδίῳ</b> — the shepherd's satchel. The rare word — possibly a non-Greek, Oriental loan — is qualified by <b>ποιμενικός</b>, the shepherd one, and holds the five smooth stones for <b>συλλογή</b>, gathering, and his sling. Twice in the LXX; the vocabulary of a boy's gear in a duel of champions.</p>"
+    },
+    {
+      "c": 17,
+      "v": 43,
+      "wid": 185150,
+      "id": "G1",
+      "note": "<p><b>χείρω</b> — worse than. An adverbial comparative of χείρων, worse, a one-off here: Am I a dog that you come at me with a staff? — No, but worse than a dog, David answers. The curt comparative sharpens David's insult to a blade's point.</p>"
+    },
+    {
+      "c": 17,
+      "v": 46,
+      "wid": 185239,
+      "id": "G1",
+      "note": "<p><b>κῶλά</b> — κῶλον, “limb, member of a body” — the Greek anatomist's member-word, found 8× in the LXX: David to Goliath: “I will strike you and take your head from you — and I will give the limbs (τὰ κῶλά) of you and the limbs (τὰ κῶλα) of the camp of the Philistines to the birds of heaven and the beasts of the earth.” MT speaks of corpses (פֶּגֶר); the Greek anatomizes — the carcass arrives as discrete limbs, a fall-of-bodies promised member by member, each κῶλον itemized for the birds.</p>"
+    },
+    {
+      "c": 17,
+      "v": 49,
+      "wid": 185319,
+      "id": "G1",
+      "note": "<p><b>σφενδονάω</b> — to sling (twice in the LXX): David slung and struck the Philistine in his forehead. The verb gives the action its technical Greek name — the sling-weapon's own word — while the stone διέδυ, drilled its way through, the helmet. Both verbs are rare; the second is a one-off.</p>"
+    },
+    {
+      "c": 18,
+      "v": 6,
+      "wid": 185463,
+      "id": "G1",
+      "note": "<p><b>χαρμοσύνῃ</b> — joy-bearing, a poetic compound of the victory-song register (the compound's only use in these books): the dancing women came out to meet David with drums, in χαρμοσύνῃ and cymbals. Homer's vocabulary of gladness carries the women's triumphal chant.</p>"
+    },
+    {
+      "c": 18,
+      "v": 9,
+      "wid": 185510,
+      "id": "G1",
+      "note": "<p><b>ὑποβλεπόμενος</b> — eyeing, watching covertly. The compound of ὑποβλέπω, a one-off in the LXX: from that day forward Saul ὑποβλεπόμενος τὸν Δαυιδ — kept David under sidelong, jealous gaze. The prefixes down/under give the look its hostile, narrowed quality.</p>"
+    },
+    {
+      "c": 19,
+      "v": 2,
+      "wid": 185841,
+      "id": "G1",
+      "note": "<p><b>κρυβῇ</b> — in secret. A rare Hellenistic adverb, kept also in 2 Kgdms 12:12, alongside its own verb here: hide yourself in the hiding-place (καὶ κάθισον κρυβῇ), for Saul seeks to kill you. The Hebrew behind it is סֵתֶר, a hiding.</p>"
+    },
+    {
+      "c": 19,
+      "v": 5,
+      "wid": 185926,
+      "id": "G1",
+      "note": "<p><b>σωτηρίαν</b> — σωτηρία: Jonathan defends David to Saul: “he put his life in his hand and struck the Philistine, and the LORD wrought a great salvation (σωτηρίαν μεγάλην) for all Israel, and you saw and rejoiced — why do you sin against innocent blood, to kill David gratuitously?” The noun ties David to the σωτῆρ-line of the judges (Judg 3:9; 1 Kgdms 10:19): killing the man who carried God's σωτηρία is an assault on the salvation itself, “blood at no charge” (δωρεάν) — murder without a cause.</p>"
+    },
+    {
+      "c": 19,
+      "v": 13,
+      "wid": 186124,
+      "id": "G1",
+      "note": "<p><b>κενοτάφια</b> — cenotaphs! The Greek word ordinarily means an empty tomb-monument; Michal sets it — with goats' liver — on the bed for the dummy David. A startling choice for household images (teraphim); twice here in ch. 19. The Greek reader meets grave-monuments at a midnight escape.</p>"
+    },
+    {
+      "c": 19,
+      "v": 22,
+      "wid": 186331,
+      "id": "G1",
+      "note": "<p><b>Σεφι</b> — Sechu, an obscure toponym: Saul goes as far as the great cistern at the threshing-floor? that is in Σεφι, asking after Samuel and David at Naioth in Ramah. The Hebrew text reads differently here; the Greek's place-name stays unidentified.</p>"
+    },
+    {
+      "c": 20,
+      "v": 7,
+      "wid": 186590,
+      "id": "G1",
+      "note": "<p><b>ἀγαθῶς</b> — well. The plain adverb carries Jonathan's coded signal: if I say to my father, the lad, let it be said <i>agathos</i> — peace to your servant — then all is safe; if he answers harshly (σκληρῶς), the danger is settled. Two adverbs frame the whole test.</p>"
+    },
+    {
+      "c": 20,
+      "v": 12,
+      "wid": 186716,
+      "id": "G1",
+      "note": "<p><b>ἀνακρινῶ</b> — I will assay, scrutinize. ἀνακρίνω is the verb of judicial examination: Jonathan will probe his father at the three-day marker and see what is good about David before warning him. A one-off here; courtroom cross-examination in a friendship's crisis.</p>"
+    },
+    {
+      "c": 20,
+      "v": 19,
+      "wid": 186856,
+      "id": "G1",
+      "note": "<p><b>τρισσεύσεις</b> — you shall do it thrice. The one-off verb τρισσεύω, from τρίς, three-fold: Jonathan will shoot three arrow-signals on the third day, on the <b>ἐργασίμῃ</b> day — the workday, when David's absence at the new-moon table is excused. A coined adverb and a coined adjective together.</p>"
+    },
+    {
+      "c": 20,
+      "v": 20,
+      "wid": 186887,
+      "id": "G1",
+      "note": "<p><b>αματταρι</b> — an untranslated Hebrew word, from מטרה, the archery target: I will shoot three arrows, sending them to the <i>amattari</i> as a mark. The Greek leaves the Semitic object-word standing in mid-sentence, like a technical term no Greek equivalent seemed safe for.</p>"
+    },
+    {
+      "c": 20,
+      "v": 30,
+      "wid": 187157,
+      "id": "G1",
+      "note": "<p><b>ἀποκαλύψεως</b> — of the unveiling. The noun of disclosure is here a dark euphemism: Saul hurls at Jonathan the shame of the ἀποκάλυψις of his mother — her nakedness. The same root would later name NT revelation; here it denudes, in a father's curse (a one-off in the LXX).</p>"
+    },
+    {
+      "c": 20,
+      "v": 38,
+      "wid": 187337,
+      "id": "G1",
+      "note": "<p><b>ἀνέλεξεν</b> — picked up. The rare verb ἀναλέγω (three times in the LXX) gathers the coded arrows: Jonathan hurries his lad on so he will not linger, then retrieves the shafts and gives the field-sign. Retrieval-verbs in a message system of arrows.</p>"
+    },
+    {
+      "c": 21,
+      "v": 3,
+      "wid": 187528,
+      "id": "G1",
+      "note": "<p><b>Φελλανι</b> — an enigmatic name in David's pretext to Ahimelech at Nob: the business is about the place, the faithful oracle of God — and Φελλανι with <b>Αλεμωνι</b>. The Greek line here is textually tangled; modern Hebrew reads a simpler text, and both names are unexplained.</p>"
+    },
+    {
+      "c": 21,
+      "v": 8,
+      "wid": 187662,
+      "id": "G1",
+      "note": "<p><b>νεεσσαραν</b> — an untranslated Semitic word: Doeg the Edomite was συνεχόμενος, detained, <i>neessaran</i> before the Lord — seemingly the Hebrew participle נֶאֱסָר, held back, left standing beside its Greek equivalent in the same phrase. A double rendering in one verse.</p>"
+    },
+    {
+      "c": 21,
+      "v": 10,
+      "wid": 187730,
+      "id": "G1",
+      "note": "<p><b>ἐνειλημένη</b> — rolled up, wound about. The perfect participle of ἐνειλέω, a one-off in the LXX: Goliath's sword is wrapped in a cloth behind the ephod at Nob — the trophy of the giant kept like a relic. David claims the unique weapon.</p>"
+    },
+    {
+      "c": 21,
+      "v": 12,
+      "wid": 187797,
+      "id": "G1",
+      "note": "<p><b>χορεύουσαι</b> — the dancing women. From χορεύω to dance in ring; a one-off form here: Achish's servants quote the song the maidens led out to David — Saul has slain his thousands, David his ten-thousands. The word frames David's fame as choreographed public acclamation.</p>"
+    },
+    {
+      "c": 21,
+      "v": 14,
+      "wid": 187834,
+      "id": "G1",
+      "note": "<p><b>προσεποιήσατο</b> — feigned. The compound middle, twice in the LXX, opens David's madness-act: he distorted his features — <b>ἐτυμπάνιζεν</b>, drummed against the doors, was <b>παρεφέρετο</b>, flung about in his hands, and his <b>σιέλα</b>, slaver (a one-off noun), ran down his beard. Four rare words build one mad scene.</p>"
+    },
+    {
+      "c": 21,
+      "v": 15,
+      "wid": 187878,
+      "id": "G1",
+      "note": "<p><b>ἐπίλημπτον</b> — a man seized. The adjective of ἐπιλαμβάνομαι, found three times in the LXX, is Achish's word for a madman — one seized (by the daimonic): Why do you bring him to me? Do I lack madmen? The Greek hears possession in madness.</p>"
+    },
+    {
+      "c": 21,
+      "v": 16,
+      "wid": 187892,
+      "id": "G1",
+      "note": "<p><b>ἐπιλημπτεύεσθαι</b> — to be possessed, rave. The verb partner of ἐπίληπτος (21:15), twice in the LXX: Achish — Am I short of a raving-madman, that you brought him in to rave at me? The two words make the scene's pathology vocabulary; both are hapaxoid in the LXX.</p>"
+    },
+    {
+      "c": 22,
+      "v": 2,
+      "wid": 187938,
+      "id": "G1",
+      "note": "<p><b>ὑπόχρεως</b> — under debt, in arrears. A legal-financial adjective (twice in the LXX): to David gathered everyone in distress, every debtor, and everyone bitter in soul — the Adullam roster of social casualties. The word puts outlawry in the language of unpaid obligations.</p>"
+    },
+    {
+      "c": 22,
+      "v": 5,
+      "wid": 188034,
+      "id": "G1",
+      "note": "<p><b>Σαριχ</b> — the Greek's odd name for David's next refuge: depart, do not stay on the stronghold; go into the land of Judah — and he sat in the city Σαριχ. Modern Hebrew reads the wood of Hereth (חרת); the Greek seems to have heard a toponym from the same consonants.</p>"
+    },
+    {
+      "c": 22,
+      "v": 6,
+      "wid": 188055,
+      "id": "G1",
+      "note": "<p><b>ἄρουρα</b> — a ploughland, an acre of tilled ground. Classic Attic agrarian vocabulary marks a prosaic spot: Saul camps under the open farmland at Ramah, spear in hand, watching for David. The word is found only three times in the LXX (here, 22:22 and 22:31), all clustered in this pursuit.</p>"
+    },
+    {
+      "c": 22,
+      "v": 8,
+      "wid": 188109,
+      "id": "G1",
+      "note": "<p><b>σύγκεισθε</b> — you lie together, band together. The perfect of σύγκειμαι, a one-off here, is Saul's conspiracy-word: you are all leagued against me, and none reveals to me that my son <b>ἐπήγειρεν</b> — stirred up — my servant against me. Complicity literally lies-together in Greek.</p>"
+    },
+    {
+      "c": 22,
+      "v": 13,
+      "wid": 188252,
+      "id": "G1",
+      "note": "<p><b>συνέθου</b> — plotted together, made a common arrangement. The middle aorist of συντίθημι (nine times in the LXX) is Saul's second conspiracy verb (cf. 22:8 σύγκεισθε): why do you and the son of Jesse conspire — bread, sword, and inquiry of God for him.</p>"
+    },
+    {
+      "c": 22,
+      "v": 14,
+      "wid": 188305,
+      "id": "G1",
+      "note": "<p><b>παραγγέλματος</b> — of the command, the retinue's charge. The noun, a one-off here, Ahimaz? — no; Ahijah(?)'s reply gives David the highest staff-title: faithful one and son-in-law of the king and captain over all your παραγγελμα and glorious in your house. Court-bureaucratic Greek for the king's whole detail.</p>"
+    },
+    {
+      "c": 22,
+      "v": 22,
+      "wid": 188529,
+      "id": "G1",
+      "note": "<p><b>αἴτιος</b> — the one responsible, at fault. The Greek legal term of causal liability, here in its barest form: I knew that Doeg would tell Saul; I am αἴτιος of all the lives of your father's house. David claims causality and guilt in a single borrowed law-word.</p>"
+    },
+    {
+      "c": 23,
+      "v": 14,
+      "wid": 188877,
+      "id": "G1",
+      "note": "<p><b>Μασερεμ</b> — an opaque place-name in David's Ziph-period wanderings: in the wilderness, in Μασερεμ, in the strongholds, in the hill-country of Ziph, in the waterless land. Modern Hebrew reads Maon (מעון); the Greek's Μασερεμ is a form the versions left unexplained.</p>"
+    },
+    {
+      "c": 23,
+      "v": 19,
+      "wid": 189022,
+      "id": "G1",
+      "note": "<p><b>Μεσσαρα</b> — an obscure site-name in the Ziphite report: David is hidden with us in Μεσσαρα, in the strongholds, in the <b>Εχελ</b> hill, that faces east toward the wilderness. The Hebrew text spells the same geography differently; the Greek's names resist confident identification.</p>"
+    },
+    {
+      "c": 23,
+      "v": 19,
+      "wid": 189033,
+      "id": "G2",
+      "note": "<p><b>Εχελα</b> — the hill of Hachila (Hebrew החילה): the Ziphite informers climb to Saul at Gibeah and betray David's exact hiding-place in the strongholds, in the hill of <b>Εχελα</b>, on its east side toward Jeshimon. The name, found three times in the LXX, all within this ch. 23 pursuit, keeps its Hebrew shape.</p>"
+    },
+    {
+      "c": 23,
+      "v": 22,
+      "wid": 189092,
+      "id": "G1",
+      "note": "<p><b>πανουργεύσηται</b> — practice clever shifts. πανουργεύω, the verb of the cunning trader (a one-off here), in Saul's search-order: go, mark his place... lest he slip into cunning among you. The verb's old sense, shrewdness, edges toward deceit exactly as here.</p>"
+    },
+    {
+      "c": 23,
+      "v": 23,
+      "wid": 189109,
+      "id": "G1",
+      "note": "<p><b>ἐξερευνήσω</b> — ἐξερευνάω, “to search out thoroughly, explore-out,” found 22× in the LXX (Job uses it most): the Ziphites sell David's camp, and Saul promises: “you shall see and know all, and we will go with you; and it shall be, if he is in the land, that I will search him out (ἐξερευνήσω) in all the thousands of Judah.” Not merely to seek (ζητέω) but to strip a district of every hiding — reconnaissance with intent, sworn by the LORD's own king against the LORD's own anointed.</p>"
+    },
+    {
+      "c": 24,
+      "v": 1,
+      "wid": 189268,
+      "id": "G1",
+      "note": "<p><b>Εγγαδδι</b> — Engedi (Hebrew עין גדי, spring of the wild kid), the oasis on the Dead Sea's west shore: David sits in the strongholds of Εγγαδδι while Saul hunts him with three thousand chosen men. The name itself pictures the ibex-haunted cliffs of the refuge.</p>"
+    },
+    {
+      "c": 24,
+      "v": 3,
+      "wid": 189310,
+      "id": "G1",
+      "note": "<p><b>Σαδαιεμ</b> — an opaque name for the rocks of the wild goats: Saul came to the sheep-folds, upon the face of Σαδαιεμ. Modern Hebrew reads the crags of the wild goats (צֻרֵי הַיְעֵלִים); the Greek has heard a proper name in the phrase.</p>"
+    },
+    {
+      "c": 24,
+      "v": 5,
+      "wid": 189383,
+      "id": "G1",
+      "note": "<p><b>λαθραίως</b> — secretly, stealthily. The adverb of λανθάνω lets David cut Saul's robe-corner unnoticed in the cave's dark: he arose and cut off the wing of the cloak λαθραίως. A one-off here; furtiveness as the narrative's own comment on his restraint.</p>"
+    },
+    {
+      "c": 24,
+      "v": 7,
+      "wid": 189422,
+      "id": "G1",
+      "note": "<p><b>ἐπενέγκαι</b> — ἐπιφέρω, “to bring upon, lay upon,” in the monarchy's touch-taboo formula: David to his men, “God forbid (μηδαμῶς) that I should do this thing to my lord, the LORD's anointed (τῷ χριστῷ κυρίου), to lay a hand upon him — for he is the LORD's anointed.” The aorist infinitive ἐπενέγκαι χεῖρά μου is the whole taboo: laying a hand on the χριστὸς κυρίου (MT's מָשִׁיחַ) is sacrilege, and the formula returns through the cave and the camp-raid (26:9-11), where David's hand stays while the spear and the water-jug leave.</p>"
+    },
+    {
+      "c": 24,
+      "v": 12,
+      "wid": 189587,
+      "id": "G1",
+      "note": "<p><b>ἀθέτησις</b> — annulment, setting aside. A formal legal noun (a one-off in the LXX): David displays the robe-cut — there is no evil in my hand, nor wickedness nor ἀθέτησις — transgression as covenant-breaking. The word belongs to contracts; David puts it in an oath before Saul.</p>"
+    },
+    {
+      "c": 24,
+      "v": 15,
+      "wid": 189657,
+      "id": "G1",
+      "note": "<p><b>ψύλλου</b> — of a flea. The diminutive insect-word completes David's self-description in the hounded-underdog idiom: after whom do you pursue? Behind a dead dog and a single flea. The Greek keeps the Hebrew simile's insulting smallness to a T.</p>"
+    },
+    {
+      "c": 24,
+      "v": 20,
+      "wid": 189771,
+      "id": "G1",
+      "note": "<p><b>ἀνταποτείσει</b> — will repay in return. The compound ἀνταποτίνω, a one-off in the LXX, gives Saul's blessing its moral symmetry: the LORD will render you good, as you have done to me this day. Reciprocity — he who spares his enemy — framed as repayment.</p>"
+    },
+    {
+      "c": 25,
+      "v": 3,
+      "wid": 189937,
+      "id": "G1",
+      "note": "<p><b>κυνικός</b> — dog-like. The Greek adjective (a one-off) is appended to Nabal's portrait — hard, evil in designs — ὁ ἄνθρωπος κυνικός. His name, Nabal, means fool; the Greek's κυνικός echoes the dog-insults David later flings at himself (24:15), giving the verse a canine motif.</p>"
+    },
+    {
+      "c": 25,
+      "v": 18,
+      "wid": 190306,
+      "id": "G1",
+      "note": "<p><b>ἀλφίτου</b> — groats; roasted barley ground for eating dry. Abigail's five measures of it match the Hebrew קָלִי, parched grain, the trail-food of the ancient Near East. The word is ordinary Greek market vocabulary, found four times in the LXX.</p>"
+    },
+    {
+      "c": 25,
+      "v": 23,
+      "wid": 190423,
+      "id": "G1",
+      "note": "<p><b>κατεπήδησεν</b> — leapt down. The compound verb, found only twice in the LXX (25:23 and 25:25), makes Abigail's homage physical: she hurries off her donkey and drops on her face before David. A Greek reader hears deliberate, dramatic self-abasement.</p>"
+    },
+    {
+      "c": 25,
+      "v": 28,
+      "wid": 190600,
+      "id": "G1",
+      "note": "<p><b>πώποτε</b> — ever at all. A compound adverb of poetic register (three times in the LXX, once here): Abigail certifies David — no evil shall be found in you πώποτε, ever. The rare word gives her credal sentence an oath-like finality.</p>"
+    },
+    {
+      "c": 25,
+      "v": 29,
+      "wid": 190617,
+      "id": "G1",
+      "note": "<p><b>ἐνδεδεμένη</b> — ἐνδέω, “to bind in, tie up,” found 8× in the LXX: Abigail prophesies to David, “a man has risen pursuing you, seeking your soul — and the soul of my lord shall be bound-in (ἐνδεδεμένη) in the bonds of life (ἐν δεσμῷ τῆς ζωῆς) with the LORD your God, and the souls of your enemies he will sling (σφενδονήσεις) into the middle of the sling.” MT צְרוּרָה בִּצְרוֹר הַחַיִּים, “bound in the bundle of the living”; the Greek renders the bundle as *bonds* — your life knotted fast to the LORD's, your enemies' lives flung from the sling-stone's pocket.</p>"
+    },
+    {
+      "c": 25,
+      "v": 31,
+      "wid": 190662,
+      "id": "G1",
+      "note": "<p><b>βδελυγμὸς</b> — abomination (twice in the LXX), paired with σκάνδαλον, offense: Abigail prays that this shedding of innocent blood shall not be to you, my lord, βδελυγμός, a horror in the cultic sense. The two Greek words name bloodguilt in the language of abomination and stumbling.</p>"
+    },
+    {
+      "c": 25,
+      "v": 37,
+      "wid": 190841,
+      "id": "G1",
+      "note": "<p><b>ἐξένηψεν</b> — ἐκνήφω, “to sober up, come out of wine,” found 6× in the LXX: “in the morning, when Nabal sobered-up from the wine (ὡς ἐξένηψεν ἀπὸ τοῦ οἴνου), his wife told him these words, and his heart died within him, and he became as a stone.” The LXX hands Nabal a hangover: the ten days of feasting end, the wine retires, and the truth about David arrives in exactly the hour the wine leaves. The sobering-up verb is unforgiving as the stone it produces.</p>"
+    },
+    {
+      "c": 25,
+      "v": 44,
+      "wid": 191016,
+      "id": "G1",
+      "note": "<p><b>Φαλτι</b> — Phalti (Hebrew פלטי, a short form like לְפָלִטִי, deliverance): the man Saul gives Michal to when David is a fugitive. The Greek keeps the Semitic consonants nearly untouched; see also <b>Φαλτιηλ</b> in 2 Kingdoms 3:15.</p>"
+    },
+    {
+      "c": 26,
+      "v": 9,
+      "wid": 191255,
+      "id": "G1",
+      "note": "<p><b>ταπεινώσῃς</b> — ταπεινόω, “to make low, press down” (161× in the LXX, most often “to humble oneself”), softening the second raid: David stops Abishai at night — “do not press-him-low (μὴ ταπεινώσῃς αὐτόν), for who will raise (ἐποίσει) his hand upon the anointed of the LORD and be guiltless?” Where 24:7 says “lay a hand,” here the strike is named in the low-word: even a blow that fells the king gets the vocabulary of humiliation, and the acquittal-promise (ἀθῳωθήσεται, on the ἀθῳόω guiltlessness-word, found 18×) is the courtroom clause David keeps invoking from the cave onward.</p>"
+    },
+    {
+      "c": 27,
+      "v": 8,
+      "wid": 191939,
+      "id": "G1",
+      "note": "<p><b>ἀνηκόντων</b> — a participle of ἀνήκω, a rare LXX verb (nine times, mostly in the Odes): the land near Ziklag was inhabited from ἀνηκόντων, folk of old standing, from the Geshurites to Egypt. The rare verb has left translators guessing between ancient-dwelling peoples and long-established clans.</p>"
+    },
+    {
+      "c": 28,
+      "v": 3,
+      "wid": 192144,
+      "id": "G1",
+      "note": "<p><b>γνώστας</b> — γνώστης, “knower” — an occultist, one who knows by forbidden arts (found 4× in the LXX): “Samuel died, and all Israel mourned and buried him in Ramah, his city; and Saul had cut off the ventriloquists (ἐγγαστριμύθους) and the knowers (γνώστας) from the land.” MT בַּעֲלֵי אוֹב, masters of the pit-spirit; the Greek makes the necromancer a *knower* — and the name is the irony of ch. 28: Saul has banned the knowers, and now, with Samuel dead and the Philistines massed at Shunem, knowledge is exactly what he lacks.</p>"
+    },
+    {
+      "c": 28,
+      "v": 14,
+      "wid": 192384,
+      "id": "G1",
+      "note": "<p><b>ὄρθιον</b> — ὄρθιος, “upright, erect,” a hapax adjective in the LXX: Saul asks the woman at Endor, “what did you see?” — “I saw an upright man (ἄνδρα ὄρθιον) ascending out of the earth, and he is wrapped in a double cloak (διπλοΐδα ἀναβεβλημένος).” The single adjective the LXX spends on Samuel's ghost is a posture, not a spirit-word: vertical, rising — the Prophet who dies standing at Shiloh in story and at Gilboa in fact comes up standing still, doubled in his own second garment; and Saul bows with his face to the ground.</p>"
+    },
+    {
+      "c": 28,
+      "v": 23,
+      "wid": 192659,
+      "id": "G1",
+      "note": "<p><b>παρεβιάζοντο</b> — παραβιάζομαι, “to press by force, overcome by enforced persuasion,” found 7× in the LXX: after the Endor night, “he refused to eat; but they pressed-him-by-force (παρεβιάζοντο) — his servants and the woman — and he listened to their voice and rose from the earth and sat on the bed (ἐπὶ τὸν δίφρον).” The imperfect holds the pressure ongoing: a king already numbered with the dead is coaxed back to a meal — and to the couch — before the march on which he will fall.</p>"
+    },
+    {
+      "c": 30,
+      "v": 12,
+      "wid": 193342,
+      "id": "G1",
+      "note": "<p><b>παλάθης</b> — παλάθης, “a fig-cake, a pressed mass of figs,” found 7× in the LXX: the dying Egyptian slave is revived with “a fragment (κλάσμα) of a fig-cake (παλάθης), and he ate, and his spirit returned in him; for he had eaten no bread and drunk no water three days and three nights.” MT כְּעִמָּה, a fig-band; the Greek names the food itself — pressed figs, the road-ration of the Levantine peasant — small enough for a man three days dead of hunger to chew, and enough fuel for him to lead David to the whole Amalekite camp.</p>"
+    },
+    {
+      "c": 30,
+      "v": 17,
+      "wid": 193501,
+      "id": "G1",
+      "note": "<p><b>ἑωσφόρου</b> — ἑωσφόρος, “light-bringer,” the morning-star, the word of Greek dawn-hymns (found 7× in the LXX, elsewhere in Job, Isaiah and Psalms): “David came upon them and struck them from the morning-star (ἀπὸ ἑωσφόρου) until evening (δείλης), and on the next day, and there did not escape a man of them except four hundred boys riding on the camels.” The night-raid is timed by a star: the battle opens at the moment the sky pivots — the light-bringer's name marking, ironically, the hour the light-bringer himself begins the slaughter.</p>"
+    },
+    {
+      "c": 30,
+      "v": 27,
+      "wid": 193786,
+      "id": "G1",
+      "note": "<p><b>Βαιθσουρ</b> — Beth-zur, a hill-fortress in the Judean highlands south of Hebron (Hebrew בית צור). First item in David's distribution of Amalekite spoil to friendly towns (30:27–31); centuries later the same stronghold anchored the Maccabean wars.</p>"
+    },
+    {
+      "c": 31,
+      "v": 3,
+      "wid": 193937,
+      "id": "G1",
+      "note": "<p><b>ὑποχόνδρια</b> — ὑποχόνδριον, the soft region under the ribs, the belly (literally “under the cartilages”), a hapax in the LXX: “the battle was heavy against Saul, and the archers (οἱ ἀκοντισταί, the men of bows — ἄνδρες τοξόται) found him, and he was wounded in the abdomen (εἰς τὰ ὑποχόνδρια).” MT says only that he was in great anguish under the archers; the Greek anatomizes the wound — an arrow into the under-ribs — and the king's death by his own sword begins in a one-word Greek anatomical term for the place the Greeks located just beneath the breath.</p>"
+    },
+    {
+      "c": 1,
+      "v": 3,
+      "id": "G1",
+      "wid": 174137,
+      "note": "<p><b>ἀνέβαινεν ὁ ἄνθρωπος ἐξ ἡμερῶν εἰς ἡμέρας ἐκ πόλεως αὐτοῦ ἐξ Αρμαθαιμ</b> — the family's religious habit is timed by a formula: “he went up from days to days from his city.” The phrase <b>ἐξ ἡμερῶν εἰς ἡμέρας</b> — from feast to feast, at the fixed intervals — is the LXX's idiom of recurring sanctified time (the same phrase returns in 2:19 of the mother's regular visits); and the destination of every such going-up is the sanctuary of <b>προσκυνεῖν καὶ θύειν τῷ κυρίῳ θεῷ σαβαωθ εἰς Σηλω·</b> — “to worship and to sacrifice to the Lord God of hosts in Shiloh.” <b>σαβαωθ</b> is the Hebrew loan kept in Greek letters, “of the armies, of hosts” — the LXX's usual practice is to translate (the Lord of hosts), but here the title stands transliterated, one of the places where the translator lets Israel's own liturgy speak in its native tongue. Where other translators reach for the power-words of Greek (κράτος, strength), this title keeps its Hebrew sound: the God with armies is worshipped at a shrine with its own guard-verbs. found 64× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 7,
+      "id": "G1",
+      "wid": 174238,
+      "note": "<p><b>ἐνιαυτὸν κατ᾿ ἐνιαυτὸν ἐν τῷ ἀναβαίνειν αὐτὴν εἰς οἶκον κυρίου,</b> — the calendar of grief keeps itself: “so he did year after year in her going up to the house of the Lord.” The doubling <b>ἐνιαυτὸν κατ᾿ ἐνιαυτὸν</b> is the LXX's distributive formula for annually repeated action — each year, and the next, and the next (the same doubling of time-words belongs to the LXX's liturgical toolkit); and the imperfect ἐποίει spreads the routine across the years. The verse ends on a triad of imperfects of sorrow: καὶ ἠθύμει, καὶ ἔκλαιεν, καὶ οὐκ ἤσθιεν — she was grieved, she wept, she did not eat — three strands of one ongoing misery, the LXX's way of painting a habit rather than an event. found 149× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 8,
+      "id": "G1",
+      "wid": 174285,
+      "note": "<p><b>ἐστίν σοι ὅτι κλαίεις;</b> — Elkanah opens with the tenderest rebuke in the book, a string of small questions: “why do you weep? why do you not eat?” and then the strangest of the three: <b>τύπτει σε, ἡ καρδία, σου;</b> — “why does it strike you — your heart?” The hitting-verb — beat, strike, smite — is used here of the heart's blow, so the LXX pictures grief as a beating administered from inside; and the verse's last clause answers her complaint with love over arithmetic: <b>ἀγαθὸς ἐγώ σοι ὑπὲρ δέκα τέκνα;</b> — “am I not better to you than ten children?” The questions are the prose equivalent of pastoral care: name the symptom, name the comfort. found 38× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 9,
+      "id": "G1",
+      "wid": 174317,
+      "note": "<p><b>ἀνέστη Αννα μετὰ τὸ φαγεῖν αὐτοὺς ἐν Σηλω,</b> — Hannah's change of posture is written in movement verbs: she rose after the meal, <b>κατέστη</b> — she took her station — before the Lord. <b>δίφρου</b> is the seat's word: <b>ἱερεὺς ἐκάθητο ἐπὶ τοῦ δίφρου</b> — “the priest was sitting on the arm-chair beside the door-frames of the temple of the Lord” — δίφρος, the two-seat, the couch-chair of settled dignity (the judge-of-Greek's chair), and the φλίαι are the door-jambs — the sanctuary's threshold furniture. Eli is enthroned; Hannah stands; the geometry of the scene (sitting magistrate, standing suppliant, both before the Lord) will invert in ch. 4, when the same chair and the same old man take the news that kills him. found 10× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 12,
+      "id": "G1",
+      "wid": 174397,
+      "note": "<p><b>ὅτε ἐπλήθυνεν προσευχομένη ἐνώπιον κυρίου,</b> — the verb of increase is applied to prayer: “it happened while she multiplied praying before the Lord” — ἐπλήθυνεν, the intransitive use of the multiplying verb, her prayer growing in duration as grain grows. Then the comic misunderstanding: <b>ἱερεὺς ἐφύλαξεν τὸ στόμα αὐτῆς.</b> — “Eli the priest was guarding her mouth” — ἐφύλαξεν, the temple-guard verb of watchers at a gate, now pointed at a silent lip. The old man watches his doorposts (1:9's φλίαι) so professionally that he audits a person as a breach; the verb's own idiom (guarding) is exactly right for his office and exactly wrong for his charity. found 457× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 13,
+      "id": "G1",
+      "wid": 174403,
+      "note": "<p><b>ἐλάλει ἐν τῇ καρδίᾳ</b> — Hannah is praying a speech no one can hear: “she was speaking in her heart” — <b>ἐλάλει</b>, the talk-verb (its tone is chattering, and Eli the auditor hears only chatter), done inside — the LXX's idiom of unvoiced prayer, the heart as the chamber of speech. The odd syntax follows: τὰ χείλη αὐτῆς ἐκινεῖτο — the singular verb with a plural subject, her lips “was moving” — a grammatical slip that keeps only the motion visible while the phonemes are lost. The verse's verdict is <b>ἐλογίσατο αὐτὴν Ηλι εἰς μεθύουσαν·</b> — “Eli reckoned her a drunkard” — ἐλογίσατο, the counting-verb: he audits, and files her under the wrong column. found 1128× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 14,
+      "id": "G1",
+      "wid": 174433,
+      "note": "<p><b>πότε μεθυσθήσῃ;</b> — the high priest's rebuke opens with the reproach-question of the liturgy: “how long?” — <b>ἕως πότε</b> — the interrogative of long-endured wrong; and his prescription is two imperatives: <b>περιελοῦ τὸν οἶνόν σου καὶ πορεύου ἐκ προσώπου κυρίου.</b> — “put away your wine, and go out from before the Lord.” <b>περιελοῦ</b> is from περιαιρέω, the strip-away verb — the same verb-family the text will use when Samuel commands Israel to strip the foreign gods from their midst (7:3's περιέλετε) — so the word's range runs from cultic removal to a drunkard's cup, and Eli reaches for it in the wrong inventory. The dismissal formula — go out from before the Lord — is the grammar of the expelled. found 57× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 17,
+      "id": "G1",
+      "wid": 174496,
+      "note": "<p><b>πορεύου εἰς εἰρήνην·</b> — the sentence that changes everything is spoken in an optative: “go in peace, and may the God of Israel give you” — <b>θεὸς Ισραηλ δῴη σοι πᾶν αἴτημά</b> — every request of yours that you asked of him. <b>δῴη</b> is the aorist optative of δίδωμι — the wish-mood of Greek, the form of prayer and blessing, rare in narrative because Greek normally narrates with indicative moods; so the priest's blessing is formally a wish, and the narrative will treat it as a decree: what Eli wishes in the optative, God performs in the indicative (1:20's ἐγενήθη, “it happened”). And the noun of the wish is the petition-word <b>αἴτημα</b> — the chapter's own echo: the same αἰτέω-root Hannah herself used twice in asking. found 1999× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 18,
+      "id": "G1",
+      "wid": 174511,
+      "note": "<p><b>εὗρεν ἡ δούλη σου χάριν ἐν ὀφθαλμοῖς,</b> — Hannah answers with the favor-formula: “your servant has found grace in your eyes” — εὕρειν χάριν, the LXX's fixed idiom of accepted petition (the same idiom the angel will speak in the annunciation scenes of the Greek Gospels). The proof of the changed heart is written on her face: <b>πρόσωπον αὐτῆς οὐ συνέπεσεν ἔτι.</b> — “her face no longer held together” — the LXX's idiom of the face that no longer falls — συμπίπτω, to fall together, the verb of collapse applied to a countenance. The Hebrew idiom of a face fallen (the idiom of Cain's dejection, Gen 4) is here negated: the fall has stopped. The verbs of eating and drinking and her changed face close the scene like a ledger balanced. found 160× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 19,
+      "id": "G1",
+      "wid": 174545,
+      "note": "<p><b>ὀρθρίζουσιν τὸ πρωὶ καὶ προσκυνοῦσιν τῷ κυρίῳ,</b> — the morning is told twice: it is written in present tenses, “they rise early, they worship the Lord, and go their way,” the LXX's habitual presents for a family ritual; <b>ὀρθρίζουσιν</b> is the dawn-word, from ὄρθρος, “daybreak” — the get-up-at-first-light verb of pilgrims and shepherds. The verse closes with the conception formula that Genesis uses for opened wombs: <b>ἐμνήσθη αὐτῆς κύριος.</b> — “the Lord remembered her” — the idiom of Gen 30:22 for Rachel's opened womb; remembrance, in this lexicon, is not recall but intervention. The verbs move from bed to sanctuary to conception-table in one sentence. found 55× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 20,
+      "id": "G1",
+      "wid": 174576,
+      "note": "<p><b>συνέλαβεν, καὶ ἐγενήθη τῷ καιρῷ τῶν ἡμερῶν καὶ ἔτεκεν υἱόν,</b> — the promise's fulfillment is dated by an idiom: “she conceived, and it happened in the turning of the days” — <b>τῷ καιρῷ τῶν ἡμερῶν</b> — the LXX's Hebraism for “at the due time,” the appointed circuit of a pregnancy's calendar. The naming comes next in the set formula — <b>ἐκάλεσεν τὸ ὄνομα αὐτοῦ Σαμουηλ</b> — “she called his name Samuel” — with the reason appended: <b>θεοῦ σαβαωθ ᾐτησάμην αὐτόν.</b> — “because I asked him of the Lord of hosts.” The etymology is audible inside the Greek: ᾐτησάμην, “I asked,” repeats the Saul-like hiss of Σαμουηλ itself, though the translator never says so; the name-derivation remains a Hebrew pun carried intact into Greek sentences. found 112× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 22,
+      "id": "G1",
+      "wid": 174646,
+      "note": "<p><b>ἕως τοῦ ἀναβῆναι τὸ παιδάριον,</b> — Hannah's vow has a schedule: the child will not go up until <b>ἀπογαλακτίσω</b> — until I wean him — the LXX's weaning word, from the milk-root γάλα with ἀπο- prefixed, the same verb Elkanah will bless in his turn (1:23's ἀπογαλακτίσῃ). The destination is stated in three futures of sanctuary life: <b>καθήσεται ἐκεῖ ἕως αἰῶνος.</b> — ἀναβῆναι, ὀφθήσεται, καθήσεται — he will go up, he will appear before the face of the Lord, he will sit there forever — the verbs of pilgrim, of theophany-witness, and of shrine-resident, the last with the forever-phrase ἕως αἰῶνος. The grammar is the life-plan: ascent, appearance, and a chair that never moves. found 8× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 23,
+      "id": "G1",
+      "wid": 174690,
+      "note": "<p><b>στήσαι κύριος τὸ ἐξελθὸν ἐκ τοῦ στόματός,</b> — Elkanah blesses his wife's plan with a priestlike imprecation: “may the Lord establish what goes out of your mouth” — στήσαι, the establish-verb in its optative-imperative — the same confirm-the-word formula that oath-scenes use when speech must be turned into deed. The verse's last verbs are domestic: <b>ἐθήλασεν τὸν υἱὸν αὐτῆς ἕως ἂν ἀπογαλακτίσῃ αὐτόν.</b> — “the woman sat and suckled her son until she weaned him” — ἐθήλασεν, from θηλάζω, the nursing verb — the milk-word that makes the weaning promise physically real; and ἐκάθισεν — she sat — the posture of the settled nurse, the mirror of 1:9's sitting priest. The mother's chair answers Eli's chair in the chapter's quiet geometry. found 29× in the LXX.</p>"
+    },
+    {
+      "c": 1,
+      "v": 26,
+      "id": "G1",
+      "wid": 174776,
+      "note": "<p><b>ζῇ ἡ ψυχή</b> — Hannah's oath-formula opens the scene: she conjures by the life of the priest's soul, the standard oath of urgency (the idiom the LXX uses wherever a speaker needs certainty), and then declares her identity: <b>γυνὴ ἡ καταστᾶσα ἐνώπιόν</b> — “I am the woman who took her station before you in praying to the Lord.” <b>καταστᾶσα</b> is the perfect participle of καθίστημι in its intransitive sense, a state reached and held — she has been standing there since ch. 1 in the narrative's memory. Her self-presentation is legal: she is the defendant in a case Eli mis-tried, come to open the court again; the articular infinitive (ἐν τῷ προσεύξασθαι) fixes the charge as the prayer he misjudged. found 204× in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 1,
+      "id": "G1",
+      "wid": 174816,
+      "note": "<p><b>ἐστερεώθη ἡ καρδία μου ἐν κυρίῳ,</b> — Hannah's song begins with a perfect of settled strength: “my heart is established in the Lord” — ἐστερεώθη, from στερεόω, the make-firm verb of foundations; the perfect tense says the steadiness is now a state. The next clause draws the horn: <b>ἐπλατύνθη ἐπὶ ἐχθροὺς τὸ στόμα</b> — “my mouth is spread wide over my enemies, I rejoice in your salvation” — and <b>ὑψώθη κέρας μου</b> — my horn is high — the horn as the emblem of power (the same metaphor the Gospel's Magnificat borrows: “he raised up a horn of salvation,” Lk 1:69); ἐπλατύνθη, from πλατύνω, to widen — the LXX's picture of a mouth opened to gloat, the Hebrew idiom of the opened mouth turned into Greek breadth. found 51× in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 4,
+      "id": "G1",
+      "wid": 174881,
+      "note": "<p><b>τόξον δυνατῶν ἠσθένησεν,</b> — the reversal-couplets of Hannah's song begin with a weapon: “the bow of the mighty has sickened” — <b>ἠσθένησεν</b>, the falling-sick verb applied to a bow — the bow as the warrior's power-symbol weakened until it droops like a sick man. The antithesis follows in one participle: <b>ἀσθενοῦντες περιεζώσαντο δύναμιν·</b> — “the weakening ones have girded themselves with strength” — περιεζώσαντο, from περιζώννυμι, the belt-verb: what was slack is now belted tight. The same root ἀσθε- stands on both sides of the line — the sick and the weakening — so the couplet is a word-cross as well as a social reversal: the LXX makes the fall and the rise differ only in the middle voice. found 68× in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 6,
+      "id": "G1",
+      "wid": 174907,
+      "note": "<p><b>θανατοῖ καὶ ζωογονεῖ,</b> — the song's center is a verb-pair of total disposal: “the Lord kills and makes alive.” <b>ζωογονεῖ</b> is the quicken-verb — to bring to life, the zoogo- root that will carry the resurrection lexicon of the Greek scriptures; and its twin will recur as a fuller compound (the ζωοποιέω of Judges 21:14's kept-alive girls). The next line is geography: <b>κατάγει εἰς ᾅδου καὶ ἀνάγει·</b> — “he brings down to Hades and brings up” — the descent-ascent pair across the underworld's boundary. The couplet is the credo of Deut 32:39 (I kill and I make alive), set here as a song of the God who owns both ends of every life-line. found 12× in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 12,
+      "id": "G1",
+      "wid": 175056,
+      "note": "<p><b>λοιμοὶ, οὐκ εἰδότες τὸν κύριον.</b> — the verse's judgment on Eli's sons is a double label: “sons of Belial, sons of worthlessness, not knowing the Lord.” <b>λοιμοὶ</b> is the LXX's word — literally “plagues” — λοιμός, the epidemic noun, used by the translators for the Hebrew beliyyaʿal, the worthless one: worthless sons are plagues on their house (the same label will recur of worthless men throughout the Greek history books). The second half is epistemological: οὐκ εἰδότες — they did not know the Lord — the knowing-verb of covenant acquaintance, denied to men who wear the ephod. Pagan priests at least know whom they serve; these do not, and the narrative will prove them sons of plague by their appetite for raw meat. found 27× in the LXX.</p>"
+    },
+    {
+      "c": 2,
+      "v": 25,
+      "id": "G1",
+      "wid": 175388,
+      "note": "<p><b>ἁμαρτάνων ἁμάρτῃ ἀνὴρ εἰς ἄνδρα,</b> — Eli states a two-track theology of sin: “if a man sin against a man, God will entreat for him” — the legal calculus of horizontal offense (whose remedy is intercession) against vertical offense, where the verse falls silent: καὶ ἐὰν τῷ κυρίῳ ἁμάρτῃ, τίς προσεύξεται ὑπὲρ αὐτοῦ; — who will entreat? — a question with no answer, the rhetorical form of terror. The final clause supplies the verdict: <b>ἐβούλετο κύριος διαφθεῖραι</b> — “because the Lord willed, being willing, to destroy them” — the cognate doublet βουλόμενος ἐβούλετο, the emphatic idiom of fixed intent; their deafness was not weakness but the execution of a decision. And διαφθεῖραι — the ruin-verb — picks up the corruption-idiom of 2:24's spoiled offerings. found 120× in the LXX.</p>"
+    },
+    {
+      "c": 3,
+      "v": 1,
+      "id": "G1",
+      "wid": 175694,
+      "note": "<p><b>τίμιον ἐν ταῖς ἡμέραις ἐκείναις,</b> — the era is diagnosed by two deficits: “the word of the Lord was precious in those days” — <b>τίμιον</b>, of value, the preciousness of scarcity — “and there was no vision <b>ὅρασις διαστέλλουσα.</b> — spreading forth.” <b>διαστέλλουσα</b> is the participle of διαστέλλω — to set apart, to spread apart, to clarify — the LXX's rendering of the Hebrew pārash: no vision breaking out and becoming common property. The verse sets the terms of the whole chapter: revelation is rare, hearing is broken (the deaf old priest, the undirected boy), and into that shortage the word of the Lord is about to become cheap by becoming audible. found 57× in the LXX.</p>"
+    },
+    {
+      "c": 3,
+      "v": 9,
+      "id": "G1",
+      "wid": 175845,
+      "note": "<p><b>λάλει, κύριε ὅτι ἀκούει</b> — Eli teaches the boy the protocol of revelation: “go, lie down; and if he call you, you shall say, Speak, Lord, for your servant hears” — <b>λάλει</b>, the speak-verb as a liturgical cue-word; the reply formula pairs imperious command with self-declared service: ἀκούει ὁ δοῦλός σου — your servant hears — the hearing-verb of covenant obedience standing beside the title of slave. The scene is a grammar lesson in theophany: the old priest supplies the response, the boy supplies the ear, and the verb ἀκούει does the theology — the God who speaks has, at last, a hearer qualified by the single word servant. found 1128× in the LXX.</p>"
+    },
+    {
+      "c": 3,
+      "v": 11,
+      "id": "G1",
+      "wid": 175899,
+      "note": "<p><b>ἠχήσει ἀμφότερα τὰ ὦτα αὐτοῦ.</b> — the word of judgment that follows has its effect measured in ears: “I will do my words in Israel such that everyone who hears them — <b>ἠχήσει ἀμφότερα τὰ ὦτα αὐτοῦ</b> — both his ears will ring.” <b>ἠχήσει</b> is from ἠχέω — to sound, to ring — the noise-verb of a struck bell; the idiom of both ears ringing (news so loud it fills the whole head) is the LXX's rendering of the Hebrew tingo-idiom, and it will ring again in 4 Kgdms 21:12 of the judgment on Jerusalem. The prophecy is thus guaranteed twice: once by the verb of doing them; and once by the physiognomy of the hearers. found 22× in the LXX.</p>"
+    },
+    {
+      "c": 3,
+      "v": 19,
+      "id": "G1",
+      "wid": 176058,
+      "note": "<p><b>ἐμεγαλύνθη Σαμουηλ, καὶ ἦν κύριος μετ᾿ αὐτοῦ,</b> — the prophet's credential is effectiveness: “Samuel grew, and the Lord was with him, and <b>none of his words fell to the ground</b>” — the idiom of the effective word (words as projectiles that either hit earth or miss — his never miss); the negative perfective οὐκ ἔπεσεν... ἐπὶ τὴν γῆν makes each oracle a certainty. <b>ἐμεγαλύνθη</b> is the grow-great verb in the passive — he was made great — the same growth-formula as 2:26's ἐμεγαλύνετο, the continuous imperfect of boyhood there, the aorist of settled stature here. The verbs chart a vocation's completion: from growing to grown, from words to a record of words that never miss. found 77× in the LXX.</p>"
+    },
+    {
+      "c": 3,
+      "v": 20,
+      "id": "G1",
+      "wid": 176084,
+      "note": "<p><b>Δαν καὶ ἕως Βηρσαβεε,</b> — the verse certifies the prophet by geography: “all Israel knew, from Dan even to Beersheba, that Samuel was faithful as a prophet to the Lord.” <b>ἀπὸ Δαν καὶ ἕως Βηρσαβεε</b> is the LXX's extremities-formula — the two ends of the land named as a merism for the whole territory — the geographic idiom of completeness; and <b>εἰς προφήτην</b> — unto a prophet — the εἰς of appointment to office, so faithfulness is his qualification and prophecy his post. The idiom's twin appears in the next verse: from end to end of the land (ἀπ᾿ ἄκρων τῆς γῆς) the recognition runs — the LXX prefers the named limits here because names are what a boundary is made of. found 35× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 2,
+      "id": "G1",
+      "wid": 176190,
+      "note": "<p><b>παρατάσσονται</b> — the battle is narrated in the vocabulary of the Greek drill-ground: the Philistines draw up in line first, and then when Israel's line breaks, <b>ἔκλινεν ὁ πόλεμος,</b> — the array 'inclined,' tipped past its point of balance, the idiom of the historians for a field that has begun to slide. The accounting follows at once in the passive: <b>ἐπλήγησαν ἐν τῇ παρατάξει ἐν ἀγρῷ τέσσαρες χιλιάδες ἀνδρῶν.</b> — four thousand men were <b>ἐπλήγησαν</b>, struck-wounded, the strike-verb of the plague-lists applied to soldiers. The number is small for a rout — the point is not the arithmetic but the tilt: the line leaned, and the men fell with it. found 59× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 3,
+      "id": "G1",
+      "wid": 176210,
+      "note": "<p><b>κατὰ τί ἔπταισεν ἡμᾶς κύριος σήμερον ἐνώπιον ἀλλοφύλων;</b> — the elders ask the right question with the wrong grammar: “why has the Lord struck us today before the Philistines?” <b>ἔπταισεν</b> is the falling word — they know exactly who hit them (κύριος is the subject of the aorist) and exactly nothing about why; their remedy is not repentance but equipment: <b>λάβωμεν τὴν κιβωτὸν τοῦ θεοῦ ἡμῶν ἐκ Σηλωμ, καὶ ἐξελθέτω ἐν μέσῳ ἡμῶν καὶ σώσει</b> — “let us take the ark of our God out of Shiloh, and let it come into our midst and save us.” The ark is conscripted: σώσει is future-promise hung on a box. The verse is the chapter's whole theology in one sentence — the Lord struck; the object will fix it — the object-worship that the disaster about to follow is designed to refute. found 15× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 5,
+      "id": "G1",
+      "wid": 176277,
+      "note": "<p><b>ἀνέκραξεν πᾶς Ισραηλ φωνῇ μεγάλῃ, καὶ ἤχησεν ἡ γῆ.</b> — the ark's arrival is an event of sound before it is an event of arms: “all Israel shouted with a great voice, and the earth rang.” <b>ἀνέκραξεν</b> is the shout-up verb — the whole nation crying at once — and <b>ἤχησεν</b>, from ἠχέω, the ring-verb, the verb Samuel will later hear applied to ears (3:11's ἠχήσει) — here the ground itself becomes the resonator. Sound is the ark's herald: the Philistines in the next verse identify the theology by its acoustics before they see anything, because a shout that makes the earth ring can only mean one object approaching. The LXX loves this scale: the noise is the sign that the holy has entered the field. found 22× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 6,
+      "id": "G1",
+      "wid": 176292,
+      "note": "<p><b>τίς ἡ κραυγὴ ἡ μεγάλη αὕτη ἐν παρεμβολῇ τῶν Εβραίων;</b> — the enemy are the verse's exegetes: “what is this great shout in the camp of the Hebrews?” The question is asked twice-named (ἤκουσαν says it first, εἶπον repeats it) because the answer needs a speaker: <b>ἔγνωσαν ὅτι κιβωτὸς κυρίου ἥκει</b> — “they knew that the ark of the Lord had come into the camp.” ἔγνωσαν, the knowing verb of recognition — no prophet told them, no messenger; the shout itself carried the information. The irony is exact: God's own people needed the elders' committee at Shiloh to work out what the crisis meant, while the pagans read the acoustics of holiness at once. The ark does not speak, and yet everyone who hears its arrival knows precisely whom it announces. found 65× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 7,
+      "id": "G1",
+      "wid": 176326,
+      "note": "<p><b>οὐαὶ ἡμῖν·</b> — the Philistines are seized by the woe-clause, the covenant-curse formula Israel itself uses: “woe to us” — οὐαὶ ἡμῖν, the mourning-cry that prophets pronouncing judgment upon Judah put in her mouth, now spoken spontaneously by the enemy, who quote Israel's liturgy back at her unasked. Then the prayer of the terrified: <b>ἐξελοῦ ἡμᾶς, κύριε, σήμερον,</b> — “pluck us away, O Lord, today.” ἐξελοῦ is the aorist imperative of ἐξαίρω — the up-rooting verb, the language of deliverance-by-extraction — addressed, astonishingly, to the God of the opponent's side, on the first day that he is in their neighborhood. The foreign army prays to the Hebrew Lord before the Hebrew priests have finished blessing the ark. found 136× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 8,
+      "id": "G1",
+      "wid": 176347,
+      "note": "<p><b>οὐαὶ ἡμῖν, τίς ἐξελεῖται ἡμᾶς ἐκ χειρὸς τῶν θεῶν τῶν στερεῶν τούτων;</b> — the woe deepens into a question no one on the Hebrew side has thought to ask: “who will deliver us from the hand of these mighty gods?” <b>στερεῶν</b> — of the firm ones, the solid ones — is the LXX's word for gods with staying power, the adjective of rock and foundation applied to idols; the Philistines credit their opponents' God (this verse names him among 'the gods' the Hebrew way they have learned from the shout) with what Israel's liturgy credits him with, solidity. Then the memory: <b>οἱ πατάξαντες τὴν Αἴγυπτον ἐν πάσῃ πληγῇ καὶ ἐν τῇ ἐρήμῳ.</b> — “these are the gods who struck Egypt with every plague and in the wilderness.” The exodus is remembered here — accurately, reverently — by the army that is about to be beaten by it. The verse is the LXX's standing reminder that the enemy's confession is often better theology than the covenant people's practice. found 16× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 9,
+      "id": "G1",
+      "wid": 176363,
+      "note": "<p><b>κραταιοῦσθε καὶ γίνεσθε εἰς ἄνδρας</b> — the Philistine officers deliver a morale speech to their own men in verbs of making-strong: “be strong, and become men, Philistines.” <b>κραταιοῦσθε</b> is the middle of the firm-verb family (κραταιόω, from κραταιός, the stiff-strong adjective) — the same strengthening-idiom that Moses commands Joshua with and that the psalms put in the mouth of the waiting righteous; here it comes from pagan captains, and its second clause makes the motive explicit: <b>μήποτε δουλεύσητε τοῖς Εβραίοις</b> — “lest you serve the Hebrews as they served us.” The verse is servitude inverted: the fear of becoming slaves drives the empire to fight the nation whose God has just entered the field. The LXX's narrative irony is quiet and complete — everyone is being strong in the wrong direction. found 59× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 10,
+      "id": "G1",
+      "wid": 176387,
+      "note": "<p><b>πταίει ἀνὴρ Ισραηλ,</b> — the rout is described in a single present: “a man of Israel stumbles.” <b>πταίει</b> is the stumble-verb, the word of tripping feet, which the Greek moralists use of moral collapse and the LXX uses of national disaster: the whole defeat is compressed into one man's trip, and the stumble becomes flight (each man to his tent), and the flight becomes a count. The count is kept in the strike-word again: <b>ἐγένετο πληγὴ μεγάλη σφόδρα, καὶ ἔπεσαν ἐξ Ισραηλ τριάκοντα χιλιάδες ταγμάτων.</b> — “there was a very great plague, and thirty thousand of the ranks of Israel fell.” τὰ τάγματα — the ranks, the ordered units — are what fell: the army dissolved as an organization first and as a population second. The present tense of πταίει makes the collapse continuous with 4:2's four thousand — same verb, same tilt, now in full scale. found 15× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 11,
+      "id": "G1",
+      "wid": 176411,
+      "note": "<p><b>κιβωτὸς θεοῦ ἐλήμφθη,</b> — the verse's theology is carried entirely by a passive and by its subject: “the ark of God was taken.” No agent is named — the LXX does not say the Philistines took it; the verb of seizing (λαμβάνω in its aorist passive ἐλήμφθη, was-taken) happens without a hand attached, so that the object rather than the enemy appears to act: the ark got itself captured. The couplet closes with the priests: <b>ἀμφότεροι υἱοὶ Ηλι ἀπέθανον, Οφνι καὶ Φινεες.</b> — “and both the sons of Eli died, Ophni and Phinees.” The two clauses answer each other — the ark was taken, the men died — because the men had carried the ark into battle and the ark had not carried them; the passive voice is the LXX's exact instrument for saying that the box went where God sent it and the men went where their own confidence did. found 1262× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 13,
+      "id": "G1",
+      "wid": 176466,
+      "note": "<p><b>σκοπεύων τὴν ὁδόν, ὅτι ἦν ἡ καρδία αὐτοῦ ἐξεστηκυῖα</b> — the old man is still at his work of watching: “Eli was sitting on his arm-chair by the gate watching the road, for his heart had stood-out-of-itself around the ark of God.” <b>ἐξεστηκυῖα</b> is the perfect participle of ἐξίστημι — the put-out-of-place verb, whose perfect says a mind has left its position and stayed gone: fear as a heart displaced from its own station. The idiom belongs to terror and astonishment (the LXX uses the same verb of people who 'stood out of themselves' at a theophany); here the horror is not the battle but the box, and the participle's tense is the point — his heart went out once and has not come back. <b>περὶ τῆς κιβωτοῦ τοῦ θεοῦ·</b> names what it orbits: “round about the ark of God.” found 71× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 16,
+      "id": "G1",
+      "wid": 176553,
+      "note": "<p><b>ἐγώ εἰμι ὁ ἥκων ἐκ τῆς παρεμβολῆς, κἀγὼ πέφευγα ἐκ τῆς παρατάξεως σήμερον.</b> — the messenger's self-introduction is a flight-report in perfect aspect: “I am the one come out of the camp, and I have fled from the array today.” <b>πέφευγα</b> is the perfect of φεύγω — the flee-verb in the tense of completed, durable result: not 'I ran' but 'I am a fled man,' the escape still on him as he speaks. The formula (I am he who has come from — and I have fled from —) is the LXX's news-bearing grammar for disaster; then the old man's question in its liturgical shape: <b>τί τὸ γεγονὸς ῥῆμα, τέκνον;</b> — “what is the thing that has happened, child?” τὸ γεγονὸς ῥῆμα — the become-word, the thing become word — the news described as an event that has turned itself into language, which is precisely what good and bad messengers do in this book. found 233× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 17,
+      "id": "G1",
+      "wid": 176589,
+      "note": "<p><b>πέφευγεν ἀνὴρ Ισραηλ ἐκ προσώπου ἀλλοφύλων,</b> — the boy's report opens the way the flight-report always opens: “a man of Israel has fled from before the Philistines.” Then three clauses of disaster, each in its own aspect: <b>ἀμφότεροι οἱ υἱοί σου τεθνήκασιν, καὶ ἡ κιβωτὸς τοῦ θεοῦ ἐλήμφθη.</b> — “both your sons are dead, and the ark of God has been taken.” <b>τεθνήκασιν</b> is the perfect of dying — not 'they died' but 'they are dead,' the state persisting into the present utterance — the tense reserved for deaths whose consequences now walk around alive; πληγὴ μεγάλη repeats the chapter's strike-counters, and ἐλήμφθη is the same agentless passive as 4:11. The order is deliberate: men, then plague, then ark — the narrator puts the box last because the box is the news that will kill his master. found 90× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 20,
+      "id": "G1",
+      "wid": 176676,
+      "note": "<p><b>ἀποθνῄσκει.</b> — the verse opens in the historical present, the tense of lived intensity: “and in her hour she is dying.” <b>ἀποθνῄσκει</b> — the dying-off verb, life leaving by departure — in the present tense though her death will be narrated as complete by the verse's end; the LXX moves into the present exactly where the narrated pain is hardest to hold at narrative distance. Then the midwives' comfort, a birth-formula: <b>μὴ φοβοῦ, ὅτι υἱὸν τέτοκας·</b> — “do not fear, for you have borne a son.” The comfort is the exact opposite of the fact — she is dying in the act of the only thing that could have eased her fear. And the verse's last clause: <b>οὐκ ἀπεκρίθη, καὶ οὐκ ἐνόησεν</b> — “she did not answer, and her heart did not understand” — a woman past speech, the book's silence between one dying man (18) and another about to be born. found 546× in the LXX.</p>"
+    },
+    {
+      "c": 4,
+      "v": 22,
+      "id": "G1",
+      "wid": 176723,
+      "note": "<p><b>ἀπῴκισται δόξα Ισραηλ, ἐν τῷ λημφθῆναι τὴν κιβωτὸν κυρίου.</b> — the chapter closes on a perfect passive and a word that will carry the whole next chapter: “the glory has been exiled from Israel, in the being-taken of the ark of the Lord.” <b>ἀπῴκισται</b> is the perfect of ἀποικίζω — the colony-verb, to transport a population and settle it elsewhere — the technical word of deportation, said of a divine attribute: Israel's glory has been shipped, resettled, gone into foreign residence. δόξα, the weight-gloriness, is what the ark contains and what its capture removes; the women in 4:21 named the child after the woe (Οὐαὶ-βαρχαβωθ), and the city names the situation after the exile of the weight. The perfect tense is the theology: the exile has happened and stands — the next chapter opens inside its completed fact. found 439× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 2,
+      "id": "G1",
+      "wid": 176756,
+      "note": "<p><b>ἔλαβον ἀλλόφυλοι τὴν κιβωτὸν κυρίου καὶ εἰσήνεγκαν αὐτὴν εἰς οἶκον Δαγων,</b> — the spoil is processed with temple logic: “they took the ark of the Lord and brought it in into the house of Dagon, and set it beside Dagon.” <b>εἰσήνεγκαν</b> — the carry-in verb of liturgical procession — is what the Philistines do to the God of Israel: he is conveyed into an enemy shrine the way a votive is conveyed to a temple, and <b>παρέστησαν</b>, the set-beside verb, makes the theology explicit — the ark is stationed in the posture of a subordinate votary, placed next to the deity as tribute is placed next to a king. The LXX builds the first act of the plague-cycle entirely out of furniture verbs (took, carried-in, stood-beside), because the theology of the cycle is entirely about placement: who stands next to whom is exactly the question Dagon is about to answer. found 17× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 5,
+      "id": "G1",
+      "wid": 176881,
+      "note": "<p><b>οὐκ ἐπιβαίνουσιν οἱ ἱερεῖς Δαγων καὶ πᾶς ὁ εἰσπορευόμενος εἰς οἶκον Δαγων ἐπὶ βαθμὸν</b> — the narrator attaches a footnote to the fallen idol: “through this the priests of Dagon, and everyone who goes in into the house of Dagon, do not step to this day on the threshold of the house of Dagon in Azotus.” The noun βαθμός is the step, the threshold-block — the exact architectural point where the fallen god's hands and head came to rest — and the avoidance of it is a superstition with a date: the LXX's 'to this day' formula, the historian's tag for institutions still visible at writing time. The cause clause is a cognate doublet: <b>ὑπερβαίνοντες ὑπερβαίνουσιν.</b> — “overstepping they overstep” — the emphatic inflected repetition, Greek's way of saying 'they make a regular practice of leaping over it.' The verse is etiology written with the precision of a boundary-line case. found 7× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 7,
+      "id": "G1",
+      "wid": 176942,
+      "note": "<p><b>οὐ καθήσεται κιβωτὸς τοῦ θεοῦ Ισραηλ μεθ᾿ ἡμῶν,</b> — the men of Azotus reach their diagnosis in a negative future: “it will not sit — the ark of the God of Israel — with us.” <b>καθήσεται</b>, the sit-verb of residence and permanence (the same verb that put the child at Shiloh 'sitting there forever'), is what the Philistines deny the ark: this object has no tenancy rights among them. The reasoning clause is the confession: <b>σκληρὰ χεὶρ αὐτοῦ ἐφ᾿ ἡμᾶς καὶ ἐπὶ Δαγων θεὸν ἡμῶν.</b> — “for hard is his hand upon us and upon Dagon our god.” <b>σκληρὰ</b> — the hard-rough adjective, the same hardness-word Pharaoh's heart wore — applied now not to a rebel will but to the hand of a victorious deity; the Philistines have learned in two days what Israel sang in the song at the sea, that the Lord's hand is a strong hand. The verse is a pagan's hard confession built on the correct prepositions: the hand is on us and on our god. found 58× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 9,
+      "id": "G1",
+      "wid": 176999,
+      "note": "<p><b>γίνεται χεὶρ κυρίου ἐν τῇ πόλει, τάραχος μέγας σφόδρα·</b> — the plague follows the ark as an escort: “there comes to be the hand of the Lord in the city — panic very great — and he struck the men of the city from small to great, and struck them into their seats.” <b>τάραχος</b> is the panic-word, the shaking-up noun (the verb ταράσσω is the water stirred, the mind disturbed); the LXX pairs it always with the hand of the Lord, because the panic is not morale but visitation. And the scope-formula: <b>ἐπάταξεν τοὺς ἄνδρας τῆς πόλεως ἀπὸ μικροῦ ἕως μεγάλου,</b> — “he struck them from small to great” — the merism of totality, the smallest and largest named as the endpoints of a complete set, the LXX's fixed way of saying every-thing and every-one. The Gittites respond by manufacturing their own seats, ready-made for the wound: ἐποίησαν ἑαυτοῖς ἕδρας. found 5× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 11,
+      "id": "G1",
+      "wid": 177086,
+      "note": "<p><b>ἐξαποστείλατε τὴν κιβωτὸν τοῦ θεοῦ Ισραηλ, καὶ καθισάτω εἰς τὸν τόπον αὐτῆς,</b> — the second council gives the ark its dismissal formula: “send away the ark of the God of Israel, and let it sit into its place, and it shall not destroy us and our people.” <b>θανατώσῃ</b> is the kill-out verb — the putting-to-death verb in future aspect — the word of execution, spoken about an object as if it held a sword; and the assurance clause is built on the emphatic double negative: <b>οὐ μὴ θανατώσῃ ἡμᾶς</b> — “and not-not destroy us” — οὐ μὴ with the aorist subjunctive, Greek's strongest form of future denial, the oath-shaped construction the LXX uses for promises of God (not-not-forsake, not-not-see-death) here put in the mouth of pagans about a box. The logic of both halves is identical: the ark's place (τόπος αὐτῆς) is elsewhere, and the verb of death will stop at their border once the object is restored to its own geography. found 153× in the LXX.</p>"
+    },
+    {
+      "c": 5,
+      "v": 12,
+      "id": "G1",
+      "wid": 177121,
+      "note": "<p><b>οἱ ζῶντες καὶ οὐκ ἀποθανόντες ἐπλήγησαν εἰς τὰς ἕδρας·</b> — the plague's survivors are named by a paradoxical clause: “the living and the not-dying were struck into their seats.” <b>οἱ ζῶντες καὶ οὐκ ἀποθανόντες</b> — the ones living and the ones not having died — is the LXX's circumlocution for 'everyone who survived' written as a legal description: the set is defined by two negations of the death the city has been dying; and ἐπλήγησαν continues the chapter's strike-passive, the same wounded-verb of 4:10's battle count, now aimed at non-combatants. Then the acoustics close the chapter the way a shout opened it: <b>ἀνέβη ἡ κραυγὴ τῆς πόλεως εἰς τὸν οὐρανόν.</b> — “the cry of the city went up to the sky.” The up-going verb (ἀνέβη — the same walk-of-ascent the pilgrims use) is the LXX's fixed idiom for a lament that ascends — cries climb, like prayers, all the way from the streets to the highest addressable point. found 65× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 1,
+      "id": "G1",
+      "wid": 177138,
+      "note": "<p><b>ἡ κιβωτὸς ἐν ἀγρῷ τῶν ἀλλοφύλων ἑπτὰ μῆνας,</b> — the chapter opens by measuring the captivity the way a siege is measured: “the ark was in the field of the Philistines seven months.” Seven — the LXX's number of a completed ordeal, the seven of the sabbatical week — and the field (ἐν ἀγρῷ) is where the holy object has been lying all that time, outdoors among cattle-owners. Then the summary of the whole previous chapter in one verb: <b>ἐξέζεσεν ἡ γῆ αὐτῶν μύας.</b> — “and the land of them bred mice.” ἐξέζεσεν is the out-oozing verb, the verb of things that gestate and break through (the LXX uses it of frogs and gnats bred forth from land and water); the same verb that carried 5:6's plague is kept in the imperfect of the story's opening because the plague is still going on. found 6× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 3,
+      "id": "G1",
+      "wid": 177197,
+      "note": "<p><b>μὴ δὴ ἐξαποστείλητε αὐτὴν κενήν,</b> — the priests answer with a ransom rule: “if you send away the ark of the covenant of the Lord God of Israel, do not then send it away empty.” ἐξαποστείλητε αὐτὴν κενήν — the sending-empty idiom of Deuteronomy 16:16, the law that no Israelite shall appear before the Lord empty-handed — is here pronounced, correctly, over the departing ark: the object demands an escort of gifts. The remedy they name: <b>ἀποδιδόντες ἀπόδοτε αὐτῇ τῆς βασάνου, καὶ τότε ἰαθήσεσθε,</b> — “paying, pay to it the guilt-thing of the golden seats, and then you shall be healed” — and the technical word of atonement: <b>καὶ ἐξιλασθήσεται ὑμῖν·</b> — “you shall be propitiated.” ἐξιλασθήσεται is from ἐξιλάσκομαι, the mercy-seat verb family — the Philistine priests prescribe, exactly, the whole sacrificial grammar (guilt-offering, healing, propitiation) for a stolen throne. found 105× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 5,
+      "id": "G1",
+      "wid": 177245,
+      "note": "<p><b>μῦς χρυσοῦς ὁμοίωμα τῶν μυῶν ὑμῶν τῶν διαφθειρόντων</b> — the second item of the guilt-payment is modeled on the wound: “mice of gold, likenesses of your mice that were spoiling the land.” ὁμοίωμα — the likeness-word — makes the offering a miniature of the plague itself: five golden mice for five golden seats, the damage reproduced in precious metal. The participial clause <b>τῶν διαφθειρόντων</b> — the spoiling ones — keeps the active image: the mice are agents who corrupt (διαφθείρω, the ruin-through verb, the verb Eli will hear as the destiny of his house). Then the purpose clause in liturgical language: <b>καὶ δώσετε τῷ κυρίῳ δόξαν,</b> — “and you shall give to the Lord glory” — δόξαν, the weight-gloriness that 4:22 saw exiled, now demanded back as tribute: the cure for a stolen glory is a returned glory. found 66× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 6,
+      "id": "G1",
+      "wid": 177273,
+      "note": "<p><b>ἵνα τί βαρύνετε τὰς καρδίας ὑμῶν,</b> — the priests turn the lesson into a warning: “why do you harden your hearts as Egypt hardened its heart?” <b>βαρύνετε</b> — the make-heavy verb — is exactly Pharaoh's idiom: the heart as a load-bearing thing that gets heavier against God, the LXX's standing word for Egypt's obduracy (Exodus's series of heavy-heart verbs); the Philistine diviners know the exodus narrative well enough to cite it. The rhetorical proof follows: <b>οὐχὶ ὅτε ἐνέπαιξεν αὐτοῖς, ἐξαπέστειλαν αὐτούς καὶ ἀπῆλθον;</b> — “did not — when he mocked them — they sent them away and departed?” ἐνέπαιξεν — the mock-verb, the toy-verb of 2:17's mocking — is how the priests describe the plagues from Egypt's side: God toyed, and Egypt let go. The verse is the enemy preaching Israel's own history at Israel's own God, with the verbs of Deuteronomy's warning-speeches. found 48× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 9,
+      "id": "G1",
+      "wid": 177388,
+      "note": "<p><b>εἰς ὁδὸν ὁρίων αὐτῆς πορεύσεται κατὰ Βαιθσαμυς,</b> — the diviners design an experiment with a control clause: “you shall see, if by the way of its borders it goes toward Bethsamys, he himself has made this great evil for us.” The unguided cart is the test: new cows, calves penned at home, no driver. And the alternative outcome: <b>ἀλλὰ σύμπτωμα τοῦτο γέγονεν ἡμῖν.</b> — “but if not, we shall know that his hand did not strike us, but this thing happened as a symptom to us.” <b>σύμπτωμα</b> — the noun of coincidence — is a Greek medical and astrological term (things that fall together), and the LXX keeps it colloquial-technical: if the cart turns to Israel, it is providence; if it wanders, our plague was chance. The verse reads almost like a modern scientist's two-hypothesis protocol — and the narrative answers it within two verses. found 4× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 10,
+      "id": "G1",
+      "wid": 177412,
+      "note": "<p><b>ἐποίησαν οἱ ἀλλόφυλοι οὕτως,</b> — the experiment is executed exactly as prescribed: “the Philistines did thus, and took two cows that had calved first, and yoked them in the cart.” The obedience of the enemy to their own priests' protocol is total, down to the detail that makes the test fair. And the detail that makes the test cruel: <b>καὶ τὰ τέκνα αὐτῶν ἀπεκώλυσαν εἰς οἶκον·</b> — “and the calves of them they shut up at home.” ἀπεκώλυσαν — the hinder verb, the cut-off verb — is the LXX's word for obstructing a road or a person; here mothers are hindered from their young to keep the cows lowing toward home, since a cow that stays is a cow that refuses the ark. The diviners have built into the trial every possible natural explanation in advance, so that the outcome will have no excuse but the Lord. found 11× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 11,
+      "id": "G1",
+      "wid": 177425,
+      "note": "<p><b>ἔθεντο τὴν κιβωτὸν ἐπὶ τὴν ἅμαξαν,</b> — the transport is loaded with liturgical completeness: “they set the ark upon the cart, and the guilt-thing and the mice of gold.” The first word of the tribute is transliterated: <b>τὸ θέμα εργαβ καὶ τοὺς μῦς τοὺς χρυσοῦς.</b> — “the guilt-thing Ergab” — where θέμα (the set-thing, the deposited offering) is followed by the Hebrew word behind the emeralds, ἐργαβ, the LXX's rare phonetic loan for the five Philistine cities' offering. The doubling of Greek gloss and Hebrew sound is the LXX's way of showing an object with a native name too precise to translate: the cart carries the ark, the golden seats, and the golden mice, and the LXX writes the mice's container with one Greek word and one Hebrew one. found 4× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 12,
+      "id": "G1",
+      "wid": 177446,
+      "note": "<p><b>καὶ κατεύθυναν αἱ βόες</b> — the answer comes in the animals' posture: “and the cows steered straight in the way toward the way of Bethsamys.” κατεύθυναν — the straighten-verb, the verb of leveling a road — is the narration of the miracle as geometry: no driver, and the line is true. The road-detail is drawn precisely: <b>τρίβῳ ἑνὶ ἐπορεύοντο καὶ ἐκοπίων,</b> — “on one track they went and toiled” — ἐκοπιῶν, the imperfect of the toil-verb, the cows working as if under whip; and <b>οὐ μεθίσταντο δεξιὰ οὐδὲ ἀριστερά·</b> — “they did not turn aside, either to the right or to the left” — the LXX's straight-road idiom, the same phrase that blesses the faithful path (do not turn to the right hand or to the left, Deut 5). The cattle obey the covenant's road-ethic better than the nation does. found 50× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 13,
+      "id": "G1",
+      "wid": 177482,
+      "note": "<p><b>ἐθέριζον θερισμὸν πυρῶν ἐν κοιλάδι,</b> — the arrival is timed to a season: “the men of Bethsamys were reaping a wheat-harvest in the valley.” The wheat (πυρῶν) fixes the calendar — late spring, harvest-time, the feast-season of first-fruits — so the ark comes home when the land is full; and the reception is written in the gesture-verb of recognition: <b>ἦραν ὀφθαλμοὺς αὐτῶν καὶ εἶδον κιβωτὸν κυρίου,</b> — “they lifted their eyes and saw the ark of the Lord, and they rejoiced to meet it.” ἦραν ὀφθαλμούς — the lift-the-eyes formula — is how watchfulness and hope are written in the LXX (lift your eyes to the hills); here the lifted eyes land on a stolen throne coming back on an unguided cart. ηὐφράνθησαν is the make-merry verb of feasts — harvest joy and rejoicing at the ark fused in a single imperfect of celebration. found 247× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 14,
+      "id": "G1",
+      "wid": 177504,
+      "note": "<p><b>ἡ ἅμαξα εἰσῆλθεν</b> — the cart completes its one-errand life: “the cart went in into the field of Joshua of Bethsamys and stood there.” And the field is the last station — the LXX records the property line (a named man's field) because the arrival is a legal landing as well as a miracle. Then the sacrifice is improvised on the spot: <b>καὶ σχίζουσιν τὰ ξύλα τῆς ἁμάξης, καὶ τὰς βόας ἀνήνεγκαν εἰς ὁλοκαύτωσιν</b> — “they split the cart's timbers, and offered the cows as a burnt-offering to the Lord.” The same verb of splitting wood for the altar (σχίζω) that built other altars here dismembers the ark's own vehicle — the instrument of the miracle becomes the fuel of the offering, a complete conversion of the tool into sacrifice. The unguided cart ends as burnt wood on a hilltop. found 11× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 15,
+      "id": "G1",
+      "wid": 177519,
+      "note": "<p><b>οἱ Λευῖται ἀνήνεγκαν</b> — the handling is restored to the right hands: “and the Levites took down the ark of the Lord.” The LXX's Levitical inventory is precise — the ark is carried by the tribe appointed to carry holy things, a detail absent until now because no hands were worthy (the Philistines drove it, the cart bore it). The tribute arrives beside it: <b>καὶ τὸ θέμα εργαβ μετ᾿ αὐτῆς</b> — “and the guilt-thing Ergab with it, and the vessels of gold that were upon it.” And the final placement: <b>οἱ ἄνδρες Βαιθσαμυς ἀνήνεγκαν ὁλοκαυτώσεις καὶ θυσίας</b> — “the men of Bethsamys offered burnt-offerings and sacrifices in that day to the Lord” — two words of offering, ὁλοκαυτώσεις and θυσίας, the wholly-burned and the shared, the complete sacrificial pair, on the day the object came home. found 309× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 16,
+      "id": "G1",
+      "wid": 177565,
+      "note": "<p><b>οἱ πέντε σατράπαι τῶν ἀλλοφύλων ἑώρων, καὶ ἀνέστρεψαν εἰς Ἀσκαλῶνα τῇ ἡμέρᾳ ἐκείνῃ.</b> — the verse's detail is procedural and quietly dramatic: “and the five satraps of the Philistines were seeing, and returned to Ascalon on that day.” ἑώρων — the imperfect of the seeing verb — is the tense of continuous watching: the five lords stand at the boundary and watch the entire miracle end to end, then turn for home. The LXX's narrative economy is exact: the witnesses see (imperfect, ongoing), then depart (aorist, done); they demanded proof (6:9's two-hypothesis test) and they receive it with their own eyes at the border of their own land. The chapter's protocol is thus closed by the very men who designed the trial — the enemy's own lords are the certified observers of the Lord's hand. found 1355× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 17,
+      "id": "G1",
+      "wid": 177584,
+      "note": "<p><b>αὗται αἱ ἕδραι αἱ χρυσαῖ ἃς ἀπέδωκαν οἱ ἀλλόφυλοι τῆς βασάνου τῷ κυρίῳ·</b> — the inventory is formalized as a legal register: “these are the golden seats which the Philistines rendered as the guilt-thing to the Lord — for Azotus one, for Gaza one, for Ascalon one, for Geth one, for Accaron one.” The verse is a receipt: the LXX names each city with its own μίαν, its single share, city by city, so that the debt of every satrapy is accounted in the text. The technical term <b>τῆς βασάνου</b> — the guilt-offering of the touchstone-word — is repeated from 6:3–4, where the priests demanded payment for the wrong done; ἀπέδωκαν is the render-back verb, the word of debts returned. A stolen ark, a plague of seats, and now five named receipts of gold: the LXX closes the legal case line by line. found 61× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 20,
+      "id": "G1",
+      "wid": 177692,
+      "note": "<p><b>τίς δυνήσεται διελθεῖν ἐνώπιον κυρίου τοῦ ἁγίου τούτου;</b> — the plague at the harvest teaches the men a question they cannot answer: “who will be able to go through before the Lord, this holy one?” <b>διελθεῖν</b> — the go-through verb — is the LXX's idiom for standing and living in contact with the holy (the same verb of passing before the Lord in liturgy); the adjective <b>τοῦ ἁγίου</b> — of this holy one — is the bare, weighty title, the LXX's way of naming God from the side of his untouchability. And the second question is logistical: <b>πρὸς τίνα ἀναβήσεται κιβωτὸς κυρίου ἀφ᾿ ἡμῶν;</b> — “and to whom shall the ark of the Lord go up from us?” Bethsamys asks to be excused from the presence that just killed; the verse is the theology of the whole ark-narrative in miniature — the object is holy, and holiness at close range is dangerous to the unworthy. found 794× in the LXX.</p>"
+    },
+    {
+      "c": 6,
+      "v": 21,
+      "id": "G1",
+      "wid": 177715,
+      "note": "<p><b>ἀποστέλλουσιν ἀγγέλους πρὸς τοὺς κατοικοῦντας Καριαθιαριμ λέγοντες,</b> — the evacuation is organized by messenger: “they send messengers to the dwellers in Cariathiarim, saying.” The verb pair that follows is the geography of the arrangement: <b>κατάβητε καὶ ἀναγάγετε</b> — “come down, and bring up.” κατάβητε and ἀναγάγετε — the down-verb and the up-verb — are the LXX's standing pair for movement between lowland and hill-country (Cariathiarim sits in the hills), and both verbs will recur with cultic force: offerings are brought up, people come down to the temple. The verse is a hand-off between two towns: Bethsamys, freshly smitten, sends the dangerous object uphill to a household that has not yet learned the same lesson. found 321× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 1,
+      "id": "G1",
+      "wid": 177747,
+      "note": "<p><b>ἀνάγουσιν τὴν κιβωτὸν διαθήκης κυρίου, καὶ εἰσάγουσιν αὐτὴν</b> — the Cariathiarim men move the ark up the hill with domestic haste: “and they bring in it into the house of Aminadab, the one in the hill.” εἰσάγουσιν — the carry-in verb — is where the ark finally stops after chapters of motion; the hill-house (τὸν ἐν τῷ βουνῷ) is a private dwelling, not a shrine, and the narrative is content to keep the object parked there for twenty years. The guardianship is a consecration: <b>τὸν Ελεαζαρ υἱὸν αὐτοῦ ἡγίασαν φυλάσσειν τὴν κιβωτὸν διαθήκης κυρίου.</b> — “and Eleazar his son they sanctified to guard the ark of the covenant of the Lord.” ἡγίασαν — the set-apart verb — is what the Levites were for, and here a single layman's son is appointed to the office: the LXX records a watchman-arrangement (φυλάσσειν — the guard-verb of temple sentries) as the ark's interim regime. found 192× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 2,
+      "id": "G1",
+      "wid": 177771,
+      "note": "<p><b>ἐπλήθυναν αἱ ἡμέραι· καὶ</b> — the twenty years are counted from the ark's residence: “from the day that the ark was in Cariathiarim the days multiplied — and they became twenty years.” ἐπλήθυναν — the multiply-verb, the same verb that carried Hannah's prayer and Eli's grief — is here applied to waiting: the days breed, the interval grows on its own calendar. Then the change of posture in one final verb: <b>καὶ ἐπέβλεψεν πᾶς οἶκος Ισραηλ ὀπίσω κυρίου.</b> — “and the whole house of Israel looked after the Lord.” ἐπέβλεψεν — the look-upon verb with the direction-word ὀπίσω — is the LXX's picture of a people turning their faces after someone long gone: after two decades of silence from Shiloh, the nation's eyes are finally oriented the right way. found 109× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 3,
+      "id": "G1",
+      "wid": 177794,
+      "note": "<p><b>εἰ ἐν ὅλῃ καρδίᾳ ὑμῶν ὑμεῖς ἐπιστρέφετε πρὸς κύριον,</b> — Samuel's platform is a conditional: “if with your whole heart you turn about to the Lord.” ἐπιστρέφετε — the turn-back verb, the standing word of covenant homecoming — is the hinge on which the rest of the sermon turns. Then the removal command whose verb range runs from drunkards' cups to idols: <b>περιέλετε τοὺς θεοὺς τοὺς ἀλλοτρίους ἐκ μέσου ὑμῶν καὶ τὰ ἄλση,</b> — “pull away the foreign gods from your midst and the groves.” περιέλετε is the strip-all-around verb (1:14's ἀφελεῖν your wine) — Eli reached for it to remove a wine-skin, Samuel reaches for it to remove a pantheon, and the same hand-verb that mis-diagnosed Hannah's prayer now executes national reform. The promise keeps the exodus grammar: <b>καὶ ἐξελεῖται ὑμᾶς ἐκ χειρὸς ἀλλοφύλων.</b> — “and he will deliver you from the hand of the Philistines.” found 57× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 4,
+      "id": "G1",
+      "wid": 177823,
+      "note": "<p><b>περιεῖλον οἱ υἱοὶ Ισραηλ τὰς Βααλιμ καὶ τὰ ἄλση, Ασταρωθ,</b> — the reform is executed in one aorist: “and the sons of Israel pulled away the Baals and the groves, Asteroth, and served the Lord alone.” περιεῖλον is the same strip-verb Samuel commanded, obeyed without an argument; the enemies are named with their native plural forms — τὰς Βααλιμ, the Baals, and Ασταρωθ — transliterated into Greek letters, since the LXX declines them like real furniture of the age. The verse closes with the single-service formula: <b>ἐδούλευσαν κυρίῳ μόνῳ</b> — the serve-verb of slave-contracts aimed at one Lord only — the negative definition of covenant loyalty, the same μόνῳ that Samuel preached and the people now practice. found 57× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 5,
+      "id": "G1",
+      "wid": 177840,
+      "note": "<p><b>ἀθροίσατε πάντα Ισραηλ εἰς Μασσηφαθ,</b> — Samuel calls the assembly with a gather-verb: “gather all Israel into Massephath.” ἀθροίσατε — the pack-together verb, the word for collecting grain or refugees — is the mobilization of a whole nation to one hilltop. And the prophet's own part is announced in the future of intercession: <b>καὶ προσεύξομαι περὶ ὑμῶν πρὸς κύριον.</b> — “and I will pray about you toward the Lord.” προσεύξομαι — the pray-toward verb with the πρὸς of orientation — is the plain future of a mediator who names himself the nation's agent before God; the LXX keeps the geography (the prayer travels πρὸς κύριον) and the assembly provides the address. The verse is the chapter's hinge — everything after this will happen because Israel gathered where Samuel gathered. found 15× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 6,
+      "id": "G1",
+      "wid": 177856,
+      "note": "<p><b>καὶ ὑδρεύονται ὕδωρ καὶ ἐξέχεαν</b> — the assembly's rite is written in water-words: “they were drawn to water and poured it out before the Lord upon the earth.” ὑδρεύονται — the present of the water-drawing verb — is the only performance of its kind in the LXX's history books: drawing water at Mizpah and pouring it out as an act of penitence, a liquid libation of national grief; ἐξέχεαν — the pour-out verb of libations — makes the gesture cultic (the same verb of drink-offerings). Then the fast and the confession in the plural first person: <b>καὶ ἐνήστευσαν ἐν τῇ ἡμέρᾳ ἐκείνῃ καὶ εἶπαν ἡμαρτήκαμεν ἐνώπιον κυρίου·</b> — “they fasted on that day and said, we have sinned before the Lord.” ἡμαρτήκαμεν is the perfect of the confession-formula — the standing grammar of Israel's guilt-speeches — here spoken collectively at one water-hole. found 13× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 7,
+      "id": "G1",
+      "wid": 177908,
+      "note": "<p><b>ἤκουσαν οἱ ἀλλόφυλοι ὅτι συνηθροίσθησαν πάντες οἱ υἱοὶ Ισραηλ εἰς Μασσηφαθ,</b> — the muster itself announces the crisis: “the Philistines heard that all the sons of Israel had been gathered into Massephath.” συνηθροίσθησαν — the been-gathered passive of Samuel's own ἀθροίσατε command — is how a national assembly looks from the enemy's map: a target. And the reaction is fear without resolution: <b>καὶ ἀκούουσιν οἱ υἱοὶ Ισραηλ, καὶ ἐφοβήθησαν ἀπὸ προσώπου ἀλλοφύλων.</b> — “the sons of Israel heard, and they feared from before the face of the Philistines.” ἐφοβήθησαν is the same fear-verb of 4:7's Philistines — but reversed, and pointed: Israel panics at the news that its own Gathering has been noticed. The LXX's narrative rhythm has come full circle since ch. 4 — the same enemies, the same fear, and now (unlike Shiloh) no ark to fetch. found 435× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 8,
+      "id": "G1",
+      "wid": 177920,
+      "note": "<p><b>μὴ παρασιωπήσῃς ἀφ᾿ ἡμῶν τοῦ μὴ βοᾶν πρὸς κύριον θεόν, σου, καὶ σώσει ἡμᾶς,</b> — the people turn to their prophet with a negative plea built on a compound of silence: “do not become-silent-toward us, from crying toward the Lord our God.” <b>παρασιωπήσῃς</b> is the aorist subjunctive of παρασιωπάω — the be-silent-by verb, the hush that stands beside someone in their need and does nothing — and the construction (mὴ + the aorist subjunctive of standing silent) is a plea that God not be left uncried-to. Then the expected deliverance: <b>καὶ σώσει ἡμᾶς, ἐκ χειρὸς ἀλλοφύλων.</b> — “and he will save us from the hand of the Philistines.” The LXX's irony is in the verb: at Shiloh the elders wanted a box to save (4:3's σώσει); now the people know the object is not the savior — the crying to the Lord is. found 20× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 10,
+      "id": "G1",
+      "wid": 177977,
+      "note": "<p><b>καὶ ἐβρόντησεν κύριος ἐν φωνῇ μεγάλῃ ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐπὶ τοὺς ἀλλοφύλους,</b> — the answer comes as weather-warfare: “the Lord thundered with a great voice on that day upon the Philistines.” ἐβρόντησεν — the thunder-verb, the same verb that speaks at Sinai and in the psalms' storm-theophanies — is God's artillery: a voice like the sky's own shout, and the enemy confused and scattered before Israel has moved. The pair that follows is panic and collapse: <b>καὶ συνεχύθησαν καὶ ἔπταισαν ἐνώπιον Ισραηλ.</b> — “and they were thrown into confusion, and they fell before Israel.” συνεχύθησαν — the pour-together passive of 5:11's panic — joins ἔπταισαν, the fallen stumbling of 4:2 and 4:10 — the two verbs of every rout the Philistines have suffered at the Lord's hand, now repeated on cue. The thunder does the fighting; Israel does the pursuing (7:11). found 10× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 12,
+      "id": "G1",
+      "wid": 178039,
+      "note": "<p><b>ἔλαβεν Σαμουηλ λίθον ἕνα καὶ ἔστησεν αὐτὸν</b> — the victory is marked with a stone: “Samuel took one stone and set it between Massephath and between the old place.” ἔστησεν — the stand-up verb of boundary-markers and memorials — is the LXX's standing ritual for God-given deliverances (the twelve stones at Gilgal, the altar at the Jordan); the location is named as midpoint geography, between the assembly-site and the old landmark. Then the naming and its confession: <b>καὶ ἐκάλεσεν τὸ ὄνομα αὐτοῦ Αβενεζερ, λίθος τοῦ βοηθοῦ,</b> — “he called its name Abenezer, the stone of the helper” — Ἀβενεζερ is the loan-word of stone + helper, a Hebrew compound left standing in Greek letters, with the LXX supplying its own translation next to it (λίθος τοῦ βοηθοῦ); and the human confession: <b>εἶπεν ἕως ἐνταῦθα ἐβοήθησεν ἡμῖν κύριος.</b> — “up to here the Lord has helped us.” found 1435× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 13,
+      "id": "G1",
+      "wid": 178045,
+      "note": "<p><b>ἐταπείνωσεν κύριος τοὺς ἀλλοφύλους,</b> — the victory becomes a border-policy: “the Lord humbled the Philistines, and they did not add again to come into the border of Israel.” ἐταπείνωσεν — the make-low verb, the abasement-verb of the Magnificat's casting-down — is the LXX's word for a nation brought under; the negated future says the invasion is over (οὐ προσέθεντο — they did not add). Then the ongoing enforcement: <b>καὶ ἐγενήθη χεὶρ κυρίου ἐπὶ τοὺς ἀλλοφύλους πάσας τὰς ἡμέρας τοῦ</b> — “the hand of the Lord was upon the Philistines all the days of Samuel.” The chapter's whole plague-lexicon (the hand that was heavy on Azotus and Geth) is now a standing fact of geography: the hand has not lifted, because the prophet who poured out water at Mizpah is the era's whole security policy. found 161× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 15,
+      "id": "G1",
+      "wid": 178110,
+      "note": "<p><b>ἐδίκαζεν Σαμουηλ τὸν Ισραηλ πάσας τὰς ἡμέρας τῆς ζωῆς αὐτοῦ·</b> — Samuel's office is summed in the judge-verb: “and Samuel judged Israel all the days of his life.” ἐδίκαζεν — the imperfect of δικάζω, the act-as-judge verb — is the LXX's standing description of the era before kings; the imperfect says the judging was continuous, a way of life rather than a sequence of verdicts, and the range (all the days of life) is the same range the narrative gave to the hand of the Lord on the Philistines. The verse is a summary line of the sort the Deuteronomic historians use to close a leader's career — the LXX keeps the form, and the next verse fills in the circuits. found 24× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 16,
+      "id": "G1",
+      "wid": 178126,
+      "note": "<p><b>ἐπορεύετο κατ᾿ ἐνιαυτὸν ἐνιαυτὸν καὶ ἐκύκλου</b> — the circuit is drawn with a wheel-verb: “he went year by year, and made a circle — Bethel and Galgala and Massephath.” ἐκύκλου — the circle-verb, from κύκλος — is the LXX's rare word for an administrative rotation; the same distributive doubling that timed Hannah's yearly visits (ἐνιαυτὸν κατ᾿ ἐνιαυτὸν in 1:3 and 1:7) times the judge's circuit, a pilgrimage of governance. The three stations are named with their articles — the judge walks a triangle of sanctuaries and assembly-sites — and the verse's second half gives the purpose: <b>καὶ ἐδίκαζεν τὸν Ισραηλ ἐν πᾶσι τοῖς ἡγιασμένοις τούτοις.</b> — “and he judged Israel in all these consecrated places.” ἐν τοῖς ἡγιασμένοις — in the sanctified ones — makes law and liturgy the same itinerary. found 6× in the LXX.</p>"
+    },
+    {
+      "c": 7,
+      "v": 17,
+      "id": "G1",
+      "wid": 178161,
+      "note": "<p><b>ἡ δὲ ἀποστροφὴ αὐτοῦ εἰς Αρμαθαιμ,</b> — the circuit has a home base: “and his return was into Armathaim, for there was his house.” ἡ ἀποστροφὴ — the turning-back noun — is the word of a turning-away that is also a going home; the LXX notes the prophet's own city the way it notes the ark's own hill. And at home the last clause of his career: <b>καὶ ἐδίκαζεν ἐκεῖ τὸν Ισραηλ, καὶ ᾠκοδόμησεν ἐκεῖ θυσιαστήριον τῷ</b> — “and he judged there Israel, and built there an altar to the Lord.” ᾠκοδόμησεν — the house-build verb, the standing word of construction — is what a private person rarely does: altars belong to sanctuaries, but the judge builds one on his own ground, the LXX's mark of a man whose residence doubles as a shrine — the same narrative logic that will later let judges and kings build altars where they stand. found 448× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 1,
+      "id": "G1",
+      "wid": 178169,
+      "note": "<p><b>ὡς ἐγήρασεν Σαμουηλ, καὶ κατέστησεν τοὺς υἱοὺς αὐτοῦ δικαστὰς τῷ Ισραηλ.</b> — the era closes with a succession plan: “as Samuel grew old, and he established his sons judges to Israel.” ἐγήρασεν is the aging verb, the LXX's fixed narrative clock for a leader's last chapter (Moses grows old, David grows old), and κατέστησεν, the set-in-office verb, is the same appointment-verb by which Eli's house once held the priesthood: office is a thing fathers hand to sons. The noun <b>δικαστὰς</b> — judges, the courtroom word — is new: the office Samuel exercised for life (7:15's ἐδίκαζεν) becomes a title his two sons wear by appointment, and 8:3 will record how they wore it. The verse's administrative calm is the setup for the request below: the people look at this dynasty and see a reason for a king. found 20× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 2,
+      "id": "G1",
+      "wid": 178186,
+      "note": "<p><b>ταῦτα τὰ ὀνόματα τῶν υἱῶν αὐτοῦ· πρωτότοκος Ιωηλ, καὶ ὄνομα τοῦ δευτέρου Αβια, δικασταὶ ἐν Βηρσαβεε.</b> — the sons are registered in the order of inheritance: “these are the names of his sons: firstborn Joel, and the name of the second Abia, judges in Beersheba.” <b>πρωτότοκος</b> — the firstborn word — is the standing term of birthright and status, and the LXX's naming format (rank, name, then the junior by his name) is the official style of a legal roster. <b>ἐν Βηρσαβεε</b> — in Beersheba — plants the pair at the land's southern end, and the irony is geographic: the boundary-formula of the realm runs from Dan to Beersheba (3:20's extremities-idiom), and here the whole realm's judicial southern extremity is staffed by two men already marked for taking bribes. The names mean the wrong office in an orderly table — the LXX's register style is doing the work of dread. found 132× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 3,
+      "id": "G1",
+      "wid": 178209,
+      "note": "<p><b>οὐκ ἐπορεύθησαν οἱ υἱοὶ αὐτοῦ ἐν ὁδῷ αὐτοῦ,</b> — the sons' failure is written in road-words: “and his sons went not in his ways.” ἐπορεύθησαν — the walked-verb — is the metaphor of conduct the LXX takes from the way-laws, and ὁδῷ αὐτοῦ — his road — means his father's practice, the justice of the circuit-judge. Then the turn is named twice by the same verb: <b>καὶ ἐξέκλιναν ὀπίσω τῆς συντελείας,</b> — “and they turned aside after the completion” — ἐξέκλιναν ὀπίσω τῆς συντελείας, where the noun συντελείας (the gathering-in, the fee of the job) is the LXX's word for what judges collected beyond their fee schedule; and again: <b>καὶ ἐλάμβανον δῶρα καὶ ἐξέκλινον δικαιώματα.</b> — “they took gifts and turned aside judgments” — ἐξέκλινον δικαιώματα: the turned-aside verb now has judgments as its object, the road-metaphor turned into a docket. found 81× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 4,
+      "id": "G1",
+      "wid": 178221,
+      "note": "<p><b>συναθροίζονται ἄνδρες Ισραηλ, καὶ παραγίνονται εἰς Αρμαθαιμ πρὸς Σαμουηλ,</b> — the elders come with the present-tense verbs of a procession: “and the men of Israel gather themselves together and arrive into Armathaim toward Samuel.” συναθροίζονται — the gather verb of 4:1's Philistine muster and 7:7's national assembly — returns a third time in the book, now pointed at Samuel's own porch; and παραγίνονται — the arrive-beside verb, the word of a delegation arriving at a person — is the LXX's diplomatic idiom, the same verb of envoys reaching a king. The present tense (they gather, they arrive) makes the scene a live procession, and the geography is exact: the people must come to the prophet at home, as 7:17 noted, because the ark sits twenty years in Cariathiarim and the judge's house is the realm's hearing place. found 163× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 5,
+      "id": "G1",
+      "wid": 178244,
+      "note": "<p><b>ἰδοὺ σὺ γεγήρακας,</b> — the elders open with a two-part statement of the case: “behold, you are old, and your sons do not walk in your ways.” γεγήρακας is the perfect of the aging verb — a state arrived at and holding — the same tense the narrative used of Samuel's own career (8:1); the fact is not an insult but an institution's arithmetic. Then the request itself, in office-making language: <b>νῦν κατάστησον ἐφ᾿ ἡμᾶς βασιλέα δικάζειν ἡμᾶς καθὰ καὶ τὰ λοιπὰ ἔθνη.</b> — “and now appoint over us a king to judge us, as also all the other nations.” κατάστησον — the set-up verb, exactly the verb of 8:1 (κατέστησεν) — asks Samuel to do for the nation what he did for his sons, and the comparison-clause (καθὰ καὶ τὰ λοιπὰ ἔθνη — as also the remaining nations) is the covenant's oldest and most dangerous argument: the nations as a precedent. found 204× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 6,
+      "id": "G1",
+      "wid": 178257,
+      "note": "<p><b>ἦν πονηρὸν τὸ ῥῆμα ἐν ὀφθαλμοῖς Σαμουηλ,</b> — the request lands as a verdict on the request: “the word was evil in the eyes of Samuel.” πονηρὸν — the wrong-evil adjective of moral distortion — is the narrative's evaluation in the idiom of seeing (ἐν ὀφθαλμοῖς, the eyes-idiom of acceptance and rejection the LXX uses throughout the history books); the whole request is one ῥῆμα — one spoken word — weighed and found evil. And the prophet's response is to out-source the decision: <b>καὶ προσηύξατο Σαμουηλ πρὸς κύριον.</b> — “and Samuel prayed toward the Lord.” προσηύξατο — the aorist of the pray-toward verb — is the reflex of every crisis in this book: the judge takes the nation's demand directly upward, because the request is not addressed to him and he will not decide it alone. found 369× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 7,
+      "id": "G1",
+      "wid": 178292,
+      "note": "<p><b>ἄκουε τῆς φωνῆς τοῦ λαοῦ καθὰ ἂν λαλήσωσίν σοι·</b> — the Lord's answer begins with the hearing-verb: “hear the voice of the people, as much as they shall speak to you.” ἄκουε — the hear-verb as command — is the same verb Eli taught the boy in the protocol of revelation (3:9's formula is its liturgical shape); here the God who was finally heard by a boy in Shiloh now commands the hearing of a mob. And then the re-direction of the insult: <b>οὐ σὲ ἐξουθενήκασιν, ἀλλ᾿ ἢ ἐμὲ ἐξουδενώκασιν τοῦ μὴ βασιλεύειν ἐπ᾿ αὐτῶν.</b> — “for they have not made-you-nothing, but they have made-me-nothing, so as not to reign over them.” ἐξουθενήκασιν and ἐξουδενώκασιν are twin compounds of the empty-verb family — the out-to-nothing verbs — the theological reading handed to Samuel before he can take the request personally: the monarchy is not a referendum on a prophet but a rejection of a King. found 53× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 8,
+      "id": "G1",
+      "wid": 178321,
+      "note": "<p><b>κατὰ πάντα τὰ ποιήματα</b> — the verdict comes with a time-formula of totality: “according to all the deeds which they have done to me, from the day I brought them up out of Egypt until this day.” τὰ ποιήματα — the doings, the works-noun — is the LXX's ledger-word for a nation's whole record; the span (from the day of the exodus until this day) measures the ingratitude in the same from-until frame the historians use for eras. And the pattern named: <b>καὶ ἐγκατέλιπόν με καὶ ἐδούλευον θεοῖς ἑτέροις,</b> — “and they forsook me and served other gods” — ἐγκατέλιπόν, the leave-in-the-lurch verb, the desertion-verb of apostasy; and the application: <b>οὕτως αὐτοὶ ποιοῦσιν καὶ σοί.</b> — “thus they do to you also.” The verse reads Israel like a case-law precedent: the request for a king is the exodus generation's desertion, wearing new clothes. found 178× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 9,
+      "id": "G1",
+      "wid": 178341,
+      "note": "<p><b>νῦν ἄκουε τῆς φωνῆς, αὐτῶν,</b> — the Lord licenses the request with one exception: “now hear their voice — only — that testifying you testify to them.” <b>διαμαρτυρόμενος διαμαρτύρῃ</b> is the cognate doublet of the witness-verb — the emphatic inflected repetition the LXX uses when an action must be certain (the same figure of βουλόμενος ἐβούλετο in 2:25's fixed intent) — and its object is a testimony: the king-request is granted, but the grant comes with a warning as its condition. The content of the warning: <b>καὶ ἀπαγγελεῖς αὐτοῖς τὸ δικαίωμα τοῦ βασιλέως ὃς βασιλεύσει ἐπ᾿ αὐτούς.</b> — “and you shall announce to them the privilege of the king who shall reign over them.” τὸ δικαίωμα — the right, the due, the custom-noun of the legal texts — is the word that will organize the next seven verses: what a king takes is not cruelty but right, the constitutional price the people are about to read aloud. found 30× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 10,
+      "id": "G1",
+      "wid": 178365,
+      "note": "<p><b>εἶπεν Σαμουηλ πᾶν τὸ ῥῆμα κυρίου, πρὸς τὸν λαὸν τοὺς αἰτοῦντας παρ᾿ αὐτοῦ βασιλέα,</b> — the report is delivered whole: “and Samuel spoke all the word of the Lord to the people, the ones asking of him a king.” πᾶν τὸ ῥῆμα — all the word — is the LXX's completeness-formula (the prophet says nothing less than everything), and the participial tag <b>τοὺς αἰτοῦντας</b> — the ones asking — is the verb of petitioners at court, the same αἰτέω-family as Hannah's asking (1:17's αἴτημα) and Samuel's own name-argument (1:20); the book's lexicon makes the irony exact: the nation that learned asking from Hannah now asks for what the Lord will call theft. The verse is the hinge between the divine permission (8:9) and the detailed bill (8:11-17), narrated in a single aorist of delivery. found 84× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 12,
+      "id": "G1",
+      "wid": 178407,
+      "note": "<p><b>θέσθαι αὐτοὺς ἑαυτῷ χιλιάρχους καὶ ἑκατοντάρχους,</b> — the draft list continues with rank and title: “to set them for himself, captains of thousands and captains of hundreds.” χιλιάρχους and ἑκατοντάρχους are the LXX's military hierarchy words — the commander of a thousand, the commander of a hundred — the Roman-world terms of a standing officer corps. The labor follows in a pair of cognate doublets: <b>καὶ θερίζειν θερισμὸν αὐτοῦ καὶ τρυγᾶν τρυγητὸν αὐτοῦ,</b> — “to reap his harvest and to tread his vintage” — θερίζειν θερισμὸν and τρυγᾶν τρυγητόν: the emphatic inflected repetition (the same figure as 2:25's fixed purpose and 8:9's solemn testimony), here applied to a king's corvée — the verb and its own noun-object bound together, so the burden sounds doubled as it is pronounced. And the last clause: <b>ποιεῖν σκεύη πολεμικὰ αὐτοῦ καὶ σκεύη ἁρμάτων αὐτοῦ·</b> — “and to make his armor of war and the arms of his chariots.” found 27× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 14,
+      "id": "G1",
+      "wid": 178446,
+      "note": "<p><b>τοὺς ἀγροὺς ὑμῶν καὶ τοὺς ἀμπελῶνας ὑμῶν καὶ τοὺς ἐλαιῶνας ὑμῶν τοὺς ἀγαθοὺς λήμψεται,</b> — the king's right of confiscation is priced in three crops: “your fields and your vineyards and your olive-yards, your good ones, he will take.” The triplets of land — field, vineyard, oliveyard — are the standing LXX inventory of an estate (the same series in the commandments of the land), and the adjective <b>τοὺς ἀγαθοὺς</b> — the good ones — is the exact sting: not the marginal acreage but the best is taken (the same ἀγαθὰ marks the cattle in 8:16). And the disposal: <b>καὶ δώσει τοῖς δούλοις αὐτοῦ·</b> — “and he will give to his servants” — δώσει, the give-verb of royal largesse, turned here into the mechanism of dispossession: what the king takes from free men he distributes to his own — the LXX's cold economics of the court. found 9× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 15,
+      "id": "G1",
+      "wid": 178464,
+      "note": "<p><b>τὰ σπέρματα ὑμῶν καὶ τοὺς ἀμπελῶνας ὑμῶν ἀποδεκατώσει,</b> — the tithe returns as a tax: “your seed and your vineyards he will tithe.” <b>ἀποδεκατώσει</b> — the tithe-verb — is precisely the verb of the sacred tenth (the same root that names the Levites' portion and the festival tithe of Deuteronomy); the prophet's bill says the king will collect the tenth that Israel thought it owed to the sanctuary, and collect it for another ledger. The beneficiaries are named twice: <b>καὶ δώσει τοῖς εὐνούχοις αὐτοῦ καὶ τοῖς δούλοις αὐτοῦ·</b> — “and he will give to his eunuchs and to his servants” — εὐνούχοις, the chamberlain-word, appears for the first time in the LXX's books here: the palace class that a king creates and Israel does not yet know. The verse's arithmetic is the oldest warning about courts: a tithe from farms pays the people of the corridor. found 6× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 16,
+      "id": "G1",
+      "wid": 178484,
+      "note": "<p><b>τοὺς δούλους ὑμῶν καὶ τὰς δούλας ὑμῶν καὶ τὰ βουκόλια ὑμῶν τὰ ἀγαθὰ καὶ τοὺς ὄνους ὑμῶν λήμψεται,</b> — the inventory reaches the household: “your servants and your maids and your herds, your good ones, and your donkeys he will take.” <b>τὰ βουκόλια</b> — the herd-words, from the cowherd noun — is the LXX's pastoral vocabulary (the herds of the patriarchs), here listed as movable wealth of the realm; and τοὺς δούλους and τὰς δούλας — the slave-men and slave-women — is the bill's most radical clause: not only fields but persons, the household itself conscripted. The doubling of the takings-verb ends the clause: <b>καὶ ἀποδεκατώσει εἰς τὰ ἔργα αὐτοῦ,</b> — “and he will tithe for his works” — the same ἀποδεκατώσει of 8:15, now aimed at labor, so that the verb of the sanctuary's tenth is used twice in three verses for the palace's claims. found 17× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 17,
+      "id": "G1",
+      "wid": 178506,
+      "note": "<p><b>τὰ ποίμνια ὑμῶν ἀποδεκατώσει·</b> — the bill ends on the national herd: “your flocks he will tithe.” The τὰ βουκόλια of 8:16 has its cousin — τὰ πόιμνια? no: ποίμνια, the flock-noun of shepherds — completes the property-triad of an agrarian country (seed, vineyard, flock), and the tithe-verb appears a third time: the LXX's triple repetition of ἀποδεκατώσει (15, 16, 17) is a rhetorical ledger-line, the prophet counting the same exacting verb over every class of wealth. And the clause that reverses the exodus: <b>καὶ ὑμεῖς ἔσεσθε αὐτῷ δοῦλοι.</b> — “and you shall be to him slaves” — ἔσεσθε αὐτῷ δοῦλοι: the be-verb in the future plus the slave-noun (δοῦλοι — the very word 3:9 put in Samuel's liturgical response, 'your servant hears'); the people who asked for a king like the nations are told, in one clause, what they have become. found 6461× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 18,
+      "id": "G1",
+      "wid": 178524,
+      "note": "<p><b>βοήσεσθε ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐκ προσώπου βασιλέως ὑμῶν οὗ ἐξελέξασθε ἑαυτοῖς·</b> — the warning pivots from economics to prayer: “you shall cry out in that day from before the face of your king, whom you chose for yourselves.” βοήσεσθε — the cry-out future — is the same verb of 3:8's alarm at Shiloh and the distress-cries the LXX records at every national crisis; and the relative clause names the theology of the choice (ὅν ἐξελέξασθε ἑαυτοῖς — whom you picked for yourselves — the choice-verb in the tense of decided fact). Then the refusal: <b>καὶ οὐκ ἐπακούσεται κύριος ὑμῶν ἐν ταῖς ἡμέραις ἐκείναις,</b> — “and the Lord will not hear you in those days” — ἐπακούσεται, the answered-hearing verb of 7:9 (ἐπήκουσεν) here negated: the God who heard one man's cry about Israel will not hear the cry about a king. And the reason clause repeats the choice: <b>ὅτι ὑμεῖς ἐξελέξασθε ἑαυτοῖς βασιλέα.</b> — “because you yourselves chose for yourselves a king.” found 100× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 20,
+      "id": "G1",
+      "wid": 178555,
+      "note": "<p><b>ἐσόμεθα καὶ ἡμεῖς κατὰ πάντα τὰ ἔθνη·</b> — the people answer with the argument of sameness: “and we shall be, we also, down to all the nations.” ἐσóμεθα? — the be-verb in the future — makes conformity a program: to become like the nations is the project the law forbade and the people now demand; κατὰ πάντα τὰ ἔθνη — down to all the nations — is the LXX's idiom of standard and measure, the people choosing a scale for themselves from outside the covenant. Then the king's claimed functions: <b>καὶ δικάσει ἡμᾶς βασιλεὺς ἡμῶν, καὶ ἐξελεύσεται ἔμπροσθεν ἡμῶν, καὶ πολεμήσει τὸν πόλεμον ἡμῶν.</b> — “and our king shall judge us, and shall go out before us, and shall fight our war.” δικάσει takes back Samuel's verb (ἐδίκαζεν, 7:15), ἐξελεύσεται claims the military going-out of the divine warrior's idiom, and πολεμήσει τὸν πόλεμον — the fight-verb with war as its own object — is the cognate doubling of confidence. found 6461× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 21,
+      "id": "G1",
+      "wid": 178589,
+      "note": "<p><b>ἤκουσεν Σαμουηλ πάντας τοὺς λόγους τοῦ λαοῦ, καὶ ἐλάλησεν αὐτοὺς εἰς τὰ ὦτα κυρίου.</b> — the scene closes with a report delivered in the oldest posture of prophecy: “and Samuel heard all the words of the people, and spoke them into the ears of the Lord.” ἐλάλησεν — the speak verb — plus <b>εἰς τὰ ὦτα</b> — into the ears — is the LXX's idiom of formal transmission to God (the same ears-geometry as 3:11's ringing ears and the sacrifices poured 'at the hearing'), the prophet functioning as the nation's secretary before the throne. The narrative frame is symmetrical with 8:6: there Samuel prayed; here he repeats, word for word, what the people said — the LXX's accountancy of revelation, in which the request reaches the Lord through the exact words it was made in, and the answer (8:22) will therefore also come as a quotation. found 183× in the LXX.</p>"
+    },
+    {
+      "c": 8,
+      "v": 22,
+      "id": "G1",
+      "wid": 178601,
+      "note": "<p><b>ἄκουε τῆς φωνῆς αὐτῶν καὶ βασίλευσον αὐτοῖς βασιλέα.</b> — the Lord's answer is two imperatives: “hear their voice and reign over them a king.” ἄκουε is the hearing command a third time in the chapter (8:7, 8:9, 8:22 — the repeated verb of permitted rejection), and <b>βασίλευσον αὐτοῖς βασιλέα</b> — the reign-verb with 'a king' as cognate object — is the emphatic doublet of the kingship-lexicon: God gives them the request in the exact grammar of the demand. The dismissal is administrative: <b>εἶπεν Σαμουηλ πρὸς ἄνδρας Ισραηλ ἀποτρεχέτω ἕκαστος εἰς τὴν πόλιν αὐτοῦ.</b> — “and Samuel said to the men of Israel, let each man go into his city” — ἀποτρεχέτω, the run-off future imperative, the LXX's word for dispersal (the same going-away verb of dismissed assemblies); the hearing is over, the bill has been read, and the people are sent home to live under the permission they asked for. found 390× in the LXX.</p>"
+    }
+  ]
+}

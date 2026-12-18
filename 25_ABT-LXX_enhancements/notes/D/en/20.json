@@ -1,0 +1,131 @@
+{
+  "book": 20,
+  "notes": [
+    {
+      "c": 8,
+      "v": 23,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “From eternity I was installed/poured out (נִסַּכְתִּי), from the beginning, before the earth”. <b>LXX</b>: “πρὸ τοῦ αἰῶνος ἐθεμελίωσέν με ἐν ἀρχῇ” — “before the age he founded me”. Difference: in this famous Wisdom-passage crux the Greek presents Wisdom as founded by God rather than installed/poured out — the same family of readings as the κτίσω problem of Prov 8:22 (LXX numbering), probably reflecting a different Vorlage.</p>"
+    },
+    {
+      "c": 8,
+      "v": 25,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “before the mountains were sunk (הָטְבָּעוּ)… I was brought forth (חֹולָלְתִּי)”. <b>LXX</b>: “πρὸ τοῦ ὄρη ἑδρασθῆναι, πρὸ δὲ πάντων βουνῶν γεννᾷ με” — “before the mountains were established… he begot me”. Difference: different verb frames in the wisdom-birth chain — “were established” vs “were sunk”, and an active “he begot me” vs the passive “I was brought forth”.</p>"
+    },
+    {
+      "c": 23,
+      "v": 7,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the flatterer says “eat and drink”, “but his heart is not with you” (וְלִבֹּו בַּל־עִמָּךְ). <b>LXX</b>: “ὃν τρόπον γὰρ εἴ τις καταπίοι τρίχα, οὕτως ἐσθίει καὶ πίνει” — “as when one gulps down a hair, so he eats and drinks”. Difference: the Greek applies the hair simile directly to the eater himself and omits the Hebrew closing clause that his heart is absent — a different construal of a difficult Hebrew verse.</p>"
+    },
+    {
+      "c": 15,
+      "v": 27,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “he who burdens his own house grabs bribes, but he who hates gifts will live”. <b>LXX</b>: rewords the first line (“Ἐξόλλυσιν ἑαυτὸν ὁ δωρολήμπτης” — “the bribe-taker destroys himself”) and appends clauses with no Hebrew counterpart: “Ἐλεημοσύναις καὶ πίστεσιν ἀποκαθαίρονται ἁμαρτίαι, τῷ δὲ φόβῳ Κυρίου ἐκκλίνει πᾶς ἀπὸ κακοῦ” — “by alms and faithfulness sins are purged away, and by fear of the Lord everyone turns from evil”. Difference: a substantive expansion.</p>"
+    },
+    {
+      "c": 15,
+      "v": 28,
+      "id": "D1",
+      "note": "<p><b>MT</b>: the heart of the righteous meditates how to answer; the mouth of the impious pours out evil. <b>LXX</b>: keeps both thoughts and adds “Δεκταὶ παρὰ Κυρίῳ ὁδοὶ ἀνθρώπων δικαίων, διὰ δὲ αὐτῶν καὶ οἱ ἐχθροὶ φίλοι γίνονται” — “the ways of righteous men are accepted by the Lord, and through them even enemies become friends”. Difference: a free-standing addition at the end of the verse.</p>"
+    },
+    {
+      "c": 15,
+      "v": 29,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “The LORD is far from the wicked, but he hears the prayer of the righteous”. <b>LXX</b>: adds two sayings absent from the Hebrew: “Κρείσσων ὀλίγη λῆμψις μετὰ δικαιοσύνης ἢ πολλὰ γενήματα μετὰ ἀδικίας” (“better a small gain with righteousness than much produce with injustice”) and “Καρδία ἀνδρὸς λογιζέσθω δίκαια, ἵνα ὑπὸ τοῦ Θεοῦ διορθωθῇ τὰ διαβήματα αὐτοῦ” (“let a man's heart reckon righteous things, that God may set straight his steps”).</p>"
+    },
+    {
+      "c": 16,
+      "v": 2,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “all a man's ways are pure in his own eyes, but the LORD weighs the spirits”. <b>LXX</b>: “Πάντα τὰ ἔργα τοῦ ταπεινοῦ φανερὰ παρὰ τῷ Θεῷ, οἱ δὲ ἀσεβεῖς ἐν ἡμέρᾳ κακῇ ὀλοῦνται” — “all the works of the humble are manifest before God; the impious are destroyed in an evil day”. Difference: a substantially different saying — God's knowledge of the humble and the ruin of the impious, not self-conceit weighed by the LORD.</p>"
+    },
+    {
+      "c": 24,
+      "v": 9,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “the devising of the fool is sin, and a scoffer is an abomination to men”. <b>LXX</b>: “ἀποθνῄσκει δὲ ἄφρων ἐν ἁμαρτίαις, ἀκαθαρσία δὲ ἀνδρὶ λοιμῷ ἐμμολυνθήσεται” — “the fool dies in his sins, and uncleanness will be defiled upon the pestilential man”. Difference: the Greek reads a different sentence — death in sins rather than folly's devising as sin; a different Vorlage or very free rendering.</p>"
+    },
+    {
+      "c": 7,
+      "v": 22,
+      "id": "D1",
+      "note": "<p><b>MT</b>: he follows her at once, like an ox to slaughter, “and like a עֶכֶס to the discipline of a fool” (עֶכֶס usually understood as a stag/deer). <b>LXX</b>: “ὥσπερ δὲ βοῦς ἐπὶ σφαγὴν ἄγεται, καὶ ὥσπερ κύων ἐπὶ δεσμοὺς” — “as a bull is led to slaughter, and as a dog to bonds”. Difference: the Greek's second figure is a dog led on chains rather than a stag — a different reading of the ambiguous Hebrew word.</p>"
+    },
+    {
+      "c": 23,
+      "v": 2,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “put a knife to your throat, if you are master of your appetite” (שַׂכִּין בְּלֹעֶךָ). <b>LXX</b>: “ἐπίβαλε τὴν χεῖρά σου, εἰδὼς ὅτι τοιαῦτά σε δεῖ παρασκευάσαι” — “apply your hand, knowing that you must prepare such things”. Difference: a substantially different reading of the difficult Hebrew שַׂכִּין — the Greek makes it an instruction about preparing the dishes, not an image of self-restraint.</p>"
+    },
+    {
+      "c": 17,
+      "v": 19,
+      "id": "D1",
+      "note": "<p><b>MT</b>: second colon — “one who raises high his gate seeks ruin” (מַגְבִּיהַ פִּתְחֹו מְבַקֵּשׁ שָׁבֶר). <b>LXX</b>: has only “φιλαμαρτήμων, χαίρει μάχαις” — “one who loves sin rejoices in strife”. Difference: the Greek omits the whole second colon about the high gate and ruin — a substantive omission.</p>"
+    },
+    {
+      "c": 21,
+      "v": 24,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “proud and haughty — 'scoffer' is his name — who deals in overweening wrath”. <b>LXX</b>: adds “ὃς δὲ μνησικακεῖ παράνομος” — “and one who remembers wrongs is a lawbreaker”. Difference: the Greek appends a saying against bearing grudges that has no counterpart in the Hebrew verse.</p>"
+    },
+    {
+      "c": 13,
+      "v": 13,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “whoever despises the word shall be broken for it, but he who fears the commandment shall be rewarded”. <b>LXX</b>: “ὁ δὲ φοβούμενος ἐντολήν, οὗτος ὑγιαίνει” (“he who fears the commandment shall be kept sound”) and adds “Υἱῷ δολίῳ οὐδὲν ἔσται ἀγαθόν· οἰκέτῃ δὲ σοφῷ εὔοδοι ἔσονται πράξεις, καὶ κατευθυνθήσεται ἡ ὁδὸς αὐτοῦ” — “nothing good shall come to a deceitful son; a wise servant's dealings prosper, and his way is made straight”. Difference: “rewarded” becomes “kept sound”, and two extra sayings are appended.</p>"
+    },
+    {
+      "c": 22,
+      "v": 8,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “he who sows injustice shall reap calamity, and the rod of his wrath will fail”. <b>LXX</b>: adds “Ἄνδρα ἱλαρὸν καὶ δότην εὐλογεῖ ὁ Θεός” — “God blesses a cheerful and giving man”. Difference: a well-known addition without Hebrew counterpart, which lies behind the maxim of 2 Cor 9:7 about God loving a cheerful giver.</p>"
+    },
+    {
+      "c": 9,
+      "v": 12,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “If you are wise, you are wise for yourself; and if you scoff, you alone will bear it”. <b>LXX</b>: adds a long imaginative warning, e.g. “ὃς ἐρείδεται ἐπὶ ψεύδεσιν, οὗτος ποιμανεῖ ἀνέμους, ὁ δ᾿ αὐτὸς διώξεται ὄρνεα πετόμενα… συνάγει δὲ χερσὶν ἀκαρπίαν” — “who leans on lies shepherds winds; he pursues flying birds… he gathers barrenness with his hands”. Difference: a famous Greek expansion of the self-harm imagery, absent from the Hebrew.</p>"
+    },
+    {
+      "c": 6,
+      "v": 8,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “she prepares her food in summer and gathers her food at harvest” (of the ant). <b>LXX</b>: adds “Ἢ πορεύθητι πρὸς τὴν μέλισσαν καὶ μάθε, ὡς ἐργάτις ἐστὶν… τὴν σοφίαν τιμήσασα προήχθη” — “or go to the bee and learn that she is a worker… honored for wisdom she was advanced”. Difference: a famous Greek addition turning the verse into an invitation to observe the industrious bee, with no Hebrew counterpart.</p>"
+    },
+    {
+      "c": 31,
+      "v": 21,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “She is not afraid of snow (מִשָּׁלֶג) for her household, for all her household are clothed in scarlet”. <b>LXX</b>: “Οὐ φροντίζει τῶν ἐν οἴκῳ ὁ ἀνὴρ αὐτῆς, ὅταν που χρονίζῃ, πάντες γὰρ οἱ παρ᾿ αὐτῆς ἐνδιδύσκονται” — “her husband does not worry about the household when he is away, for all her people are clothed by her”. Difference: the subject shifts from the weather to the husband's prolonged absence — a different Vorlage/exegesis.</p>"
+    },
+    {
+      "c": 3,
+      "v": 3,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “bind them about your neck, write them on the tablet of your heart” (כָּתְבֵם עַל־לוּחַ לִבֶּךָ). <b>LXX</b>: “Ἐλεημοσύναι καὶ πίστεις μὴ ἐκλιπέτωσάν σε, ἄφαψαι δὲ αὐτὰς ἐπὶ σῷ τραχήλῳ, καὶ εὑρήσεις χάριν” — “let mercy and faithfulness not forsake you; attach them to your neck, and you will find favor”. Difference: the Greek omits the second command, “write them on the tablet of your heart” — a substantive omission.</p>"
+    },
+    {
+      "c": 16,
+      "v": 17,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “the highway of the upright is to turn from evil; he who guards his way guards his soul”. <b>LXX</b>: adds “ὁ δεχόμενος παιδείαν ἐν ἀγαθοῖς ἔσται, ὁ δὲ φυλάσσων ἐλέγχους σοφισθήσεται” (“he who accepts discipline shall be in good things; he who heeds reproof shall be made wise”) and “ἀγαπῶν δὲ ζωὴν αὐτοῦ φείσεται στόματος αὐτοῦ” (“loving his life he will spare his mouth”). Difference: the Greek appends two extra sentences on discipline and guarding one's life through one's lips.</p>"
+    },
+    {
+      "c": 5,
+      "v": 16,
+      "id": "D1",
+      "note": "<p><b>MT</b>: “let your springs be dispersed abroad (יָפֻצוּ), streams of water in the squares”. <b>LXX</b>: “Μὴ ὑπερεκχείσθω σοι τὰ ὕδατα ἐκ τῆς σῆς πηγῆς, εἰς δὲ σὰς πλατείας διαπορευέσθω τὰ σὰ ὕδατα” — “let not your waters overflow from your own spring; but let your waters pass through your own squares”. Difference: the Greek turns the picture into a prohibition against spilling beyond one's own spring — the opposite construal of the Hebrew's abundance image.</p>"
+    },
+    {
+      "c": 10,
+      "v": 10,
+      "id": "D1",
+      "note": "<p><b>MT</b>: second colon — “and the fool of lips comes to grief” (וֶאֱוִיל שְׂפָתַיִם יִלָּבֵט). <b>LXX</b>: “ὁ δὲ ἐλέγχων μετὰ παρρησίας εἰρηνοποιεῖ” — “but he who rebukes openly makes peace”. Difference: the Greek replaces the fool's undoing with the bold rebuker who makes peace — a different second saying.</p>"
+    }
+  ]
+}

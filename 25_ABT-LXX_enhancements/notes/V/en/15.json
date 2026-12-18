@@ -1,0 +1,35 @@
+{
+ "book": 15,
+ "notes": [
+  {
+   "c": 2,
+   "v": 63,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “ἕως ἀναστῇ ἱερεὺς τοῖς φωτίζουσιν καὶ τοῖς τελείοις” (<i>until a priest should arise [for] the illuminators and the perfect</i>), a near-literal rendering of the MT pair at Ezra 2:63: עַ֛ד עֲמֹ֥ד כֹּהֵ֖ן לְאוּרִ֥ים וּלְתֻמִּֽים (<i>until a priest should stand for Urim and Thummim</i>) — the oracle stones are rendered by their conventional meaning “lights” (φωτίζουσιν) and “perfections” (τελείοις).</p><p><b>The parallel Greek text differs:</b> the second Greek version of these same events, 1 Esdras (the Old Greek transmitted separately under Hanhart's siglum 1 Esd), reads at 1 Esd 5:40 // Ezra 2:63 “until a high priest should arise wearing Explanation and Truth” (NETS). NETS prints this as the Greek ἕως ἀναστῇ ἀρχιερεὺς ἐνδεδυμένος τὴν δήλωσιν καὶ τὴν ἀλήθειαν, and the 1 Esdras introduction singles this phrase out: it is the one wording “dependent upon existing tradition,” in line with the Septuagint renderings at Exod 28.30, Lev 8.8 and Deut 33.8. Note also that 1 Esd 5:40 names Neemias (Nehemiah) together with Hattharias as the ones making this ruling (“and Neemias and Hattharias told them…”), where the MT names only Ezra's decree — the NETS 1 Esdras introduction calls 5.40 a Neemias mention “being an addition compared to the Hebrew.”</p><p><b>Significance:</b> the two Greek textual traditions behind Ezra 2:63 diverge both in the rendering of the Urim-and-Thummim clause (literal “lights and perfections” in 2 Esdras vs the interpretive “wearing Explanation and Truth” in 1 Esdras) and in the presence of Nehemiah's name, so the user should know Marvel's text here is that of 2 Esdras, the shorter and more literal tradition.</p>"
+  },
+  {
+   "c": 5,
+   "v": 14,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> the temple vessels “ἐξήνεγκεν αὐτὰ Κῦρος ὁ βασιλεὺς ἀπὸ ναοῦ τοῦ βασιλέως καὶ ἔδωκεν τῷ Σασαβασαρ τῷ θησαυροφύλακι τῷ ἐπὶ τοῦ θησαυροῦ” (<i>Cyrus the king brought them out from the temple of the king and gave [them] to Sheshbazzar the treasurer in charge of the treasury</i>), which, like the MT (לְשֵׁשְׁבַּצַּ֣ר שְׁמֵ֔הּ דִּ֥י פֶחָ֖ה שָׂמֵֽהּ), names Sheshbazzar alone — MT’s “governor” is a title the Greek replaces with “treasurer.”</p><p><b>The 1 Esdras variant:</b> at the same scene (1 Esd 6.18 // Ezra 5.14) the parallel Greek version hands the vessels to two men — NETS renders: “these Cyrus the king took out again from the shrine in Babylon, and they were given to Zorobabel and Sanabassaros the governor.” The NETS 1 Esdras introduction expressly lists this as one of the places where “Zorobabel… [is] appearing where he does not in the MT version (6.17 // Ezra 5.14…).”</p><p><b>Significance:</b> the 1 Esdras tradition inserts Zerubbabel beside Sheshbazzar/Sanabassaros at the handing-over of the temple vessels, an expansion of the person-list not supported by the MT or by 2 Esdras; Marvel's text follows 2 Esdras here.</p>"
+  },
+  {
+   "c": 6,
+   "v": 7,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> Darius' order, “ἄφετε τὸ ἔργον οἴκου τοῦ Θεοῦ· οἱ, ἀφηγούμενοι τῶν Ιουδαίων καὶ οἱ πρεσβύτεροι τῶν Ιουδαίων οἶκον τοῦ Θεοῦ ἐκεῖνονοἰκοδομείτωσαν ἐπὶ τοῦ τόπου αὐτοῦ” (<i>leave the work of the house of God; the leaders of the Judeans and the elders of the Judeans shall build the house of God on that place</i>) — the men addressed are anonymous, as in the MT (the “governor of the Jews and the elders of the Jews”).</p><p><b>The 1 Esdras variant:</b> at the parallel decree (1 Esd 6.26b // Ezra 6.7) the Greek tradition names the builder: NETS renders “to take care to keep away from the place and to permit Zorobabel the servant of the Lord and governor of Judea and the elders of the Judeans to build that house of the Lord at the site.” The NETS introduction classifies this as another point where Zorobabel is “appearing where he does not in the MT version (…6.26b // Ezra 6.7…).”</p><p><b>Significance:</b> the insertion of “Zorobabel the servant of the Lord and governor of Judea” into the royal rescript shifts credit for the temple-building command from an office-holder to the personal Davidic-era leader; Marvel's text (2 Esdras) keeps the unnamed “leaders of the Judeans” of the MT.</p>"
+  },
+  {
+   "c": 6,
+   "v": 9,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> the provision order ends “ἔστω διδόμενον αὐτοῖς ἡμέραν ἐν ἡμέρᾳ ὃ ἐὰν αἰτήσωσιν” (<i>let it be given to them day by day, whatever they ask for</i>) — the beneficiaries are the anonymous “them,” as in the MT Aramaic (לְהֹ֛ם, <i>to them… day by day</i>).</p><p><b>The 1 Esdras variant:</b> in the parallel rescript (1 Esd 6.28b // Ezra 6.9a) the grain-and-money supply is again addressed by name: NETS renders “that from the tribute of Coele-Syria and Phoenicia a portion be scrupulously given to these people, to Zorobabel the governor, for sacrifices to the Lord.” The NETS 1 Esdras introduction lists this as the third of the three Zorobabel insertions: “appearing where he does not in the MT version (…6.28b // Ezra 6.9a).”</p><p><b>Significance:</b> 1 Esdras grounds the daily supply of sacrificial material in Zerubbabel's governorship a second time (compare the note at Ezra 6:7); Marvel's text follows 2 Esdras and the MT in leaving the recipients unnamed, so readers comparing the parallel Greek version should expect the name where the MT has only “to them.”</p>"
+  },
+  {
+   "c": 7,
+   "v": 12,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> the letter opening runs “Αρθασασθα βασιλεὺς βασιλέων, Εσδρα γραμματεῖ νόμου τοῦ Θεοῦ τοῦ οὐρανοῦ. Τετέλεσται ὁ λόγος καὶ ἡ ἀπόκρισις” (<i>Artaxerxes king of kings, to Ezra scribe of the Law of the God of heaven. The word and the settlement are complete</i>). Two features are peculiar to the 2 Esdras tradition: the ecclesiastical title of the addressee has lost the priesthood (MT: לְעֶזְרָ֣א כָ֠הֲנָא סָפַ֨ר…, <i>to Ezra the priest, the scribe of the Law of the God of heaven</i>), and MT's closing Aramaic word גְּמִ֖יר (<i>perfect</i>) has become the abrupt formula “Τετέλεσται ὁ λόγος καὶ ἡ ἀπόκρισις.”</p><p><b>The parallel Greek verse differs:</b> at the same point in the decree (1 Esd 8.9 // Ezra 7.12) 1 Esdras reads, in NETS's rendering, “King Artaxerxes to Esdras the priest and reader of the law of the Lord, greetings” — it keeps a priestly title for Ezra (“the priest and reader”) and supplies the ordinary epistolary salutation (χαίρειν) that 2 Esdras lacks, replacing the Tetelestai-style formula with standard Greek letter-convention.</p><p><b>Significance:</b> the two Greek traditions of the Artaxerxes letter open differently line by line: 2 Esdras demotes Ezra to “scribe” alone and closes the address with an otherwise unattested formula, while 1 Esdras preserves “priest” and the normal greeting; Marvel's text follows 2 Esdras, so Ezra's addressee-title in the letter is weaker here than in the MT or in the parallel Greek version.</p>"
+  }
+ ]
+}

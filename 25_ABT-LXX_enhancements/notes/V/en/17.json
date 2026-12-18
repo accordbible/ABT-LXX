@@ -1,0 +1,59 @@
+{
+ "book": 17,
+ "notes": [
+  {
+   "c": 1,
+   "v": 8,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has (Old Greek):</b> “Ὁ δὲ πότος οὗτος οὐ κατὰ προκείμενον νόμον, ἐγένετο· οὕτως δὲ ἠθέλησεν ὁ βασιλεὺς, καὶ ἐπέταξεν τοῖς οἰκονόμοις ποιῆσαι τὸ θέλημα αὐτοῦ καὶ τῶν ἀνθρώπων” — <i>this drinking was NOT according to the established law; the king so wanted it, and he ordered his stewards to do his will and the will of his men</i>.</p><p><b>The Alpha-Text variant:</b> the second Greek version (the Alpha Text, AT, transmitted in manuscripts 19, 93, 108, 319 and mixed 392; printed in parallel in NETS) reads the opposite: “Now this wine party was according to law, for so the [king] had ordered that the will of the men be done.” The MT stands between them: וְהַשְּׁתִיָּ֥ה כַדָּ֖ת אֵ֣ין אֹנֵ֑ס (<i>the drinking was according to law, [with] no compulsion</i>) — the banqueting law prescribed that no one be forced to drink.</p><p><b>Significance:</b> this is one of the clearest points where the AT corrects toward the Hebrew law-phrase כַדָּת that the Old Greek negates (οὐ κατὰ προκείμενον νόμον); the free OG reading, as Rahlfs prints it, turns Vashti's royal drinking feast into an exception to the Persian rules, which is exactly the state of affairs the AT undoes.</p>"
+  },
+  {
+   "c": 2,
+   "v": 12,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “ὅταν ἀναπληρώσῃ μῆνας δέκα· δύο οὕτως γὰρ ἀναπληροῦνται αἱ ἡμέραι τῆς θεραπείας, μῆνας, ἓξ ἀλειφόμεναι ἐν σμυρνίνῳ ἐλαίῳ, καὶ μῆνας ἓξ ἐν τοῖς ἀρώμασιν καὶ ἐν τοῖς σμήγμασιν τῶν γυναικῶν” — after completing <b>ten months</b>, although the verse itself then itemizes six months of myrrh-oil plus six months of perfumes (<i>i.e.</i> twelve).</p><p><b>The variants:</b> Hanhart's critical text of the Old Greek restores twelve months (NETS renders “when she had completed twelve months” even for the OG column); the Alpha Text likewise reads “when she had completed twelve months, for the days of treatment were like this: six months being rubbed with oil of myrrh and six months with perfumes” (NETS AT); and the MT has שְׁנֵ֣ים עָשָׂ֣ר חֹ֔דֶשׁ (<i>twelve months</i>).</p><p><b>Significance:</b> Marvel's text follows Rahlfs in printing μῆνας δέκα (“ten months”), a reading with no support in the AT, in the MT, or in the itemized six-plus-six schedule inside the very verse, and no support in Hanhart's edition either — a striking internal inconsistency in the base text of Marvel book 17.</p>"
+  },
+  {
+   "c": 2,
+   "v": 21,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Καὶ ἐλυπήθησαν οἱ δύο εὐνοῦχοι τοῦ βασιλέως οἱ ἀρχισωματοφύλακες ὅτι προήχθη Μαρδοχαῖος, καὶ ἐζήτουν ἀποκτεῖναι Ἀρταξέρξην τὸν βασιλέα” — the two eunuchs conspire to kill the king, but the Old Greek leaves them <b>unnamed here</b>; their names appear only at the close of Addition A (Marvel 17:1:1): “μετὰ Γαβαθα καὶ Θαρρα τῶν δύο εὐνούχων τοῦ βασιλέως” (<i>Gabatha and Tharra</i>).</p><p><b>The variants:</b> the MT names both plotters at Esther 2:21 itself: קָצַף֩ בִּגְתָ֨ן וָתֶ֜רֶשׁ שְׁנֵֽי־סָרִיסֵ֤י הַמֶּ֨לֶךְ֙ (<i>Bigthan and Teresh, two of the king's eunuchs</i>). The Alpha Text handles the story differently again: in its Addition A the two eunuchs are called “Astaos and Thedeutes” (NETS AT), while its 2:21 likewise passes over the names (NETS AT: “the two eunuchs … and hanged them”). N. Hacham (VT 62, 2012) analyzes the OG as a deliberate transposition: the original named conspiracy at 2:21 was transferred to Addition A under the new names Γαβαθα καὶ Θαρρα, and the names were then deleted at 2:21 (and at 6:1-4) so that the book no longer contains a second plot by the same two men.</p><p><b>Significance:</b> the distribution of the eunuchs' names across the verses is a textual-critical property of the Greek tradition, not a mere stylistic choice: MT keeps Bigthan and Teresh at 2:21, the OG (Rahlfs) removes them there and relocates them to Addition A as Gabatha and Tharra, and the AT reworks Addition A with yet another pair of names. Users comparing Marvel 17:1:1 and 17:2:21 should therefore not expect the same two names at both places, as the MT has them.</p>"
+  },
+  {
+   "c": 3,
+   "v": 7,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “ἔβαλεν κλήρους ἡμέραν ἐξ ἡμέρας καὶ μῆνα ἐκ μηνὸς ὥστε ἀπολέσαι ἐν μιᾷ ἡμέρᾳ τὸ γένος Μαρδοχαίου, καὶ ἔπεσεν ὁ κλῆρος εἰς τὴν τεσσαρεσκαιδεκάτην τοῦ μηνός ὅς ἐστιν Αδαρ” — <i>the lot fell on the fourteenth day of the month, which is Adar</i> (NETS OG: “The lot fell on the fourteenth of the month that is Adar”).</p><p><b>The variants:</b> the MT names only the month, not the day: הִפִּ֣יל פּוּר֩ ה֨וּא הַגֹּורָ֜ל לִפְנֵ֣י הָמָ֗ן מִיֹּ֧ום לְיֹ֛ום וּמֵחֹ֛דֶשׁ לְחֹ֥דֶשׁ שְׁנֵים־עָשָׂ֖ר הוּא־חֹ֥דֶשׁ אֲדָֽ — the execution day is revealed only later as the <i>thirteenth</i> (Esth 9:1). The Alpha Text is closer to that outcome: NETS renders AT 3:7 “cast lots for the thirteenth day of the month of Adar.”</p><p><b>Significance:</b> the Old Greek's explicit “fourteenth” contradicts the narrative itself (the massacre and the first day of the festival in Rahlfs 17:9:1ff. is the thirteenth), while the AT restores the thirteenth; Marvel readers will notice the lot in this verse then never lands on the day the story actually uses, which is a known feature of the OG text, not an error introduced later.</p>"
+  },
+  {
+   "c": 4,
+   "v": 17,
+   "id": "V1",
+   "note": "<p><b>The readings Rahlfs has</b> (in Mordecai's and Esther's prayers, contained together in Marvel 17:4:17): Mordecai refuses obeisance “τὸν ὑπερήφανον Αμαν” (<i>this HAUGHTY Haman</i>); Esther declares “ἐγὼ ἤκουον ἐκ γενετῆς μου ἐν φυλῇ πατριᾶς μου” (<i>I heard FROM MY BIRTH in the tribe of my family</i>); and she confesses “ἀνθ᾿ ὧν ἐδοξάσαμεν τοὺς θεοὺς αὐτῶν” (<i>BECAUSE we gave glory to their gods</i>).</p><p><b>The Alpha-Text variants:</b> in the same prayer the AT reads differently at each point: (1) Mordecai did not bow to “this <b>uncircumcised</b> Haman” (NETS AT; the OG's ὑπερήφανος appears in the OG column); (2) Esther's knowledge of her heritage comes “<b>from the book of my heritage</b>” (NETS AT) instead of “from my birth in the tribe of my family”; (3) the confession is made conditional — “you delivered us into the hand of our enemies <b>if we honored their gods</b>” (NETS AT; compare its footnote “possibly covenanted with their idols”) — where the OG makes the idolatry the settled cause of exile.</p><p><b>Significance:</b> the AT revision of the prayers is theologically pointed: it sharpens the ritual barrier (“uncircumcised”), grounds Esther's faith in a written heritage (“the book of my heritage”), and softens the confession by turning blame into a possibility (“if we honored…”). Users consulting Marvel's prayers are reading the Old Greek of Rahlfs rather than the Alpha-Text recension printed in NETS.</p>"
+  },
+  {
+   "c": 5,
+   "v": 4,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “ἡμέρα μου ἐπίσημος σήμερόν ἐστιν· εἰ οὖνδοκεῖ τῷ βασιλεῖ, ἐλθάτω καὶ αὐτὸς καὶ Αμαν εἰς τὴν δοχήν ἣν ποιήσω σήμερον” — the feast is <i>today</i> (σήμερον twice), as in the MT: יָבֹ֨וא הַמֶּ֤לֶךְ וְהָמָן֙ הַיֹּ֔ום אֶל־הַמִּשְׁתֶּ֖ה (<i>let the king and Haman come TODAY to the banquet</i>).</p><p><b>The Alpha-Text variant:</b> Esther invites the king to “the dinner that I will prepare <b>tomorrow</b>” (NETS AT 5:4) — the AT postpones the first banquet by one day, and its following verses likewise run “let the king and Haman come again tomorrow to the dinner that I will prepare for them” (NETS AT).</p><p><b>Significance:</b> the day-word of the two banquets differs between recensions: OG (with the MT) makes both banquets consecutive same-day parties, while the AT spreads them over two days. Marvel follows the OG's “today,” so the verse-internal chronology of the AT's second banquet day is invisible in Marvel's text.</p>"
+  },
+  {
+   "c": 7,
+   "v": 9,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Εἶπεν δὲ Βουγαθαν εἷς τῶν εὐνούχων πρὸς τὸν βασιλέα” — the courtier who exposes Haman's fifty-cubit pole is called <b>Βουγαθαν</b> (Bougathan), while the MT names him חַ֠רְבֹונָה אֶחָ֨ד מִן־הַסָּרִיסִ֜ים (<i>Harbownah, one of the eunuchs</i>).</p><p><b>The variants:</b> the Alpha Text replaces him entirely: “Then Agathas, one of his [<i>the king's</i>] servants, said, ‘Look! A pole is in his courtyard…’” (NETS AT 7:9). The name-form cluster belongs to the OG's wider reworking of Haman's identity: at Marvel 17:1:1 the OG calls Haman “Αμαν Αμαδαθου Βουγαῖος” (<i>Haman son of Amadathus the Bugaean</i>), where the MT reads אֲגָגִי (<i>the Agagite</i>) and the AT recasts him as “Haman son of Hamadathos, a <b>Macedonian</b>” (NETS AT Addition A). Bougathan (7:9) and Βουγαῖος (1:1) share the same βουγ- stem that the OG uses in place of the MT's אגג- (Agag).</p><p><b>Significance:</b> Marvel's verse preserves an OG figure unknown to the MT (Harbonah) and to the AT (Agathas); and through the epithet tradition, the OG's “Bugaean” quietly replaces the ethnic label the Hebrew story depends on (Agagite — the Amalekite king whom Saul failed to exterminate), which the AT makes even more drastic with “Macedonian.”</p>"
+  },
+  {
+   "c": 9,
+   "v": 16,
+   "id": "V1",
+   "note": "<p>The D-note at this verse records the base-text contrast: Rahlfs' OG reads “ἀπώλεσαν γὰρ αὐτῶν μυρίους πεντακισχιλίους” (<i>they destroyed fifteen thousand</i>) against the MT's חֲמִשָּׁ֥ה וְשִׁבְעִ֖ים אָ֑לֶף (<i>seventy-five thousand</i>). The <b>variant witnesses</b> show that a third number circulated:</p><p><b>The Alpha-Text variant:</b> the AT gives the total of the provincials' slaughter as “seventy thousand one hundred men” (NETS AT 9:16) — 70,100 against the OG's 15,000 and the MT's 75,000, i.e. it agrees with the MT in scale but not in exact figure.</p><p><b>Josephus:</b> in his retelling (Antiquities of the Jews 11.291) Josephus gives the MT's seventy-five thousand, so the high figure had ancient non-Hebrew attestation long before the modern comparison of recensions.</p><p><b>Significance:</b> three totals — 15,000 (OG/Rahlfs), 70,100 (AT), and 75,000 (MT, shared by Josephus) — are each anchored to a definable witness, so this verse is one of the textbook cases of numerical variation between recensions rather than a simple scribal slip.</p>"
+  },
+  {
+   "c": 9,
+   "v": 26,
+   "id": "V1",
+   "note": "<p><b>The reading Rahlfs has:</b> “Διὰ τοῦτο ἐπεκλήθησαν αἱ ἡμέραι αὗται Φρουραι διὰ τοὺς κλήρους, ὅτι τῇ διαλέκτῳ αὐτῶν καλοῦνται Φρουραι” — the festival days are called <b>Φρουραι</b>, with the translator's odd aside “because in their language they are called Φρουραι.”</p><p><b>The variants:</b> the MT names the festival from the Hebrew word for lot: עַל־כֵּ֡ן קָֽרְאוּ֩ לַיָּמִ֨ים הָאֵ֤לֶּה פוּרִים֙ עַל־שֵׁ֣ם הַפּ֔וּר (<i>Purim, from the word Pur</i>). The Alpha Text preserves a form clearly derived from that Hebrew word: NETS renders AT 9:26(49) “Because of this these days are called <b>Phouraia</b>, because of the lots that fell on these days.”</p><p><b>Significance:</b> Φρουραι is otherwise a common Greek noun for watch-posts/fortifications, so the OG's festival-name looks like a foreign word the translator reshaped (or reinterpreted) into an ordinary Greek term, forcing his explanatory parenthesis; the AT's Φουραια stays close to Hebrew פּוּר (“lot”). Marvel inherits the OG's Φρουραι, so the derivation from Purim/פּוּר must be reconstructed from the parallel witnesses.</p>"
+  }
+ ]
+}

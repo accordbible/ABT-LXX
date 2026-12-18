@@ -1,0 +1,47 @@
+{
+ "book": 22,
+ "notes": [
+  {
+   "c": 4,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: “your eyes are doves <b>from behind your veil</b> (מבעד לצמתך).” LXX: “your eyes doves <i>apart from your silence</i>” (ἐκτὸς τῆς σιωπήσεώς σου). The Greek renders the obscure צמת as “silence” rather than as the bride’s veil, so the Greek image lacks the bridal hair-veil detail of the Hebrew.</p>"
+  },
+  {
+   "c": 4,
+   "v": 1,
+   "id": "D2",
+   "note": "<p>MT: “your hair is like a flock of goats that <b>stream down</b>” (שגלשו) from Mount Gilead. LXX: “like goat flocks <b>which were uncovered</b> (ἀπεκαλύφθησαν) from Gilead.” The Greek verb speaks of hair being laid bare and revealed, while the Hebrew pictures it flowing down the mountain — a different picture for a difficult Hebrew verb.</p>"
+  },
+  {
+   "c": 4,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: “Look from the top of <b>Amana</b> (מראש אמנה), from the top of Senir and Hermon.” LXX: “come and pass through <i>from the beginning of faith</i> (ἀπὸ ἀρχῆς πίστεως), from the head of Senir and Hermon.” The Greek reads אמנה no longer as the mountain but as “faith,” giving a spiritual rather than geographic sense; a second “top” is also dropped.</p>"
+  },
+  {
+   "c": 5,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “they struck me, they wounded me; they took away my <b>mantle</b> (רדיד) from me.” LXX: “…they took away <b>my reaping hook</b> (τὸ θέριστρόν μου) from me.” The garment stripped from the bride in the Hebrew becomes in the Greek a farmer’s sickle — a different object, whether through a different Vorlage or a different parsing of the noun.</p>"
+  },
+  {
+   "c": 6,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT has only: “your cheeks are like a slice of pomegranate <b>behind your veil.</b>” LXX: “your lips like a scarlet cord, and your speech lovely; like a pomegranate slice your mouth apart from your silence.” The scarlet-lips couplet repeats verbatim LXX 4:3 and has no counterpart anywhere in MT ch. 6 — an insertion, probably a duplication from 4:3.</p>"
+  },
+  {
+   "c": 6,
+   "v": 12,
+   "id": "D1",
+   "note": "<p>MT: “I did not know that my soul set me among the chariots of <b>my people, (their) noble ones</b> (עמי נדיב).” LXX: “my soul did not know; it set me <b>the chariot of Aminadab</b> (ἅρματα Αμιναδαβ).” The Greek reads עמי נדיב as the proper name Aminadab, so the verse refers to a named individual instead of the soul riding amid her people’s nobility — a well-known divergence.</p>"
+  },
+  {
+   "c": 7,
+   "v": 10,
+   "id": "D1",
+   "note": "<p>MT: “your palate like the best wine, which goes down smoothly for my beloved, <b>gliding over the lips of sleepers</b> (דובב שפתי ישנים).” LXX: “…goes for my beloved in uprightness, making its way to <b>my lips and my teeth</b> (χειλεσίν μου καὶ ὀδοῦσιν).” The Greek changes where the wine spends itself: not over the lips of sleepers but into the speaker’s own mouth, and “sleepers” disappears.</p>"
+  }
+ ]
+}

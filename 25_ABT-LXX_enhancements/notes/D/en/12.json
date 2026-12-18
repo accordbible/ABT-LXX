@@ -1,0 +1,53 @@
+{
+ "book": 12,
+ "notes": [
+  {
+   "c": 1,
+   "v": 16,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Elijah's oracle to the messengers: “Is it because there is <b>no God in Israel to inquire of his word</b> (הַמִּבְלִי אֵין אֱלֹהִים בְּיִשְׂרָאֵל לִדְרֹשׁ בִּדְבָרֹו), that you go to inquire of <b>Baal-zebub</b>, the god of Ekron?” <b>LXX</b>: “τί ὅτι ἀπέστειλας ἀγγέλους ζητῆσαι <b>ἐν τῇ Βααλ μυῖαν θεὸν Ακκαρων</b>” — “…to inquire <i>in Baal — as it were a fly, the god of Ekron</i>,” and the rebuke “as though there were no God in Israel” is <i>omitted</i>. The deity-name is handled oddly in the Greek and the rhetorical clause of the Hebrew is gone — both visible divergences from the Hebrew rebuke.</p>"
+  },
+  {
+   "c": 10,
+   "v": 21,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Jehu's proclamation goes out and “<b>all the worshipers of Baal</b> came; there was not left one man who did not come; and they entered the house of Baal, and the house of Baal was full from one end to the other.” <b>LXX</b>: enumerates three classes, twice: “πάντες οἱ δοῦλοι τοῦ Βααλ καὶ πάντες οἱ ἱερεῖς αὐτοῦ <b>καὶ πάντες οἱ προφῆται αὐτοῦ</b>· μηδεὶς ἀπολειπέσθω” — “all the servants of Baal, all his priests <b>and all his prophets</b>: let no one stay behind,” and again “οὐ κατελείφθη ἀνήρ ὃς οὐ παρεγένετο.” <i>The prophets of Baal are an explicit class in the Greek</i>, widening the assembly Jehu gathers for the massacre beyond what the Hebrew verse names.</p>"
+  },
+  {
+   "c": 17,
+   "v": 15,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “they <b>rejected his statutes and his covenant which he made with their fathers</b>, and his testimonies which he testified against them, and went after vanity …” <b>LXX</b>: “καὶ τὰ μαρτύρια αὐτοῦ ὅσα διεμαρτύρατο αὐτοῖς <b>οὐκ ἐφύλαξαν</b>, καὶ ἐπορεύθησαν ὀπίσω τῶν ματαίων καὶ ἐματαιώθησαν …” — “his testimonies by which he testified against them they did not keep, and they went after vanity and became vain …” The covenant made with the fathers is missing from the Greek catalogue of what Israel forsook.</p>"
+  },
+  {
+   "c": 17,
+   "v": 34,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “To this day they do according to the former practices: <b>they do NOT fear the LORD</b>, nor do they act according to their statutes …” <b>LXX</b>: “ἕως τῆς ἡμέρας ταύτης αὐτοὶ ἐποίουν κατὰ τὸ κρίμα αὐτῶν· <b>αὐτοὶ φοβοῦνται</b> καὶ <b>αὐτοὶ ποιοῦσιν</b> κατὰ τὰ δικαιώματα αὐτῶν καὶ κατὰ τὴν κρίσιν αὐτῶν καὶ κατὰ τὸν νόμον καὶ κατὰ τὴν ἐντολήν …” — “<i>they fear and they do</i> according to their judgments, law and commandment which the LORD commanded the sons of Jacob.” The negative is gone in the Greek: the sentence that judges the settlers' half-hearted religion in the Hebrew is read affirmatively — either a different Vorlage or a lost negation, but the sense runs opposite to the Hebrew.</p>"
+  },
+  {
+   "c": 19,
+   "v": 24,
+   "id": "D1",
+   "note": "<p><i>MT</i>, in Sennacherib's boast: “I dried up <b>all the rivers of Maṣṣōr</b> (יְאֹרֵי מָצֹור — Egypt and the Nile) with the sole of my foot.” <b>LXX</b>: “ἐξηρήμωσα τῷ ἴχνει τοῦ ποδός μου πάντας ποταμοὺς <b>περιοχῆς</b>” — “all the rivers of <i>the encircled (country)</i>.” The rivers he claims to dry up are not Egypt's Nile-arms but those of an enclosed region — a different reading of the Hebrew word מָצוֹר.</p>"
+  },
+  {
+   "c": 21,
+   "v": 6,
+   "id": "D1",
+   "note": "<p><i>MT</i>: Manasseh also “<b>passed his son</b> (אֶת־בְּנֹו, singular) through fire, practiced augury and soothsaying, and dealt with mediums and wizards.” <b>LXX</b>: “καὶ <b>διῆγεν τοὺς υἱοὺς αὐτοῦ</b> ἐν πυρὶ” — <i>he led his sons (plural) through fire</i>. The child-sacrifice is attributed to more children of Manasseh than the Hebrew mentions, and the divination is rendered by the Greek pair “ἐκληδονίζετο καὶ οἰωνίζετο” — a differently shaped Vorlage of the cult-practice list.</p>"
+  },
+  {
+   "c": 25,
+   "v": 27,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “in the <b>twelfth month, on the twenty-seventh day</b> of the month (בִּשְׁנֵים עָשָׂר חֹדֶשׁ בְּעֶשְׂרִים וְשִׁבְעָה לַחֹדֶשׁ) Evil-Merodach lifted up the head of Jehoiachin king of Judah out of prison.” <b>LXX</b>: “ἐν τῷ τριακοστῷ καὶ ἑβδόμῳ ἔτει τῆς ἀποικεσίας <b>τοῦ Ιωακιμ</b> … ἐν τῷ δωδεκάτῳ μηνὶ <b>ἑβδόμῃ καὶ εἰκάδι τοῦ μηνὸς</b>” — the Greek dates the release “on the <i>seventh and the twentieth(?)</i> of the month” — a double day-date that does not match the Hebrew's seven-and-twentieth — and names the exile that of “<i>Jehoiakim</i>” (Ιωακιμ) where the Hebrew reads <i>Jehoiakin</i> (יהויכין). The calendar and the name of the released king read differently in the two versions.</p>"
+  },
+  {
+   "c": 13,
+   "v": 21,
+   "id": "D1",
+   "note": "<p><i>MT</i>: “as they were burying a man, behold, they <b>saw the band</b> (הַגְּדוּד, a marauding troop) — and they threw the man into the grave of Elisha; and he went and touched the bones of Elisha, and he revived and stood on his feet.” <b>LXX</b>: “εἶδον <b>τὸν μονόζωνον</b>” — they saw <i>“the single-belted one.”</i> Already in 13:20 the Greek reads “μονόζωνοι <b>Μωαβ</b> ἦλθον ἐν τῇ γῇ” — <i>the raiders of Moab came into the land</i> — so the unnamed raiding party of the Hebrew is assigned an origin (Moab) in the Greek, and the grave-diggers see “him of the single belt” rather than sighting the troop — a different reading of the Hebrew crux גְּדוּד.</p>"
+  }
+ ]
+}

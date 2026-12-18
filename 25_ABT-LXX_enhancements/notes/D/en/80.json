@@ -1,0 +1,17 @@
+{
+ "book": 80,
+ "notes": [
+  {
+   "c": 1,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: none — Judith has no place in the Hebrew canon and no Hebrew Vorlage is attested; the book is known only in Greek (a longer and a shorter Greek form), and Jerome’s Latin was made from a “Chaldean” Aramaic version now lost. LXX main: “Ἔτους δωδεκάτου τῆς βασιλείας Ναβουχοδονοσορ ὃς ἐβασίλευσεν Ἀσσυρίων ἐν Νινευη τῇ πόλει τῇ μεγάλῃ ἐν ταῖς ἡμέραις Αρφαξαδ ὃς ἐβασίλευσεν Μήδων ἐν Ἐκβατάνοις”. The comparison with MT history is the story’s own famous puzzle: the opening fuses figures and places the MT keeps apart — Nebuchadnezzar, whom the MT sets over Babylon, here “ἐβασίλευσεν Ἀσσυρίων ἐν Νινευη” (“reigned over the Assyrians in Nineveh”), alongside the Medes at Ecbatana — so there is no MT verse to anchor against, and the book’s fictive-historical frame is itself the noteworthy difference between the Greek book and the Hebrew canon.</p>"
+  },
+  {
+   "c": 16,
+   "v": 1,
+   "id": "D2",
+   "note": "<p><i>MT</i>: none — Judith has no Hebrew Vorlage, so the D-work here is the verse's dialogue with the canon's victory songs. LXX main: <b>καὶ εἶπεν Ιουδιθ ἐξάρχετε τῷ θεῷ μου ἐν τυμπάνοις ᾄσατε τῷ κυρίῳ ἐν κυμβάλοις ἐναρμόσασθε αὐτῷ ψαλμὸν καὶ αἶνον ὑψοῦτε καὶ ἐπικαλεῖσθε τὸ ὄνομα αὐτοῦ.</b> (25 tokens, five imperatives in one sentence: ἐξάρχετε, ᾄσατε, ἐναρμόσασθε, ὑψοῦτε, ἐπικαλεῖσθε). The musical vocabulary is borrowed item by item from the canon's two great women-and-song scenes: Miriam takes the tambourine at the sea — <b>λαβοῦσα δὲ Μαριαμ ἡ προφῆτις ἡ ἀδελφὴ Ααρων τὸ τύμπανον ἐν τῇ χειρὶ, αὐτῆς,</b> (Exodus 15:20, this edition book 2; cross-book citation) — and Deborah sings with Barak after the battle: <b>καὶ ᾖσαν Δεββωρα καὶ Βαρακ υἱὸς Αβινεεμ,</b> (Judges 5:1, this edition book 7; cross-book citation). The Greek author thus clothes Judith in the liturgical garb of Israel's female victors — tambourine first, song second — and the hymn she opens here runs through 16:1–17, the longest sustained lyric in the book.</p><p>Why this Greek form: the imperative chain is Septuagint hymnody, the same rhythm as the Psalter's closing calls to praise (Psalms 148–150, prose), so the reader hears not a new song but the old style performed again; ἐξάρχετε (“lead the song”) is a leader's verb, marking Judith as the ἐξάρχουσα of her own triumph. Vorlage: none — there is no Hebrew text to compare, and the contrast is therefore a matter of reception inside the Greek corpus. Reception: Jerome preserved the hymn in the Vulgate, the Eastern and Western liturgical traditions made Judith's song a canticle, and the Roman rite reads it at the Easter Vigil; the Hebrew canon, lacking the book, never sang it. Modern analogy: like scoring an original film but quoting the franchise's theme music — one 25-token Greek sentence carrying five borrowed beats from texts with no MT row to match, so the contrast lives entirely inside the Greek corpus: one book narrating victory by re-performing older victory.</p>"
+  }
+ ]
+}

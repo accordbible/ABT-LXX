@@ -1,0 +1,47 @@
+{
+  "book": 14,
+  "notes": [
+    {
+      "c": 2,
+      "v": 9,
+      "id": "U1",
+      "note": "<p><b>σῖτον εἰς δόματα τοῖς παισίν σου κόρων εἴκοσι χιλιάδας</b> - Solomon's provisioning for Hiram's woodcutting crews: twenty thousand kors of wheat to the hewers, twenty thousand kors of barley, twenty thousand measures (μέτρων) of wine and twenty thousand of oil. A <i>kor</i> is ten ephahs of roughly 19-25 L each (other estimates near 360 L per kor), so the grain comes to something like 3,800-7,200 m³ in each class - a few hundred tonnes of wheat, a full year's ration for a workforce in the thousands. The liquid measures (μέτρα, the volume-family the Hebrew reads as baths and the LXX renders μετρητὰς at 4:5) would each be a cap of about 20-40 L, hence some 400-800 m³ of wine and of oil apiece. Jotham's later Ammonite tribute (27:5) uses the same unit: a hundred talents of silver <i>plus ten thousand kors</i> of grain a year.</p><p>Why the scale matters: the temple is built under a commodity contract - food delivered as wages by the year, wheat, barley, wine and oil in matched twenty-thousands. The workmen of Lebanon are paid a nation's harvest; the temple's construction cost is, on the page, an agricultural ledger.</p>"
+    },
+    {
+      "c": 3,
+      "v": 3,
+      "id": "U2",
+      "note": "<p><b>μῆκος πήχεων ἡ διαμέτρησις ἡ πρώτη πήχεων ἑξήκοντα καὶ εὖρος πήχεων εἴκοσι</b> - the temple's ground-plan laid out 'at the first measuring' (ἡ διαμέτρησις ἡ πρώτη): sixty cubits long, twenty wide, with the porch in front (3:4) twenty cubits broad and, if its ὕψος πήχεων ἑκατὸν εἴκοσι is height, a hundred and twenty cubits high. A <i>cubit</i> is about 44-52 cm, so the nave is roughly 26-31 m long and 8.8-10.4 m wide; the 120-cubit porch figure would be some 53-62 m, nearly three times the nave height of the parallel account (book 11, 6:2 gives twenty-five cubits) - startling and probably stylized; some readers take it as a height-tower, others as length along the facade.</p><p>Why the scale matters: every component carries a measure, and the 'first measuring' phrase itself preserves the memory that measuring standards differed by era - the same awareness as the differing cubit-counts between the parallel construction accounts. The verse is the text's own caution against converting too confidently; take all of it within the 44-52 cm cubit-band and keep the hedge.</p>"
+    },
+    {
+      "c": 3,
+      "v": 8,
+      "id": "U3",
+      "note": "<p><b>μῆκος αὐτοῦ ἐπὶ πρόσωπον πλάτους πήχεων εἴκοσι καὶ τὸ εὖρος πήχεων εἴκοσι</b> - the innermost shrine (the house of the holy of holies) is twenty cubits by twenty cubits - roughly 8.8-10.4 m square - and is overlaid with fine gold 'unto cherubim' to the tune of six hundred talents (τάλαντα ἑξακόσια). Six hundred <i>talents</i> at 25-40 kg is 15.6-24 tonnes of gold on a single room's walls - at ancient gold values a metal-fortune of hundreds of thousands of labour-years, hung where one man may enter once a year. Its golden nails (3:9) are individually fifty shekels of gold (πεντήκοντα σίκλοι χρυσίου), about half a kilo of gold per nail.</p><p>Why the scale matters: the geometry is small and the metal is enormous - the exact inverse of the tabernacle of book 2, where sizes were generous and weights counted in single talents. The verse quantifies the shift from tent to house: gilding measured in tonnes makes the point that the God who lived in a chest now has a bullion vault for a sanctuary.</p>"
+    },
+    {
+      "c": 4,
+      "v": 2,
+      "id": "U4",
+      "note": "<p><b>πήχεων δέκα τὴν διαμέτρησιν στρογγύλην κυκλόθεν καὶ πήχεων πέντε τὸ ὕψος καὶ τὸ κύκλωμα πήχεων τριάκοντα</b> - the molten sea: ten cubits across, five cubits high, thirty cubits round - about 4.4-5.2 m diameter and 2.2-2.6 m tall, a reservoir for the priests' washing. Note the arithmetic of its record: the thirty-cubit circumference against a ten-cubit diameter is the ancient round value of pi (three to one), and the stated capacity at 4:5 - holding three thousand measures (χωροῦσαν μετρητὰς τρισχιλίους, the Hebrew parallel reads two or three thousand baths) - would imply 60-120 m³ at a metretes of roughly 20-40 L, whereas a cylinder of these dimensions holds on the order of 33-55 m³. The numbers are stylized, not engineered.</p><p>Why the scale matters: even so, the volume is the point: thousands of litres of standing water for priest-cleansing, sized as a public bathing installation rather than a vessel. Beside it the ten smaller lavers of 4:6 wash the burnt offerings; the temple's water infrastructure, like the gold of 3:8, is quantified in units a reader can picture.</p>"
+    },
+    {
+      "c": 9,
+      "v": 13,
+      "id": "U5",
+      "note": "<p><b>ὁ σταθμὸς τοῦ χρυσίου τοῦ ἐνεχθέντος τῷ Σαλωμων ἐν ἐνιαυτῷ ἑνὶ ἑξακόσια ἑξήκοντα ἓξ τάλαντα χρυσίου</b> - the same standing annual figure as book 11, 10:14: six hundred sixty-six talents of gold weighed in per year. At 25-40 kg per <i>talent</i> that is roughly 17-27 tonnes of gold annually - at ancient valuations a flow of millions of drachmas a year, several hundred thousand labour-years of income, and the equivalent of several hundred of the crown-talents weighed at book 10, 12:30.</p><p>Why the scale matters: the chronicler repeats the number as the kingdom's fiscal baseline, with the yearly tribute of kings and satraps of Arabia on top (9:14). The later reader meets 666 as a symbolic figure; here it is simply bookkeeping - an annual gold intake weighed out (ὁ σταθμός), and immediately re-invested as shields and a throne (9:15-17).</p>"
+    },
+    {
+      "c": 9,
+      "v": 15,
+      "id": "U6",
+      "note": "<p><b>διακοσίους θυρεοὺς χρυσοῦς ἐλατούς ἑξακόσιοι χρυσοῖ καθαροὶ τῷ ἑνὶ θυρεῷ</b> - two hundred large shields of beaten gold (ἐλατούς, hammered out of solid plate, not leaf-gilded), six hundred gold-pieces (χρυσοῖ) to each; 9:16 adds three hundred bucklers at three hundred gold each. The Greek names no weight-unit here - the Hebrew parallel reads shekels - so this is gold 'by the piece'; if the pieces are shekel-weighted, the two lists hang some 210,000 gold units, on the order of 2.1-2.5 tonnes of gold, on palace guards' arms, after the three hundred golden spears of book 11, 10:16.</p><p>Why the scale matters: armament stored as bullion is wealth parked where enemies can see it - and the book itself records the withdrawal: Shishak (Σουσακιμ) takes the treasury and the gold shields (12:9-11), after which bronze copies are kept and fetched out only when the king goes to the house. The measure of the shields in gold becomes, at 12:9-10, the measure of the kingdom's exposure.</p>"
+    },
+    {
+      "c": 25,
+      "v": 6,
+      "id": "U7",
+      "note": "<p><b>ἑκατὸν χιλιάδας δυνατοὺς ἰσχύι ἑκατὸν ταλάντων ἀργυρίου</b> - Amaziah hires a hundred thousand Israelite warriors for a hundred talents of silver. A <i>talent</i> is roughly 25-40 kg, so the fee is about 2.6-4 tonnes of silver, six hundred thousand drachmas - which works out at roughly six drachmas a head, some six days of a labourer's wage per man: a muster-fee or bonus, not a campaign's full pay.</p><p>Why the scale matters: the transaction makes a northern army a purchasable service, and a prophet tells him not to take them (25:7-8); he discharges them, loses the fee ('what of the hundred talents I gave?', 25:9) and wins anyway - and the discharged troops, earning nothing, loot Judah on the way home (25:13). The wages of the hired force are, numerically, less than the damage they cause. No other verse in these books states a soldier's price so cleanly.</p>"
+    }
+  ]
+}

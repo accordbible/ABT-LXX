@@ -1,0 +1,131 @@
+{
+ "book": 30,
+ "notes": [
+  {
+   "c": 1,
+   "v": 3,
+   "id": "D1",
+   "note": "<p>MT: “because they have threshed Gilead with threshing-sledges of iron (בַּחֲרֻצֹות הַבַּרְזֶל)”. LXX: “ἔπριζον πρίοσιν σιδηροῖς τὰς ἐν γαστρὶ ἐχούσας τῶν ἐν Γαλααδ” — because they <b>sawed with iron saws the pregnant women</b> in Gilead. The Greek makes the iron tools saws and the victims the pregnant women of Gilead, where the MT threshes the land itself — a different Vorlage/reading of the crime.</p>"
+  },
+  {
+   "c": 1,
+   "v": 5,
+   "id": "D1",
+   "note": "<p>MT: “I will cut off the inhabitant from the valley of Aven and him who holds the sceptre from Beth-Eden; the people of Aram shall go into exile to Kir”. LXX: “…ἐξολεθρεύσω κατοικοῦντας ἐκ πεδίου Ων καὶ κατακόψω φυλὴν ἐξ ἀνδρῶν Χαρραν”. The Greek reads Beth-Eden (בֵּית עֶדֶן) as <b>Χαρρᾶν</b> (Haran), a different place entirely, and the Exile destination <b>Kir is absent</b> from the Greek sentence.</p>"
+  },
+  {
+   "c": 1,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: “because they carried into exile a whole captivity (גָּלוּת שְׁלֵמָה), to deliver them up to Edom”. LXX: “αἰχμαλωσίαν τοῦ Σαλωμων” — the captivity <b>of Solomon</b>. The Greek heard the adjective שְׁלֵמָה (“complete”) as the name Shlomoh, so the whole-population deportation becomes a captivity touching Solomon — a well-known Vorlage-level difference.</p>"
+  },
+  {
+   "c": 1,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “because they delivered up a whole captivity (גָּלֻת־שְׁלֵמָה) to Edom and did not remember the covenant of brothers (בְּרִית אַחִים)”. LXX: “συνέκλεισαν αἰχμαλωσίαν τοῦ Σαλωμων” — again <b>“the captivity of Solomon”</b> for גָּלֻת־שְׁלֵמָה, the same reading as in the Gaza oracle above; the “covenant of brothers” clause matches the Hebrew.</p>"
+  },
+  {
+   "c": 2,
+   "v": 13,
+   "id": "D1",
+   "note": "<p>MT: “Behold, I am pressed beneath you, as a cart presses that is full of sheaves (עָמִים)”. LXX: “ἐγὼ κυλίω ὑποκάτω ὑμῶν ὃν τρόπον κυλίεται ἡ ἅμαξα ἡ γέμουσα καλάμης” — I will roll you under, as a cart full of <b>straw</b> rolls. The frame is reversed: the Hebrew pictures God crushed beneath the heavy load; the Greek pictures God rolling his people down like the cart.</p>"
+  },
+  {
+   "c": 4,
+   "v": 2,
+   "id": "D1",
+   "note": "<p>MT: “The Lord GOD has sworn <b>by his holiness</b> (בְּקָדְשׁוֹ): days are coming… they shall take you away with <b>hooks</b> (בְּצִנֹּות)”. LXX: “ὀμνύει κύριος κατὰ τῶν ἁγίων αὐτοῦ” — the Lord swears <b>against his holy ones</b>, and they take you with <b>weapons</b> (ἐν ὅπλοις). Both the oath formula and the instruments of deportation differ from the Hebrew, reflecting different Vorlage readings.</p>"
+  },
+  {
+   "c": 4,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: “I gave you cleanness of teeth (נִקְיֹון שִׁנַּיִם) in all your cities and lack of bread” — the famine plague. LXX: “ἐγὼ δώσω ὑμῖν γομφιασμὸν ὀδόντων” — I give you <b>gnashing of teeth</b>. The Greek read נִקְיֹון as a term of grinding the teeth, so the sign of hunger in the Hebrew becomes the grinding of teeth in anguish — a well-known divergence.</p>"
+  },
+  {
+   "c": 4,
+   "v": 10,
+   "id": "D1",
+   "note": "<p>MT: “…I sent up the stench (בְּאֹשׁ) of your camp into your nostrils (בְּאַפְכֶם)”. LXX: “ἀνήγαγον ἐν πυρὶ τὰς παρεμβολὰς ὑμῶν ἐν τῇ ὀργῇ μου” — I brought up your encampments <b>in fire, in my wrath</b>. The Greek apparently read אֵשׁ (fire) for אֹשׁ (stench) and “my wrath” for “your nostrils” — Vorlage-level differences, though the pestilence, sword and horses clauses match.</p>"
+  },
+  {
+   "c": 4,
+   "v": 13,
+   "id": "D1",
+   "note": "<p>MT: “he who forms the mountains (יֹוצֵר הָרִים), creates the wind, and declares to man what is his thought (מַה־שֶּׂחֹו)”. LXX: “στερεῶν βροντὴν καὶ κτίζων πνεῦμα καὶ ἀπαγγέλλων εἰς ἀνθρώπους τὸν <b>χριστὸν αὐτοῦ</b>” — proclaiming to men <b>his Christ (Anointed)</b>. The Greek hears “thunder” where the Hebrew has “mountains”, and reads the obscure שֶׂחֹו so that the object of the announcement becomes God’s Anointed — a famous divergence in the doxology.</p>"
+  },
+  {
+   "c": 5,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: “Seek the LORD and live, lest he break out like fire in the house of Joseph and devour, and there be none to quench it for Bethel (לְבֵית־אֵל)”. LXX closes: “καὶ οὐκ ἔσται ὁ σβέσων τῷ οἴκῳ Ισραηλ” — none to quench it <b>for the house of Israel</b>. The Greek resolves לְבֵית־אֵל as “the house of God” and speaks of the people rather than the shrine-town Bethel.</p>"
+  },
+  {
+   "c": 5,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “those who turn justice (מִשְׁפָּט) to wormwood (לַעֲנָה) and cast righteousness down to the earth” — an indictment of corrupt judges. LXX: “κύριος ὁ ποιῶν εἰς ὕψος κρίμα καὶ δικαιοσύνην εἰς γῆν ἔθηκεν” — <b>the Lord who makes judgment rise on high and laid righteousness upon the earth</b>. The verse changes speaker and sense completely: the accusers and the “wormwood” are gone, replaced by a doxology about God’s own act.</p>"
+  },
+  {
+   "c": 5,
+   "v": 26,
+   "id": "D1",
+   "note": "<p>MT: “You carried Sakkut your king and Kaiwan your images, the star of your god, which you made for yourselves”. LXX: “τὴν σκηνὴν τοῦ Μολοχ καὶ τὸ ἄστρον τοῦ θεοῦ ὑμῶν Ραιφαν” — <b>the tent (σκηνὴ) of Moloch and the star of your god Raiphan</b>. The Greek heard סִכּוּת as a tent (sukkah) of Moloch and כִּיּוּן as Raiphan; this Greek wording (with the following verse’s Δαμασκῷ where the MT has “beyond Damascus”) is the text quoted in Acts 7:43.</p>"
+  },
+  {
+   "c": 6,
+   "v": 5,
+   "id": "D1",
+   "note": "<p>MT: “who strum on the harp (הַפֹּרְטִים עַל פִּי הַנָּבֶל), like David invent for themselves instruments of song (כְּדָוִיד חָשְׁבוּ לָהֶם כְּלֵי שִׁיר)”. LXX: “οἱ ἐπικροτοῦντες πρὸς τὴν φωνὴν τῶν ὀργάνων ὡς ἑστῶτα ἐλογίσαντο καὶ οὐχ ὡς φεύγοντα” — those clapping to the music counted it <b>lasting, not fleeting</b>. The comparison with David drops out and the clause becomes a different judgement about the music’s permanence.</p>"
+  },
+  {
+   "c": 6,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “they shall go into exile at the head of the exiles (בְּרֹאשׁ גֹּולִים), and the revelry of the sprawlers (מִרְזַח סְרוּחִים) shall pass away”. LXX: “αἰχμάλωτοι ἔσονται ἀπ᾿ ἀρχῆς δυναστῶν, καὶ ἐξαρθήσεται <b>χρεμετισμὸς ἵππων ἐξ Εφραιμ</b>” — and the <b>neighing of horses</b> shall be taken from Ephraim. Both phrases are read differently: the banquet-revelry of the loungers becomes the snorting of horses, and the exile procession is qualified differently.</p>"
+  },
+  {
+   "c": 6,
+   "v": 8,
+   "id": "D1",
+   "note": "<p>MT: “I abhor the pride (גְּאֹון) of Jacob and hate his palaces (וְאַרְמְנֹתָיו); I will deliver up the city with everything in it”. LXX: “βδελύσσομαι πᾶσαν τὴν ὕβριν Ιακωβ καὶ <b>τὰς χώρας αὐτοῦ</b> μεμίσηκα” — I hate his <b>lands/country estate</b>. The object of God’s hatred in the Greek is not the palace-fortresses (אַרְמְנֹות) but the countryside of Jacob (χώρας).</p>"
+  },
+  {
+   "c": 7,
+   "v": 3,
+   "id": "D1",
+   "note": "<p>MT: “The LORD relented (נִחַם) concerning this: ‘This shall not be,’ said the LORD”. LXX: “μετανόησον κύριε ἐπὶ τούτῳ, καὶ τοῦτο οὐκ ἔσται, λέγει κύριος” — a petition: <b>“Repent, Lord, concerning this, and this shall not be”</b>. The narrative statement that the Lord himself relented becomes Amos’s plea that the Lord relent, so the repenting subject changes.</p>"
+  },
+  {
+   "c": 7,
+   "v": 6,
+   "id": "D1",
+   "note": "<p>MT: “The LORD relented concerning this: ‘This also shall not be,’ said the Lord GOD”. LXX: “μετανόησον κύριε ἐπὶ τούτῳ, καὶ τοῦτο οὐ μὴ γένηται λέγει κύριος” — again Amos petitions: <b>“Repent, Lord… and this shall not come to be”</b>. As in the locust vision, the Hebrew narrative of the Lord relenting becomes a prayer in the Greek.</p>"
+  },
+  {
+   "c": 7,
+   "v": 9,
+   "id": "D1",
+   "note": "<p>MT: “The high places (בָּמֹות) of Isaac shall be desolate, and the sanctuaries (מִקְדְּשֵׁי) of Israel shall be laid waste”. LXX: “ἀφανισθήσονται <b>βωμοὶ τοῦ γέλωτος</b> καὶ αἱ <b>τελεταὶ τοῦ Ισραηλ</b> ἐξερημωθήσονται” — the <b>altars of Laughter (Isaac)</b> shall vanish and the <b>religious rites/festivals</b> of Israel be laid waste. Both nouns shift in the Greek: high places become altars, and sanctuaries become rites (τελεταὶ), changing what is being judged.</p>"
+  },
+  {
+   "c": 9,
+   "v": 1,
+   "id": "D1",
+   "note": "<p>MT: “I saw the Lord standing beside the altar: strike the capitals (הַכַּפְתֹּור), that the thresholds (הַסִּפִּים) shake”. LXX: “πάταξον ἐπὶ τὸ <b>ἱλαστήριον</b> καὶ σεισθήσεται τὰ <b>πρόπυλα</b>” — strike <b>the mercy-seat</b>, and the <b>temple-gates</b> shall be shaken. The Greek reads כַּפְתֹּור as ἱλαστήριον (the atoning cover) and סִפִּים as door-gates — a famous divergence in the final vision.</p>"
+  },
+  {
+   "c": 9,
+   "v": 7,
+   "id": "D1",
+   "note": "<p>MT: “Did I not bring up Israel from Egypt, the Philistines from Caphtor (כַּפְתֹּור), and Aram from Kir (קִיר)?”. LXX: “τοὺς ἀλλοφύλους <b>ἐκ Καππαδοκίας</b> καὶ τοὺς Σύρους <b>ἐκ βόθρου</b>” — the Philistines from <b>Cappadocia</b> and the Syrians from <b>the pit</b>. Both toponyms are read differently: Caphtor heard as Cappadocia and Kir as βόθρος (“pit/cistern”), changing the geography of the exiles.</p>"
+  },
+  {
+   "c": 9,
+   "v": 12,
+   "id": "D1",
+   "note": "<p>MT: “that they may possess (יִירְשׁוּ) the remnant of Edom (אֱדֹום) and all the nations on whom my name is called”. LXX: “ὅπως ἐκζητήσωσιν οἱ κατάλοιποι τῶν ἀνθρώπων καὶ πάντα τὰ ἔθνη” — so that <b>the remnant of men</b> and all the nations may <b>seek out</b> (the Lord). The Greek hears אֱדֹום as אָדָם (“man/mankind”) and the “possess” verb as “seek” — the reading famously quoted in Acts 15 in favour of Gentile inclusion.</p>"
+  }
+ ]
+}

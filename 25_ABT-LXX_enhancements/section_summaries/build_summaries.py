@@ -34,7 +34,7 @@ import subprocess
 import sys
 import time
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements"
 SS = f"{BASE}/section_summaries"
 SECTIONS_DIR = f"{SS}/sections"
 SUMMARIES_DIR = f"{SS}/summaries"

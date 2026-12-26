@@ -5,11 +5,11 @@ dual-text books (6,7,27,73,75,88)."""
 import json
 import sqlite3
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/"
 DUAL = {6, 7, 27, 73, 75, 88}
 MAIN_EDITIONS = ["ABT-LXX", "ABT-LXX-TC", "ABT-LXX-SC"]
 ALT_EDITIONS = ["ABT-LXX-a", "ABT-LXX-TC-a", "ABT-LXX-SC-a"]
-LXXDB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
+LXXDB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
 
 mor = {}
 con = sqlite3.connect(f"file:{LXXDB}?mode=ro", uri=True)

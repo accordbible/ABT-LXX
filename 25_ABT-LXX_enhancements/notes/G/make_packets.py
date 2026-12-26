@@ -16,8 +16,8 @@ import json
 import os
 import sqlite3
 
-LXXDB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
-WM = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
+LXXDB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
+WM = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
 OUT = os.path.dirname(os.path.abspath(__file__))
 MAX_PER_BOOK = 170
 

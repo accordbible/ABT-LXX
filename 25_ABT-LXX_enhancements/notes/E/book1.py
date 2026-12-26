@@ -1,5 +1,5 @@
 import json, sys
-sys.path.insert(0, '/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E')
+sys.path.insert(0, '~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E')
 from gen1 import expand
 
 N = []
@@ -92,6 +92,6 @@ for n in N:
     assert "{{" not in n["note"]
 
 data = {"book": 1, "notes": N}
-with open('/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E/en/1.json', 'w') as f:
+with open('~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E/en/1.json', 'w') as f:
     json.dump(data, f, ensure_ascii=False, indent=1)
 print("book1 ok:", len(N), "notes")

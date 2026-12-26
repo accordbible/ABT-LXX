@@ -5,7 +5,7 @@ import re
 import sys
 import unicodedata
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 
 
 def cjk(ch):

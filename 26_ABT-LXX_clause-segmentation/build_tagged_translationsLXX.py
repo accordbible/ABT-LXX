@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build `tagged_translationsLXX.sqlite`, the LXX counterpart of
-`/home/eliran/biblemate/data/tagged_translations.sqlite`.
+`~/biblemate/data/tagged_translations.sqlite`.
 
 Source: `../21_new_lxx_updates/morphologyLXX.sqlite` (table `morphology`,
 WordID-unique and ClauseID-continuous as produced by the clause

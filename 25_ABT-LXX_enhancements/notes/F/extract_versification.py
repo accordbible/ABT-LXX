@@ -24,7 +24,7 @@ import os
 import sqlite3
 import collections
 
-WM = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
+WM = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 

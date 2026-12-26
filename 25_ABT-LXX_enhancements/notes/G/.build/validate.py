@@ -1,5 +1,5 @@
 import json, re, os, sys
-G = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+G = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 ok = True
 for book in ("18", "20"):
     with open(f"{G}/en/{book}.json") as f: doc = json.load(f)

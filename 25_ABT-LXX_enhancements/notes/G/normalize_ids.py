@@ -10,7 +10,7 @@ import json
 import sys
 from collections import Counter
 
-DIR = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+DIR = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 
 
 def fix(stage, write=True):

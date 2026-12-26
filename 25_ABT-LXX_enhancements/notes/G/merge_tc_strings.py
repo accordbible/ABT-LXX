@@ -8,7 +8,7 @@ import json
 import re
 import sys
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 
 ALLOWED_RE = re.compile(r"<p>|</p>|<b>|</b>|<i>|</i>")
 

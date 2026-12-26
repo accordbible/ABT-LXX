@@ -3,7 +3,7 @@ args: ids_file (json list of verse ids), batch (int), out_dir, model (optional),
 Each agent reviews one batch and returns [{id, changes:[[tok, greek], ...]}]; results saved to out_dir/batch_XXXX.json
 """
 import json, os, sys, importlib.util
-A = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English/align'
+A = '~/dev/LXX-Rahlfs-1935/23_refined_English/align'
 spec = importlib.util.spec_from_file_location('make_prompt', A + '/make_prompt.py')
 mp = importlib.util.module_from_spec(spec); spec.loader.exec_module(mp)
 

@@ -1,6 +1,6 @@
 """Alignment state: base tasks (work/tasks.jsonl) + accepted changes (work/state.json: id -> owners list of greek numbers)."""
 import json, os, glob
-W = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English/align/work'
+W = '~/dev/LXX-Rahlfs-1935/23_refined_English/align/work'
 def load_tasks():
     T = {}
     for l in open(f'{W}/tasks.jsonl'):

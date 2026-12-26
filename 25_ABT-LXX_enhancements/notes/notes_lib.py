@@ -31,7 +31,7 @@ import subprocess
 import functools
 import time
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements"
 NOTES = f"{BASE}/notes"
 
 TYPES = {

@@ -1,5 +1,5 @@
 import json, os, sys
-G = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+G = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 book = sys.argv[1]
 with open(f"{G}/.build/{book}_p1.json") as f: notes = json.load(f)
 for i in range(2, 9):

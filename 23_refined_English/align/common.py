@@ -1,6 +1,6 @@
 """Shared loaders for the alignment audit."""
 import re, sqlite3, html, collections, os, pickle
-D = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English/build'
+D = '~/dev/LXX-Rahlfs-1935/23_refined_English/build'
 MORPH = f'{D}/morphologyLXX.sqlite'
 EN_RE = re.compile(r'<en id="wl(\d+)">(.*?)</en>', re.S)
 TOK = re.compile(r"[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*")

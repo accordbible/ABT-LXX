@@ -3,7 +3,7 @@
 # Returns the exact accented words joined with spaces (display convention: no punctuation).
 import sqlite3, unicodedata, re, sys, difflib
 
-DB = '/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite'
+DB = '~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite'
 _conn = sqlite3.connect(DB)
 
 def _norm(tok):

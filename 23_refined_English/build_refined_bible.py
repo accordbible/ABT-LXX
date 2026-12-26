@@ -6,9 +6,9 @@ Writes OUT_DIR/ABT-LXX.bible and OUT_DIR/ABT-LXX-a.bible (same names on purpose,
  - poetry line breaks and psalm-title breaks are re-derived from the refined punctuation (break after . ? ! ; outside double quotes).
 Verses missing from REFINED_JSON keep their literal text."""
 import sys, re, json, shutil, sqlite3, difflib, os
-sys.path.insert(0, '/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/alignment_audit')
+sys.path.insert(0, '~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/alignment_audit')
 from retag import analyse, rebuild, EN
-D = '/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates'
+D = '~/dev/LXX-Rahlfs-1935/21_new_lxx_updates'
 refined = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;').replace("'", '&#x27;')
 def tag_refined(lit_tagged, ref_plain):

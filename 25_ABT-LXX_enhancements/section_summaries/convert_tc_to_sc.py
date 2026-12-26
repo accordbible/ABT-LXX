@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/section_summaries"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/section_summaries"
 SRC_DIR = f"{BASE}/summaries_tc"
 OUT_DIR = f"{BASE}/summaries_sc"
 

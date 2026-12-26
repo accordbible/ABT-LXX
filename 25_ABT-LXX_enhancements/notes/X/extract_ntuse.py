@@ -18,8 +18,8 @@ import os
 import sqlite3
 import unicodedata
 
-LXXDB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
-NTDB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphology.sqlite"
+LXXDB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
+NTDB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphology.sqlite"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 STOP = set("""a and the that in to of for from with on at by as is are was were be being

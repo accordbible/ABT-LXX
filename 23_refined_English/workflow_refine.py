@@ -1,9 +1,9 @@
 """Workflow: refine all verses (or a subset). args: out_dir, model, wave, ids_file (optional), budget (literal words per batch),
 mode: 'refine' (default) or 'repair' (args.repair_file: json {id: [problems]} -> rewrite those verses given current refined text)"""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English'
+R = '~/dev/LXX-Rahlfs-1935/23_refined_English'
 style = open(R + '/style_guide.md', encoding='utf8').read()
-glossary = open('/home/eliran/dev/LXX-Rahlfs-1935/14_English_translation/translators_notes/glossary.md', encoding='utf8').read()[:6000]
+glossary = open('~/dev/LXX-Rahlfs-1935/14_English_translation/translators_notes/glossary.md', encoding='utf8').read()[:6000]
 T = []
 for l in open(R + '/work/refine_tasks.jsonl'): T.append(json.loads(l))
 idx = {t['id']: i for i, t in enumerate(T)}

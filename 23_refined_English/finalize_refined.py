@@ -9,7 +9,7 @@
 import sys, os, re, html, shutil, sqlite3, collections, importlib.util
 from pathlib import Path
 
-ROOT = Path('/home/eliran/dev/LXX-Rahlfs-1935')
+ROOT = Path('~/dev/LXX-Rahlfs-1935')
 R = ROOT / '23_refined_English'
 D = ROOT / '21_new_lxx_updates'
 MORPH = D / 'morphologyLXX.sqlite'

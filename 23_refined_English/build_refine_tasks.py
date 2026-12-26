@@ -1,6 +1,6 @@
 """Build work/refine_tasks.jsonl: every verse with literal English + Greek text. ids as in the audit: FILE|book:chapter:verse"""
 import sqlite3, json, os, re, collections
-R = '/home/eliran/dev/LXX-Rahlfs-1935'; D = R + '/21_new_lxx_updates'
+R = '~/dev/LXX-Rahlfs-1935'; D = R + '/21_new_lxx_updates'
 names = {}
 for f in os.listdir(R + '/14_English_translation/book-by-book_notes'):
     m = re.match(r'(\d+)-(.*)\.md', f)

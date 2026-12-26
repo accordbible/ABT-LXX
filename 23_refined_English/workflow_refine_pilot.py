@@ -1,9 +1,9 @@
 """Workflow: refine pilot passages. args: tasks_file, out_file, model"""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English'
+R = '~/dev/LXX-Rahlfs-1935/23_refined_English'
 style = open(R + '/style_guide.md', encoding='utf8').read()
 try:
-    glossary = open('/home/eliran/dev/LXX-Rahlfs-1935/14_English_translation/translators_notes/glossary.md', encoding='utf8').read()[:6000]
+    glossary = open('~/dev/LXX-Rahlfs-1935/14_English_translation/translators_notes/glossary.md', encoding='utf8').read()[:6000]
 except Exception:
     glossary = ''
 tasks = json.load(open(args['tasks_file']))

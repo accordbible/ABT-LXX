@@ -1,5 +1,5 @@
 import json, sys
-sys.path.insert(0, '/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E')
+sys.path.insert(0, '~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/E')
 from gen1 import expand
 
 N = []

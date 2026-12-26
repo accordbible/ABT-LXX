@@ -2,7 +2,7 @@
 import html, json, re, sys
 from collections import Counter
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 FRAGS = {
     1: ["notes1_a.py", "notes1_b.py", "notes1_c.py", "notes1_d.py"],
     2: ["notes2_a.py", "notes2_b.py", "notes2_c.py"],

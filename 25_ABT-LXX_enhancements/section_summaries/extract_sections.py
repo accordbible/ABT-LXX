@@ -12,8 +12,8 @@ The heading row's WordID (`wid`) is the stable key used by the builder.
 import json
 import sqlite3
 
-MORPH_DB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
-OUT_DIR = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/section_summaries/sections"
+MORPH_DB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
+OUT_DIR = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/section_summaries/sections"
 
 
 def main():

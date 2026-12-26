@@ -1,7 +1,7 @@
 import json, re, sys, importlib, unicodedata as ud
-sys.path.insert(0, "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G/en")
+sys.path.insert(0, "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G/en")
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 
 def strip_acc(x):
     return "".join(ch for ch in ud.normalize("NFD", x) if ud.category(ch) != "Mn").lower().replace(" ", "")

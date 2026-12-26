@@ -17,8 +17,8 @@ import os
 import sqlite3
 import unicodedata
 
-LXXDB = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
-WM = "/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
+LXXDB = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite"
+WM = "~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/word_mapping"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 CORE = """κύριος θεός ἄγγελος πνεῦμα ψυχή σάρκα σάρξ σπλάγχνον ἱλασμός ίλασμός ἱλαστήριον

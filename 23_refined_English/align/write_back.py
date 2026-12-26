@@ -4,7 +4,7 @@ import sys, re, json, sqlite3, html, collections
 sys.path.insert(0, '.')
 from state import *
 from retag import analyse, rebuild, EN
-D = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English/build'
+D = '~/dev/LXX-Rahlfs-1935/23_refined_English/build'
 dry = '--dry' in sys.argv
 T = load_tasks(); S = load_state()
 by_file = collections.defaultdict(dict)

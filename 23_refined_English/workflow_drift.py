@@ -2,7 +2,7 @@
 args: ids_file, refined_file, out_dir, model, wave, budget
 Outputs per batch: [{id, ok: bool, issue: str, fixed: str}]"""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/23_refined_English'
+R = '~/dev/LXX-Rahlfs-1935/23_refined_English'
 T = {json.loads(l)['id']: json.loads(l) for l in open(R + '/work/refine_tasks.jsonl')}
 REF = json.load(open(args['refined_file']))
 ids = json.load(open(args['ids_file']))

@@ -1,7 +1,7 @@
 import json, re, sys, unicodedata as ud
-sys.path.insert(0, "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G/en")
+sys.path.insert(0, "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G/en")
 
-BASE = "/home/eliran/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
+BASE = "~/dev/LXX-Rahlfs-1935/25_ABT-LXX_enhancements/notes/G"
 
 
 def na(s):
@@ -13,7 +13,7 @@ PRINTED = {}
 def load_printed(book):
     import sqlite3
     con = sqlite3.connect(
-        "file:/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite?mode=ro",
+        "file:~/dev/LXX-Rahlfs-1935/21_new_lxx_updates/morphologyLXX.sqlite?mode=ro",
         uri=True)
     rows = con.execute(
         "SELECT WordID, Word FROM morphology WHERE Book=? AND Source='main'", (book,)).fetchall()

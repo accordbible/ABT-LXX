@@ -7,7 +7,7 @@ section headings, paragraph and poetic lineation, published as BibleMate `.bible
 [AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
 ecosystem.
 
-**Version 1 · 2026-12-15**
+**Version 1.1 · 2026-12-26**
 **Translation:** Eliran Wong; assisted by multiple AI models
 **Source project:** <https://github.com/accordbible/greek-septuagint> (enhancement features of the
 Greek text — morphology, lexicon, transliteration, pronunciation, versification layers — live there)
@@ -229,6 +229,17 @@ Greek with the same fixed principles; all 19,162 notes were mirrored into Chines
 verification batteries; the Simplified edition was produced by a standardised, repeatedly
 verified conversion (not a blind code-point flip).
 
+**10 · Audit 4 — BDAG/LSJ lexical & tag-alignment audit (v1.1, December 2026).** An automated
+lexicon audit scanned all 623,693 Greek-to-English mappings against **BDAG** and **LSJ**,
+flagging 272 candidates. Direct lexicon verification proved 245 (90.1%) were harmless split-span
+export artifacts (0 actual consecutive duplicates in plain text) and confirmed **27 English
+lexical/alignment improvements** plus **1 cross-edition alignment** (`Gen 8:11` `κάρφος` →
+*olive leaf sprig*, surfaced alongside the Traditional Chinese audit) — **28 English updates
+across 26 verses** (`22` in `ABT-LXX.bible`, `4` in `ABT-LXX-a.bible`) plus `1` morphology-only
+gloss (`2 Sam 16:6`), removing residual Hebrew MT bleed, fixing voice/syntax, and harmonizing
+with `ABT-LXX-TC v1.1`. Full case-by-case review and before/after diffs:
+[`LEXICAL_AUDIT_v1.1.md`](LEXICAL_AUDIT_v1.1.md).
+
 ## License and base text
 
 **LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,
@@ -242,6 +253,6 @@ each file's Details ▸ Information.
 
 ## How to cite
 
-Eliran Wong, *Accord Bible Translation — LXX (Rahlfs 1935)*, ABT-LXX, version 1,
+Eliran Wong, *Accord Bible Translation — LXX (Rahlfs 1935)*, ABT-LXX, version 1.1,
 <https://github.com/accordbible/ABT-LXX> (source: <https://github.com/accordbible/greek-septuagint>).
 For the alternate text name the recension: Joshua A, Judges A, Tobit S, Daniel Th, Susanna Th, Bel Th.
